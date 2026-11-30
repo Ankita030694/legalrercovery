@@ -315,7 +315,7 @@ export async function POST(req: NextRequest) {
         { $set: updateDoc }
       );
 
-      await notifyDispatcherOfNotice(db, caseDoc, 1, clientUser.phone);
+      await notifyDispatcherOfNotice(db, caseDoc, 1);
 
       return NextResponse.json({
         success: true,

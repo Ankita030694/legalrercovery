@@ -807,7 +807,7 @@ async function handleDispatch(req: NextRequest) {
           await db.collection("cases").updateOne({ _id: caseDoc._id }, { $set: updateDoc });
           console.log(`[Queue Processor] Case ${caseDoc.caseId} Notice ${caseDoc.currentStep} successfully completed. Next scheduled: ${nextScheduledTime}`);
 
-          await notifyDispatcherOfNotice(db, caseDoc, caseDoc.currentStep, clientUser?.phone);
+          await notifyDispatcherOfNotice(db, caseDoc, caseDoc.currentStep);
         } else {
           // --- PRIMARY EMAIL FAILED ---
           // Skip client notifications, update step retry counters, schedule retry

@@ -70,7 +70,7 @@ export const DispatcherEmailSetting: React.FC<DispatcherEmailSettingProps> = ({ 
             <Mail className="w-3.5 h-3.5 text-[#DC2626]" /> Dispatcher Email
           </div>
           <p className="text-[11px] text-slate-500 font-medium mt-0.5">
-            Each notice is emailed here with a PDF download link as soon as it is sent to the party.
+            Notices for clients who paid for Speed Post are emailed here automatically. AMA client notices go only when you send a batch.
           </p>
         </div>
 

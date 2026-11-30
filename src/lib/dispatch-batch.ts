@@ -72,23 +72,21 @@ function buildDispatcherEmailHtml(c: any, noticeNumber: number, caseRef: string,
 
 /**
  * Emails the dispatcher a download link for a notice that has just been sent to the accused.
- * Covers AMA cases and retail cases that paid for Speed Post. A failure here is recorded on the
- * batch for the consoles to show, and never interrupts delivery of the notice itself.
+ * Only for cases whose client paid for Speed Post (`physicalDispatch`). AMA cases, Implantium
+ * included, are never mailed from here: those go to the dispatcher by hand from the dispatch
+ * consoles. A failure here is recorded on the batch for the consoles to show, and never
+ * interrupts delivery of the notice itself.
  */
 export async function notifyDispatcherOfNotice(
   db: Db,
   caseDoc: any,
-  timelineStep: number,
-  ownerPhone?: string
+  timelineStep: number
 ): Promise<void> {
   try {
     const noticeNumber = timelineStepToNoticeNumber(timelineStep, caseDoc.category);
     if (noticeNumber === null) return;
 
-    const isAmaCase =
-      SPECIAL_PHONE_PATTERN.test((ownerPhone || "").replace(/\D/g, "")) ||
-      SPECIAL_PHONE_PATTERN.test(caseDoc.clientPhone || "");
-    if (!isAmaCase && caseDoc.physicalDispatch !== true) return;
+    if (caseDoc.physicalDispatch !== true) return;
 
     const caseId = caseDoc._id.toString();
     const autoDispatchKey = `${caseId}:${noticeNumber}`;
