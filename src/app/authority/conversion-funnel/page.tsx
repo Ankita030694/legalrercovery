@@ -111,6 +111,9 @@ interface FunnelItem {
     payuTxnId?: string | null;
     paymentDate?: string | null;
     caseId?: string | null;
+    refunded?: boolean;
+    refundedAt?: string | null;
+    refundAmount?: number;
     lastLoginAt?: string | null;
   };
 }
@@ -126,6 +129,7 @@ interface Summary {
   clickedOrDiscountCount: number;
   completedCount: number;
   recoveredPaidCount: number;
+  refundedCount?: number;
   conversionRate: number;
 }
 
@@ -1071,8 +1075,12 @@ export default function ConversionFunnel() {
                                       item.recoveredAtWave === 3
                                   );
 
+                                  const isRefundedStep =
+                                    stepObj.num === 6 && item.details.refunded === true;
+
                                   const isCompleted =
-                                    stepObj.num === 1
+                                    !isRefundedStep &&
+                                    (stepObj.num === 1
                                       ? true
                                       : stepObj.num === 2
                                       ? item.status !== "pending_verification"
@@ -1084,7 +1092,7 @@ export default function ConversionFunnel() {
                                       ? w3Sent
                                       : stepObj.num === 6
                                       ? item.status === "completed"
-                                      : false;
+                                      : false);
 
                                   const isSkippedWave =
                                     item.status === "completed" &&
@@ -1102,7 +1110,9 @@ export default function ConversionFunnel() {
                                       <div className="flex flex-col items-center">
                                         <div
                                           className={`w-6 h-6 rounded-full flex items-center justify-center text-[10px] font-black border transition-all ${
-                                            isCompleted
+                                            isRefundedStep
+                                              ? "bg-red-50 text-red-600 border-red-300"
+                                              : isCompleted
                                               ? "bg-emerald-500 text-white border-emerald-500 shadow-xs"
                                               : isCurrent
                                               ? "bg-[#DC2626] text-white border-[#DC2626] ring-4 ring-red-100 animate-pulse"
@@ -1111,12 +1121,16 @@ export default function ConversionFunnel() {
                                               : "bg-slate-100 text-slate-400 border-slate-200"
                                           }`}
                                           title={
-                                            isSkippedWave
+                                            isRefundedStep
+                                              ? "Paid, then refunded"
+                                              : isSkippedWave
                                               ? `${stepObj.short}: Not sent (user paid without this wave)`
                                               : `Step ${stepObj.num}: ${stepObj.short}`
                                           }
                                         >
-                                          {isCompleted
+                                          {isRefundedStep
+                                            ? "↩"
+                                            : isCompleted
                                             ? "✓"
                                             : isSkippedWave
                                             ? "—"
@@ -1124,7 +1138,9 @@ export default function ConversionFunnel() {
                                         </div>
                                         <span
                                           className={`text-[9px] font-extrabold mt-1 whitespace-nowrap ${
-                                            isCompleted
+                                            isRefundedStep
+                                              ? "text-red-600"
+                                              : isCompleted
                                               ? "text-emerald-700"
                                               : isCurrent
                                               ? "text-[#DC2626]"
@@ -1133,7 +1149,7 @@ export default function ConversionFunnel() {
                                               : "text-slate-400"
                                           }`}
                                         >
-                                          {stepObj.short}
+                                          {isRefundedStep ? "Refunded" : stepObj.short}
                                         </span>
                                       </div>
                                       {sIdx < STEP_LABELS.length - 1 && (
@@ -1176,6 +1192,18 @@ export default function ConversionFunnel() {
                                       ? " (WhatsApp)"
                                       : ""}
                                   </span>
+                                ) : item.details.refunded ? (
+                                  <span className="inline-flex items-center gap-1.5 text-[9px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full border border-red-200 bg-red-50 text-red-700">
+                                    <FontAwesomeIcon
+                                      icon={faWallet}
+                                      className="text-[10px]"
+                                    />
+                                    Refunded ₹
+                                    {(
+                                      item.details.refundAmount ||
+                                      item.pricing.totalPayable
+                                    ).toLocaleString("en-IN")}
+                                  </span>
                                 ) : (
                                   <span className="inline-flex items-center gap-1.5 text-[9px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full border border-emerald-200 bg-emerald-50 text-emerald-700">
                                     <FontAwesomeIcon
@@ -1193,7 +1221,15 @@ export default function ConversionFunnel() {
                                 {/* Wave Status Sub-line */}
                                 <div className="text-[10px] font-bold text-slate-500 flex items-center gap-1.5">
                                   {item.status === "completed" ? (
-                                    item.recoveredViaFunnel ? (
+                                    item.details.refunded ? (
+                                      <span className="text-red-600 font-extrabold">
+                                        Refunded
+                                        {item.details.refundedAt
+                                          ? ` on ${new Date(item.details.refundedAt).toLocaleDateString("en-IN", { day: "numeric", month: "short" })}`
+                                          : ""}
+                                        {" • No longer counted as paid"}
+                                      </span>
+                                    ) : item.recoveredViaFunnel ? (
                                       <span className="text-emerald-600 font-extrabold">
                                         🎯 Recovered via Funnel{" "}
                                         {item.recoveredAtWave > 0

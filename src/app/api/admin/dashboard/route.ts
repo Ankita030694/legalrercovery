@@ -30,8 +30,8 @@ export async function GET() {
       claimedResult,
       recoveredResult,
     ] = await Promise.all([
-      // Total paid/active users (excluding admin/unlimited and internal team accounts)
-      db.collection("users").countDocuments({ isPaid: true, hasUnlimitedCases: { $ne: true }, isTeamAccount: { $ne: true } }),
+      // Total paid/active users (excluding refunded, admin/unlimited and internal team accounts)
+      db.collection("users").countDocuments({ isPaid: true, isRefunded: { $ne: true }, hasUnlimitedCases: { $ne: true }, isTeamAccount: { $ne: true } }),
 
       // Leads stuck at OTP
       db.collection("pending_verification").countDocuments({}),
@@ -43,7 +43,7 @@ export async function GET() {
       db
         .collection("users")
         .aggregate([
-          { $match: { isPaid: true, hasUnlimitedCases: { $ne: true }, isTeamAccount: { $ne: true } } },
+          { $match: { isPaid: true, isRefunded: { $ne: true }, hasUnlimitedCases: { $ne: true }, isTeamAccount: { $ne: true } } },
           {
             $group: {
               _id: null,

@@ -320,6 +320,7 @@ export default function TransactionsPage() {
                 <tbody className="divide-y divide-gray-50 text-xs text-gray-700">
                   {transactions.map((txn) => {
                     const isSuccess = txn.status.toLowerCase() === "success";
+                    const isRefunded = txn.status.toLowerCase() === "refunded";
                     return (
                       <tr key={txn._id} className="hover:bg-slate-50/40 transition-colors">
                         <td className="px-6 py-4 whitespace-nowrap font-medium text-slate-555">
@@ -348,9 +349,11 @@ export default function TransactionsPage() {
                           <span className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider ${
                             isSuccess
                               ? "bg-emerald-50 text-emerald-700 border border-emerald-100"
+                              : isRefunded
+                              ? "bg-amber-50 text-amber-700 border border-amber-100"
                               : "bg-red-50 text-red-700 border border-red-100"
                           }`}>
-                            {isSuccess ? "Success" : "Failed / Pending"}
+                            {isSuccess ? "Success" : isRefunded ? "Refunded" : "Failed / Pending"}
                           </span>
                         </td>
                         <td className="px-6 py-4 text-center">
@@ -441,8 +444,14 @@ export default function TransactionsPage() {
                     <XCircle className="w-5 h-5 text-red-600 shrink-0" />
                   )}
                   <div>
-                    <span className="font-extrabold text-slate-900 text-xs block">Payment Cleared Successfully</span>
-                    <span className="text-[10px] text-slate-500 font-semibold">User credited with {selectedTxn.oppositionCount} notice credits</span>
+                    <span className="font-extrabold text-slate-900 text-xs block">
+                      {selectedTxn.status.toLowerCase() === "refunded" ? "Payment Refunded" : "Payment Cleared Successfully"}
+                    </span>
+                    <span className="text-[10px] text-slate-500 font-semibold">
+                      {selectedTxn.status.toLowerCase() === "refunded"
+                        ? `${selectedTxn.oppositionCount} notice credits revoked`
+                        : `User credited with ${selectedTxn.oppositionCount} notice credits`}
+                    </span>
                   </div>
                 </div>
 

@@ -50,9 +50,9 @@ export async function GET(req: NextRequest) {
         ...excludeTeam
       });
 
-      // 4. Failed Transactions count
+      // 4. Failed Transactions count (refunds were successful payments, so they are not failures)
       const totalFailed = await db.collection("transactions").countDocuments({
-        status: { $ne: "success" },
+        status: { $nin: ["success", "refunded"] },
         ...excludeTeam
       });
 

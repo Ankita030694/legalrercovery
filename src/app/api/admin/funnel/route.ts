@@ -284,6 +284,9 @@ function mapDoc(doc: any, status: string, settings: FunnelSettings) {
         ? new Date(doc.paymentDate).toISOString()
         : createdAtIso,
       caseId: doc.caseId || null,
+      refunded: doc.isRefunded === true,
+      refundedAt: doc.refundedAt ? new Date(doc.refundedAt).toISOString() : null,
+      refundAmount: Number(doc.refundAmount) || 0,
       lastLoginAt: doc.lastLoginAt
         ? new Date(doc.lastLoginAt).toISOString()
         : null,
@@ -355,10 +358,11 @@ export async function GET(req: NextRequest) {
       ppClicked,
       compClicked,
       recoveredPaidCount,
+      refundedCount,
     ] = await Promise.all([
       db.collection("pending_verification").countDocuments({}),
       db.collection("pending_payment").countDocuments({}),
-      db.collection("users").countDocuments({ isPaid: true }),
+      db.collection("users").countDocuments({ isPaid: true, isRefunded: { $ne: true } }),
       db.collection("pending_verification").countDocuments({ "retargeting.currentWave": { $gte: 1 } }),
       db.collection("pending_payment").countDocuments({ "retargeting.currentWave": { $gte: 1 } }),
       db.collection("pending_verification").countDocuments({ "retargeting.waves.1": { $exists: true } }),
@@ -375,12 +379,15 @@ export async function GET(req: NextRequest) {
       }),
       db.collection("users").countDocuments({
         isPaid: true,
+        isRefunded: { $ne: true },
         $or: [{ clickCount: { $gte: 1 } }, { recoveredViaFunnel: true }],
       }),
       db.collection("users").countDocuments({
         isPaid: true,
+        isRefunded: { $ne: true },
         recoveredViaFunnel: true,
       }),
+      db.collection("users").countDocuments({ isPaid: true, isRefunded: true }),
     ]);
 
     const grandTotal = pvTotal + ppTotal + compTotal;
@@ -395,6 +402,7 @@ export async function GET(req: NextRequest) {
       clickedOrDiscountCount: pvClicked + ppClicked + compClicked,
       completedCount: compTotal,
       recoveredPaidCount,
+      refundedCount,
       conversionRate:
         grandTotal > 0
           ? parseFloat(((compTotal / grandTotal) * 100).toFixed(2))
@@ -459,7 +467,7 @@ export async function GET(req: NextRequest) {
       queries.push({
         name: "users",
         filter: mergeFilters(
-          { isPaid: true },
+          status === "all" ? { isPaid: true } : { isPaid: true, isRefunded: { $ne: true } },
           retargetedExtraFilter,
           searchFilter,
           sourceFilter
