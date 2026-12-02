@@ -4,6 +4,13 @@
  * so the two must stay identical (WATI's matching ignores upper/lower case).
  */
 
+/**
+ * Switch for the floating button. Off since 2 Dec 2026: chats started from it were not turning
+ * into sign-ups. Set to true to show the button again. Nothing else depends on it: the chatbot
+ * itself lives in WATI, and /wa/link plus the sync cron keep working for chats already under way.
+ */
+export const WHATSAPP_BUTTON_ENABLED: boolean = false;
+
 export const WHATSAPP_NUMBER = "919818683380";
 
 export const WHATSAPP_START_MESSAGE = "Hi LegalRecovery, I want to recover my money";
@@ -42,7 +49,7 @@ export const WHATSAPP_BUTTON_PATHS: readonly string[] = [
 ];
 
 export function showsWhatsAppButton(pathname: string | null): boolean {
-  if (!pathname) return false;
+  if (!WHATSAPP_BUTTON_ENABLED || !pathname) return false;
   const path = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
   return WHATSAPP_BUTTON_PATHS.includes(path);
 }
