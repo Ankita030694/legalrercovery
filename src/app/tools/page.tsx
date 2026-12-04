@@ -21,6 +21,7 @@ const GROUPS: HubGroup[] = [
   {
     heading: "Cheques, time limits and court fees",
     items: [
+      { slug: "money-suit-court-fee-calculator", title: "Money Recovery Suit Court Fee Calculator (State-Wise)", desc: "Estimate ad-valorem court fees for ordinary civil and Order 37 money recovery suits across six verified state schedules, and compare with a ₹999 legal notice." },
       { slug: "cheque-bounce-deadline-calculator", title: "Cheque Bounce Deadline Calculator", desc: "Enter the return-memo date to get the 30-day notice deadline, the 15-day payment window and the complaint filing date under Section 138." },
       { slug: "limitation-period-calculator", title: "Limitation Period Calculator", desc: "Check whether a money, cheque, consumer or salary claim is still in time, including extensions from acknowledgment or part-payment." },
       { slug: "commercial-court-specified-value-fee-interest-calculator", title: "Commercial Court Fee and Interest Calculator", desc: "Principal plus pre-suit interest under Section 12 of the Commercial Courts Act, with court fees compared across six states." },

@@ -365,7 +365,14 @@ export default function EndToEndLegalRecoveryPage() {
                   This fragmented approach yields severe operational inefficiencies: inconsistent notice language, missed statutory limitation windows under the Limitation Act of 1963, uncoordinated court filings across disparate jurisdictions, and heightened regulatory exposure under the RBI Master Direction on Fair Practices Code for Lenders. When field agencies rely on harassment, institutions face severe reputational backlash, judicial penalties, and consumer forum lawsuits.
                 </p>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Our <strong>End-to-End Legal Recovery Infrastructure</strong> solves this challenge by consolidating the entire recovery lifecycle into a single institutional framework. From real-time portfolio ingestion and legal notice dispatch with Section 63 BSA delivery certificates to National Lok Adalat conciliation, Order 37 summary suits, Section 138 NI Act prosecutions, and execution decree attachments, we deliver measurable recovery yields while ensuring 100% statutory compliance.
+                  Our <strong>End-to-End Legal Recovery Infrastructure</strong> solves this challenge by consolidating the entire recovery lifecycle into a single institutional framework. For a board-level analysis of GNPA/NNPA ratios, CET1 capital adequacy impact, and RBI compliance risk behind vendor consolidation, see{" "}
+                  <Link
+                    href="/why-banks-need-dedicated-legal-recovery-partners-unpaid-loans"
+                    className="text-blue-700 underline font-semibold hover:text-blue-900"
+                  >
+                    why banks need dedicated legal recovery partners for unpaid loans
+                  </Link>
+                  . From real-time portfolio ingestion and legal notice dispatch with Section 63 BSA delivery certificates to National Lok Adalat conciliation, Order 37 summary suits, Section 138 NI Act prosecutions, and execution decree attachments, we deliver measurable recovery yields while ensuring 100% statutory compliance.
                 </p>
               </section>
 
@@ -1293,6 +1300,12 @@ export default function EndToEndLegalRecoveryPage() {
                     className="px-3 py-1.5 bg-white border border-slate-200 rounded-lg hover:border-red-500 hover:text-red-600 transition-colors"
                   >
                     Bulk Recovery Cases Hub →
+                  </Link>
+                  <Link
+                    href="/why-banks-need-dedicated-legal-recovery-partners-unpaid-loans"
+                    className="px-3 py-1.5 bg-white border border-slate-200 rounded-lg hover:border-red-500 hover:text-red-600 transition-colors"
+                  >
+                    Why Banks Need Dedicated Legal Recovery Partners →
                   </Link>
                   <Link
                     href="/send-a-legal-notice/for-nbfc-to-recover-their-unpaid-dues"

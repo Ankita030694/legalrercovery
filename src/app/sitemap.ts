@@ -10,6 +10,48 @@ const STATIC_ROUTES: {
   lastModified?: Date | string;
 }[] = [
   {
+    path: "/why-banks-need-dedicated-legal-recovery-partners-unpaid-loans",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-04"),
+  },
+  {
+    path: "/dealer-forced-accessories-insurance-handling-charges",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-04"),
+  },
+  {
+    path: "/pre-institution-mediation-section-12a",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-04"),
+  },
+  {
+    path: "/tools/money-suit-court-fee-calculator",
+    changeFrequency: "weekly",
+    priority: 0.9,
+    lastModified: new Date("2026-12-04"),
+  },
+  {
+    path: "/templates/cold-storage-auction-notice-and-agro-dealer-recovery-format",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-04"),
+  },
+  {
+    path: "/gst-paid-on-unpaid-invoice-recovery",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-04"),
+  },
+  {
+    path: "/personal-guarantor-invocation-notice-bank-loan-recovery",
+    changeFrequency: "weekly",
+    priority: 0.9,
+    lastModified: new Date("2026-12-04"),
+  },
+  {
     path: "/reports/state-of-b2b-delayed-payments-commercial-recovery-india-2026",
     changeFrequency: "weekly",
     priority: 0.9,
@@ -601,7 +643,7 @@ const STATIC_ROUTES: {
     path: "/cable-tv-mso-broadcaster-set-top-box-lco-arrears-recovery-tdsat",
     changeFrequency: "weekly",
     priority: 0.85,
-    lastModified: new Date("2026-11-18"),
+    lastModified: new Date("2026-12-04"),
   },
   {
     path: "/cpaas-bulk-sms-whatsapp-bsp-cloud-telephony-postpaid-default-recovery",
@@ -945,7 +987,7 @@ const STATIC_ROUTES: {
   { path: "/loan-closed-but-ecs-still-active", changeFrequency: "weekly", priority: 0.85, lastModified: new Date("2026-11-04") },
   { path: "/hi/money-recovery-case-kitna-time-lagta-hai", changeFrequency: "weekly", priority: 0.85, lastModified: new Date("2026-11-09") },
   { path: "/hostel-and-mess-fee-refund-college-cancellation", changeFrequency: "weekly", priority: 0.85, lastModified: new Date("2026-11-09") },
-  { path: "/commercial-property-section-106-termination-mesne-profits-suit-guide", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-16") },
+  { path: "/commercial-property-section-106-termination-mesne-profits-suit-guide", changeFrequency: "weekly", priority: 0.85, lastModified: new Date("2026-12-04") },
   { path: "/ad-film-ott-video-production-house-milestone-post-production-recovery", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-17") },
   { path: "/blue-collar-industrial-labour-contractor-factory-bill-recovery", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-17") },
   { path: "/creative-pitch-theft-unauthorized-use-unpaid-design-recovery", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-17") },
@@ -954,7 +996,12 @@ const STATIC_ROUTES: {
   { path: "/foreign-buyer-not-retiring-cad-dp-documents-abandoned-container-port", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-17") },
   { path: "/industries/textiles-apparel-garment-recovery", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-17") },
   { path: "/textile-trade-association-mahajan-panch-award-enforcement-court", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-17") },
-  { path: "/cash-credit-overdraft-stock-statement-default-recall-notice", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-19") },
+  {
+    path: "/cash-credit-overdraft-stock-statement-default-recall-notice",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-04"),
+  },
   { path: "/personal-guarantor-invocation-notice-bank-loan-recovery", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-19") },
   { path: "/industrial-lubricants-furnace-oil-ldo-bulk-diesel-bowser-credit-recovery", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-20") },
   { path: "/master-franchisee-regional-development-schedule-default-recovery", changeFrequency: "weekly", priority: 0.8, lastModified: new Date("2026-11-20") },

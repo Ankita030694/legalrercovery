@@ -260,6 +260,12 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         tag: "Auto / PDI",
         desc: "Refuse defective cars at PDI, claim 100% booking refund, or demand replacement for lemon vehicles.",
       },
+      {
+        title: "Car Dealer Forcing Accessories or Handling Charges?",
+        href: "/dealer-forced-accessories-insurance-handling-charges",
+        tag: "Dealer Overcharging",
+        desc: "Compare 4 legal routes to refuse forced accessories, dealer insurance, or handling charges and claim a full refund under CPA 2019 & IRDAI rules.",
+      },
             {
         title: "Hospital Overbilling? How to Challenge & Get a Refund",
         href: "/hospital-overbilling-refund-legal-notice",
@@ -517,6 +523,18 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
     heading: "Related Cheque Bounce, Banking Auto-Debit & Cyber Fraud Guides",
     items: [
       {
+        title: "Why Banks Need Dedicated Legal Recovery Partners for Unpaid Loans",
+        href: "/why-banks-need-dedicated-legal-recovery-partners-unpaid-loans",
+        tag: "Board & CRO Strategy",
+        desc: "Board-level NPA reduction, RBI IRACP provisioning & CET1 capital efficiency analysis comparing dedicated legal partners against fragmented collection agencies.",
+      },
+      {
+        title: "CC / Overdraft Loan Recall Notice: Stock & DP Default Guide",
+        href: "/cash-credit-overdraft-stock-statement-default-recall-notice",
+        tag: "CC/OD Recall SOP",
+        desc: "RBI IRACP 90/180-day Out-of-Order NPA triggers, Drawing Power shortfall freezes, SARFAESI s.13(4)(d) book-debt garnishees & BNS s.316/s.318 action.",
+      },
+      {
         title: "Hypothecated Vehicle & Tractor Loan Repossession Law for Banks",
         href: "/vehicle-tractor-hypothecation-loan-repossession-notice-banks",
         tag: "Vehicle & Tractor SOP",
@@ -677,6 +695,12 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         href: "/commercial-vehicle-construction-equipment-finance-recovery-nbfc",
         tag: "CV & CE Recovery",
         desc: "Pre-seizure recall, Section 9 ex-parte Court Receiver orders, MV Act s.51(5) Vahan Form 36 & post-auction Loss-on-Sale guarantor suits.",
+      },
+      {
+        title: "Personal Guarantee Invocation Notice: s.128 & IBC Part III",
+        href: "/personal-guarantor-invocation-notice-bank-loan-recovery",
+        tag: "IND-01 Guarantor IBC",
+        desc: "SAMB playbook for invoking personal & corporate guarantees: Channaveerappa Beleri limitation triggers, Contract Act s.128 co-extensive liability & IBC s.95 Form B.",
       },
       {
         title: "Education Loan NPA Recovery: NRI Student & Co-Borrower",
@@ -1181,6 +1205,12 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         desc: "25-industry benchmark study covering DSO windows, Section 43B(h) tax disallowance, 20.25% MSME interest, and forum resolution timelines.",
       },
       {
+        title: "Money Recovery Suit Court Fee Calculator (State-Wise)",
+        href: "/tools/money-suit-court-fee-calculator",
+        tag: "Court Fee Wizard",
+        desc: "3-step state-wise ad-valorem court fee calculator for civil & Order 37 money recovery suits with ₹999 legal notice cost comparison.",
+      },
+      {
         title: "B2B Legal Recovery Forum Selector: MSME vs Order 37 vs IBC & DRT",
         href: "/tools/b2b-debt-recovery-legal-forum-selector",
         tag: "CORE-26 Decision Tool",
@@ -1567,6 +1597,12 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         desc: "Multi-track creditor hub covering RERA s.19(6)–(10) allottee dues, commercial lock-in breaches, CAM/HVAC arrears, 194-I TDS, and co-working licenses.",
       },
       {
+        title: "Section 106 TPA Commercial Lease Termination & Mesne Profits",
+        href: "/commercial-property-section-106-termination-mesne-profits-suit-guide",
+        tag: "TPA s.106 & Vidya Drolia",
+        desc: "Enforce 15-day Section 106 termination, CPC Order XX Rule 12 double market mesne profits, and post-Vidya Drolia commercial lease arbitration.",
+      },
+      {
         title: "Commercial Lease Section 106 Termination & Lock-In Notice (Format)",
         href: "/templates/commercial-lease-lock-in-breach-section-106-termination-notice",
         tag: "TPA §106 Notice Format",
@@ -1708,6 +1744,18 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
   commercialB2B: {
     heading: "Related Pharma, Medical Device & B2B Creditor Recovery Guides",
     items: [
+      {
+        title: "Mandatory Mediation Before a Commercial Suit: Section 12A Explained",
+        href: "/pre-institution-mediation-section-12a",
+        tag: "Section 12A Myth vs Fact",
+        desc: "Plain-language SME & freelancer guide to Section 12A mediation: ₹3L trigger, ₹1,000 DLSA fee, Patil Automation, Yamini Manohar & when it's skipped.",
+      },
+      {
+        title: "GST Paid, Invoice Unpaid: Recovering Both the Dues and the Tax",
+        href: "/gst-paid-on-unpaid-invoice-recovery",
+        tag: "GST Invoice Recovery",
+        desc: "Seller-side comparison matrix: legal notice, MSME Samadhaan/ODR, Order XXXVII & CGST s.16(2) 180-day ITC reversal leverage.",
+      },
       {
         title: "BSA 2023 Section 63 Certificate: Tally/SAP, GST & WhatsApp",
         href: "/law/bsa-section-63-electronic-evidence-certificate-tally-erp-whatsapp-b2b",
@@ -2219,6 +2267,12 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
     heading: "Related Telecom, Enterprise ISP & B2B Recovery Guides",
     items: [
       {
+        title: "MSO & Broadband ISP: LCO Set-Top-Box & Arrears Recovery",
+        href: "/cable-tv-mso-broadcaster-set-top-box-lco-arrears-recovery-tdsat",
+        tag: "MSO / LCO TDSAT",
+        desc: "TRAI Reg. 17 21-day notices, TDSAT s.14 recovery petitions, Contract Act s.148 STB/ONT bailment & BNS s.316 claims.",
+      },
+      {
         title: "WhatsApp BSP, Bulk SMS & Cloud Telephony Debt Recovery",
         href: "/cpaas-bulk-sms-whatsapp-bsp-cloud-telephony-postpaid-default-recovery",
         tag: "CPaaS & BSP B2B",
@@ -2348,6 +2402,12 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
   agroInputsB2B: {
     heading: "Related Agri-Inputs, FPO, Dairy & Dealer Recovery Guides",
     items: [
+      {
+        title: "Cold Storage Pre-Auction Notice & Agro-Dealer Demand Format",
+        href: "/templates/cold-storage-auction-notice-and-agro-dealer-recovery-format",
+        tag: "Notice Template Pack",
+        desc: "Two editable Word formats: 15-Day Statutory Registered Pre-Auction Notice (Contract Act s.170/176 + Deficit Clause) & Agro/Feed Dealer Ledger Demand (NI s.20/138).",
+      },
       {
         title: "Cold Storage Unpaid Rent: Lawful Stock Auction & Deficit Recovery",
         href: "/cold-storage-unpaid-rent-commodity-lien-lawful-auction-notice-india",
@@ -2750,7 +2810,8 @@ function detectCluster(pathname: string): { heading: string; items: GuideItem[] 
     p.includes("tdsat-vs-commercial-court") ||
     p.includes("cpaas-bulk-sms") ||
     p.includes("data-center-colocation") ||
-    p.includes("isp-datacenter-cpaas-suspension")
+    p.includes("isp-datacenter-cpaas-suspension") ||
+    p.includes("cable-tv-mso-broadcaster")
   ) {
     return CLUSTERS.telecomB2B;
   }
@@ -3114,10 +3175,19 @@ p.includes("school") ||
   ) {
     return CLUSTERS.construction || CLUSTERS.general;
   }
-  if (p.includes("b2b-debt-recovery-india") || p.includes("b2b-debt-recovery-legal-forum-selector")) {
+  if (
+    p.includes("b2b-debt-recovery-india") ||
+    p.includes("b2b-debt-recovery-legal-forum-selector") ||
+    p.includes("gst-paid-on-unpaid-invoice") ||
+    p.includes("pre-institution-mediation-section-12a")
+  ) {
     return CLUSTERS.commercialB2B;
   }
-  if (p.includes("fpo-farmer-producer") || p.includes("cold-storage-unpaid-rent")) {
+  if (
+    p.includes("fpo-farmer-producer") ||
+    p.includes("cold-storage-unpaid-rent") ||
+    p.includes("cold-storage-auction-notice")
+  ) {
     return CLUSTERS.agroInputsB2B;
   }
   if (

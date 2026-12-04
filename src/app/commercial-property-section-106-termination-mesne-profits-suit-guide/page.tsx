@@ -13,7 +13,7 @@ const PAGE_URL = "/commercial-property-section-106-termination-mesne-profits-sui
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Section 106 TPA Commercial Lease Termination & Mesne Profits";
 const PAGE_DESCRIPTION =
-  "Terminating commercial leases under TPA Section 106: enforce penal holdover mesne profits, 15-day notices, and fast-track arbitration under Vidya Drolia.";
+  "Post-Vidya Drolia (SC), non-Rent-Control commercial leases ARE arbitrable! Enforce 15-day Section 106 termination, penal mesne profits & Commercial Court.";
 const H1_TEXT =
   "Terminating Defaulting Commercial Leases Under Section 106 TPA: Enforcing Penal Holdover Mesne Profits & Fast-Track Arbitration (*Vidya Drolia*)";
 
@@ -204,7 +204,7 @@ const ARTICLE_SCHEMA = {
   headline: H1_TEXT,
   description: PAGE_DESCRIPTION,
   datePublished: "2026-11-16T10:00:00+05:30",
-  dateModified: "2026-11-16T10:00:00+05:30",
+  dateModified: "2026-12-04T10:30:00+05:30",
   mainEntityOfPage: CANONICAL_URL,
   author: {
     "@type": "Person",
@@ -474,7 +474,14 @@ export default function CommercialPropertySection106GuidePage() {
                         <td className="p-3 sm:p-3.5 font-mono text-xs">Commercial Courts Act s.12A</td>
                         <td className="p-3 sm:p-3.5 font-bold text-amber-700">3 Months (+2 Months Ext)</td>
                         <td className="p-3 sm:p-3.5">
-                          Mandatory unless plaintiff landlord seeks urgent interim relief (Order XXXVIII R.5 bank freeze or Order XXXIX interim injunction) under s.12A(1).
+                          Mandatory unless plaintiff landlord seeks urgent interim relief (Order XXXVIII R.5 bank freeze or Order XXXIX interim injunction) under s.12A(1) per <em>Patil Automation</em> &amp; <em>Yamini Manohar</em>. See our{" "}
+                          <Link
+                            href="/law/section-12a-commercial-courts-act-pre-institution-mediation-guide"
+                            className="text-[#DC2626] font-bold hover:underline"
+                          >
+                            Section 12A Commercial Mediation Guide
+                          </Link>
+                          .
                         </td>
                       </tr>
                       <tr className="hover:bg-slate-50">
@@ -549,6 +556,19 @@ export default function CommercialPropertySection106GuidePage() {
                     className="w-full h-auto"
                     aria-label="5-Stage Commercial Lease Escalation Flowchart"
                   >
+                    <defs>
+                      <marker
+                        id="arrow"
+                        viewBox="0 0 10 10"
+                        refX="8"
+                        refY="5"
+                        markerWidth="6"
+                        markerHeight="6"
+                        orient="auto-start-reverse"
+                      >
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626" />
+                      </marker>
+                    </defs>
                     {/* Stage 1 */}
                     <g transform="translate(10, 20)">
                       <rect width="140" height="200" rx="10" fill="#1E293B" stroke="#334155" strokeWidth="2" />
@@ -581,7 +601,7 @@ export default function CommercialPropertySection106GuidePage() {
                     </g>
 
                     {/* Arrow 2-3 */}
-                    <path d="M 315 120 L 330 120" stroke="#DC2626" strokeWidth="2" />
+                    <path d="M 315 120 L 330 120" stroke="#DC2626" strokeWidth="2" markerEnd="url(#arrow)" />
 
                     {/* Stage 3 */}
                     <g transform="translate(330, 20)">
@@ -598,7 +618,7 @@ export default function CommercialPropertySection106GuidePage() {
                     </g>
 
                     {/* Arrow 3-4 */}
-                    <path d="M 475 120 L 490 120" stroke="#DC2626" strokeWidth="2" />
+                    <path d="M 475 120 L 490 120" stroke="#DC2626" strokeWidth="2" markerEnd="url(#arrow)" />
 
                     {/* Stage 4 */}
                     <g transform="translate(490, 20)">
@@ -615,7 +635,7 @@ export default function CommercialPropertySection106GuidePage() {
                     </g>
 
                     {/* Arrow 4-5 */}
-                    <path d="M 635 120 L 650 120" stroke="#DC2626" strokeWidth="2" />
+                    <path d="M 635 120 L 650 120" stroke="#DC2626" strokeWidth="2" markerEnd="url(#arrow)" />
 
                     {/* Stage 5 */}
                     <g transform="translate(650, 20)">
@@ -946,7 +966,14 @@ export default function CommercialPropertySection106GuidePage() {
                   </div>
 
                   <p className="text-[11px] text-slate-400 pt-2 border-t border-slate-800">
-                    Plus statutory pendente lite and future interest at 18% p.a. under Section 31(7) of the Arbitration Act or Section 34 CPC, along with taxable party-and-party legal costs. Need to compute statutory interest across multiple delayed commercial invoices? Access our{" "}
+                    Plus statutory pendente lite and future interest at 18% p.a. under Section 31(7) of the Arbitration Act or Section 34 CPC, along with taxable party-and-party legal costs. Compute your Section 12 Specified Value and ad-valorem state court fees with our{" "}
+                    <Link
+                      href="/tools/commercial-court-specified-value-fee-interest-calculator"
+                      className="text-red-400 font-bold hover:underline"
+                    >
+                      Commercial Court Specified-Value &amp; Fee Calculator
+                    </Link>{" "}
+                    or compute delayed statutory interest via our{" "}
                     <Link
                       href="/tools/msme-delayed-payment-interest-calculator"
                       className="text-red-400 font-bold hover:underline"
@@ -980,7 +1007,21 @@ export default function CommercialPropertySection106GuidePage() {
                     Under Section 106(4) of the Transfer of Property Act, 1882, every notice to quit must be in writing, signed by or on behalf of the person giving it, and either sent by post or tendered personally to the party, family member, or servant, or affixed to a conspicuous part of the property.
                   </p>
                   <p>
-                    Under the modern evidentiary framework of the <strong>Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63)</strong>, electronic service via official email and corporate WhatsApp creates definitive proof of delivery. Commercial landlords must compile the following unassailable proof bundle:
+                    Under the modern evidentiary framework of the{" "}
+                    <Link
+                      href="/law/bsa-section-63-electronic-evidence-certificate-tally-erp-whatsapp-b2b"
+                      className="text-[#DC2626] font-bold hover:underline"
+                    >
+                      Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63)
+                    </Link>
+                    , electronic service via official email and corporate WhatsApp creates definitive proof of delivery. Need a ready advocate-drafted notice pack incorporating GST, CAM, 194-I TDS, and double mesne profits clauses? Use our{" "}
+                    <Link
+                      href="/templates/commercial-lease-lock-in-breach-section-106-termination-notice"
+                      className="text-[#DC2626] font-bold hover:underline"
+                    >
+                      Commercial Lease Section 106 Termination Notice Format
+                    </Link>
+                    . Commercial landlords must compile the following unassailable proof bundle:
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
@@ -1161,6 +1202,12 @@ export default function CommercialPropertySection106GuidePage() {
                     className="px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-slate-800 hover:border-[#DC2626] hover:text-[#DC2626] transition-colors"
                   >
                     RERA Section 19 Allottee Default Recovery &rarr;
+                  </Link>
+                  <Link
+                    href="/templates/commercial-lease-lock-in-breach-section-106-termination-notice"
+                    className="px-3 py-1.5 bg-white border border-slate-200 rounded-lg text-slate-800 hover:border-[#DC2626] hover:text-[#DC2626] transition-colors"
+                  >
+                    Section 106 Termination Notice Format &rarr;
                   </Link>
                   <Link
                     href="/templates/society-maintenance-recovery-notice"

@@ -27,7 +27,7 @@ export default function MsoLcoCTA({ className = "" }: MsoLcoCTAProps) {
                 Test 1 Live Overdue Case Now (&#8377;{basePrice} &middot; Fact-Verified &middot; Email + WhatsApp + Speed Post RPAD)
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
-                Upload a single defaulting LCO&apos;s Model Interconnection Agreement (MIA), CAS/SMS STB serial ledger, and unpaid subscription invoices. Our team drafts a TRAI-compliant 21-day statutory demand and BNS s.316 hardware return notice ready for TDSAT or Commercial Court escalation.
+                Enter your defaulting LCO or LFP details, Model Interconnection Agreement (MIA) reference, CAS/SMS STB serial counts, and unpaid subscription arrears in our online form. Our team verifies the facts and prepares a TRAI-compliant 21-day statutory demand and BNS s.316 hardware return notice ready for TDSAT or Commercial Court escalation.
               </p>
             </div>
 

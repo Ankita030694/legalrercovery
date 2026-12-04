@@ -159,6 +159,17 @@ const IND_21_SPOKES: IndustrySpoke[] = [
     summary:
       "UP, MP, राजस्थान, बिहार, हरियाणा और पंजाब के खाद-बीज डिस्ट्रीब्यूटर, राइस/दाल मिलर और कोल्ड स्टोरेज मालिकों के लिए सरल हिंदी कानूनी वसूली गाइड।",
   },
+  {
+    id: "B2B-250",
+    archetype: "P1",
+    archetypeLabel: "P1 Dual Notice Template Pack",
+    track: "hindi-templates",
+    title: "Cold Storage Pre-Auction Registered Notice & Agro-Dealer Ledger Demand Format",
+    url: "/templates/cold-storage-auction-notice-and-agro-dealer-recovery-format",
+    statute: "Contract Act s.170/176 + State Cold Storage Acts + NI Act s.20/138",
+    summary:
+      "Two editable Word-ready legal notice templates on one workspace: 15-Day Cold Storage Pre-Auction RPAD Notice (with post-auction deficit clause) + Agro-Input/Feed Dealer Ledger Demand.",
+  },
 ];
 
 const SPOKE_TRACKS = [
@@ -174,7 +185,7 @@ const SPOKE_TRACKS = [
   },
   {
     key: "hindi-templates" as const,
-    heading: "Track C: Hindi Mandi/Vyapari Guide",
+    heading: "Track C: Hindi Mandi/Vyapari Guide & Ready-to-Use Notice Template Pack",
     badgeClass: "bg-amber-50 text-amber-800 border-amber-200",
   },
 ];

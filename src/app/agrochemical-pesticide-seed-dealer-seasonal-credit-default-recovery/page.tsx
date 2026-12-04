@@ -816,6 +816,17 @@ export default function AgrochemicalSeedDealerRecoveryPage() {
                   </span>
                 </Link>
                 <Link
+                  href="/templates/cold-storage-auction-notice-and-agro-dealer-recovery-format"
+                  className="p-4 rounded-xl border border-red-200 hover:border-[#DC2626] transition-colors bg-red-50/40"
+                >
+                  <span className="block text-[10px] font-black uppercase text-[#DC2626] mb-1">
+                    IND-21 P1 Template Pack
+                  </span>
+                  <span className="font-bold text-slate-900">
+                    Cold Storage Pre-Auction &amp; Agro-Dealer Ledger Demand Notice Format &rarr;
+                  </span>
+                </Link>
+                <Link
                   href="/templates/legal-notice-reply-format"
                   className="p-4 rounded-xl border border-slate-200 hover:border-[#DC2626] transition-colors bg-slate-50"
                 >

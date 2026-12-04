@@ -193,7 +193,7 @@ const ARTICLE_SCHEMA = {
   headline: EXACT_H1,
   description: META_DESCRIPTION,
   datePublished: "2026-11-19T15:25:00+05:30",
-  dateModified: "2026-11-19T15:25:00+05:30",
+  dateModified: "2026-12-04T10:20:00+05:30",
   mainEntityOfPage: CANONICAL_URL,
   author: {
     "@type": "Person",
@@ -240,7 +240,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       position: 3,
       name: "Dispatch Composite CC/OD Loan Recall & Guarantee Invocation Notice",
-      text: "Serve a Fact-verified Facility Recall-cum-Guarantee Invocation Notice via Email, WhatsApp, and Speed Post RPAD demanding full repayment within 7 to 15 days and citing exclusive routing breaches.",
+      text: "Serve a fact-verified Working Capital Facility Recall-cum-Guarantee Notice via Email, WhatsApp, and Speed Post RPAD demanding full repayment within 7 to 15 days and citing exclusive routing breaches and drawing power shortfall defaults.",
     },
     {
       "@type": "HowToStep",
@@ -270,12 +270,18 @@ const BREADCRUMB_SCHEMA = {
     {
       "@type": "ListItem",
       position: 2,
+      name: "Industries",
+      item: `${SITE_URL}/industries`,
+    },
+    {
+      "@type": "ListItem",
+      position: 3,
       name: "Banks Loan Recovery",
       item: `${SITE_URL}/industries/banks-loan-recovery`,
     },
     {
       "@type": "ListItem",
-      position: 3,
+      position: 4,
       name: "CC & Overdraft Recall Strategy",
       item: CANONICAL_URL,
     },
@@ -298,6 +304,7 @@ const FAQ_SCHEMA = {
 export default function CashCreditOverdraftRecallPage() {
   // TODO(reviewer): src/data/reviewers.ts is absent in this repository; advocate attribution follows institutional standard.
   const breadcrumbItems = [
+    { label: "Industries", href: "/industries" },
     { label: "Banks Loan Recovery", href: "/industries/banks-loan-recovery" },
     { label: "CC & Overdraft Recall Strategy", href: PAGE_URL },
   ];
@@ -437,7 +444,7 @@ export default function CashCreditOverdraftRecallPage() {
                     , the primary working-capital security—godown inventory and collectible book debts—has already been stripped. Sales proceeds have been routed into undisclosed current accounts at non-consortium banks, leaving the lending bank with an empty factory shed and an under-collateralized immovable mortgage that takes 12 to 24 months to monetize.
                   </p>
                   <p>
-                    Effective working-capital credit monitoring therefore shifts legal intervention upstream—from post-NPA litigation to pre-NPA Drawing Power (DP) enforcement. Treating missed stock statements, GST-to-CBS turnover mismatches, and Drawing Power deficits as immediate contractual Events of Default allows Credit Monitoring Heads and Bank Legal Counsel to lock the facility, verify physical stock, alert trade buyers, and issue an enforceable Facility Recall-cum-Guarantee Invocation Notice before primary security evaporates.
+                    Effective working-capital credit monitoring therefore shifts legal intervention upstream—from post-NPA litigation to pre-NPA Drawing Power (DP) enforcement. Treating missed stock statements, GST-to-CBS turnover mismatches, and any drawing power shortfall as immediate contractual Events of Default allows Credit Monitoring Heads and Bank Legal Counsel to lock the facility, verify physical stock, alert trade buyers, and issue an enforceable working capital facility recall-cum-guarantee notice before primary security evaporates.
                   </p>
                 </div>
 
@@ -1278,7 +1285,7 @@ export default function CashCreditOverdraftRecallPage() {
                       Legal Attribution: Anuj Anand Malik (Advocate &amp; Founder, AMA Legal Solutions)
                     </p>
                     <p className="mt-0.5">
-                      Prepared exclusively from the institutional creditor perspective for Scheduled Commercial Banks, Small Finance Banks &amp; Cooperative Banks. Updated: 19 November 2026.
+                      Prepared exclusively from the institutional creditor perspective for Scheduled Commercial Banks, Small Finance Banks &amp; Cooperative Banks. Updated: 4 December 2026.
                     </p>
                   </div>
                   <Link

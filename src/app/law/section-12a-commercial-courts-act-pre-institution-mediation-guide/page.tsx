@@ -522,7 +522,14 @@ export default function Section12aMediationGuidePage() {
                   >
                     Legal Notice Outcomes Study
                   </Link>
-                  , pairing a pre-suit demand notice with formal statutory escalation sharply accelerates board-level debtor settlements.
+                  , pairing a pre-suit demand notice with formal statutory escalation sharply accelerates board-level debtor settlements. Small business owners or freelancers seeking a plain-language Myth-vs-Fact walkthrough can read our companion{" "}
+                  <Link
+                    href="/pre-institution-mediation-section-12a"
+                    className="text-[#DC2626] font-semibold underline underline-offset-2 hover:text-[#B91C1C]"
+                  >
+                    Section 12A Pre-Institution Mediation Explainer for SMEs
+                  </Link>
+                  .
                 </p>
 
                 {/* Desktop SVG Workflow Diagram */}

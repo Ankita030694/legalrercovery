@@ -924,6 +924,17 @@ export default function ColdStorageUnpaidRentLawPage() {
                   </span>
                 </Link>
                 <Link
+                  href="/templates/cold-storage-auction-notice-and-agro-dealer-recovery-format"
+                  className="p-4 rounded-xl border border-red-200 hover:border-[#DC2626] bg-red-50/40 transition-colors"
+                >
+                  <span className="block font-bold text-slate-900 mb-1">
+                    P1 Template Pack: Cold Storage Pre-Auction Notice &amp; Agro-Dealer Format &rarr;
+                  </span>
+                  <span className="text-slate-600">
+                    Customize &amp; download editable 15-Day Registered Pre-Auction Notices, Post-Auction Deficit Clauses &amp; Dealer Demands in Word.
+                  </span>
+                </Link>
+                <Link
                   href="/templates/legal-notice-reply-format"
                   className="p-4 rounded-xl border border-slate-200 hover:border-[#DC2626] bg-slate-50 transition-colors"
                 >

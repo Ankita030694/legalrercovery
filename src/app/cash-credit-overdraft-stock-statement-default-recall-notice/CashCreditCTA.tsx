@@ -27,7 +27,7 @@ export default function CashCreditCTA({ className = "" }: CashCreditCTAProps) {
                 Test 1 Live Overdue Case Now (&#8377;{basePrice} &middot; Fact-Verified &middot; Email + WhatsApp + Speed Post RPAD)
               </p>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
-                Issue a Fact-verified Cash Credit / Overdraft DP-Shortfall Cure or Loan Recall-cum-Guarantee Invocation Notice on a live SME borrower. Includes simultaneous multi-channel dispatch and BSA 2023 s.63 delivery certificates.
+                Issue a fact-verified Cash Credit / Overdraft drawing power shortfall cure or working capital facility recall-cum-guarantee notice on a live SME borrower. Includes simultaneous multi-channel dispatch and BSA 2023 s.63 delivery certificates.
               </p>
             </div>
 

@@ -11,6 +11,7 @@ export const MSO_LCO_TOC_SECTIONS: TOCSection[] = [
   { id: "heading-lco-migration", label: "LCO / LFP MIGRATION" },
   { id: "heading-escalation-pipeline", label: "5-STEP TDSAT PIPELINE" },
   { id: "heading-statutory-matrix", label: "STATUTORY MATRIX" },
+  { id: "heading-trai-tdsat-sop", label: "TRAI REG. 17 & TDSAT SOP" },
   { id: "heading-scenario-tabs", label: "4 DEFAULT SCENARIOS" },
   { id: "heading-worked-ledger", label: "2,000 STB LEDGER" },
   { id: "heading-evidence-checklist", label: "CAS/SMS & BSA S.63" },
