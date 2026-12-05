@@ -5,11 +5,11 @@
  */
 
 /**
- * Switch for the floating button. Off since 2 Dec 2026: chats started from it were not turning
- * into sign-ups. Set to true to show the button again. Nothing else depends on it: the chatbot
- * itself lives in WATI, and /wa/link plus the sync cron keep working for chats already under way.
+ * Switch for the floating button. It was off from 2 to 5 Dec 2026 because chats started from it
+ * were not turning into sign-ups. Set to false to hide the button again. Nothing else depends on
+ * it: the chatbot itself lives in WATI, and /wa/link plus the sync cron keep working either way.
  */
-export const WHATSAPP_BUTTON_ENABLED: boolean = false;
+export const WHATSAPP_BUTTON_ENABLED: boolean = true;
 
 export const WHATSAPP_NUMBER = "919818683380";
 
