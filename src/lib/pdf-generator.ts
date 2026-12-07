@@ -66,6 +66,8 @@ export interface PDFGeneratorParams {
   disbursementDate?: string;
   asOnDate?: string;
   disbursedAmount?: string | number;
+  // Loan notices: the date the loan was to be repaid by. Overdue days are counted from it.
+  repaymentDate?: string;
   invoices?: { invoiceNo: string; invoiceDate: string; amount: number; dueDate?: string }[];
 }
 

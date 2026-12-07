@@ -4,6 +4,7 @@ import { authOptions } from "@/lib/auth";
 import { getDbAndBucket } from "@/lib/mongodb";
 import { ObjectId } from "mongodb";
 import OpenAI from "openai";
+import { completeAddress } from "@/lib/complete-address";
 
 export const dynamic = "force-dynamic";
 
@@ -117,11 +118,18 @@ export async function POST(req: NextRequest) {
       1. **STRICT HORIZONTAL ROW ALIGNMENT**: The text is an Excel paste. You MUST process the text strictly row-by-row.
       
       2. **Amounts**:
-      Extract the exact specific outstanding loan amount for each borrower.
+      Extract the exact specific outstanding loan amount for each borrower. When the sheet has a "Repayment Amount" column, that is the outstanding amount, and the smaller "Loan Amount" / "Disbursed Amount" is the disbursedAmount.
+      Ignore any "Overdue Days" / "DPD" column: overdue days are calculated by the system from the repayment date.
       
       3. **Inheritance for Merged/Sparse Cells**: In tabular data, subsequent rows for the same borrower will have blank name/contact columns but will contain additional loans and their corresponding amounts. You MUST group all these subsequent loans under the same borrower.
       4. **Group by Borrower**: You MUST group all loans and amounts for a single borrower into a SINGLE case object. Do NOT create separate case objects for the same borrower.
       5. **Date Years**: If a date is missing a year, infer the year from the corresponding context.
+      6. **Dates are day-first**: Every date in a lender sheet is DD/MM/YYYY or DD-MM-YYYY (31/08/2026 is 31 August 2026, 01/10/2026 is 1 October 2026). NEVER read them month-first.
+      7. **Rows pasted without a header line**: Lender sheets are often pasted without headers. The standard column order is:
+         Loan ID | Borrower Name | Mobile | Email | PAN | Disbursement Date | Disbursed Amount | Repayment Amount | Repayment Date | Current Address | Pincode | City | State | Permanent Address | Pincode | City | State | Overdue Days
+         In such a row the FIRST date is the disbursement date and the SECOND date is the repayment date. The FIRST amount is the disbursed amount and the SECOND amount (the larger one) is the repayment amount. The small whole number at the very end of the row is the overdue days and MUST be ignored. When a header line is present, follow the headers instead.
+      8. **PAN**: A 10-character code shaped like ABCDE1234F is the borrower's PAN. It is NOT a loan ID, phone number or reference. Do not put it in any field.
+      9. **Two addresses**: When a row has both a current/communication address and a permanent address (each followed by its own pincode, city and state), use the FIRST (current) address as the address and take the state from it. Do NOT merge the two addresses and do NOT use the permanent address.
       
       **Schema Details**:
       For EACH individual LOAN RECOVERY case, extract the following:
@@ -132,17 +140,18 @@ export async function POST(req: NextRequest) {
       - email: Primary email of the borrower. Crucially, you MUST identify and rectify obvious domain typos in email addresses (e.g., "ggmail.com", "gamil.com", "gmial.com", "gmal.com" should be corrected to "gmail.com").
       - email2: An optional secondary email, if available.
       - ccEmails: Extract any emails designated as CC (carbon copy). If globally provided for the batch, apply to EVERY single case. Combine multiple CC emails with a comma. Return empty string if none found.
-      - address: Complete physical address of the borrower.
+      - address: Complete physical address of the borrower, exactly as written in the sheet's address column. Do NOT add the pincode, city or state from their separate columns yourself.
+      - pincode: The 6-digit pincode of that same address, taken from the Pincode column that immediately follows it or from the address text. Set to null if there is none.
       - state: Standardized Indian State or UT name matching the address. Extract this from the address or state column.
-      - dueDate: The earliest or most relevant default date or due date in "YYYY-MM-DD" format. Dates in the future are ACCEPTABLE.
-      - asOnDate: The date the outstanding amount was calculated as-of in "YYYY-MM-DD" format. Infer from context or set to null if not explicitly mentioned.
+      - dueDate: The "Repayment Date" / due date on which the loan was to be repaid, in "YYYY-MM-DD" format. It is NOT the disbursement date. Sheet dates are day-first (DD/MM/YYYY). Dates in the future are ACCEPTABLE.
+      - asOnDate: The date the outstanding amount was calculated as-of in "YYYY-MM-DD" format. Fill it ONLY when the sheet has a column explicitly labelled "As On" / "Outstanding As On". Otherwise set it to null. NEVER use the disbursement date, the repayment date or today's date for it.
       - disbursementDate: The date the loan was disbursed in "YYYY-MM-DD" format. Set to null if not explicitly mentioned.
       - disbursedAmount: The original "Loan Amount" disbursed as a number. Clean all commas and currency symbols. Set to null if not explicitly mentioned.
       - invoices: An array of objects representing each individual LOAN, containing:
           - invoiceNo: A string representation of the Loan Account Number or Loan ID.
           - invoiceDate: The loan disbursement date in "YYYY-MM-DD" format. Set to null if not present.
-          - dueDate: The payment due date or default date in "YYYY-MM-DD" format. Set to null if not present.
-          - amount: The specific "Total Outstanding" loan amount as a number. Clean all commas and currency symbols.
+          - dueDate: The repayment date / payment due date in "YYYY-MM-DD" format. Set to null if not present.
+          - amount: The specific "Repayment Amount" / "Total Outstanding" loan amount as a number. Clean all commas and currency symbols.
 
       **Return ONLY a valid JSON object with this exact structure**:
       {
@@ -156,6 +165,7 @@ export async function POST(req: NextRequest) {
             "email2": "...",
             "ccEmails": "...",
             "address": "...",
+            "pincode": "110041",
             "state": "...",
             "dueDate": "YYYY-MM-DD",
             "asOnDate": "YYYY-MM-DD",
@@ -236,6 +246,8 @@ export async function POST(req: NextRequest) {
 
       return {
         ...c,
+        // Loan sheets carry the pincode and state in separate columns; add them when the address lacks them.
+        address: category === 'loan-recovery' ? completeAddress(c.address, c.state, c.pincode) : c.address,
         policeStationName,
         policeStationEmail,
         policeStationAddress

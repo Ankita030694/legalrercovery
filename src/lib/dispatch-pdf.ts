@@ -56,6 +56,7 @@ export async function generateDispatchPdf(c: any, batch: any, loanBrowser?: any)
     asOnDate: sanitizeField(c.asOnDate),
     disbursementDate: sanitizeField(c.disbursementDate),
     disbursedAmount: c.disbursedAmount,
+    repaymentDate: sanitizeField(c.dueDate),
     invoices: c.invoices,
     noticeRef: `${c.caseId || "LR"}-N${noticeNumber}`,
     noticeDateIso: timelineEntry?.completedAt,

@@ -4,6 +4,7 @@ import puppeteer from 'puppeteer-core'
 import fs from 'fs'
 import { fillLoanRecoveryNoticeWeek1Template } from '@/utils/loanRecoveryNoticeWeek1Template'
 import { getNoticeFonts, getTimesFontFaceCSS } from '@/utils/noticeFonts'
+import { calculateOverdueDays, parseCalendarDate } from '@/utils/loanRecoveryNoticeShared'
 import { verifyAuth } from '@/lib/auth'
 import { getDbAndBucket } from '@/lib/mongodb'
 import { ObjectId } from 'mongodb'
@@ -75,9 +76,12 @@ export async function POST(request: NextRequest) {
       noticeRef,
       complainantName,
       complainantAddress,
+      complainantEmail,
       invoiceNo,
       invoiceDate,
       disbursementDate,
+      disbursedAmount,
+      repaymentDate,
       invoices,
       category,
       clientAuthRepName,
@@ -120,6 +124,8 @@ export async function POST(request: NextRequest) {
       console.warn('Could not read logo PNGs:', e)
     }
 
+    const repaymentDue = parseCalendarDate(repaymentDate)
+
     const html = fillLoanRecoveryNoticeWeek1Template({
       clientName: defaulterName || clientName,
       clientPhone,
@@ -145,6 +151,11 @@ export async function POST(request: NextRequest) {
       category: category || 'general-recovery',
       clientAuthRepName,
       clientAuthRepPhone,
+      disbursementDate: disbursementDate ? formatDate(disbursementDate) : disbursementDate,
+      disbursedAmount,
+      complainantEmail,
+      repaymentDate: repaymentDue ? formatDate(repaymentDue.toISOString()) : undefined,
+      overdueDays: calculateOverdueDays(repaymentDue, noticeDate ? new Date(noticeDate) : new Date()),
     })
  
     // Launch Puppeteer

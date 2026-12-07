@@ -10,6 +10,7 @@ import { sendNoticeEmail } from "@/lib/email";
 import { sendNoticeWati } from "@/lib/wati";
 import { sendAndLogClientNotification } from "@/lib/notifications";
 import { notifyDispatcherOfNotice } from "@/lib/dispatch-batch";
+import { NO_EMAIL_ON_FILE, validEmails } from "@/lib/recipient-emails";
 
 export const maxDuration = 60;
 export const dynamic = 'force-dynamic';
@@ -126,6 +127,7 @@ export async function POST(req: NextRequest) {
         asOnDate: sanitizeField(caseDoc.asOnDate),
         disbursementDate: sanitizeField(caseDoc.disbursementDate),
         disbursedAmount: caseDoc.disbursedAmount,
+        repaymentDate: sanitizeField(caseDoc.dueDate),
         invoices: caseDoc.invoices,
         noticeRef: `${caseDoc.caseId}-N1`,
         isSpecialUser: isSpecialUser,
@@ -159,7 +161,7 @@ export async function POST(req: NextRequest) {
     let emailBody = '';
     if (caseDoc.category === 'loan-recovery') {
       emailBody = `<div style="font-family: Arial, sans-serif; font-size: 15px; color: #1f2937; line-height: 1.6; max-width: 650px;">
-  <p>Dear Mr. ${caseDoc.defaulterName},</p>
+  <p>Dear ${caseDoc.defaulterName},</p>
   
   <p>Please find attached the Legal Demand Notice issued on behalf of our client, <strong>${clientDisplayName}</strong>, having its office through ${sanitizeField(complainantAddress)}, for recovery of the outstanding <strong>₹${caseDoc.stuckAmount.toLocaleString("en-IN")}/-</strong>.</p>
   
@@ -209,7 +211,10 @@ export async function POST(req: NextRequest) {
 </div>`;
 
     // 2. Perform parallel dispatch: Zoho Email + WATI WhatsApp
-    const toEmails = caseDoc.email2 ? `${caseDoc.email},${caseDoc.email2}` : caseDoc.email;
+    // With no usable address for the accused, the notice goes by WhatsApp only.
+    const accusedEmails = validEmails(caseDoc.email, caseDoc.email2);
+    const emailSkipped = accusedEmails.length === 0;
+    const toEmails = accusedEmails.join(",");
     const watiPromises = [
       sendNoticeWati(caseDoc.phone, caseDoc.defaulterName, caseDoc.stuckAmount, clientDisplayName)
     ];
@@ -226,11 +231,14 @@ export async function POST(req: NextRequest) {
     }
 
     const [emailSent, watiResults] = await Promise.all([
-      sendNoticeEmail(toEmails, emailSubject, emailBody, pdfBuffer, pdfFilename, combinedCcEmails),
+      emailSkipped
+        ? Promise.resolve(false)
+        : sendNoticeEmail(toEmails, emailSubject, emailBody, pdfBuffer, pdfFilename, combinedCcEmails),
       Promise.all(watiPromises)
     ]);
 
     const whatsappSent = watiResults.every(r => r === true);
+    const delivered = emailSkipped ? whatsappSent : emailSent && whatsappSent;
 
     console.log(`[Manual Start] Dispatches complete. Zoho Email status: ${emailSent}, WhatsApp status: ${whatsappSent}`);
 
@@ -239,14 +247,16 @@ export async function POST(req: NextRequest) {
       caseId: caseDoc.caseId,
       dbId: caseDoc._id,
       step: 1,
-      recipientEmail: toEmails,
+      recipientEmail: emailSkipped ? caseDoc.email || "" : toEmails,
       recipientPhone: caseDoc.phone2 ? `${caseDoc.phone}, ${caseDoc.phone2}` : caseDoc.phone,
       dispatchedAt: new Date().toISOString(),
       channels: {
-        email: {
-          status: emailSent ? "success" : "failed",
-          error: emailSent ? null : "Nodemailer dispatch failed"
-        },
+        email: emailSkipped
+          ? { status: "skipped", error: NO_EMAIL_ON_FILE }
+          : {
+              status: emailSent ? "success" : "failed",
+              error: emailSent ? null : "Nodemailer dispatch failed"
+            },
         whatsapp: {
           status: whatsappSent ? "success" : "failed",
           error: whatsappSent ? null : "WATI broadcast API failed"
@@ -268,7 +278,7 @@ export async function POST(req: NextRequest) {
       return d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
     };
 
-    if (emailSent && whatsappSent) {
+    if (delivered) {
       // SUCCESS STATE
 
       const step2Description = isLoanRecovery
@@ -283,7 +293,10 @@ export async function POST(req: NextRequest) {
         "timeline.0.status": "completed",
         "timeline.0.completedAt": today.toISOString(),
         "timeline.0.date": formatTimelineDate(today),
-        "timeline.0.description": "Dispatched via Email & WhatsApp",
+        "timeline.0.description": emailSkipped
+          ? "Dispatched via WhatsApp (no email address on file)"
+          : "Dispatched via Email & WhatsApp",
+        "timeline.0.delivery": { email: emailSent, whatsapp: whatsappSent, ...(emailSkipped ? { emailSkipped: true } : {}) },
         "timeline.1.status": "scheduled",
         "timeline.1.scheduledAt": step2ScheduledAt.toISOString(),
         "timeline.1.date": formatTimelineDate(step2ScheduledAt),
@@ -318,11 +331,14 @@ export async function POST(req: NextRequest) {
 
       return NextResponse.json({
         success: true,
-        message: "Notice successfully dispatched via email & WhatsApp. Step 2 scheduled."
+        message: emailSkipped
+          ? "Notice dispatched via WhatsApp (no email address on file). Step 2 scheduled."
+          : "Notice successfully dispatched via email & WhatsApp. Step 2 scheduled."
       });
     } else {
       // PARTIAL OR FULL FAILURE
-      const isPartial = emailSent || whatsappSent;
+      // With no email on file, a WhatsApp failure means nothing was delivered.
+      const isPartial = !emailSkipped && (emailSent || whatsappSent);
       const finalStatus = isPartial ? "partially_delivered" : "failed";
       
       // If partial, schedule the retry in 15 minutes
@@ -334,9 +350,9 @@ export async function POST(req: NextRequest) {
           $set: {
             status: isPartial ? "active" : "active", // Keep case active for retries
             "timeline.0.status": finalStatus,
-            "timeline.0.delivery": { email: emailSent, whatsapp: whatsappSent },
+            "timeline.0.delivery": { email: emailSent, whatsapp: whatsappSent, ...(emailSkipped ? { emailSkipped: true } : {}) },
             "timeline.0.scheduledAt": isPartial ? retryTime.toISOString() : null,
-            "timeline.0.error": `Email: ${emailSent ? 'Delivered' : 'Failed'}, WhatsApp: ${whatsappSent ? 'Delivered' : 'Failed'}`,
+            "timeline.0.error": `Email: ${emailSkipped ? 'Skipped (no email address on file)' : emailSent ? 'Delivered' : 'Failed'}, WhatsApp: ${whatsappSent ? 'Delivered' : 'Failed'}`,
             updatedAt: today.toISOString()
           }
         }
@@ -351,7 +367,9 @@ export async function POST(req: NextRequest) {
       } else {
         return NextResponse.json({
           success: false,
-          error: "Notice dispatch completely failed. Both Email and WhatsApp channels rejected the request."
+          error: emailSkipped
+            ? "Notice dispatch failed. There is no email address on file and WhatsApp rejected the request."
+            : "Notice dispatch completely failed. Both Email and WhatsApp channels rejected the request."
         }, { status: 500 });
       }
     }

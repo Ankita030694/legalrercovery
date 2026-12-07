@@ -11,6 +11,7 @@ import { sendAndLogClientNotification, logPoliceComplaintClientNotification } fr
 import { getServerSession } from "next-auth/next";
 import { authOptions } from "@/lib/auth";
 import { notifyDispatcherOfNotice } from "@/lib/dispatch-batch";
+import { NO_EMAIL_ON_FILE, validEmails } from "@/lib/recipient-emails";
 import {
   EMAIL_BREAKER_THRESHOLD,
   MIN_SEND_GAP_MS,
@@ -158,7 +159,7 @@ AMA Legal Solutions`;
       : `FINAL LEGAL NOTICE – 72 Hours to Comply Failing Which Civil, Criminal and Police Action Shall Be Initiated (Ref: ${noticeRef})`;
     if (caseDoc.category === 'loan-recovery') {
       emailBody = `<div style="font-family: Arial, sans-serif; font-size: 15px; color: #1f2937; line-height: 1.6; max-width: 650px;">
-  <p>Dear Mr. ${caseDoc.defaulterName},</p>
+  <p>Dear ${caseDoc.defaulterName},</p>
   
   <p>Please find attached the Recall Notice issued on behalf of our client, <strong>${clientDisplayName}</strong>, having its office through ${complainantAddress}, concerning the outstanding amount of <strong>₹${caseDoc.stuckAmount.toLocaleString("en-IN")}/-</strong> payable by you.</p>
   
@@ -278,15 +279,12 @@ AMA Legal Solutions`;
   // 1. Email Channel
   if (isEmailPending) {
     if (!isComplaintStep) {
-      // Regular notice: send to accused only
-      const toEmails = caseDoc.email2 ? `${caseDoc.email},${caseDoc.email2}` : caseDoc.email;
-      promises.push(sendNoticeEmail(toEmails, emailSubject, emailBody, pdfBuffer, pdfFilename, ccEmails));
+      // Regular notice: send to accused only. Callers skip the email channel when the accused has no usable address.
+      const toEmails = validEmails(caseDoc.email, caseDoc.email2).join(",");
+      promises.push(toEmails ? sendNoticeEmail(toEmails, emailSubject, emailBody, pdfBuffer, pdfFilename, ccEmails) : Promise.resolve(false));
     } else {
       // Police complaint step: send to SHO + accused, CC client
-      const toEmails = [];
-      if (caseDoc.policeStationEmail) toEmails.push(caseDoc.policeStationEmail);
-      if (caseDoc.email) toEmails.push(caseDoc.email);
-      if (caseDoc.email2) toEmails.push(caseDoc.email2);
+      const toEmails = validEmails(caseDoc.policeStationEmail, caseDoc.email, caseDoc.email2);
       if (toEmails.length === 0) toEmails.push(ccEmails);
       const recipientTo = toEmails.join(", ");
       promises.push(sendNoticeEmail(recipientTo, emailSubject, emailBody, pdfBuffer, pdfFilename, ccEmails));
@@ -632,6 +630,7 @@ async function handleDispatch(req: NextRequest) {
             asOnDate: sanitizeField(caseDoc.asOnDate),
             disbursementDate: sanitizeField(caseDoc.disbursementDate),
             disbursedAmount: caseDoc.disbursedAmount,
+            repaymentDate: sanitizeField(caseDoc.dueDate),
             invoices: caseDoc.invoices,
             noticeRef,
             isSpecialUser: isSpecialUser,
@@ -658,8 +657,13 @@ async function handleDispatch(req: NextRequest) {
         const cleanDefaulterName = caseDoc.defaulterName.replace(/[^a-zA-Z0-9]/g, "_");
         const pdfFilename = `${cleanDefaulterName}_Notice_${formatDateString(now)}.pdf`;
 
+        // A notice to an accused with no usable email address goes by WhatsApp only.
+        // Police complaints still go to the SHO by email, so they are never skipped.
+        const accusedEmails = validEmails(caseDoc.email, caseDoc.email2);
+        const emailSkipped = !isLoanStep2Complaint && accusedEmails.length === 0;
+
         // Determine if we need to dispatch to both or just retry failed channels
-        const isEmailPending = !activeStep.delivery?.email;
+        const isEmailPending = !emailSkipped && !activeStep.delivery?.email;
         const isWhatsappPending = !activeStep.delivery?.whatsapp;
 
         let emailSent = !isEmailPending;
@@ -690,11 +694,20 @@ async function handleDispatch(req: NextRequest) {
         } catch (dispatchErr) {
           console.error(`[Queue Processor] Dispatch error for Case ${caseDoc.caseId}:`, dispatchErr);
         }
-        trackEmailOutcome(emailSent);
+        if (!emailSkipped) trackEmailOutcome(emailSent);
+
+        // The notice counts as delivered once email went out, or WhatsApp when there is no email to send to
+        const primaryDelivered = emailSkipped ? whatsappSent : emailSent;
 
         await db.collection("cases").updateOne(
           { _id: caseDoc._id },
-          { $set: { [`timeline.${stepIndex}.delivery`]: { email: emailSent, whatsapp: whatsappSent } } }
+          {
+            $set: {
+              [`timeline.${stepIndex}.delivery`]: emailSkipped
+                ? { email: false, emailSkipped: true, whatsapp: whatsappSent }
+                : { email: emailSent, whatsapp: whatsappSent }
+            }
+          }
         );
 
         // Auditing Ledger
@@ -707,10 +720,12 @@ async function handleDispatch(req: NextRequest) {
           recipientPhone: caseDoc.phone2 ? `${caseDoc.phone}, ${caseDoc.phone2}` : caseDoc.phone,
           dispatchedAt: new Date().toISOString(),
           channels: {
-            email: {
-              status: emailSent ? "success" : "failed",
-              error: emailSent ? null : "Nodemailer dispatch failed"
-            },
+            email: emailSkipped
+              ? { status: "skipped", error: NO_EMAIL_ON_FILE }
+              : {
+                  status: emailSent ? "success" : "failed",
+                  error: emailSent ? null : "Nodemailer dispatch failed"
+                },
             whatsapp: {
               status: whatsappSent ? "success" : "failed",
               error: whatsappSent ? null : "WATI broadcast API failed"
@@ -724,13 +739,13 @@ async function handleDispatch(req: NextRequest) {
           return d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" });
         };
 
-        if (emailSent) {
-          // --- PRIMARY EMAIL DELIVERED SUCCESSFULLY ---
+        if (primaryDelivered) {
+          // --- PRIMARY CHANNEL DELIVERED SUCCESSFULLY ---
           const clientEmail = caseDoc.clientEmail || clientUser?.email || caseDoc.clientEmail || "";
           const clientPhone = caseDoc.clientPhone || clientUser?.phone || caseDoc.clientPhone || "";
 
-          if (isEmailPending) {
-            console.log(`[Queue Processor] Email delivered successfully. Dispatching client updates inline.`);
+          if (isEmailPending || emailSkipped) {
+            console.log(`[Queue Processor] Notice delivered. Dispatching client updates inline.`);
             try {
               // loan-recovery Step 2 is a police complaint — use police complaint client notification
               if (isLoanRecovery && caseDoc.currentStep === 2) {
@@ -782,7 +797,9 @@ async function handleDispatch(req: NextRequest) {
             [`timeline.${stepIndex}.date`]: formatTimelineDate(now),
             [`timeline.${stepIndex}.description`]: isLoanRecovery && caseDoc.currentStep === 2
               ? `Police Complaint dispatched to SHO (${caseDoc.policeStationEmail || 'No Email'}) & accused (${caseDoc.email}) with client in CC.`
-              : "Dispatched via Email & WhatsApp",
+              : emailSkipped
+                ? "Dispatched via WhatsApp (no email address on file)"
+                : "Dispatched via Email & WhatsApp",
           };
 
           // If there is a next step, unlock and schedule it
@@ -809,19 +826,21 @@ async function handleDispatch(req: NextRequest) {
 
           await notifyDispatcherOfNotice(db, caseDoc, caseDoc.currentStep);
         } else {
-          // --- PRIMARY EMAIL FAILED ---
+          // --- PRIMARY CHANNEL FAILED ---
           // Skip client notifications, update step retry counters, schedule retry
           const failure = await recordFailedDispatchAttempt(
             db,
             caseDoc,
             stepIndex,
-            whatsappSent ? "partially_delivered" : "failed",
-            `Primary Email Failed. WhatsApp Sent: ${whatsappSent}.`,
+            !emailSkipped && whatsappSent ? "partially_delivered" : "failed",
+            emailSkipped
+              ? `WhatsApp Failed. No email address on file.`
+              : `Primary Email Failed. WhatsApp Sent: ${whatsappSent}.`,
             now
           );
           if (failure) permanentFailures.push(failure);
 
-          console.warn(`[Queue Processor] Primary email failed for Case ${caseDoc.caseId}. Skipped client notifications.`);
+          console.warn(`[Queue Processor] ${emailSkipped ? "WhatsApp" : "Primary email"} failed for Case ${caseDoc.caseId}. Skipped client notifications.`);
         }
 
       } else if (caseDoc.currentStep === 4) {
@@ -935,7 +954,11 @@ async function handleDispatch(req: NextRequest) {
           combinedCcEmails = combinedCcEmails ? `${combinedCcEmails},${caseDoc.ccEmails}` : caseDoc.ccEmails;
         }
 
-        const isEmailPending = !activeStep.delivery?.email;
+        // AMA accounts send step 4 to the accused only, so it goes by WhatsApp alone when the accused has no usable email
+        const accusedEmails = validEmails(caseDoc.email, caseDoc.email2);
+        const emailSkipped = Boolean(isSpecialUser) && accusedEmails.length === 0;
+
+        const isEmailPending = !emailSkipped && !activeStep.delivery?.email;
         const isWhatsappPending = !activeStep.delivery?.whatsapp;
 
         let emailSent = !isEmailPending;
@@ -961,17 +984,23 @@ async function handleDispatch(req: NextRequest) {
         } catch (dispatchErr) {
           console.error(`[Queue Processor] Step 4 Dispatch error for Case ${caseDoc.caseId}:`, dispatchErr);
         }
-        trackEmailOutcome(emailSent);
+        if (!emailSkipped) trackEmailOutcome(emailSent);
+
+        const step4Delivered = emailSkipped ? whatsappSent : emailSent && whatsappSent;
 
         await db.collection("cases").updateOne(
           { _id: caseDoc._id },
-          { $set: { "timeline.3.delivery": { email: emailSent, whatsapp: whatsappSent } } }
+          {
+            $set: {
+              "timeline.3.delivery": emailSkipped
+                ? { email: false, emailSkipped: true, whatsapp: whatsappSent }
+                : { email: emailSent, whatsapp: whatsappSent }
+            }
+          }
         );
 
-        const toEmails = [];
-        if (caseDoc.policeStationEmail) toEmails.push(caseDoc.policeStationEmail);
-        if (caseDoc.email) toEmails.push(caseDoc.email);
-        if (toEmails.length === 0) toEmails.push(clientEmail);
+        const toEmails = isSpecialUser ? [...accusedEmails] : validEmails(caseDoc.policeStationEmail, caseDoc.email);
+        if (toEmails.length === 0) toEmails.push(emailSkipped ? "None (no email address on file)" : clientEmail);
         const recipientTo = toEmails.join(", ");
 
         const ledgerEntry = {
@@ -983,10 +1012,12 @@ async function handleDispatch(req: NextRequest) {
           clientCc: clientEmail,
           dispatchedAt: new Date().toISOString(),
           channels: {
-            email: {
-              status: emailSent ? "success" : "failed",
-              error: emailSent ? null : `Direct SHO/Accused send failed`
-            },
+            email: emailSkipped
+              ? { status: "skipped", error: NO_EMAIL_ON_FILE }
+              : {
+                  status: emailSent ? "success" : "failed",
+                  error: emailSent ? null : `Direct SHO/Accused send failed`
+                },
             whatsapp: {
               status: whatsappSent ? "success" : "failed",
               error: whatsappSent ? null : "WATI complaint broadcast failed"
@@ -995,7 +1026,7 @@ async function handleDispatch(req: NextRequest) {
         };
         await db.collection("dispatch_logs").insertOne(ledgerEntry);
 
-        if (emailSent && whatsappSent) {
+        if (step4Delivered) {
           try {
             await logPoliceComplaintClientNotification(
               db,
@@ -1017,7 +1048,9 @@ async function handleDispatch(req: NextRequest) {
                 "timeline.3.status": "completed",
                 "timeline.3.completedAt": now.toISOString(),
                 "timeline.3.date": formatDateString(now),
-                "timeline.3.description": `Complaint sent directly to SHO (${caseDoc.policeStationEmail || 'No Email'}) & accused (${caseDoc.email}${caseDoc.email2 ? `, ${caseDoc.email2}` : ''}) with client in CC. WhatsApp notice sent to accused.`
+                "timeline.3.description": emailSkipped
+                  ? "Final notice sent to accused via WhatsApp (no email address on file)."
+                  : `Complaint sent directly to SHO (${caseDoc.policeStationEmail || 'No Email'}) & accused (${caseDoc.email}${caseDoc.email2 ? `, ${caseDoc.email2}` : ''}) with client in CC. WhatsApp notice sent to accused.`
               }
             }
           );
@@ -1027,8 +1060,10 @@ async function handleDispatch(req: NextRequest) {
             db,
             caseDoc,
             3,
-            emailSent || whatsappSent ? "partially_delivered" : "failed",
-            `SHO/Accused dispatch failed. Email Sent: ${emailSent}, WhatsApp Sent: ${whatsappSent}.`,
+            !emailSkipped && (emailSent || whatsappSent) ? "partially_delivered" : "failed",
+            emailSkipped
+              ? `WhatsApp Failed. No email address on file.`
+              : `SHO/Accused dispatch failed. Email Sent: ${emailSent}, WhatsApp Sent: ${whatsappSent}.`,
             now
           );
           if (failure) permanentFailures.push(failure);

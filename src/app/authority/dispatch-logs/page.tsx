@@ -38,7 +38,7 @@ interface DispatchLog {
   recipientPhone: string;
   channels: {
     email?: {
-      status: "success" | "failed";
+      status: "success" | "failed" | "skipped";
       error: string | null;
     };
     whatsapp?: {
@@ -419,10 +419,12 @@ export default function DispatchLogsPage() {
                               <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold ${
                                 log.channels.email.status === "success" 
                                   ? "bg-emerald-50 text-emerald-700 border border-emerald-100" 
-                                  : "bg-red-50 text-red-700 border border-red-100"
+                                  : log.channels.email.status === "skipped"
+                                    ? "bg-slate-50 text-slate-600 border border-slate-200"
+                                    : "bg-red-50 text-red-700 border border-red-100"
                               }`}>
                                 <Mail className="w-3 h-3" />
-                                {log.channels.email.status === "success" ? "Sent" : "Failed"}
+                                {log.channels.email.status === "success" ? "Sent" : log.channels.email.status === "skipped" ? "No email" : "Failed"}
                               </span>
                             ) : null}
 

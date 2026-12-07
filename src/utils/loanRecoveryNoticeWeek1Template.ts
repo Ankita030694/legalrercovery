@@ -1,4 +1,5 @@
 import { getTimesFontFaceCSS, getBookmanFontFaceCSS } from './noticeFonts'
+import { PENALTY_SUFFIX, ENTIRE_AMOUNT_PENALTY_SUFFIX, extensionAndWaiverParagraph, repaymentParticularsParagraph } from './loanRecoveryNoticeShared'
 
 export interface LoanRecoveryNoticeWeek1Data {
   clientName: string
@@ -18,6 +19,8 @@ export interface LoanRecoveryNoticeWeek1Data {
   noticeRef?: string
   complainantName?: string
   complainantAddress?: string
+  // The lender's own email. Borrowers are told to send written disputes here.
+  complainantEmail?: string
   isSpecialUser?: boolean
   invoiceNo?: string
   invoiceDate?: string
@@ -28,6 +31,8 @@ export interface LoanRecoveryNoticeWeek1Data {
   disbursementDate?: string
   asOnDate?: string
   disbursedAmount?: string | number
+  repaymentDate?: string
+  overdueDays?: number | null
 }
 
 export function fillLoanRecoveryNoticeWeek1Template(data: LoanRecoveryNoticeWeek1Data): string {
@@ -56,10 +61,15 @@ export function fillLoanRecoveryNoticeWeek1Template(data: LoanRecoveryNoticeWeek
     disbursedAmount,
     clientAuthRepName,
     clientAuthRepPhone,
+    repaymentDate,
+    overdueDays,
+    complainantEmail,
   } = data
 
-  const repName = clientAuthRepName ? (clientAuthRepName.toLowerCase().startsWith('mr.') ? clientAuthRepName : `Mr. ${clientAuthRepName}`) : 'Mr. Raman Jhakal'
-  const repPhone = clientAuthRepPhone || '9896197115'
+  const disputeEmail = (complainantEmail || '').trim() || 'legal@actoloan.com'
+
+  const repName = clientAuthRepName ? (clientAuthRepName.toLowerCase().startsWith('mr.') ? clientAuthRepName : `Mr. ${clientAuthRepName}`) : 'Mr. Ajay Kumar'
+  const repPhone = clientAuthRepPhone || '7082058774'
 
   function amountToWords(amount: string): string {
     const num = parseFloat(amount.replace(/,/g, ''))
@@ -81,6 +91,8 @@ export function fillLoanRecoveryNoticeWeek1Template(data: LoanRecoveryNoticeWeek
   const pendingWords = amountToWords(amountPending)
   const parsedAmount = parseFloat(amountPending.toString().replace(/,/g, ''))
   const formattedAmount = isNaN(parsedAmount) ? amountPending : parsedAmount.toLocaleString('en-IN')
+  const amountWithPenalty = `Rs. ${formattedAmount} (Rupees ${pendingWords} Only) ${PENALTY_SUFFIX}`
+  const repaymentParagraph = repaymentParticularsParagraph({ amountWithPenalty, repaymentDate, overdueDays, noticeDate })
 
   return `<!DOCTYPE html>
 <html>
@@ -175,11 +187,13 @@ export function fillLoanRecoveryNoticeWeek1Template(data: LoanRecoveryNoticeWeek
 
   <p>You had approached Our Client for financial assistance and, pursuant to your request, Our Client sanctioned a loan bearing Loan ID <strong>${invoiceNo || "__________"}</strong>, vide Disbursement Date <strong>${disbursementDate || invoiceDate || "__________"}</strong>, for a sum of <strong>Rs. ${disbursedAmount ? parseFloat(String(disbursedAmount)).toLocaleString('en-IN') : "__________"} (Rupees ${disbursedAmount ? amountToWords(String(disbursedAmount)) : "__________________"} Only)</strong>, which was duly disbursed to you on Disbursement Date <strong>${disbursementDate || invoiceDate || "__________"}</strong>, upon your acceptance and execution of the Loan Agreement, repayment schedule, sanction terms, declarations, mandates, electronic records, and all other ancillary loan documents (collectively referred to as the "Loan Documents"), whether executed physically, electronically, or through any digital mode made available by Our Client.</p>
 
+  ${repaymentParagraph}
+
   <p>By voluntarily executing and accepting the Loan Documents, you unequivocally agreed to comply with all contractual obligations, including timely repayment of the loan together with applicable interest, penal interest, default charges, processing fees, taxes, and all other contractual dues in accordance with the agreed repayment schedule.</p>
 
   <p>Despite availing and utilizing the financial assistance extended by Our Client, you have wilfully failed to honour your repayment obligations. Your repeated defaults have rendered your loan account irregular, and in terms of the Loan Agreement, the entire outstanding liability has become immediately due and payable.</p>
 
-  <p>As per the books of accounts and electronic records maintained by Our Client, as on <strong>${asOnDate || noticeDate}</strong>, an amount of <strong>Rs. ${formattedAmount} (Rupees ${pendingWords} Only)</strong> ("Outstanding Amount including 2% Penalty") remains due and payable under Loan ID <strong>${invoiceNo || "__________"}</strong>. The Outstanding Amount comprises the outstanding principal, accrued contractual interest, overdue interest, default interest, penal charges, processing charges, applicable taxes, and all other contractual dues. Your liability continues to increase each day until full realization of the dues.</p>
+  <p>As per the books of accounts and electronic records maintained by Our Client, as on <strong>${asOnDate || noticeDate}</strong>, the Repayment Amount of <strong>${amountWithPenalty}</strong> remains due and payable under Loan ID <strong>${invoiceNo || "__________"}</strong>. The Repayment Amount comprises the principal, accrued contractual interest, processing charges, applicable taxes, and all other contractual dues. Your liability continues to increase each day until full realization of the dues.</p>
 
   <p>Prior to issuing this Notice, Our Client made several bona fide attempts to resolve the matter through calls, SMS, WhatsApp messages, emails, and payment reminders. Despite repeated opportunities, you have willfully failed to regularize your account, constituting a material breach of your contractual obligations and compelling Our Client to initiate appropriate legal proceedings.</p>
 
@@ -195,11 +209,11 @@ export function fillLoanRecoveryNoticeWeek1Template(data: LoanRecoveryNoticeWeek
 
   <p>Accordingly, you are hereby finally called upon to:</p>
   <ol>
-    <li>Pay the Outstanding Amount (Including 2% Penalty) of <strong>Rs. ${formattedAmount} (Rupees ${pendingWords} Only)</strong> within Three (3) days from the date of receipt of this Notice; or</li>
-    <li>If you dispute the Outstanding Amount or any component thereof, submit a detailed written representation along with complete documentary evidence within the aforesaid period on <strong><a href="mailto:${clientEmail || 'Legal@actoloan.com'}" style="color: blue; text-decoration: underline;">${clientEmail || 'Legal@actoloan.com'}</a></strong>. For an amicable solution you can also reach out to <strong>${repName}</strong> on <strong>${repPhone}</strong>.</li>
+    <li>Pay the Repayment Amount of <strong>${amountWithPenalty}</strong> within Three (3) days from the date of receipt of this Notice; or</li>
+    <li>If you dispute the Repayment Amount or any component thereof, submit a detailed written representation along with complete documentary evidence within the aforesaid period on <strong><a href="mailto:${disputeEmail}" style="color: blue; text-decoration: underline;">${disputeEmail}</a></strong>. For an amicable solution you can also reach out to <strong>${repName}</strong> on <strong>${repPhone}</strong>.</li>
   </ol>
 
-  <p><strong>TAKE FURTHER NOTICE</strong> that if you fail to clear the Outstanding Amount or submit a valid written response within Three (3) days from receipt of this Notice, Our Client shall, without any further notice, initiate all appropriate legal proceedings available under law, including but not limited to:</p>
+  <p><strong>TAKE FURTHER NOTICE</strong> that if you fail to clear the Repayment Amount or submit a valid written response within Three (3) days from receipt of this Notice, Our Client shall, without any further notice, initiate all appropriate legal proceedings available under law, including but not limited to:</p>
   <ol>
     <li>Recovery proceedings before the competent Court, Arbitral Tribunal, or other judicial/quasi-judicial authority having jurisdiction;</li>
     <li>Lodging of an appropriate complaint before the competent Police Authorities, wherever warranted by the facts and applicable law; and</li>
@@ -210,7 +224,7 @@ export function fillLoanRecoveryNoticeWeek1Template(data: LoanRecoveryNoticeWeek
 
   <p>Our Client shall seek recovery of, inter alia:</p>
   <ul>
-    <li>The entire Outstanding Amount;</li>
+    <li>The entire Repayment Amount ${ENTIRE_AMOUNT_PENALTY_SUFFIX};</li>
     <li>Continuing contractual interest, overdue interest and default interest until full realization;</li>
     <li>Penal charges and all other contractual dues;</li>
     <li>Advocate's fees, legal expenses, court fees, arbitration costs, recovery expenses, execution charges and all incidental costs;</li>
@@ -219,6 +233,8 @@ export function fillLoanRecoveryNoticeWeek1Template(data: LoanRecoveryNoticeWeek
   </ul>
 
   <p>Please further note that once legal proceedings are initiated, you may become liable for substantial additional financial liabilities towards litigation costs, legal representation, arbitration fees, execution expenses and other incidental charges, all of which shall be claimed from you in accordance with law.</p>
+
+  <p>${extensionAndWaiverParagraph(3)}</p>
 
   <p>Nothing contained herein shall be construed as a waiver of any rights or remedies available to Our Client, all of which are expressly reserved.</p>
 

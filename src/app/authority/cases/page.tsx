@@ -79,7 +79,7 @@ interface DispatchLog {
   recipientPhone: string;
   channels: {
     email?: {
-      status: "success" | "failed";
+      status: "success" | "failed" | "skipped";
       error: string | null;
     };
     whatsapp?: {
@@ -631,7 +631,7 @@ function CaseInspector() {
                           <div className="flex gap-2">
                             {log.channels?.email && (
                               <span className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md font-bold text-[9px] ${
-                                log.channels.email.status === "success" ? "bg-emerald-50 text-emerald-700" : "bg-red-50 text-red-700"
+                                log.channels.email.status === "success" ? "bg-emerald-50 text-emerald-700" : log.channels.email.status === "skipped" ? "bg-slate-50 text-slate-600" : "bg-red-50 text-red-700"
                               }`}>
                                 Mail: {log.channels.email.status}
                               </span>

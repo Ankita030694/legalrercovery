@@ -34,6 +34,8 @@ export default function TestDraftsPage() {
           invoiceNo: "ACT262042",
           invoiceDate: "2026-05-26",
           disbursementDate: "2026-05-26",
+          disbursedAmount: 100000,
+          repaymentDate: "2026-06-25",
           category: "loan-recovery"
         }),
       });

@@ -7,6 +7,7 @@ import { fillLoanRecoveryNoticeWeek2Template } from '@/utils/loanRecoveryNoticeW
 import { fillLoanRecoveryNoticeWeek3Template } from '@/utils/loanRecoveryNoticeWeek3Template';
 import { fillLoanRecoveryPoliceComplaintTemplate } from '@/utils/loanRecoveryPoliceComplaintTemplate';
 import { getNoticeFonts, getTimesFontFaceCSS } from '@/utils/noticeFonts';
+import { calculateOverdueDays, parseCalendarDate } from '@/utils/loanRecoveryNoticeShared';
 
 // Reuse the interface from pdf-generator.ts
 import { PDFGeneratorParams } from '@/lib/pdf-generator';
@@ -97,6 +98,7 @@ export async function generateLoanNoticePDFBuffer(params: PDFGeneratorParams, sh
     disbursementDate,
     asOnDate,
     disbursedAmount,
+    repaymentDate,
     invoices
   } = params;
 
@@ -129,7 +131,13 @@ export async function generateLoanNoticePDFBuffer(params: PDFGeneratorParams, sh
     console.warn('[PDF-Generator] Could not read logo PNGs:', e);
   }
 
-  const noticeDate = formatDate(params.noticeDateIso || new Date().toISOString());
+  const noticeIssuedOn = params.noticeDateIso ? new Date(params.noticeDateIso) : new Date();
+  const noticeDate = formatDate(noticeIssuedOn.toISOString());
+
+  // Overdue days are counted here, from the repayment date to the day the notice is issued,
+  // so a reprint of an old notice shows the same figure as the original.
+  const repaymentDue = parseCalendarDate(repaymentDate) || parseCalendarDate(invoices?.[0]?.dueDate);
+  const overdueDays = calculateOverdueDays(repaymentDue, noticeIssuedOn);
   const noticeRef = params.noticeRef || `LR-0000-0000-${step === 4 ? 'C4' : 'N' + step}`;
 
   const isSpecialUser = params.isSpecialUser || params.clientPhone?.replace(/\D/g, '').endsWith('8700343611') || params.clientPhone?.replace(/\D/g, '').endsWith('8130104447');
@@ -153,6 +161,7 @@ export async function generateLoanNoticePDFBuffer(params: PDFGeneratorParams, sh
     complainantName: clientName,
     complainantPhone: clientPhone || clientAuthRepPhone,
     complainantAddress: clientAddress,
+    complainantEmail: params.clientEmail?.trim() || undefined,
     isSpecialUser,
     invoiceNo: invoiceNo || (invoices?.[0]?.invoiceNo),
     invoiceDate: invoiceDate ? formatDate(invoiceDate) : invoiceDate,
@@ -163,6 +172,8 @@ export async function generateLoanNoticePDFBuffer(params: PDFGeneratorParams, sh
     disbursementDate: disbursementDate ? formatDate(disbursementDate) : disbursementDate,
     asOnDate: asOnDate ? formatDate(asOnDate) : asOnDate,
     disbursedAmount,
+    repaymentDate: repaymentDue ? formatDate(repaymentDue.toISOString()) : undefined,
+    overdueDays,
   };
 
   let html = '';
