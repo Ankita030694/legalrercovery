@@ -1,7 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getDbAndBucket } from "@/lib/mongodb";
-import { getServerSession } from "next-auth/next";
-import { authOptions } from "@/lib/auth";
+import { getApiSession } from "@/lib/mobile-auth";
 import { ObjectId } from "mongodb";
 import fs from "fs";
 import path from "path";
@@ -20,7 +19,7 @@ function formatDateString(d: Date): string {
 }
 
 export async function POST(req: NextRequest) {
-  const session = await getServerSession(authOptions);
+  const session = await getApiSession(req);
   if (!session || !(session.user as any).id) { 
     return NextResponse.json({ error: "Unauthorized. Please log in first." }, { status: 401 });
   }

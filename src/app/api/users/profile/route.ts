@@ -1,13 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getServerSession } from "next-auth/next";
-import { authOptions } from "@/lib/auth";
+import { getApiSession } from "@/lib/mobile-auth";
 import { getDbAndBucket } from "@/lib/mongodb";
 import { ObjectId } from "mongodb";
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(req: NextRequest) {
-  const session = await getServerSession(authOptions);
+  const session = await getApiSession(req);
   if (!session || !(session.user as any).id) {
     return NextResponse.json({ error: "Unauthorized. Please sign in first." }, { status: 401 });
   }
@@ -78,7 +77,7 @@ export async function GET(req: NextRequest) {
 }
 
 export async function PUT(req: NextRequest) {
-  const session = await getServerSession(authOptions);
+  const session = await getApiSession(req);
   if (!session || !(session.user as any).id) {
     return NextResponse.json({ error: "Unauthorized. Please sign in first." }, { status: 401 });
   }

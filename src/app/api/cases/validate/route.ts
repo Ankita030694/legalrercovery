@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getServerSession } from "next-auth/next";
-import { authOptions } from "@/lib/auth";
+import { getApiSession } from "@/lib/mobile-auth";
 import OpenAI from "openai";
 
 export const dynamic = "force-dynamic";
@@ -8,7 +7,7 @@ export const dynamic = "force-dynamic";
 export async function POST(req: NextRequest) {
   try {
     // 1. Authenticate user
-    const session = await getServerSession(authOptions);
+    const session = await getApiSession(req);
     if (!session || !(session.user as any).id) {
       return NextResponse.json({ error: "Unauthorized access" }, { status: 401 });
     }

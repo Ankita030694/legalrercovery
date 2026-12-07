@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getDbAndBucket } from "@/lib/mongodb";
 import { getServerSession } from "next-auth/next";
 import { authOptions } from "@/lib/auth";
+import { getApiSession } from "@/lib/mobile-auth";
 import { ObjectId } from "mongodb";
 import { generateCaseId, peekNextCaseId } from "@/lib/case-id";
 import { normalizeRecoveryType } from "@/lib/recoveryTypes";
@@ -13,7 +14,7 @@ export const dynamic = 'force-dynamic';
  * Prevents cross-user data leakage by enforcing user ID matching.
  */
 export async function GET(req: NextRequest) {
-  const session = await getServerSession(authOptions);
+  const session = await getApiSession(req);
   if (!session || !(session.user as any).id) {
     return NextResponse.json({ error: "Unauthorized. Please log in first." }, { status: 401 });
   }
@@ -181,7 +182,7 @@ export async function GET(req: NextRequest) {
  * Enforces pricing limits (oppositionCount limit) and creates initial dispatch timelines.
  */
 export async function POST(req: NextRequest) {
-  const session = await getServerSession(authOptions);
+  const session = await getApiSession(req);
   if (!session || !(session.user as any).id) {
     return NextResponse.json({ error: "Unauthorized. Please log in first." }, { status: 401 });
   }
@@ -512,7 +513,7 @@ export async function POST(req: NextRequest) {
  * Restricts updates strictly to the owning user or special admin accounts.
  */
 export async function PATCH(req: NextRequest) {
-  const session = await getServerSession(authOptions);
+  const session = await getApiSession(req);
   if (!session || !(session.user as any).id) {
     return NextResponse.json({ error: "Unauthorized. Please log in first." }, { status: 401 });
   }
