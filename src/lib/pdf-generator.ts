@@ -874,7 +874,7 @@ export async function generateNoticePDFBuffer(params: PDFGeneratorParams): Promi
     if (params.invoices && params.invoices.length > 0) {
       writer.writeInvoiceTable(params.invoices);
     }
-    writer.writeSignatureBlock("For AMA Legal SolutionsÂ®", "Through Authorized Signatory", stampImageToUse);
+    writer.writeSignatureBlock("For AMA Legal Solutions®", "Through Authorized Signatory", stampImageToUse);
 
   } else if (step === 2) {
     writer.writeTitle("SECOND LEGAL DEMAND NOTICE");
@@ -923,7 +923,7 @@ export async function generateNoticePDFBuffer(params: PDFGeneratorParams): Promi
     if (params.invoices && params.invoices.length > 0) {
       writer.writeInvoiceTable(params.invoices);
     }
-    writer.writeSignatureBlock("For AMA Legal SolutionsÂ®", "Through Authorized Signatory", stampImageToUse);
+    writer.writeSignatureBlock("For AMA Legal Solutions®", "Through Authorized Signatory", stampImageToUse);
 
   } else if (step === 3) {
     writer.writeTitle("FINAL LEGAL DEMAND NOTICE");
@@ -958,9 +958,9 @@ export async function generateNoticePDFBuffer(params: PDFGeneratorParams): Promi
     writer.writeBulletPoint("-", "intentional non-compliance despite repeated demands.");
 
     writer.writeParagraph(`Accordingly, your acts may attract penal consequences under the relevant provisions of the Bharatiya Nyaya Sanhita, 2023 including but not limited to:`, 10.5);
-    writer.writeBulletPoint("-", "Section 316 BNS â€“ Criminal Breach of Trust");
-    writer.writeBulletPoint("-", "Section 318 BNS â€“ Cheating");
-    writer.writeBulletPoint("-", "Section 351 BNS â€“ Criminal Intimidation (where applicable)");
+    writer.writeBulletPoint("-", "Section 316 BNS – Criminal Breach of Trust");
+    writer.writeBulletPoint("-", "Section 318 BNS – Cheating");
+    writer.writeBulletPoint("-", "Section 351 BNS – Criminal Intimidation (where applicable)");
     writer.writeBulletPoint("-", "Any other applicable civil and criminal provisions based upon the facts and documents available on record.");
 
     writer.writeParagraph(`You are therefore called upon for the FINAL time to:`, 10.5);
@@ -998,7 +998,7 @@ export async function generateNoticePDFBuffer(params: PDFGeneratorParams): Promi
     if (params.invoices && params.invoices.length > 0) {
       writer.writeInvoiceTable(params.invoices);
     }
-    writer.writeSignatureBlock("For AMA Legal SolutionsÂ®", "Through Authorized Signatory", stampImageToUse);
+    writer.writeSignatureBlock("For AMA Legal Solutions®", "Through Authorized Signatory", stampImageToUse);
 
   } else if (step === 4) {
     // Step 4: SHO Criminal Complaint
@@ -1064,7 +1064,7 @@ export async function generateNoticePDFBuffer(params: PDFGeneratorParams): Promi
     writer.writeParagraph("Thanking You,", 10.5);
     writer.currentY += 10;
 
-    writer.writeSignatureBlock("For AMA Legal SolutionsÂ®", "Authorized Legal Representative");
+    writer.writeSignatureBlock("For AMA Legal Solutions®", "Authorized Legal Representative");
     }
 
   const pdfBytes = await pdfDoc.save();

@@ -12,6 +12,7 @@ import { getServerSession } from "next-auth/next";
 import { authOptions } from "@/lib/auth";
 import { notifyDispatcherOfNotice } from "@/lib/dispatch-batch";
 import { NO_EMAIL_ON_FILE, validEmails } from "@/lib/recipient-emails";
+import { implantiumNoticeSubject, isImplantiumNotice } from "@/lib/implantium";
 import {
   EMAIL_BREAKER_THRESHOLD,
   MIN_SEND_GAP_MS,
@@ -265,6 +266,16 @@ Regards,
 Legal Dispatch Desk
 AMA Legal Solutions`;
     }
+  }
+
+  // Implantium notices to the accused name the accused in the subject
+  if (caseDoc.category !== 'loan-recovery' && isImplantiumNotice({
+    representeeId: caseDoc.representeeId ? String(caseDoc.representeeId) : undefined,
+    isSpecialUser: Boolean(isSpecialUser),
+    clientEmail: caseDoc.clientEmail,
+    clientName: caseDoc.clientName,
+  })) {
+    emailSubject = implantiumNoticeSubject(step, caseDoc.defaulterName, noticeRef) || emailSubject;
   }
 
   const promises: Promise<boolean>[] = [];
@@ -687,7 +698,8 @@ async function handleDispatch(req: NextRequest) {
             isWhatsappPending,
             noticeRef,
             combinedCcEmails,
-            sanitizeField(complainantAddress)
+            sanitizeField(complainantAddress),
+            isSpecialUser
           );
           emailSent = dispatchRes.emailSent;
           whatsappSent = dispatchRes.whatsappSent;

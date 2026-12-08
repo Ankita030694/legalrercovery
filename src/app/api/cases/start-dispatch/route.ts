@@ -11,6 +11,7 @@ import { sendNoticeWati } from "@/lib/wati";
 import { sendAndLogClientNotification } from "@/lib/notifications";
 import { notifyDispatcherOfNotice } from "@/lib/dispatch-batch";
 import { NO_EMAIL_ON_FILE, validEmails } from "@/lib/recipient-emails";
+import { implantiumNoticeSubject, isImplantiumNotice } from "@/lib/implantium";
 
 export const maxDuration = 60;
 export const dynamic = 'force-dynamic';
@@ -154,9 +155,16 @@ export async function POST(req: NextRequest) {
     const formattedDate = formatDateString(new Date());
     const pdfFilename = `${cleanDefaulterName}_Notice_${formattedDate}.pdf`;
 
-    const emailSubject = caseDoc.category === 'loan-recovery' 
+    const isImplantium = caseDoc.category !== 'loan-recovery' && isImplantiumNotice({
+      representeeId: caseDoc.representeeId ? String(caseDoc.representeeId) : undefined,
+      isSpecialUser: Boolean(isSpecialUser),
+      clientEmail: caseDoc.clientEmail,
+      clientName: caseDoc.clientName,
+    });
+    const emailSubject = caseDoc.category === 'loan-recovery'
       ? `LEGAL DEMAND NOTICE FOR RECOVERY OF OUTSTANDING LOAN AMOUNT & FILING OF POLICE COMPLAINT (Ref: ${caseDoc.caseId}-N1)`
-      : `Legal Demand Notice – Immediate Attention Required (Ref: ${caseDoc.caseId})`;
+      : (isImplantium && implantiumNoticeSubject(1, caseDoc.defaulterName, `${caseDoc.caseId}-N1`))
+        || `Legal Demand Notice – Immediate Attention Required (Ref: ${caseDoc.caseId})`;
 
     let emailBody = '';
     if (caseDoc.category === 'loan-recovery') {
