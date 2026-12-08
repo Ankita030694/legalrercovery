@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { PaymentModal } from "./PaymentModal";
+import { markSignupEntry } from "@/lib/signupEntry";
 
 /**
  * Site-wide sign-up prompts on public pages:
@@ -76,7 +77,9 @@ export default function TimedPopupModal() {
     const root = document.documentElement;
     if (showBar && !isOpen) root.style.setProperty("--sticky-cta-offset", "76px");
     else root.style.removeProperty("--sticky-cta-offset");
-    return () => root.style.removeProperty("--sticky-cta-offset");
+    return () => {
+      root.style.removeProperty("--sticky-cta-offset");
+    };
   }, [showBar, isOpen]);
 
   // Engagement-based popup.
@@ -103,6 +106,7 @@ export default function TimedPopupModal() {
       const seconds = (Date.now() - startedAt) / 1000;
       if (seconds >= POPUP_MIN_SECONDS && readFraction >= POPUP_MIN_SCROLL_FRACTION) {
         done = true;
+        markSignupEntry("auto_popup");
         setIsOpen(true);
       }
     };
@@ -138,7 +142,11 @@ export default function TimedPopupModal() {
             </div>
             <button
               type="button"
-              onClick={() => setIsOpen(true)}
+              data-cta="sticky_bar"
+              onClick={() => {
+                markSignupEntry("sticky_bar");
+                setIsOpen(true);
+              }}
               className="shrink-0 rounded-xl bg-[#DC2626] px-4 py-3 text-sm font-black text-white shadow-md shadow-red-900/20 transition-colors hover:bg-[#B91C1C] active:bg-[#991B1B] touch-manipulation"
             >
               Start now

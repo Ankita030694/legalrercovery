@@ -34,6 +34,10 @@ export interface LeadAttribution {
   referrerHost: string | null;
   landingPath: string | null;
   firstSeenAt: string;
+  /** Which button opened the sign-up form (see lib/signupEntry.ts). Set per submission, not first touch. */
+  signupEntry?: string | null;
+  /** The page the form was submitted from. */
+  signupPath?: string | null;
 }
 
 const STORAGE_KEY = "lr_attribution";
@@ -116,6 +120,22 @@ export function preferAttribution(
   if (!existing) return incoming ?? null;
   if (!incoming) return existing;
   return channelRank(incoming.channel) > channelRank(existing.channel) ? incoming : existing;
+}
+
+/**
+ * Adds this submission's entry point (button + page) to the lead's attribution. Unlike the source
+ * fields it always reflects the latest submission. A lead without a stored source gets a "direct" one.
+ */
+export function withSignupEntry(
+  attribution: LeadAttribution | null,
+  rawEntry: unknown,
+  rawPath: unknown
+): LeadAttribution | null {
+  const signupEntry = cleanValue(rawEntry)?.slice(0, 100) ?? null;
+  const signupPath = cleanValue(rawPath)?.slice(0, 300) ?? null;
+  if (!signupEntry && !signupPath) return attribution;
+  const base = attribution ?? sanitizeAttribution({});
+  return base ? { ...base, signupEntry, signupPath } : null;
 }
 
 // Fallback for the current page session when storage is unavailable (private mode etc.).

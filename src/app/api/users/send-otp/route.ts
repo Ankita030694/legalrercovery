@@ -11,12 +11,12 @@ import {
 } from "@/lib/funnel-config";
 import crypto from "crypto";
 import { normalizeRecoveryType } from "@/lib/recoveryTypes";
-import { preferAttribution, sanitizeAttribution } from "@/lib/attribution";
+import { preferAttribution, sanitizeAttribution, withSignupEntry } from "@/lib/attribution";
 import { getMetaRequestContext, sendMetaServerEvent } from "@/lib/metaCapi";
 
 export async function POST(req: NextRequest) {
   try {
-    const { name, email, phone, state, oppositionCount, recoveryType: rawRecoveryType, physicalDispatch, attribution: rawAttribution } = await req.json();
+    const { name, email, phone, state, oppositionCount, recoveryType: rawRecoveryType, physicalDispatch, attribution: rawAttribution, signupEntry, signupPath } = await req.json();
     const recoveryType = normalizeRecoveryType(rawRecoveryType);
 
     if (!name || !email || !phone || !state) {
@@ -95,7 +95,11 @@ export async function POST(req: NextRequest) {
       state,
       // Primary "what do you wish to recover" head (lead-level; each case stores its own)
       recoveryType: recoveryType || priorSource?.recoveryType || null,
-      attribution: preferAttribution(priorSource?.attribution, sanitizeAttribution(rawAttribution)),
+      attribution: withSignupEntry(
+        preferAttribution(priorSource?.attribution, sanitizeAttribution(rawAttribution)),
+        signupEntry,
+        signupPath
+      ),
       otp,
       otpExpires: new Date(Date.now() + 10 * 60 * 1000), // 10 minutes validation window
       otpExpired: false,

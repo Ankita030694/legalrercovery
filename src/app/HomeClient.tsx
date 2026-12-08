@@ -188,7 +188,7 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
 
             {/* CTA Buttons Row */}
             <div className="w-full sm:w-auto mb-10">
-              <button onClick={() => setIsPaymentModalOpen(true)} className="block w-full sm:w-auto focus:outline-none">
+              <button data-cta="home_hero" onClick={() => setIsPaymentModalOpen(true)} className="block w-full sm:w-auto focus:outline-none">
                 <span className="block w-full px-6 sm:px-8 py-3.5 text-[13.5px] sm:text-[15px] font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] rounded-[10px] shadow-[0_4px_16px_rgba(220,38,38,0.15)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer text-center">
                   Recover My Money
                 </span>

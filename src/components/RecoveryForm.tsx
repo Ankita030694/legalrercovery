@@ -9,6 +9,7 @@ import { fetchWithRetry } from "@/lib/fetchWithRetry";
 import { RECOVERY_TYPES } from "@/lib/recoveryTypes";
 import { trackMetaEvent } from "@/lib/metaPixel";
 import { getStoredAttribution } from "@/lib/attribution";
+import { getSignupEntry } from "@/lib/signupEntry";
 import { PhysicalDispatchChoice } from "@/components/PhysicalDispatchChoice";
 import { calculatePhysicalDispatchFee } from "@/lib/physical-dispatch";
 
@@ -182,7 +183,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
       const res = await fetchWithRetry("/api/users/send-otp", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, state, recoveryType, oppositionCount, physicalDispatch, attribution: getStoredAttribution() }),
+        body: JSON.stringify({ name, email, phone, state, recoveryType, oppositionCount, physicalDispatch, attribution: getStoredAttribution(), ...getSignupEntry(!!(window as any).__isPaymentModalOpen) }),
       });
 
       const data = await res.json().catch(() => ({}));
@@ -393,7 +394,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
       const res = await fetchWithRetry("/api/users/send-otp", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, state, recoveryType, oppositionCount, physicalDispatch, attribution: getStoredAttribution() }),
+        body: JSON.stringify({ name, email, phone, state, recoveryType, oppositionCount, physicalDispatch, attribution: getStoredAttribution(), ...getSignupEntry(!!(window as any).__isPaymentModalOpen) }),
       });
 
       const data = await res.json().catch(() => ({}));

@@ -3,6 +3,7 @@
 import React, { useEffect } from "react";
 import { X } from "lucide-react";
 import { RecoveryForm } from "./RecoveryForm";
+import { captureSignupEntryOnOpen } from "@/lib/signupEntry";
 
 interface PaymentModalProps {
   isOpen: boolean;
@@ -14,6 +15,7 @@ export const PaymentModal = ({ isOpen, onClose }: PaymentModalProps) => {
   // Reset scroll lock and track global modal state when modal opens/closes
   useEffect(() => {
     if (isOpen) {
+      captureSignupEntryOnOpen();
       document.body.style.overflow = 'hidden';
       if (typeof window !== "undefined") {
         (window as any).__isPaymentModalOpen = true;

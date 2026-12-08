@@ -99,6 +99,7 @@ export default function Navbar() {
             </a>
           ) : (
             <button
+              data-cta="navbar"
               onClick={() => setIsPaymentModalOpen(true)}
               className="px-5 py-2.5 text-[13.5px] font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] rounded-[10px] shadow-[0_4px_12px_rgba(220,38,38,0.15)] transition-all duration-200 hover:-translate-y-0.5 focus:outline-none select-none cursor-pointer"
             >
@@ -145,6 +146,7 @@ export default function Navbar() {
               </a>
             ) : (
               <button
+                data-cta="navbar_mobile"
                 onClick={() => {
                   setMobileMenuOpen(false);
                   setIsPaymentModalOpen(true);
