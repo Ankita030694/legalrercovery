@@ -72,14 +72,19 @@ export default function FurnitureTableOfContents({
   }, [sections]);
 
   const scrollTo = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) {
-      const yOffset = -100;
-      const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
-      window.scrollTo({ top: y, behavior: "smooth" });
-      setActiveId(id);
-      setIsOpen(false);
-    }
+    // Close the dropdown first and measure on the next frame: it sits above the
+    // sections, so collapsing it after measuring made the jump overshoot.
+    setIsOpen(false);
+    requestAnimationFrame(() => {
+      const el = document.getElementById(id);
+      if (el) {
+        const yOffset = -100;
+        const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: "smooth" });
+        setActiveId(id);
+      }
+    });
+
   };
 
   const activeSection = sections.find((s) => s.id === activeId) || sections[0];

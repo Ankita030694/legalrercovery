@@ -69,7 +69,7 @@ export default function ChargebackTableOfContents({
     setIsOpen(false);
     const element = document.getElementById(id);
     if (element) {
-      const yOffset = -90;
+      const yOffset = window.innerWidth < 1024 ? -150 : -90; // navbar + sticky mobile section bar
       const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
       window.scrollTo({ top: y, behavior: "smooth" });
     }
@@ -113,7 +113,7 @@ export default function ChargebackTableOfContents({
       </nav>
 
       {/* Mobile Floating Dropdown Pill */}
-      <div className="lg:hidden fixed bottom-6 right-4 z-40" ref={dropdownRef}>
+      <div className="lg:hidden fixed right-4 z-40" style={{ bottom: "calc(1.5rem + var(--sticky-cta-offset, 0px))" }} ref={dropdownRef}>
         <button
           type="button"
           onClick={() => setIsOpen(!isOpen)}

@@ -85,12 +85,17 @@ export default function PlotBookingTableOfContents() {
   }, []);
 
   const handleScroll = (id: string) => {
+    // Close the dropdown first and measure on the next frame: it sits above the
+    // sections, so collapsing it after measuring made the jump overshoot.
     setIsMobileOpen(false);
-    const el = document.getElementById(id);
-    if (el) {
-      const y = el.getBoundingClientRect().top + window.scrollY - 90;
-      window.scrollTo({ top: y, behavior: "smooth" });
-    }
+    requestAnimationFrame(() => {
+      const el = document.getElementById(id);
+      if (el) {
+        const y = el.getBoundingClientRect().top + window.scrollY - 90;
+        window.scrollTo({ top: y, behavior: "smooth" });
+      }
+    });
+
   };
 
   return (

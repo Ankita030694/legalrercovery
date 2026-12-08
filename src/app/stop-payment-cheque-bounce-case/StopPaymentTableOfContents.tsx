@@ -73,14 +73,19 @@ export default function StopPaymentTableOfContents({
   }, [sections]);
 
   const scrollTo = (id: string) => {
-    setActiveId(id);
+    // Close the dropdown first and measure on the next frame: it sits above the
+    // sections, so collapsing it after measuring made the jump overshoot.
     setIsOpen(false);
-    const element = document.getElementById(id);
-    if (element) {
-      const yOffset = -90;
-      const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
-      window.scrollTo({ top: y, behavior: "smooth" });
-    }
+    requestAnimationFrame(() => {
+      setActiveId(id);
+      const element = document.getElementById(id);
+      if (element) {
+        const yOffset = window.innerWidth < 1024 ? -150 : -90; // navbar + sticky mobile section bar
+        const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: "smooth" });
+      }
+    });
+
   };
 
   const activeSection = sections.find((s) => s.id === activeId) || sections[0];

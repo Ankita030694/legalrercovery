@@ -69,14 +69,19 @@ export default function ChemTableOfContents({
 
   const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
     e.preventDefault();
+    // Close the dropdown first and measure on the next frame: it sits above the
+    // sections, so collapsing it after measuring made the jump overshoot.
     setIsOpen(false);
-    const el = document.getElementById(id);
-    if (el) {
-      const yOffset = -100;
-      const y = el.getBoundingClientRect().top + window.scrollY + yOffset;
-      window.scrollTo({ top: y, behavior: "smooth" });
-      setActiveId(id);
-    }
+    requestAnimationFrame(() => {
+      const el = document.getElementById(id);
+      if (el) {
+        const yOffset = -100;
+        const y = el.getBoundingClientRect().top + window.scrollY + yOffset;
+        window.scrollTo({ top: y, behavior: "smooth" });
+        setActiveId(id);
+      }
+    });
+
   };
 
   const activeSection = sections.find((s) => s.id === activeId) || sections[0];

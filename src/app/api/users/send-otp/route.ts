@@ -149,6 +149,9 @@ export async function POST(req: NextRequest) {
     ]);
 
     if (!emailSent && !watiSent) {
+      // Nothing was sent, so clear the cooldown: otherwise the client's automatic retry (and the
+      // user's own retry) is refused with "Please wait 59 seconds" instead of trying again.
+      await db.collection("pending_verification").updateOne({ _id: record._id }, { $unset: { lastOtpSentAt: "" } });
       return NextResponse.json(
         { error: "Failed to send verification OTP. Please check your credentials and try again." },
         { status: 500 }
@@ -158,12 +161,19 @@ export async function POST(req: NextRequest) {
     // Meta Lead fires once per phone number. Meta only merges a browser + server pair with the same
     // event_id; repeats (Resend OTP, re-submitting the form, a recreated OTP record) would count again.
     // Anyone already in pending_payment verified an OTP before and was counted then.
-    const leadMark = await db.collection("meta_lead_events").updateOne(
-      { phone: cleanPhone },
-      { $setOnInsert: { phone: cleanPhone, eventId: `lead_${pendingId}`, createdAt: now } },
-      { upsert: true }
-    );
-    const trackLead = leadMark.upsertedCount === 1 && !existingPayment;
+    // The OTP is already on its way, so a failure here must not turn into a 500: the client would
+    // retry, hit the 60-second cooldown and leave the user stuck without a pendingId.
+    let trackLead = false;
+    try {
+      const leadMark = await db.collection("meta_lead_events").updateOne(
+        { phone: cleanPhone },
+        { $setOnInsert: { phone: cleanPhone, eventId: `lead_${pendingId}`, createdAt: now } },
+        { upsert: true }
+      );
+      trackLead = leadMark.upsertedCount === 1 && !existingPayment;
+    } catch (leadError) {
+      console.error("Send OTP: meta_lead_events upsert failed", leadError);
+    }
 
     if (trackLead) {
       // Meta Conversions API: server-side copy of the browser pixel's Lead (same event_id, so Meta counts it once)

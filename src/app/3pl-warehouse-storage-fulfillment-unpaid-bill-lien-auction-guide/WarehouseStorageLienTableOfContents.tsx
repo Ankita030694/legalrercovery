@@ -71,7 +71,7 @@ export default function WarehouseStorageLienTableOfContents({
     e.preventDefault();
     const element = document.getElementById(id);
     if (element) {
-      const yOffset = -90;
+      const yOffset = window.innerWidth < 1024 ? -150 : -90; // navbar + sticky mobile section bar
       const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
       window.scrollTo({ top: y, behavior: "smooth" });
       setActiveId(id);

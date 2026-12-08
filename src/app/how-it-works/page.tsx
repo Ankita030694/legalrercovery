@@ -208,7 +208,7 @@ export default function HowItWorksPage() {
         
         {/* Ambient Lights */}
         <div className="absolute top-0 right-0 w-[500px] h-[500px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[100px] opacity-40" />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-25" />
+        <div className="absolute bottom-0 left-0 w-[min(400px,100vw)] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-25" />
 
         {/* Top-Left Heading Section */}
         <div className="text-left w-full max-w-8xl mx-auto mb-12 md:mb-16 pt-6 sm:pt-8 md:pt-12">

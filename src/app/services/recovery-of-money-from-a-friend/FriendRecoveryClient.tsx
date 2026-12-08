@@ -284,7 +284,7 @@ export default function FriendRecoveryClient() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8F9FB] text-[#111827] font-sans antialiased">
+    <div className="min-h-screen bg-[#F8F9FB] text-[#111827] font-sans antialiased overflow-x-clip">
       {/* Dynamic JSON-LD injection */}
       <script
         type="application/ld+json"
@@ -293,7 +293,7 @@ export default function FriendRecoveryClient() {
 
       {/* Ambient Lights */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[100px] opacity-40" />
-      <div className="absolute bottom-0 left-0 w-[400px] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-25" />
+      <div className="absolute bottom-0 left-0 w-[min(400px,100vw)] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-25" />
 
       {/* ================= HERO SECTION ================= */}
       <div className="pt-32 pb-12 md:pb-24 px-4 sm:px-6 md:px-16 max-w-8xl mx-auto relative">
@@ -554,7 +554,7 @@ export default function FriendRecoveryClient() {
                   Many people assume that without a formal written contract, they have no legal standing to recover their money. This is an incorrect assumption. While written agreements are easier to present in court, oral debts can be proved with equivalent finality using electronic evidence:
                 </p>
                 
-                <table>
+                <div className="overflow-x-auto"><table>
                   <thead>
                     <tr>
                       <th>Parameters</th>
@@ -594,7 +594,7 @@ export default function FriendRecoveryClient() {
                       <td>Heavy reliance on extracting written admissions (digital baiting) and criminal cheating warnings.</td>
                     </tr>
                   </tbody>
-                </table>
+                </table></div>
                 
                 <p>
                   Whether your dispute falls under a heavily stamped promissory note or an informal UPI transfer backed by WhatsApp chats, our team compiles the specific evidence to draft a highly customized, authoritative demand.

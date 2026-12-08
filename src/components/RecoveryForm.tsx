@@ -123,15 +123,17 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
   ], []);
 
   const handleNameChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const filteredValue = e.target.value.replace(/[^a-zA-Z\s]/g, "");
+    // Allow initials and Indian-script names ("A. K. Sharma", "D'Souza", Devanagari), but no digits.
+    const filteredValue = e.target.value.replace(/[^\p{L}\p{M}\s.'-]/gu, "");
     setName(filteredValue);
   };
 
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const raw = e.target.value.replace(/\D/g, "");
-    const maxDigits = raw.startsWith("0") ? 11 : 10;
-    const filteredValue = raw.slice(0, maxDigits);
-    setPhone(filteredValue);
+    // Keep only the 10-digit mobile number. Strip a leading 0 or +91 first: slicing
+    // "+91 98765 43210" straight to 10 digits would give "9198765432", a stranger's number.
+    let digits = e.target.value.replace(/\D/g, "").replace(/^0+/, "");
+    if (digits.length > 10 && digits.startsWith("91")) digits = digits.slice(2);
+    setPhone(digits.slice(0, 10));
   };
 
   const isEmailValid = useMemo(() => {
@@ -141,10 +143,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
   }, [email]);
 
   const isPhoneValid = useMemo(() => {
-    if (phone.startsWith("0")) {
-      return phone.length === 11;
-    }
-    return phone.length === 10;
+    return /^[6-9]\d{9}$/.test(phone);
   }, [phone]);
 
   const isFormValid = useMemo(() => {
@@ -553,7 +552,9 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
                     required
                     value={phone}
                     onChange={handlePhoneChange}
-                    placeholder={phone.startsWith("0") ? "11-digit mobile number (e.g. 098...)" : "10-digit mobile number"}
+                    inputMode="numeric"
+                    autoComplete="tel-national"
+                    placeholder="10-digit mobile number"
                     className={`w-full bg-[#F9FAFB] border ${formTouched && !isPhoneValid ? "border-[#DC2626] focus:ring-[#DC2626]/20" : "border-[#E5E7EB] focus:ring-[#DC2626]/10"} rounded-xl px-4 py-3 text-sm text-[#111827] focus:outline-none focus:ring-4 transition-all font-semibold`}
                   />
                 </div>
@@ -744,6 +745,8 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
             <div className="relative">
               <input
                 type="text"
+                inputMode="numeric"
+                autoComplete="one-time-code"
                 required
                 value={otp}
                 onChange={(e) => setOtp(e.target.value.replace(/\D/g, "").slice(0, 6))}

@@ -231,7 +231,7 @@ export default function ContactPage() {
       <main className="pt-28 sm:pt-32 pb-16 md:pb-24 px-4 sm:px-6 md:px-12 lg:px-16 max-w-7xl mx-auto overflow-hidden relative">
         {/* Ambient Lights */}
         <div className="absolute top-0 right-0 w-[500px] h-[500px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[100px] opacity-35" />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-20" />
+        <div className="absolute bottom-0 left-0 w-[min(400px,100vw)] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-20" />
 
         {/* Breadcrumb Navigation */}
         <nav aria-label="Breadcrumb" className="mb-6">

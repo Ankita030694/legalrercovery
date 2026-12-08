@@ -43,8 +43,10 @@ next-env.d.ts
 # PII backups written by scratch/cleanup_pending_duplicates.js
 /scratch/out/pending_cleanup_backup_*.json
 
-# scripts and scratch
-/scripts/
+# scripts and scratch (build scripts that run on prebuild must stay tracked)
+/scripts/*
+!/scripts/build-search-index.mjs
+!/scripts/build-related-guides-index.mjs
 /scratch/
 scratch*
 

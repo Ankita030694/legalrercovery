@@ -54,14 +54,19 @@ export default function ExecutiveSearchTableOfContents() {
   }, []);
 
   const scrollToSection = (id: string) => {
-    const target = document.getElementById(id);
-    if (target) {
-      const yOffset = -90;
-      const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
-      window.scrollTo({ top: y, behavior: "smooth" });
-      setActiveId(id);
-      setIsMobileMenuOpen(false);
-    }
+    // Close the dropdown first and measure on the next frame: it sits above the
+    // sections, so collapsing it after measuring made the jump overshoot.
+    setIsMobileMenuOpen(false);
+    requestAnimationFrame(() => {
+      const target = document.getElementById(id);
+      if (target) {
+        const yOffset = window.innerWidth < 1024 ? -150 : -90; // navbar + sticky mobile section bar
+        const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: "smooth" });
+        setActiveId(id);
+      }
+    });
+
   };
 
   return (

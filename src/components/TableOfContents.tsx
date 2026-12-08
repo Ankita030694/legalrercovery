@@ -40,18 +40,19 @@ export default function TableOfContents({ sections, orientation = 'horizontal' }
     };
   }, [sections]);
 
-  // Auto-scroll the active horizontal item into view on mobile
+  // Keep the active pill centred in the horizontal strip on mobile.
+  // Scroll only the strip itself: scrollIntoView would also scroll the window
+  // back up to this (non-sticky) TOC every time the active section changes.
   useEffect(() => {
-    if (activeId && containerRef.current) {
-      const activeEl = containerRef.current.querySelector(`[data-id="${activeId}"]`) as HTMLElement;
-      if (activeEl) {
-        activeEl.scrollIntoView({
-          behavior: 'smooth',
-          block: 'nearest',
-          inline: 'center',
-        });
-      }
-    }
+    const container = containerRef.current;
+    if (!activeId || !container) return;
+    const activeEl = container.querySelector<HTMLElement>(`[data-id="${activeId}"]`);
+    if (!activeEl) return;
+    const elRect = activeEl.getBoundingClientRect();
+    const boxRect = container.getBoundingClientRect();
+    const left =
+      container.scrollLeft + (elRect.left - boxRect.left) - (boxRect.width - elRect.width) / 2;
+    container.scrollTo({ left, behavior: 'smooth' });
   }, [activeId]);
 
   if (sections.length === 0) return null;

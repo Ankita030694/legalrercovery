@@ -31,6 +31,13 @@ export default function Navbar() {
     });
   }, []);
 
+  // The navbar stays mounted across client navigation: close its form and menu when the page
+  // changes (e.g. the form's Privacy Policy link), or they cover the new page with scroll locked.
+  useEffect(() => {
+    setIsPaymentModalOpen(false);
+    setMobileMenuOpen(false);
+  }, [pathname]);
+
   if (pathname?.startsWith("/user") || pathname?.startsWith("/authority") || pathname?.startsWith("/notice-dispatch") || pathname?.startsWith("/recover-my-money")) {
     return null;
   }

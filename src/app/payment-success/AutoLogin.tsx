@@ -50,8 +50,10 @@ export default function AutoLogin({
       }
 
       if (token) {
-        // redirect: true automatically handles navigation to the callbackUrl if successful
-        signIn("credentials", { token, callbackUrl: "/user/dashboard", redirect: true });
+        // redirect: false so a used or expired token (e.g. after a refresh) lands on the customer
+        // login page instead of next-auth's error page, which is the admin login (/nullify).
+        const result = await signIn("credentials", { token, redirect: false });
+        window.location.href = result?.ok && !result.error ? "/user/dashboard" : "/login";
       }
     })();
   }, [token, txnid, purchase]);

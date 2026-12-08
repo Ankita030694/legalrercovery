@@ -73,15 +73,20 @@ export default function IndustrialMineralsTableOfContents({
 
   const scrollToSection = (e: React.MouseEvent<HTMLAnchorElement>, id: string) => {
     e.preventDefault();
-    const el = document.getElementById(id);
-    if (el) {
-      const yOffset = -90;
-      const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
-      window.scrollTo({ top: y, behavior: "smooth" });
-      window.history.pushState(null, "", `#${id}`);
-      setActiveId(id);
-      setIsOpen(false);
-    }
+    // Close the dropdown first and measure on the next frame: it sits above the
+    // sections, so collapsing it after measuring made the jump overshoot.
+    setIsOpen(false);
+    requestAnimationFrame(() => {
+      const el = document.getElementById(id);
+      if (el) {
+        const yOffset = window.innerWidth < 1024 ? -150 : -90; // navbar + sticky mobile section bar
+        const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: "smooth" });
+        window.history.pushState(null, "", `#${id}`);
+        setActiveId(id);
+      }
+    });
+
   };
 
   const activeSection = sections.find((s) => s.id === activeId) || sections[0];

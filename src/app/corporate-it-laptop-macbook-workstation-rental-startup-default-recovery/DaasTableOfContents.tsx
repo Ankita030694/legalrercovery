@@ -71,13 +71,18 @@ export default function DaasTableOfContents({
   }, [sections]);
 
   const scrollTo = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) {
-      const y = el.getBoundingClientRect().top + window.scrollY - 108;
-      window.scrollTo({ top: y, behavior: "smooth" });
-      setActiveId(id);
-      setIsOpen(false);
-    }
+    // Close the dropdown first and measure on the next frame: it sits above the
+    // sections, so collapsing it after measuring made the jump overshoot.
+    setIsOpen(false);
+    requestAnimationFrame(() => {
+      const el = document.getElementById(id);
+      if (el) {
+        const y = el.getBoundingClientRect().top + window.scrollY - 108;
+        window.scrollTo({ top: y, behavior: "smooth" });
+        setActiveId(id);
+      }
+    });
+
   };
 
   const activeLabel =

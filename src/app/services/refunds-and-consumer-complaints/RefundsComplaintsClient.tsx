@@ -283,7 +283,7 @@ export default function RefundsComplaintsClient() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8F9FB] text-[#111827] font-sans antialiased">
+    <div className="min-h-screen bg-[#F8F9FB] text-[#111827] font-sans antialiased overflow-x-clip">
       {/* Dynamic JSON-LD injection */}
       <script
         type="application/ld+json"
@@ -292,7 +292,7 @@ export default function RefundsComplaintsClient() {
 
       {/* Ambient Lights */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[100px] opacity-40" />
-      <div className="absolute bottom-0 left-0 w-[400px] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-25" />
+      <div className="absolute bottom-0 left-0 w-[min(400px,100vw)] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-25" />
 
       {/* ================= HERO SECTION ================= */}
       <div className="pt-32 pb-12 md:pb-24 px-4 sm:px-6 md:px-16 max-w-8xl mx-auto relative">
@@ -557,7 +557,7 @@ export default function RefundsComplaintsClient() {
                 {/* Compare Pecuniary Jurisdictions Table */}
                 <div className="my-8">
                   <h3>Pecuniary Jurisdictions under the Consumer Protection Act</h3>
-                  <table>
+                  <div className="overflow-x-auto"><table>
                     <thead>
                       <tr>
                         <th>Consumer Commission Level</th>
@@ -586,7 +586,7 @@ export default function RefundsComplaintsClient() {
                         <td>Located in New Delhi, handles highest value cases, appellate authority</td>
                       </tr>
                     </tbody>
-                  </table>
+                  </table></div>
                 </div>
 
                 {/* 5. Why Online Templates Fail */}
@@ -705,7 +705,7 @@ export default function RefundsComplaintsClient() {
                 <ul>
                   <li><strong>Tax Invoice / Purchase Bill:</strong> Establishes the transaction date, item description, consideration paid, and merchant's GST details.</li>
                   <li><strong>Proof of Payment:</strong> Bank statement, credit card slip, UPI transaction screenshot, or cash receipt proving successful credit debit.</li>
-                  <th>Warranty Card / Policy Document:</th> Confirms the brand's contractual commitment, period of coverage, and terms of service.
+                  <li><strong>Warranty Card / Policy Document:</strong> Confirms the brand's contractual commitment, period of coverage, and terms of service.</li>
                   <li><strong>Defect Proof (Photos/Videos):</strong> High-definition photographs or unboxing/operational videos showing the defect or delivery of damaged goods.</li>
                   <li><strong>Support Communications:</strong> Screenshots of customer support emails, chat transcripts, ticket numbers, and call records demonstrating your attempts to seek resolution.</li>
                 </ul>

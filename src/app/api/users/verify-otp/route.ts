@@ -6,6 +6,7 @@ import { createPayUPaymentSession } from "@/lib/payu";
 import {
   generateResumeToken,
   getFunnelSettings,
+  phoneLookupVariants,
   resolveEffectiveDiscount,
 } from "@/lib/funnel-config";
 
@@ -124,7 +125,7 @@ export async function POST(req: NextRequest) {
     // ─── OTP VERIFIED ───────────────────────────────────────────────────────
     // Check if this phone number belongs to an existing paid user
     const sanitizedPhone = record.phone.trim().replace(/\D/g, "");
-    const existingUser = await db.collection("users").findOne({ phone: sanitizedPhone, isPaid: true });
+    const existingUser = await db.collection("users").findOne({ phone: { $in: phoneLookupVariants(sanitizedPhone) }, isPaid: true });
 
     let baseOrigin = req.nextUrl.origin.replace("http://", "https://");
     if (baseOrigin.includes("localhost") || baseOrigin.includes("127.0.0.1")) {

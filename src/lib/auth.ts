@@ -2,6 +2,7 @@ import { NextAuthOptions } from "next-auth";
 import CredentialsProvider from "next-auth/providers/credentials";
 import { getDbAndBucket } from "./mongodb";
 import crypto from "crypto";
+import { normalizePhoneTenDigits, phoneLookupVariants } from "./funnel-config";
 
 export const authOptions: NextAuthOptions = {
   providers: [
@@ -17,7 +18,7 @@ export const authOptions: NextAuthOptions = {
       async authorize(credentials) {
         // --- 1. User Login via Phone OTP ---
         if (credentials?.phone && credentials?.otp) {
-          const inputPhone = credentials.phone.trim().replace(/\D/g, "");
+          const inputPhone = normalizePhoneTenDigits(credentials.phone);
           const inputOtp = credentials.otp.trim();
 
           if (inputPhone.length !== 10 || inputOtp.length !== 6) {
@@ -26,7 +27,7 @@ export const authOptions: NextAuthOptions = {
 
           try {
             const { db } = await getDbAndBucket("fs");
-            const user = await db.collection("users").findOne({ phone: inputPhone });
+            const user = await db.collection("users").findOne({ phone: { $in: phoneLookupVariants(inputPhone) } });
 
             if (user) {
               const otpMatch = user.loginOtp && inputOtp.length === 6 && user.loginOtp.length === 6 && crypto.timingSafeEqual(

@@ -67,6 +67,14 @@
   --background: #F8F9FB;
   --foreground: #111827;
   scroll-behavior: smooth;
+  /* #section jumps land below the 80px fixed navbar instead of under it */
+  scroll-padding-top: 96px;
+}
+
+/* Room for the bottom sign-up bar (TimedPopupModal sets the offset while it shows),
+   so it never covers the end of the footer. */
+body {
+  padding-bottom: var(--sticky-cta-offset, 0px);
 }
 
 

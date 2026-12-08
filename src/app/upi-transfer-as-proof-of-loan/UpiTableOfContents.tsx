@@ -87,7 +87,7 @@ export default function UpiTableOfContents({
   return (
     <>
       {/* Mobile Floating Action Button & Dropdown */}
-      <div className="lg:hidden fixed bottom-6 right-4 z-40" ref={dropdownRef}>
+      <div className="lg:hidden fixed right-4 z-40" style={{ bottom: "calc(1.5rem + var(--sticky-cta-offset, 0px))" }} ref={dropdownRef}>
         {isOpen && (
           <div className="absolute bottom-14 right-0 w-72 max-h-[70vh] overflow-y-auto bg-white rounded-2xl shadow-2xl border border-slate-200 p-2 space-y-1 backdrop-blur-lg bg-white/95 animate-in fade-in slide-in-from-bottom-3 duration-200">
             <div className="px-3 py-2 text-[11px] font-extrabold uppercase tracking-wider text-slate-400 border-b border-slate-100">

@@ -45,14 +45,19 @@ export default function Section43bhTableOfContents({ items }: Section43bhTableOf
   }, [items]);
 
   const scrollToSection = (id: string) => {
+    // Close the dropdown first and measure on the next frame: it sits above the
+    // sections, so collapsing it after measuring made the jump overshoot.
     setIsMobileOpen(false);
-    const element = document.getElementById(id);
-    if (element) {
-      const yOffset = -110;
-      const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
-      window.scrollTo({ top: y, behavior: 'smooth' });
-      setActiveId(id);
-    }
+    requestAnimationFrame(() => {
+      const element = document.getElementById(id);
+      if (element) {
+        const yOffset = -110;
+        const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
+        window.scrollTo({ top: y, behavior: 'smooth' });
+        setActiveId(id);
+      }
+    });
+
   };
 
   return (

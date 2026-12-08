@@ -292,7 +292,7 @@ export default function TravelRecoveryClient() {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8F9FB] text-[#111827] font-sans antialiased">
+    <div className="min-h-screen bg-[#F8F9FB] text-[#111827] font-sans antialiased overflow-x-clip">
       {/* Dynamic JSON-LD injection */}
       <script
         type="application/ld+json"
@@ -301,7 +301,7 @@ export default function TravelRecoveryClient() {
 
       {/* Ambient Lights */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[100px] opacity-40" />
-      <div className="absolute bottom-0 left-0 w-[400px] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-25" />
+      <div className="absolute bottom-0 left-0 w-[min(400px,100vw)] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[80px] opacity-25" />
 
       {/* ================= HERO SECTION ================= */}
       <div className="pt-32 pb-12 md:pb-24 px-4 sm:px-6 md:px-16 max-w-8xl mx-auto relative">

@@ -7,7 +7,7 @@
     "build": "node --max-old-space-size=8192 ./node_modules/next/dist/bin/next build",
     "start": "next start",
     "seo:audit": "node scripts/audit_screaming_frog.mjs",
-    "prebuild": "node scripts/build-search-index.mjs",
+    "prebuild": "node scripts/build-search-index.mjs && node scripts/build-related-guides-index.mjs",
     "search:index": "node scripts/build-search-index.mjs"
   },
   "dependencies": {

@@ -117,6 +117,15 @@ export function normalizePhoneTenDigits(phone: string): string {
   return clean;
 }
 
+/**
+ * The ways one mobile number may be stored in `users.phone`. Older sign-ups kept whatever the
+ * form sent ("09876543210"), newer ones are 10 digits, so look a person up by all of them.
+ */
+export function phoneLookupVariants(phone: string): string[] {
+  const ten = normalizePhoneTenDigits(phone);
+  return Array.from(new Set([ten, `0${ten}`, `91${ten}`, (phone || "").trim().replace(/\D/g, "")]));
+}
+
 export function buildMagicResumeUrl(token: string, origin: string = "https://legalrecovery.in"): string {
   let baseOrigin = (origin || "https://legalrecovery.in").replace("http://", "https://").replace(/\/$/, "");
   if (baseOrigin.includes("localhost") || baseOrigin.includes("127.0.0.1")) {

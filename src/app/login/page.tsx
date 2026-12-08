@@ -48,8 +48,10 @@ export default function LoginPage() {
   }, [loginMode]);
 
   const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const value = e.target.value.replace(/\D/g, "").slice(0, 10);
-    setPhone(value);
+    // Strip a leading 0 or +91 before keeping 10 digits ("+91 98765 43210" must not become "9198765432").
+    let digits = e.target.value.replace(/\D/g, "").replace(/^0+/, "");
+    if (digits.length > 10 && digits.startsWith("91")) digits = digits.slice(2);
+    setPhone(digits.slice(0, 10));
   };
 
   // Step 1: Request OTP

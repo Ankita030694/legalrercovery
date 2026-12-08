@@ -208,7 +208,7 @@ export default function SalaryRecoveryGuideClient() {
     { id: "criminal-recourse-cheque-bounce", title: "6. Cheque Bounces & BNS Criminal Recourse" },
     { id: "documentary-trail-BSA-compliance", title: "7. Building the Evidence Trail & BSA Compliance" },
     { id: "advocate-notice-mediation-flow", title: "8. The Legal Notice Strategy & Mediation" },
-    { id: "faqs", title: "9. Frequently Asked Questions" }
+    { id: "faqs-section", title: "9. Frequently Asked Questions" }
   ];
 
   const breadcrumbItems = [

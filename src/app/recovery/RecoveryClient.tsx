@@ -207,7 +207,7 @@ export default function RecoveryClient() {
       
       {/* Background radial glow spots */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[120px] opacity-25" />
-      <div className="absolute bottom-0 left-0 w-[400px] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[100px] opacity-15" />
+      <div className="absolute bottom-0 left-0 w-[min(400px,100vw)] h-[400px] red-radial-glow -z-10 pointer-events-none rounded-full blur-[100px] opacity-15" />
 
       <div className="max-w-7xl mx-auto flex flex-col gap-10">
 

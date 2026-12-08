@@ -4,6 +4,7 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { sendLoginOtpEmail } from "@/lib/email";
 import { sendWatiOtp } from "@/lib/wati";
 import crypto from "crypto";
+import { normalizePhoneTenDigits, phoneLookupVariants } from "@/lib/funnel-config";
 
 export async function POST(req: NextRequest) {
   try {
@@ -13,7 +14,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Phone number is required." }, { status: 400 });
     }
 
-    const sanitizedPhone = phone.trim().replace(/\D/g, "");
+    const sanitizedPhone = normalizePhoneTenDigits(String(phone));
     if (sanitizedPhone.length !== 10) {
       return NextResponse.json({ error: "Please enter a valid 10-digit phone number." }, { status: 400 });
     }
@@ -21,7 +22,7 @@ export async function POST(req: NextRequest) {
     const { db } = await getDbAndBucket("fs");
 
     // Check if user exists in primary 'users' collection (only successfully paid users are migrated here)
-    const user = await db.collection("users").findOne({ phone: sanitizedPhone });
+    const user = await db.collection("users").findOne({ phone: { $in: phoneLookupVariants(sanitizedPhone) } });
     if (!user) {
       return NextResponse.json(
         { error: "No registered case was found with this phone number. Please sign up first." },

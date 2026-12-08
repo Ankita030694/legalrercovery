@@ -181,7 +181,7 @@ export default function RootLayout({
   const initialLang = getInitialHtmlLang();
 
   return (
-    <html lang={initialLang} className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+    <html lang={initialLang} data-scroll-behavior="smooth" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-[#F8F9FB] text-[#111827] overflow-x-hidden">
         <HtmlLangUpdater />
         <script
@@ -192,7 +192,7 @@ export default function RootLayout({
         <main className="flex-1 min-h-0">
           {children}
         </main>
-        <RelatedRecoveryGuides />
+        <RelatedRecoveryGuides siteWide />
         <Footer />
         <TimedPopupModal />
         <WhatsAppChatButton />

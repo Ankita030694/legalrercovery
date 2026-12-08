@@ -78,7 +78,7 @@ export default function VerifyNoticeTOC({
     e.preventDefault();
     const el = document.getElementById(id);
     if (el) {
-      const yOffset = -90; // offset for sticky navbar
+      const yOffset = window.innerWidth < 1024 ? -150 : -90; // navbar + sticky mobile section bar // offset for sticky navbar
       const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
       window.scrollTo({ top: y, behavior: "smooth" });
       window.history.pushState(null, "", `#${id}`);

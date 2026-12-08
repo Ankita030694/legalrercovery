@@ -317,6 +317,7 @@ Generated via LegalRecovery.in Construction Claims Intelligence Engine`;
   };
 
   return (
+    <>
     <div className="w-full bg-slate-900/50 rounded-3xl border border-slate-700/60 p-4 sm:p-6 md:p-8 backdrop-blur-xl shadow-2xl">
       {/* Header Bar */}
       <div className="flex flex-col md:flex-row md:items-center justify-between pb-6 border-b border-slate-800 gap-4">
@@ -774,10 +775,14 @@ Generated via LegalRecovery.in Construction Claims Intelligence Engine`;
         </div>
       </div>
 
-      <PaymentModal
-        isOpen={isModalOpen}
-        onClose={() => setIsModalOpen(false)}
-      />
     </div>
+
+    {/* Outside the card: backdrop-blur makes the card the containing block for fixed children,
+        which trapped the modal inside it (off-screen on phones). */}
+    <PaymentModal
+      isOpen={isModalOpen}
+      onClose={() => setIsModalOpen(false)}
+    />
+    </>
   );
 }
