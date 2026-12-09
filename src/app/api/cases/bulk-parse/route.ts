@@ -5,8 +5,11 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { ObjectId } from "mongodb";
 import OpenAI from "openai";
 import { completeAddress } from "@/lib/complete-address";
+import { readCasesFromReply, runWithLimit, splitPasteIntoBatches } from "@/lib/bulk-parse-batches";
 
 export const dynamic = "force-dynamic";
+// Large pastes are parsed in several ChatGPT calls, which can take a few minutes in all.
+export const maxDuration = 300;
 
 export async function POST(req: NextRequest) {
   try {
@@ -187,23 +190,72 @@ export async function POST(req: NextRequest) {
     const systemPrompt = category === 'loan-recovery' ? loanRecoverySystemPrompt : generalSystemPrompt;
 
 
-    console.log(`[Bulk AI Parse] Parsing text input of length ${text.length}...`);
+    const batches = splitPasteIntoBatches(text);
+    console.log(`[Bulk AI Parse] Parsing text input of length ${text.length} in ${batches.length} batch(es)...`);
 
-    const completion = await openai.chat.completions.create({
-      model: "gpt-4o",
-      messages: [
-        { role: "system", content: systemPrompt },
-        { role: "user", content: text }
-      ],
-      response_format: { type: "json_object" },
-      temperature: 0.1,
-      max_tokens: 16384,
-    });
+    // Sends one batch to ChatGPT. Returns its cases, or the reason it produced none.
+    const parseBatch = async (batchText: string, batchNumber: number): Promise<{ cases: any[] } | { problem: string }> => {
+      let problem = "ChatGPT returned no claims.";
+      const rowCount = batchText.split(/\r?\n/).filter((line) => line.trim() !== "").length;
+      for (let attempt = 1; attempt <= 2; attempt++) {
+        // A retry reminds ChatGPT that the text does hold rows; it sometimes answers an empty list straight away.
+        const messages: { role: "system" | "user"; content: string }[] = [
+          { role: "system", content: systemPrompt },
+          { role: "user", content: batchText },
+        ];
+        if (attempt > 1) {
+          messages.push({
+            role: "user",
+            content: `The text above has ${rowCount} non-empty line(s) of borrower or defaulter data. Your previous reply returned no cases. Extract one case per borrower now, following the schema exactly.`,
+          });
+        }
+        const completion = await openai.chat.completions.create({
+          model: "gpt-4o",
+          messages,
+          response_format: { type: "json_object" },
+          temperature: 0.1,
+          max_tokens: 16384,
+        });
+        const choice = completion.choices[0];
+        const rawContent = choice?.message?.content || "";
+        console.log(`[Bulk AI Parse] Batch ${batchNumber} attempt ${attempt}: finish_reason=${choice?.finish_reason}, refusal=${choice?.message?.refusal ? "yes" : "no"}, reply length=${rawContent.length}`);
 
-    const rawContent = completion.choices[0]?.message?.content || "{}";
-    console.log("[Bulk AI Parse] Raw AI Response:", rawContent);
-    const resultJson = JSON.parse(rawContent);
-    const parsedCases = resultJson.cases || [];
+        if (choice?.message?.refusal || choice?.finish_reason === "content_filter") {
+          problem = `ChatGPT declined to read the data${choice?.message?.refusal ? `: ${choice.message.refusal}` : " (content filter)"}.`;
+          continue;
+        }
+        if (choice?.finish_reason === "length") {
+          problem = "ChatGPT's reply was cut off because the paste was too long.";
+          continue;
+        }
+        let json: unknown = null;
+        try {
+          json = JSON.parse(rawContent || "{}");
+        } catch {
+          problem = "ChatGPT's reply could not be read.";
+          continue;
+        }
+        const cases = readCasesFromReply(json);
+        if (cases && cases.length > 0) return { cases };
+        console.warn(`[Bulk AI Parse] Batch ${batchNumber} attempt ${attempt} returned no cases. Reply keys: ${JSON.stringify(json && typeof json === "object" ? Object.keys(json) : [])}`);
+        problem = "ChatGPT returned no claims.";
+      }
+      return { problem };
+    };
+
+    const batchResults = await runWithLimit(batches.map((batch, index) => () => parseBatch(batch, index + 1)), 4);
+    const parsedCases = batchResults.flatMap((result) => ("cases" in result ? result.cases : []));
+    const problems = batchResults.flatMap((result, index) => ("problem" in result ? [`part ${index + 1} of ${batches.length}: ${result.problem}`] : []));
+
+    if (parsedCases.length === 0) {
+      const tabHint = category === "loan-recovery"
+        ? "Check that the pasted text contains the borrower rows."
+        : "If these are loan rows, select the Loan Recovery tab before parsing.";
+      return NextResponse.json(
+        { error: `No claims could be extracted. ${problems[0]?.replace(/^part 1 of 1: /, "") || ""} ${tabHint}`.replace(/\s+/g, " ").trim() },
+        { status: 422 }
+      );
+    }
 
     // Manually calculate stuckAmount for each case by summing invoice amounts
     parsedCases.forEach((c: any) => {
@@ -257,7 +309,9 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({
       success: true,
       count: finalCases.length,
-      cases: finalCases
+      cases: finalCases,
+      // Parts of a large paste that produced nothing; the cases from the other parts are still returned.
+      ...(problems.length ? { warning: `Some rows may be missing (${problems.join("; ")}). Check the count against your sheet.` } : {})
     });
 
   } catch (error: any) {

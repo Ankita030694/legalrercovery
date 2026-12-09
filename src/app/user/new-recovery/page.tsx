@@ -301,6 +301,7 @@ export default function NewRecoveryForm() {
         setParsedCases(prev => [...prev, ...data.cases]);
         setParseSuccessCount(data.cases.length);
         setBulkText("");
+        if (data.warning) setParseError(data.warning);
       } else {
         throw new Error("No cases returned from parser.");
       }
