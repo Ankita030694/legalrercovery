@@ -304,7 +304,14 @@ export function NewRecoveryForm({ repId }: { repId?: string } = {}) {
       }
 
       if (data.success && data.cases) {
-        setParsedCases(prev => [...prev, ...data.cases]);
+        // The client is copied on every notice; show it in each case's CC emails.
+        const clientCc = currentScopedRep?.email ? String(currentScopedRep.email).trim() : "";
+        const withClientCc = data.cases.map((c: any) => {
+          const existing = String(c.ccEmails || "").split(/[,;]/).map((e: string) => e.trim()).filter(Boolean);
+          const merged = clientCc && !existing.some((e: string) => e.toLowerCase() === clientCc.toLowerCase()) ? [clientCc, ...existing] : existing;
+          return { ...c, ccEmails: merged.join(", ") };
+        });
+        setParsedCases(prev => [...prev, ...withClientCc]);
         setParseSuccessCount(data.cases.length);
         setBulkText("");
         if (data.warning) setParseError(data.warning);

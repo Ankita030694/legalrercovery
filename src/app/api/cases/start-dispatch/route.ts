@@ -233,10 +233,8 @@ export async function POST(req: NextRequest) {
     }
 
     const clientEmail = caseDoc.clientEmail || clientUser.email || caseDoc.clientEmail;
-    let combinedCcEmails = clientEmail || "";
-    if (caseDoc.ccEmails) {
-      combinedCcEmails = combinedCcEmails ? `${combinedCcEmails},${caseDoc.ccEmails}` : caseDoc.ccEmails;
-    }
+    // The client is always copied; a client email also saved in the case's CC list is not copied twice.
+    const combinedCcEmails = validEmails(clientEmail, caseDoc.ccEmails).join(",");
 
     const [emailSent, watiResults] = await Promise.all([
       emailSkipped

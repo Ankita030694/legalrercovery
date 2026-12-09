@@ -4,6 +4,7 @@ import { getServerSession } from "next-auth/next";
 import { authOptions } from "@/lib/auth";
 import { ObjectId } from "mongodb";
 import { reserveCaseSequence, formatCaseId } from "@/lib/case-id";
+import { validEmails } from "@/lib/recipient-emails";
 
 export const dynamic = "force-dynamic";
 
@@ -116,7 +117,8 @@ export async function POST(req: NextRequest) {
         phone2: cleanPhone2,
         email: cleanEmail,
         email2: cleanEmail2,
-        ccEmails: c.ccEmails ? c.ccEmails.trim() : "",
+        // The client (e.g. legal@actoloan.com) is copied on every notice, so it is listed first in the CC emails.
+        ccEmails: validEmails(representee?.email, c.ccEmails).join(", "),
         address: c.address ? c.address.trim() : "",
         stuckAmount: parseFloat(c.stuckAmount) || 0,
         dueDate: c.dueDate || today.toISOString().split("T")[0],

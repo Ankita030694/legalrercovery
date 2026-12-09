@@ -6,6 +6,7 @@ import { getApiSession } from "@/lib/mobile-auth";
 import { ObjectId } from "mongodb";
 import { generateCaseId, peekNextCaseId } from "@/lib/case-id";
 import { normalizeRecoveryType } from "@/lib/recoveryTypes";
+import { validEmails } from "@/lib/recipient-emails";
 
 export const dynamic = 'force-dynamic';
 
@@ -474,6 +475,8 @@ export async function POST(req: NextRequest) {
       policeStationAddress,
       clientName: representee ? representee.name : (user.name || user.companyName || "Tech AMA"),
       clientEmail: representee ? representee.email : (user.email || ""),
+      // The client is copied on every notice, so it is listed in the CC emails.
+      ccEmails: validEmails(representee?.email, body.ccEmails).join(", "),
       clientPhone: representee ? representee.phone : (user.phone || ""),
       clientAddress: representee ? representee.address : (user.address || (user.state ? `${user.state}, India` : "")),
       clientAuthRepName: representee ? (representee.authRepName || "") : "",
