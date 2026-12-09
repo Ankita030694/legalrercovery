@@ -9,10 +9,11 @@ import {
   resolveEffectiveDiscount,
 } from "@/lib/funnel-config";
 import { parsePhysicalDispatchChoice } from "@/lib/physical-dispatch";
+import { parseConciliationChoice } from "@/lib/conciliation-pricing";
 
 export async function POST(req: NextRequest) {
   try {
-    const { name, email, phone, state, paymentPendingId, oppositionCount, physicalDispatch } = await req.json();
+    const { name, email, phone, state, paymentPendingId, oppositionCount, physicalDispatch, conciliation } = await req.json();
 
     if (!name || !email || !phone || !state || !paymentPendingId) {
       return NextResponse.json({ error: "All registration fields are required" }, { status: 400 });
@@ -65,6 +66,8 @@ export async function POST(req: NextRequest) {
     const resolvedOppositionCount = Number(oppositionCount) || pendingPaymentRecord.oppositionCount || 1;
     const resolvedPhysicalDispatch =
       parsePhysicalDispatchChoice(physicalDispatch) ?? pendingPaymentRecord.physicalDispatch === true;
+    const resolvedConciliation =
+      parseConciliationChoice(conciliation) ?? pendingPaymentRecord.conciliation === true;
     const funnelSettings = await getFunnelSettings(db);
     const { effectiveDiscountPercent } = resolveEffectiveDiscount(pendingPaymentRecord, funnelSettings);
 
@@ -82,6 +85,7 @@ export async function POST(req: NextRequest) {
       discountPercent: effectiveDiscountPercent,
       basePricePerOpposition: funnelSettings.basePricePerOpposition,
       physicalDispatch: resolvedPhysicalDispatch,
+      conciliation: resolvedConciliation,
       origin,
     });
 
@@ -100,6 +104,8 @@ export async function POST(req: NextRequest) {
           discountPercent: session.discountPercent,
           physicalDispatch: resolvedPhysicalDispatch,
           physicalDispatchFee: session.physicalDispatchFee,
+          conciliation: resolvedConciliation,
+          conciliationFee: session.conciliationFee,
           updatedAt: new Date(),
         },
       }
@@ -117,6 +123,7 @@ export async function POST(req: NextRequest) {
       originalAmount: session.originalAmount,
       discountPercent: session.discountPercent,
       physicalDispatchFee: session.physicalDispatchFee,
+      conciliationFee: session.conciliationFee,
     }, { status: 200 });
 
   } catch (error: any) {

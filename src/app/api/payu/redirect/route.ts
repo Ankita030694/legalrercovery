@@ -4,6 +4,7 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { ObjectId } from "mongodb";
 import { verifyPayUTxn } from "@/lib/payu";
 import { processPaymentSuccessNotifications } from "@/lib/notifications";
+import { applyConciliationAddonPayment, isConciliationAddonPayment } from "@/lib/conciliation-payments";
 
 export async function POST(req: NextRequest) {
   try {
@@ -88,7 +89,21 @@ export async function POST(req: NextRequest) {
     const resumeTokenForCookie = pendingPaymentUser?.resumeToken || null;
     
     // Some payment gateways use specific status strings for cancellations
-    if (status === "cancel" || status === "userCancelled") {
+    if (isConciliationAddonPayment(pendingPaymentUser)) {
+        // A conciliation bought from a case page: the user is signed in, so they go back to the dashboard
+        targetPath = "/user/dashboard";
+        tokenParam = "?conciliation=failed";
+        if (status === "success" && isVerified) {
+          try {
+            const caseDbId = await applyConciliationAddonPayment(db, pendingPaymentUser, txnid);
+            tokenParam = `?conciliation=paid${caseDbId ? `&case=${caseDbId}` : ""}`;
+          } catch (addonErr) {
+            console.error("Failed to apply conciliation add-on payment in redirect route:", addonErr);
+          }
+        } else if (status === "cancel" || status === "userCancelled") {
+          tokenParam = "?conciliation=cancelled";
+        }
+    } else if (status === "cancel" || status === "userCancelled") {
         targetPath = "/payment-cancelled";
     } else if (status === "success" && isVerified) {
         targetPath = "/payment-success";
@@ -114,11 +129,13 @@ export async function POST(req: NextRequest) {
             const parsedGatewayAmount = amount ? Math.round(Number(amount)) : 0;
             const physicalDispatchFee = Number(pendingPaymentUser.physicalDispatchFee) || 0;
             const physicalDispatchSlots = physicalDispatchFee > 0 ? oppCount : 0;
+            const conciliationFee = Number(pendingPaymentUser.conciliationFee) || 0;
+            const conciliationSlots = conciliationFee > 0 ? oppCount : 0;
             const amtCharged =
               pendingPaymentUser.expectedAmount ||
-              (parsedGatewayAmount > 0 ? parsedGatewayAmount : oppCount * PRICE_PER_OPPOSITION + physicalDispatchFee);
-            // amountPaid stays service-only: case credits are derived from amountPaid ÷ ₹999, and postage must not earn slots
-            const amtPaid = Math.max(0, amtCharged - physicalDispatchFee);
+              (parsedGatewayAmount > 0 ? parsedGatewayAmount : oppCount * PRICE_PER_OPPOSITION + physicalDispatchFee + conciliationFee);
+            // amountPaid stays service-only: case credits are derived from amountPaid ÷ ₹999, so add-ons must not earn slots
+            const amtPaid = Math.max(0, amtCharged - physicalDispatchFee - conciliationFee);
             const originalAmount = pendingPaymentUser.originalAmount || oppCount * PRICE_PER_OPPOSITION;
             const discountPercent = Number(pendingPaymentUser.discountPercent) || 0;
             const currentWave = Number(pendingPaymentUser.retargeting?.currentWave) || 0;
@@ -175,6 +192,12 @@ export async function POST(req: NextRequest) {
                             physicalDispatchFeePaid: (Number(existingUser.physicalDispatchFeePaid) || 0) + physicalDispatchFee,
                           }
                         : {}),
+                      ...(conciliationSlots > 0
+                        ? {
+                            conciliationSlots: (Number(existingUser.conciliationSlots) || 0) + conciliationSlots,
+                            conciliationFeePaid: (Number(existingUser.conciliationFeePaid) || 0) + conciliationFee,
+                          }
+                        : {}),
                       ...(pendingPaymentUser.recoveryType && !existingUser.primaryRecoveryType
                         ? { primaryRecoveryType: pendingPaymentUser.recoveryType }
                         : {}),
@@ -209,6 +232,8 @@ export async function POST(req: NextRequest) {
                     amountPaid: amtPaid,
                     physicalDispatchSlots,
                     physicalDispatchFeePaid: physicalDispatchFee,
+                    conciliationSlots,
+                    conciliationFeePaid: conciliationFee,
                     originalAmount,
                     discountPercent,
                     recoveredViaFunnel,
@@ -252,6 +277,7 @@ export async function POST(req: NextRequest) {
                 payuTxnId: txnid,
                 amount: amtCharged,
                 physicalDispatchFee,
+                conciliationFee,
                 originalAmount,
                 discountPercent,
                 recoveredViaFunnel,

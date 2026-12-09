@@ -66,6 +66,12 @@ const retailNavigationItems = [
     mobileLabel: "Post"
   },
   {
+    label: "Conciliation Calls",
+    href: "/authority/conciliations",
+    icon: Scale,
+    mobileLabel: "Calls"
+  },
+  {
     label: "Transactions",
     href: "/authority/transactions",
     icon: CreditCard,

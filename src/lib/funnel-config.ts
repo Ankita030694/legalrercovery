@@ -1,6 +1,7 @@
 import crypto from "crypto";
 import { Db } from "mongodb";
 import { calculatePhysicalDispatchFee } from "./physical-dispatch";
+import { calculateConciliationFee } from "./conciliation-pricing";
 
 export interface FunnelWaveConfig {
   wave: 1 | 2 | 3;
@@ -59,6 +60,7 @@ export interface FunnelPricingBreakdown {
   totalOriginal: number;
   servicePayable: number;
   physicalDispatchFee: number;
+  conciliationFee: number;
   totalPayable: number;
   totalSavings: number;
 }
@@ -71,12 +73,14 @@ export interface FunnelPricingBreakdown {
  * - 3 parties: ₹2,997 -> ₹2,547 (Save ₹450)
  * Optional Speed Post is added after the discount, at cost:
  * - 1 party: ₹849 + ₹450 = ₹1,299
+ * The optional conciliation add-on (₹699 per party) is also added after the discount.
  */
 export function calculateFunnelPricing(
   oppositionCount: number = 1,
   discountPercent: number = 0,
   basePrice: number = 999,
-  physicalDispatch: boolean = false
+  physicalDispatch: boolean = false,
+  conciliation: boolean = false
 ): FunnelPricingBreakdown {
   const oppCount = Math.max(1, Math.min(10, Math.floor(Number(oppositionCount) || 1)));
   const pct = Math.max(0, Math.min(90, Number(discountPercent) || 0));
@@ -87,7 +91,8 @@ export function calculateFunnelPricing(
   const totalOriginal = oppCount * unitOriginalPrice;
   const servicePayable = oppCount * unitDiscountedPrice;
   const physicalDispatchFee = calculatePhysicalDispatchFee(oppCount, physicalDispatch);
-  const totalPayable = servicePayable + physicalDispatchFee;
+  const conciliationFee = calculateConciliationFee(oppCount, conciliation);
+  const totalPayable = servicePayable + physicalDispatchFee + conciliationFee;
   const totalSavings = Math.max(0, totalOriginal - servicePayable);
 
   return {
@@ -98,6 +103,7 @@ export function calculateFunnelPricing(
     totalOriginal,
     servicePayable,
     physicalDispatchFee,
+    conciliationFee,
     totalPayable,
     totalSavings,
   };

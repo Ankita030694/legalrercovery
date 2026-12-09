@@ -4,6 +4,7 @@ import { getApiSession } from "@/lib/mobile-auth";
 import { ObjectId } from "mongodb";
 import crypto from "crypto";
 import { calculatePhysicalDispatchFee } from "@/lib/physical-dispatch";
+import { calculateConciliationFee } from "@/lib/conciliation-pricing";
 
 /**
  * POST /api/payu/buy-credits
@@ -19,10 +20,12 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Unauthorized. Please log in first." }, { status: 401 });
     }
 
-    const { oppositionCount, physicalDispatch } = await req.json();
+    const { oppositionCount, physicalDispatch, conciliation } = await req.json();
     const oppCount = Math.min(Math.max(parseInt(oppositionCount) || 1, 1), 5); // Clamp 1-5
     const optedForPhysicalDispatch = physicalDispatch === true;
     const physicalDispatchFee = calculatePhysicalDispatchFee(oppCount, optedForPhysicalDispatch);
+    const optedForConciliation = conciliation === true;
+    const conciliationFee = calculateConciliationFee(oppCount, optedForConciliation);
 
     const { db } = await getDbAndBucket("fs");
 
@@ -43,6 +46,8 @@ export async function POST(req: NextRequest) {
       oppositionCount: oppCount,
       physicalDispatch: optedForPhysicalDispatch,
       physicalDispatchFee,
+      conciliation: optedForConciliation,
+      conciliationFee,
       isReturningUser: true,
       existingUserId: userId,
       verified: true,
@@ -70,7 +75,7 @@ export async function POST(req: NextRequest) {
     );
 
     const PRICE_PER_OPPOSITION = 999; // TO CHANGE TO PRODUCTION PRICE: Change 1 to 999
-    const totalAmount = oppCount * PRICE_PER_OPPOSITION + physicalDispatchFee;
+    const totalAmount = oppCount * PRICE_PER_OPPOSITION + physicalDispatchFee + conciliationFee;
     const amount = `${totalAmount}.00`;
 
     const productinfo = "Paid With ButtonId 111293057";

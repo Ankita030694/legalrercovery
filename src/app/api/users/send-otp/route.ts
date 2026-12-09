@@ -16,7 +16,7 @@ import { getMetaRequestContext, sendMetaServerEvent } from "@/lib/metaCapi";
 
 export async function POST(req: NextRequest) {
   try {
-    const { name, email, phone, state, oppositionCount, recoveryType: rawRecoveryType, physicalDispatch, attribution: rawAttribution, signupEntry, signupPath } = await req.json();
+    const { name, email, phone, state, oppositionCount, recoveryType: rawRecoveryType, physicalDispatch, conciliation, attribution: rawAttribution, signupEntry, signupPath } = await req.json();
     const recoveryType = normalizeRecoveryType(rawRecoveryType);
 
     if (!name || !email || !phone || !state) {
@@ -107,6 +107,7 @@ export async function POST(req: NextRequest) {
       failedAttempts: 0,
       oppositionCount: oppositionCount ? Number(oppositionCount) : 1,
       physicalDispatch: physicalDispatch === true,
+      conciliation: conciliation === true,
       verified: false,
       resumeToken,
       funnelStartedAt,
@@ -143,7 +144,8 @@ export async function POST(req: NextRequest) {
       record.oppositionCount,
       effectiveDiscountPercent,
       funnelSettings.basePricePerOpposition,
-      record.physicalDispatch === true
+      record.physicalDispatch === true,
+      record.conciliation === true
     );
 
     // Send the OTP via Zoho Mail and WATI WhatsApp in parallel

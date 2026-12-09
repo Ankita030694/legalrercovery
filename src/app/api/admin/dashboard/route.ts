@@ -49,7 +49,11 @@ export async function GET() {
               _id: null,
               total: {
                 $sum: {
-                  $add: [{ $ifNull: ["$amountPaid", 0] }, { $ifNull: ["$physicalDispatchFeePaid", 0] }],
+                  $add: [
+                    { $ifNull: ["$amountPaid", 0] },
+                    { $ifNull: ["$physicalDispatchFeePaid", 0] },
+                    { $ifNull: ["$conciliationFeePaid", 0] },
+                  ],
                 },
               },
             },

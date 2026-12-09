@@ -11,6 +11,10 @@
     {
       "path": "/api/cron/whatsapp-bot-sync",
       "schedule": "*/30 * * * *"
+    },
+    {
+      "path": "/api/cron/conciliation",
+      "schedule": "*/15 * * * *"
     }
   ],
   "headers": [

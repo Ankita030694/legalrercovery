@@ -85,6 +85,7 @@ export interface PayUPaymentSession {
   totalAmount: number;
   originalAmount: number;
   physicalDispatchFee: number;
+  conciliationFee: number;
   discountPercent: number;
   unitPrice: number;
   action: string;
@@ -100,6 +101,7 @@ export function createPayUPaymentSession({
   discountPercent = 0,
   basePricePerOpposition = 999,
   physicalDispatch = false,
+  conciliation = false,
   origin = "https://legalrecovery.in",
 }: {
   name: string;
@@ -110,8 +112,43 @@ export function createPayUPaymentSession({
   discountPercent?: number;
   basePricePerOpposition?: number;
   physicalDispatch?: boolean;
+  conciliation?: boolean;
   origin?: string;
 }): PayUPaymentSession {
+  const pricing = calculateFunnelPricing(oppositionCount || 1, discountPercent || 0, basePricePerOpposition, physicalDispatch, conciliation);
+  const totalAmount = pricing.totalPayable;
+  const { txnid, amount, action, fields } = buildPayUForm({ name, email, phone, paymentPendingId, totalAmount, origin });
+
+  return {
+    txnid,
+    amount,
+    totalAmount,
+    originalAmount: pricing.totalOriginal,
+    physicalDispatchFee: pricing.physicalDispatchFee,
+    conciliationFee: pricing.conciliationFee,
+    discountPercent: pricing.discountPercent,
+    unitPrice: pricing.unitDiscountedPrice,
+    action,
+    fields,
+  };
+}
+
+/** PayU hosted-checkout form fields for a fixed amount. `paymentPendingId` comes back as udf1. */
+export function buildPayUForm({
+  name,
+  email,
+  phone,
+  paymentPendingId,
+  totalAmount,
+  origin = "https://legalrecovery.in",
+}: {
+  name: string;
+  email: string;
+  phone: string;
+  paymentPendingId: string;
+  totalAmount: number;
+  origin?: string;
+}): { txnid: string; amount: string; action: string; fields: Record<string, string> } {
   const key = process.env.PAYU_API_KEY?.trim();
   const salt = process.env.PAYU_SALT_32BIT?.trim();
 
@@ -120,8 +157,6 @@ export function createPayUPaymentSession({
   }
 
   const txnid = `TXN${Date.now()}${Math.floor(1000 + Math.random() * 9000)}`;
-  const pricing = calculateFunnelPricing(oppositionCount || 1, discountPercent || 0, basePricePerOpposition, physicalDispatch);
-  const totalAmount = pricing.totalPayable;
   const amount = `${totalAmount}.00`;
 
   const productinfo = "Paid With ButtonId 111293057";
@@ -167,11 +202,6 @@ export function createPayUPaymentSession({
   return {
     txnid,
     amount,
-    totalAmount,
-    originalAmount: pricing.totalOriginal,
-    physicalDispatchFee: pricing.physicalDispatchFee,
-    discountPercent: pricing.discountPercent,
-    unitPrice: pricing.unitDiscountedPrice,
     action: actionUrl,
     fields: {
       key,

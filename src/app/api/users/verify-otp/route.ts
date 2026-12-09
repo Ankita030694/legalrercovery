@@ -215,6 +215,7 @@ export async function POST(req: NextRequest) {
           attribution: record.attribution || existingPaymentDoc?.attribution || null,
           oppositionCount: record.oppositionCount || 1,
           physicalDispatch: record.physicalDispatch === true,
+          conciliation: record.conciliation === true,
           isReturningUser: true,
           reSubmittedFromPublicForm: true,
           verified: true,
@@ -254,6 +255,7 @@ export async function POST(req: NextRequest) {
               discountPercent: effectiveDiscountPercent,
               basePricePerOpposition: funnelSettings.basePricePerOpposition,
               physicalDispatch: record.physicalDispatch === true,
+              conciliation: record.conciliation === true,
               origin: baseOrigin,
             });
 
@@ -265,6 +267,7 @@ export async function POST(req: NextRequest) {
                   expectedAmount: paymentSession.totalAmount,
                   originalAmount: paymentSession.originalAmount,
                   physicalDispatchFee: paymentSession.physicalDispatchFee,
+                  conciliationFee: paymentSession.conciliationFee,
                   updatedAt: new Date(),
                 },
               }
@@ -322,6 +325,7 @@ export async function POST(req: NextRequest) {
       attribution: record.attribution || existingPaymentDoc?.attribution || null,
       oppositionCount: record.oppositionCount || 1,
       physicalDispatch: record.physicalDispatch === true,
+      conciliation: record.conciliation === true,
       verified: true,
       verifiedVia: "otp",
       verifiedAt: new Date(),
@@ -364,6 +368,7 @@ export async function POST(req: NextRequest) {
         discountPercent: effectiveDiscountPercent,
         basePricePerOpposition: funnelSettings.basePricePerOpposition,
         physicalDispatch: record.physicalDispatch === true,
+        conciliation: record.conciliation === true,
         origin: baseOrigin,
       });
 
@@ -376,6 +381,7 @@ export async function POST(req: NextRequest) {
             expectedAmount: paymentSession.totalAmount,
             originalAmount: paymentSession.originalAmount,
             physicalDispatchFee: paymentSession.physicalDispatchFee,
+            conciliationFee: paymentSession.conciliationFee,
             updatedAt: new Date(),
           },
         }

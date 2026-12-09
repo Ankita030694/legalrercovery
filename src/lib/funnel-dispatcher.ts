@@ -118,6 +118,12 @@ export async function cleanupAndDeduplicateUnpaidLeads(db: Db): Promise<{
     const p = normalizePhoneTenDigits(doc.phone || "");
     const e = normalizeEmail(doc.email);
 
+    // A signed-in user's purchase (more case credits, or a conciliation for a case) is not a lead.
+    // Keep it for a day so the payment can still be credited when PayU reports back.
+    if (doc.existingUserId && Date.now() - new Date(doc.createdAt || 0).getTime() < 24 * 60 * 60 * 1000) {
+      continue;
+    }
+
     // 1. Check if this user is ALREADY PAID in `users`
     if ((p && paidPhones.has(p)) || (e && paidEmails.has(e))) {
       ppDeleteIds.push(doc._id);
@@ -291,10 +297,11 @@ export async function dispatchWaveToLead({
     oppositionCount,
     effectiveDiscountPercent,
     activeSettings.basePricePerOpposition,
-    lead.physicalDispatch === true
+    lead.physicalDispatch === true,
+    lead.conciliation === true
   );
-  // Speed Post is never discounted, so it goes on both sides of the "regular vs unlocked" price
-  const regularAmount = pricing.totalOriginal + pricing.physicalDispatchFee;
+  // Speed Post and conciliation are never discounted, so they go on both sides of the "regular vs unlocked" price
+  const regularAmount = pricing.totalOriginal + pricing.physicalDispatchFee + pricing.conciliationFee;
 
   const priorWaveState = lead.retargeting?.waves?.[String(waveNumber)] || {};
   const priorWhatsappSent = forceAllChannels ? false : Boolean(priorWaveState.whatsappSent);

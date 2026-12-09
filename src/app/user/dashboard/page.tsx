@@ -28,6 +28,7 @@ import {
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { BuyCreditsModal } from "@/components/BuyCreditsModal";
+import { CaseConciliationPanel } from "@/components/CaseConciliationPanel";
 import { IntroVideoCard } from "@/components/IntroVideo";
 
 // Pre-populated high-fidelity demo cases for first-time visits
@@ -707,7 +708,7 @@ export default function UserDashboard() {
               <p className="text-xs sm:text-sm font-semibold text-slate-200 mt-1">
                 <span className="text-white font-extrabold">{userProfile.usedCases ?? 0}</span> of <span className="text-white font-extrabold">{userProfile.allowedLimit ?? 1}</span> case slots used
                 {userProfile.amountPaid
-                  ? ` (₹${(userProfile.amountPaid + (userProfile.physicalDispatchFeePaid || 0)).toLocaleString("en-IN")} total paid)`
+                  ? ` (₹${(userProfile.amountPaid + (userProfile.physicalDispatchFeePaid || 0) + (userProfile.conciliationFeePaid || 0)).toLocaleString("en-IN")} total paid)`
                   : ""}
               </p>
             </div>
@@ -1193,6 +1194,8 @@ export default function UserDashboard() {
                   })}
                 </div>
               </div>
+
+              {(!isSpecialUser || c.conciliation) && <CaseConciliationPanel caseDoc={c} onChanged={fetchCases} />}
             </div>
           ))
         )}

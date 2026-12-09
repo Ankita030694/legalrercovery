@@ -7,6 +7,7 @@ import { ObjectId } from "mongodb";
 import { generateCaseId, peekNextCaseId } from "@/lib/case-id";
 import { normalizeRecoveryType } from "@/lib/recoveryTypes";
 import { validEmails } from "@/lib/recipient-emails";
+import { newCaseConciliation } from "@/lib/conciliation";
 
 export const dynamic = 'force-dynamic';
 
@@ -364,6 +365,25 @@ export async function POST(req: NextRequest) {
       physicalDispatch = slotClaim.modifiedCount === 1;
     }
 
+    // Claim one prepaid conciliation slot the same way. Loan-recovery cases file the police complaint on
+    // day 3, so the conciliation is kept for the user's next general case.
+    let conciliation = false;
+    if (!hasUnlimitedCases && !representee && (category || "general-recovery") !== "loan-recovery") {
+      const conciliationClaim = await db.collection("users").updateOne(
+        {
+          _id: userId,
+          $expr: {
+            $lt: [
+              { $ifNull: ["$conciliationSlotsUsed", 0] },
+              { $ifNull: ["$conciliationSlots", 0] },
+            ],
+          },
+        },
+        { $inc: { conciliationSlotsUsed: 1 } }
+      );
+      conciliation = conciliationClaim.modifiedCount === 1;
+    }
+
     // Generate timeline dates based on category-specific intervals
     const today = new Date();
     const isLoanRecovery = (category || "general-recovery") === "loan-recovery";
@@ -483,6 +503,7 @@ export async function POST(req: NextRequest) {
       clientAuthRepPhone: representee ? (representee.authRepPhone || "") : "",
       ...(representee ? { representeeId: representee._id } : {}),
       ...(physicalDispatch ? { physicalDispatch: true } : {}),
+      ...(conciliation ? { conciliation: newCaseConciliation("checkout") } : {}),
       status: "active",
       currentStep: 1,
       createdAt: today.toISOString(),

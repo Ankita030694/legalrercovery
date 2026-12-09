@@ -4,6 +4,8 @@ import React, { useState, useEffect } from "react";
 import { X, Shield, Check, Loader2, CreditCard, Sparkles } from "lucide-react";
 import { PhysicalDispatchChoice } from "@/components/PhysicalDispatchChoice";
 import { calculatePhysicalDispatchFee } from "@/lib/physical-dispatch";
+import { ConciliationChoice } from "@/components/ConciliationChoice";
+import { calculateConciliationFee } from "@/lib/conciliation-pricing";
 
 interface BuyCreditsModalProps {
   isOpen: boolean;
@@ -24,6 +26,7 @@ export const BuyCreditsModal: React.FC<BuyCreditsModalProps> = ({
   const [selectedCount, setSelectedCount] = useState<number>(1);
   const [physicalDispatch, setPhysicalDispatch] = useState<boolean | null>(null);
   const [showPhysicalDispatchError, setShowPhysicalDispatchError] = useState(false);
+  const [conciliation, setConciliation] = useState<boolean>(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -42,7 +45,9 @@ export const BuyCreditsModal: React.FC<BuyCreditsModalProps> = ({
   if (!isOpen) return null;
 
   const totalAmount =
-    selectedCount * PRICE_PER_CASE + calculatePhysicalDispatchFee(selectedCount, physicalDispatch === true);
+    selectedCount * PRICE_PER_CASE +
+    calculatePhysicalDispatchFee(selectedCount, physicalDispatch === true) +
+    calculateConciliationFee(selectedCount, conciliation === true);
 
   const handlePurchase = async () => {
     if (physicalDispatch === null) {
@@ -57,7 +62,7 @@ export const BuyCreditsModal: React.FC<BuyCreditsModalProps> = ({
       const res = await fetch("/api/payu/buy-credits", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ oppositionCount: selectedCount, physicalDispatch }),
+        body: JSON.stringify({ oppositionCount: selectedCount, physicalDispatch, conciliation }),
       });
 
       const data = await res.json().catch(() => ({}));
@@ -199,6 +204,14 @@ export const BuyCreditsModal: React.FC<BuyCreditsModalProps> = ({
               }}
               oppositionCount={selectedCount}
               showError={showPhysicalDispatchError}
+            />
+          </div>
+
+          <div className="mb-6">
+            <ConciliationChoice
+              value={conciliation}
+              onChange={setConciliation}
+              oppositionCount={selectedCount}
             />
           </div>
 

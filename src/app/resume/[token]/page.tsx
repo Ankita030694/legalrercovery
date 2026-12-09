@@ -21,6 +21,8 @@ import {
 } from "lucide-react";
 import { PhysicalDispatchChoice } from "@/components/PhysicalDispatchChoice";
 import { calculatePhysicalDispatchFee } from "@/lib/physical-dispatch";
+import { ConciliationChoice } from "@/components/ConciliationChoice";
+import { calculateConciliationFee } from "@/lib/conciliation-pricing";
 
 interface ResumePayload {
   success: boolean;
@@ -34,6 +36,7 @@ interface ResumePayload {
     state: string;
     oppositionCount: number;
     physicalDispatch?: boolean | null;
+    conciliation?: boolean | null;
     verifiedVia: string;
   };
   user?: {
@@ -81,6 +84,7 @@ export default function ExpressResumeCheckoutPage() {
   const [oppositionCount, setOppositionCount] = useState<number>(1);
   const [physicalDispatch, setPhysicalDispatch] = useState<boolean | null>(null);
   const [showPhysicalDispatchError, setShowPhysicalDispatchError] = useState(false);
+  const [conciliation, setConciliation] = useState<boolean>(false);
   const [name, setName] = useState<string>("");
   const [stateRegion, setStateRegion] = useState<string>("");
   const [submitting, setSubmitting] = useState(false);
@@ -109,6 +113,7 @@ export default function ExpressResumeCheckoutPage() {
           if (json.lead) {
             setOppositionCount(Number(json.lead.oppositionCount) || 1);
             setPhysicalDispatch(typeof json.lead.physicalDispatch === "boolean" ? json.lead.physicalDispatch : null);
+            setConciliation(json.lead.conciliation === true);
             setName(json.lead.name || "");
             setStateRegion(json.lead.state || "");
           } else {
@@ -167,7 +172,8 @@ export default function ExpressResumeCheckoutPage() {
     const totalSavings = Math.max(0, totalOriginal - servicePayable);
     // Speed Post is charged at cost, after the discount
     const physicalDispatchFee = calculatePhysicalDispatchFee(oppositionCount, physicalDispatch === true);
-    const totalPayable = servicePayable + physicalDispatchFee;
+    const conciliationFee = calculateConciliationFee(oppositionCount, conciliation === true);
+    const totalPayable = servicePayable + physicalDispatchFee + conciliationFee;
 
     return {
       baseUnit,
@@ -175,10 +181,13 @@ export default function ExpressResumeCheckoutPage() {
       discountPct,
       totalOriginal,
       physicalDispatchFee,
+      conciliationFee,
       totalPayable,
       totalSavings,
     };
-  }, [data, oppositionCount, physicalDispatch]);
+  }, [data, oppositionCount, physicalDispatch, conciliation]);
+
+  const handleConciliationChange = (choice: boolean) => setConciliation(choice);
 
   const handlePhysicalDispatchChange = (choice: boolean) => {
     setPhysicalDispatch(choice);
@@ -215,6 +224,7 @@ export default function ExpressResumeCheckoutPage() {
         body: JSON.stringify({
           oppositionCount,
           physicalDispatch,
+          conciliation,
           name,
           state: stateRegion,
           action: isBuyMoreSlots ? "buy_more_slots" : "checkout",
@@ -394,6 +404,12 @@ export default function ExpressResumeCheckoutPage() {
                   onChange={handlePhysicalDispatchChange}
                   oppositionCount={oppositionCount}
                   showError={showPhysicalDispatchError}
+                />
+
+                <ConciliationChoice
+                  value={conciliation}
+                  onChange={handleConciliationChange}
+                  oppositionCount={oppositionCount}
                 />
 
                 <button
@@ -606,6 +622,14 @@ export default function ExpressResumeCheckoutPage() {
               />
             </div>
 
+            <div className="bg-white border-2 border-slate-200 rounded-2xl p-4 sm:p-5">
+              <ConciliationChoice
+                value={conciliation}
+                onChange={handleConciliationChange}
+                oppositionCount={oppositionCount}
+              />
+            </div>
+
             {/* Price Breakdown Card */}
             <div className="bg-slate-900 text-white rounded-2xl p-5 sm:p-6 space-y-3">
               <div className="flex items-center justify-between text-xs text-slate-300 font-semibold">
@@ -635,6 +659,15 @@ export default function ExpressResumeCheckoutPage() {
                 </div>
               )}
 
+              {livePricing.conciliationFee > 0 && (
+                <div className="flex items-center justify-between text-xs text-slate-300 font-semibold">
+                  <span>Conciliation call with advocates (no discount)</span>
+                  <span className="font-bold text-white">
+                    + ₹{livePricing.conciliationFee.toLocaleString("en-IN")}
+                  </span>
+                </div>
+              )}
+
               <div className="pt-3 border-t border-white/15 flex items-baseline justify-between">
                 <div>
                   <span className="text-sm font-black uppercase tracking-wider text-white block">
@@ -647,7 +680,7 @@ export default function ExpressResumeCheckoutPage() {
                 <div className="text-right">
                   {hasDiscount && (
                     <span className="text-xs text-slate-400 line-through mr-2 font-bold">
-                      ₹{(livePricing.totalOriginal + livePricing.physicalDispatchFee).toLocaleString("en-IN")}
+                      ₹{(livePricing.totalOriginal + livePricing.physicalDispatchFee + livePricing.conciliationFee).toLocaleString("en-IN")}
                     </span>
                   )}
                   <span className="text-2xl sm:text-3xl font-black text-emerald-400">

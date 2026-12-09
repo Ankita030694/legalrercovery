@@ -12,6 +12,8 @@ import { getStoredAttribution } from "@/lib/attribution";
 import { getSignupEntry } from "@/lib/signupEntry";
 import { PhysicalDispatchChoice } from "@/components/PhysicalDispatchChoice";
 import { calculatePhysicalDispatchFee } from "@/lib/physical-dispatch";
+import { ConciliationChoice } from "@/components/ConciliationChoice";
+import { calculateConciliationFee } from "@/lib/conciliation-pricing";
 
 interface RecoveryFormProps {
   /** "quick" splits the details into two short steps and assumes 1 party with no Speed Post (for ad landing pages). */
@@ -33,6 +35,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
   const [resendCooldown, setResendCooldown] = useState(0);
   const [oppositionCount, setOppositionCount] = useState<number>(1);
   const [physicalDispatch, setPhysicalDispatch] = useState<boolean | null>(isQuick ? false : null);
+  const [conciliation, setConciliation] = useState<boolean>(false);
   const [quickStep, setQuickStep] = useState<1 | 2>(1);
   const showBasicsStep = !isQuick || quickStep === 1;
   const showContactStep = !isQuick || quickStep === 2;
@@ -151,7 +154,10 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
     return name.trim().length > 0 && isEmailValid && isPhoneValid && state !== "" && recoveryType !== "" && physicalDispatch !== null;
   }, [name, isEmailValid, isPhoneValid, state, recoveryType, physicalDispatch]);
 
-  const totalDue = oppositionCount * PRICE_PER_OPPOSITION + calculatePhysicalDispatchFee(oppositionCount, physicalDispatch === true);
+  const totalDue =
+    oppositionCount * PRICE_PER_OPPOSITION +
+    calculatePhysicalDispatchFee(oppositionCount, physicalDispatch === true) +
+    calculateConciliationFee(oppositionCount, conciliation === true);
 
   // On the ad landing page the price is highlighted inside the red buttons.
   const renderButtonPrice = (amount: string | number) =>
@@ -183,7 +189,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
       const res = await fetchWithRetry("/api/users/send-otp", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, state, recoveryType, oppositionCount, physicalDispatch, attribution: getStoredAttribution(), ...getSignupEntry(!!(window as any).__isPaymentModalOpen) }),
+        body: JSON.stringify({ name, email, phone, state, recoveryType, oppositionCount, physicalDispatch, conciliation, attribution: getStoredAttribution(), ...getSignupEntry(!!(window as any).__isPaymentModalOpen) }),
       });
 
       const data = await res.json().catch(() => ({}));
@@ -261,7 +267,8 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
             state, 
             paymentPendingId: existingUserData.paymentPendingId,
             oppositionCount,
-            physicalDispatch
+            physicalDispatch,
+            conciliation
           }),
         });
 
@@ -357,7 +364,8 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
             state, 
             paymentPendingId: data.paymentPendingId,
             oppositionCount,
-            physicalDispatch
+            physicalDispatch,
+            conciliation
           }),
         });
 
@@ -394,7 +402,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
       const res = await fetchWithRetry("/api/users/send-otp", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, phone, state, recoveryType, oppositionCount, physicalDispatch, attribution: getStoredAttribution(), ...getSignupEntry(!!(window as any).__isPaymentModalOpen) }),
+        body: JSON.stringify({ name, email, phone, state, recoveryType, oppositionCount, physicalDispatch, conciliation, attribution: getStoredAttribution(), ...getSignupEntry(!!(window as any).__isPaymentModalOpen) }),
       });
 
       const data = await res.json().catch(() => ({}));
@@ -681,6 +689,11 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
                 onChange={setPhysicalDispatch}
                 oppositionCount={oppositionCount}
                 showError={formTouched && physicalDispatch === null}
+              />
+              <ConciliationChoice
+                value={conciliation}
+                onChange={setConciliation}
+                oppositionCount={oppositionCount}
               />
             </>
           )}

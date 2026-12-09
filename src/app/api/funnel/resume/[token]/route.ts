@@ -10,6 +10,7 @@ import {
   resolveEffectiveDiscount,
 } from "@/lib/funnel-config";
 import { parsePhysicalDispatchChoice } from "@/lib/physical-dispatch";
+import { parseConciliationChoice } from "@/lib/conciliation-pricing";
 import crypto from "crypto";
 
 export const dynamic = "force-dynamic";
@@ -67,6 +68,7 @@ export async function GET(
         attribution: verificationDoc.attribution || existingPaymentByPhone?.attribution || null,
         oppositionCount: Number(verificationDoc.oppositionCount) || 1,
         physicalDispatch: verificationDoc.physicalDispatch === true,
+        conciliation: verificationDoc.conciliation === true,
         verified: true,
         verifiedVia: "magic_link",
         verifiedAt: now,
@@ -210,7 +212,8 @@ export async function GET(
       paymentDoc.oppositionCount || 1,
       effectiveDiscountPercent,
       funnelSettings.basePricePerOpposition,
-      paymentDoc.physicalDispatch === true
+      paymentDoc.physicalDispatch === true,
+      paymentDoc.conciliation === true
     );
 
     // Check if another user is currently logged into this browser
@@ -239,6 +242,7 @@ export async function GET(
         state: paymentDoc.state || "",
         oppositionCount: Number(paymentDoc.oppositionCount) || 1,
         physicalDispatch: parsePhysicalDispatchChoice(paymentDoc.physicalDispatch),
+        conciliation: parseConciliationChoice(paymentDoc.conciliation),
         verifiedVia: paymentDoc.verifiedVia || "otp",
       },
       pricing,
@@ -279,8 +283,9 @@ export async function POST(
     const { token } = await context.params;
     const cleanToken = (token || "").trim();
     const body = await req.json();
-    const { oppositionCount, name, state, action, physicalDispatch } = body;
+    const { oppositionCount, name, state, action, physicalDispatch, conciliation } = body;
     const physicalDispatchChoice = parsePhysicalDispatchChoice(physicalDispatch);
+    const conciliationChoice = parseConciliationChoice(conciliation);
 
     const { db } = await getDbAndBucket("fs");
     const funnelSettings = await getFunnelSettings(db);
@@ -337,6 +342,7 @@ export async function POST(
         discountPercent: effectiveDiscountPercent,
         basePricePerOpposition: funnelSettings.basePricePerOpposition,
         physicalDispatch: physicalDispatchChoice === true,
+        conciliation: conciliationChoice === true,
         origin,
       });
 
@@ -350,6 +356,8 @@ export async function POST(
             discountPercent: session.discountPercent,
             physicalDispatch: physicalDispatchChoice === true,
             physicalDispatchFee: session.physicalDispatchFee,
+            conciliation: conciliationChoice === true,
+            conciliationFee: session.conciliationFee,
             updatedAt: now,
           },
         }
@@ -363,7 +371,8 @@ export async function POST(
           oppCount,
           effectiveDiscountPercent,
           funnelSettings.basePricePerOpposition,
-          physicalDispatchChoice === true
+          physicalDispatchChoice === true,
+          conciliationChoice === true
         ),
       });
 
@@ -415,13 +424,15 @@ export async function POST(
     const updatedState = (state || paymentDoc.state || "Delhi").trim();
 
     const updatedPhysicalDispatch = physicalDispatchChoice ?? paymentDoc.physicalDispatch === true;
+    const updatedConciliation = conciliationChoice ?? paymentDoc.conciliation === true;
 
     const { effectiveDiscountPercent } = resolveEffectiveDiscount(paymentDoc, funnelSettings);
     const pricing = calculateFunnelPricing(
       updatedOppCount,
       effectiveDiscountPercent,
       funnelSettings.basePricePerOpposition,
-      updatedPhysicalDispatch
+      updatedPhysicalDispatch,
+      updatedConciliation
     );
 
     const session = createPayUPaymentSession({
@@ -433,6 +444,7 @@ export async function POST(
       discountPercent: effectiveDiscountPercent,
       basePricePerOpposition: funnelSettings.basePricePerOpposition,
       physicalDispatch: updatedPhysicalDispatch,
+      conciliation: updatedConciliation,
       origin,
     });
 
@@ -449,6 +461,8 @@ export async function POST(
           discountPercent: session.discountPercent,
           physicalDispatch: updatedPhysicalDispatch,
           physicalDispatchFee: session.physicalDispatchFee,
+          conciliation: updatedConciliation,
+          conciliationFee: session.conciliationFee,
           updatedAt: new Date(),
         },
       }

@@ -5,6 +5,7 @@ import {
   getFunnelSettings,
 } from "@/lib/funnel-config";
 import { PHYSICAL_DISPATCH_FEE_PER_PARTY } from "@/lib/physical-dispatch";
+import { CONCILIATION_FEE_PER_PARTY } from "@/lib/conciliation-pricing";
 import { RECOVERY_TYPES } from "@/lib/recoveryTypes";
 import { WHATSAPP_CHAT_URL } from "@/lib/whatsapp-chat";
 
@@ -39,6 +40,7 @@ export async function GET() {
       ).trim(),
       pricePerParty,
       speedPostFeePerParty: PHYSICAL_DISPATCH_FEE_PER_PARTY,
+      conciliationFeePerParty: CONCILIATION_FEE_PER_PARTY,
       maxPartiesPerPurchase: 5,
       recoveryTypes: RECOVERY_TYPES.map((t) => ({
         value: t.value,

@@ -4,6 +4,7 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { ObjectId } from "mongodb";
 import { verifyPayUTxn } from "@/lib/payu";
 import { processPaymentSuccessNotifications } from "@/lib/notifications";
+import { applyConciliationAddonPayment, isConciliationAddonPayment } from "@/lib/conciliation-payments";
 
 export async function POST(req: NextRequest) {
   try {
@@ -125,6 +126,12 @@ export async function POST(req: NextRequest) {
           });
         } catch {}
         
+        // A conciliation bought from a case page adds the call to that case and nothing else
+        if (pendingUser && isConciliationAddonPayment(pendingUser)) {
+          await applyConciliationAddonPayment(db, pendingUser, txnid);
+          return NextResponse.json({ success: true }, { status: 200 });
+        }
+
         // 3. If the user is found in pending_payment, migrate them to the primary users collection
         if (pendingUser) {
           const userPendingId = pendingUser._id;
@@ -133,11 +140,13 @@ export async function POST(req: NextRequest) {
           const parsedGatewayAmount = amount ? Math.round(Number(amount)) : 0;
           const physicalDispatchFee = Number(pendingUser.physicalDispatchFee) || 0;
           const physicalDispatchSlots = physicalDispatchFee > 0 ? oppCount : 0;
+          const conciliationFee = Number(pendingUser.conciliationFee) || 0;
+          const conciliationSlots = conciliationFee > 0 ? oppCount : 0;
           const amtCharged =
             pendingUser.expectedAmount ||
-            (parsedGatewayAmount > 0 ? parsedGatewayAmount : oppCount * PRICE_PER_OPPOSITION + physicalDispatchFee);
-          // amountPaid stays service-only: case credits are derived from amountPaid ÷ ₹999, and postage must not earn slots
-          const amtPaid = Math.max(0, amtCharged - physicalDispatchFee);
+            (parsedGatewayAmount > 0 ? parsedGatewayAmount : oppCount * PRICE_PER_OPPOSITION + physicalDispatchFee + conciliationFee);
+          // amountPaid stays service-only: case credits are derived from amountPaid ÷ ₹999, so add-ons must not earn slots
+          const amtPaid = Math.max(0, amtCharged - physicalDispatchFee - conciliationFee);
           const originalAmount = pendingUser.originalAmount || oppCount * PRICE_PER_OPPOSITION;
           const discountPercent = Number(pendingUser.discountPercent) || 0;
           const currentWave = Number(pendingUser.retargeting?.currentWave) || 0;
@@ -173,6 +182,12 @@ export async function POST(req: NextRequest) {
                           physicalDispatchFeePaid: (Number(existingUser.physicalDispatchFeePaid) || 0) + physicalDispatchFee,
                         }
                       : {}),
+                    ...(conciliationSlots > 0
+                      ? {
+                          conciliationSlots: (Number(existingUser.conciliationSlots) || 0) + conciliationSlots,
+                          conciliationFeePaid: (Number(existingUser.conciliationFeePaid) || 0) + conciliationFee,
+                        }
+                      : {}),
                     ...(pendingUser.attribution && !existingUser.attribution
                       ? { attribution: pendingUser.attribution }
                       : {}),
@@ -201,6 +216,8 @@ export async function POST(req: NextRequest) {
                   amountPaid: amtPaid,
                   physicalDispatchSlots,
                   physicalDispatchFeePaid: physicalDispatchFee,
+                  conciliationSlots,
+                  conciliationFeePaid: conciliationFee,
                   originalAmount,
                   discountPercent,
                   recoveredViaFunnel,
@@ -243,6 +260,7 @@ export async function POST(req: NextRequest) {
                 payuTxnId: txnid,
                 amount: amtCharged,
                 physicalDispatchFee,
+                conciliationFee,
                 originalAmount,
                 discountPercent,
                 recoveredViaFunnel,
