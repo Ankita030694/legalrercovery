@@ -314,6 +314,53 @@ export async function listZohoInboxMessages(start: number, limit: number, ctx?: 
   return Array.isArray(json?.data) ? json.data : [];
 }
 
+async function zohoUpdateMessages(ctx: ZohoMailContext, body: Record<string, any>): Promise<boolean> {
+  const res = await fetch(`${ctx.domain}/api/accounts/${ctx.accountId}/updatemessage`, {
+    method: "PUT",
+    headers: {
+      Authorization: `Zoho-oauthtoken ${ctx.token}`,
+      "Content-Type": "application/json",
+      Accept: "application/json",
+    },
+    body: JSON.stringify(body),
+  });
+  if (res.ok) return true;
+  console.error(`[Zoho REST API] updatemessage (${body.mode}) failed: HTTP ${res.status} ${(await res.text()).slice(0, 300)}`);
+  return false;
+}
+
+/**
+ * Notices sent through ZeptoMail BCC the notice mailbox, so a copy lands in its Inbox.
+ * This moves those copies (from the notice address, not addressed to it) into Sent and marks them read,
+ * so the mailbox's Sent folder keeps a record of every notice. Needs the ZohoMail.messages.UPDATE scope.
+ * Returns how many copies were filed.
+ */
+export async function fileSentCopiesInSentFolder(ctx?: ZohoMailContext): Promise<number> {
+  try {
+    const c = ctx || (await getZohoMailContext());
+    const { sent } = await getZohoFolderIds(c);
+    if (!sent) {
+      console.error("[Zoho REST API] Sent folder not found; notice copies stay in the Inbox.");
+      return 0;
+    }
+    const own = (process.env.NOTICE_EMAIL || "notice@amalegalsolutions.com").toLowerCase();
+    const isOwn = (value: any) => String(value || "").toLowerCase().includes(own);
+    const copies = (await listZohoInboxMessages(1, 200, c)).filter(
+      m => isOwn(m.fromAddress) && !isOwn(m.toAddress) && String(m.folderId) !== sent
+    );
+    if (copies.length === 0) return 0;
+
+    const messageId = copies.map(m => Number(m.messageId));
+    if (!(await zohoUpdateMessages(c, { mode: "moveMessage", destfolderId: Number(sent), messageId }))) return 0;
+    await zohoUpdateMessages(c, { mode: "markAsRead", messageId });
+    console.log(`[Zoho REST API] Filed ${copies.length} notice copies in the Sent folder.`);
+    return copies.length;
+  } catch (err) {
+    console.error("[Zoho REST API] Could not file notice copies in the Sent folder:", err);
+    return 0;
+  }
+}
+
 /**
  * Sends an email using the Zoho Mail REST HTTP API.
  * Handles in-memory PDF attachment uploading via raw binary stream.

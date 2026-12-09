@@ -2,7 +2,9 @@ import { NextRequest, NextResponse } from "next/server";
 import { getDbAndBucket } from "@/lib/mongodb";
 import { ObjectId } from "mongodb";
 import { generateNoticePDFBuffer } from "@/lib/pdf-generator";
-import { generateLoanNoticePDFBuffer } from "@/lib/loan-pdf-generator";
+import { generateLoanNoticePDFBuffer, launchLoanPdfBrowser } from "@/lib/loan-pdf-generator";
+import { isZeptoMailConfigured } from "@/lib/zeptomail";
+import { fileSentCopiesInSentFolder } from "@/lib/zoho-mail";
 import { sendNoticeEmail } from "@/lib/email";
 import fs from "fs";
 import path from "path";
@@ -36,6 +38,59 @@ function formatDateString(d: Date): string {
 const sanitizeField = (val: any) => (val ? String(val).trim() : "");
 
 const BATCH_SIZE = 25;
+// Cases dispatched side by side in one run when notices go through ZeptoMail.
+// Through the Zoho Mail API (no ZeptoMail key) they stay one at a time, spaced out by MIN_SEND_GAP_MS.
+const ZEPTO_DISPATCH_CONCURRENCY = 5;
+// Loan notice PDFs drawn at once in the run's shared browser
+const PDF_RENDER_CONCURRENCY = 3;
+
+const isBrowserConnected = (browser: any) =>
+  typeof browser?.connected === "boolean" ? browser.connected : Boolean(browser?.isConnected?.());
+
+/**
+ * One headless browser shared by every loan notice PDF in a run, with a limit on pages drawn at once.
+ * A crashed browser is relaunched and the PDF retried once. close() must be called when the run ends.
+ */
+function createLoanPdfRenderer() {
+  let browserPromise: Promise<any> | null = null;
+  const launched: Promise<any>[] = [];
+  let active = 0;
+  const waiting: Array<() => void> = [];
+
+  const getBrowser = async () => {
+    if (browserPromise) {
+      const browser = await browserPromise.catch(() => null);
+      if (browser && isBrowserConnected(browser)) return browser;
+    }
+    browserPromise = launchLoanPdfBrowser();
+    launched.push(browserPromise);
+    return browserPromise;
+  };
+
+  const render = async (params: any): Promise<Buffer> => {
+    if (active >= PDF_RENDER_CONCURRENCY) await new Promise<void>(resolve => waiting.push(resolve));
+    active++;
+    try {
+      try {
+        return await generateLoanNoticePDFBuffer(params, await getBrowser());
+      } catch (err) {
+        const browser = await browserPromise?.catch(() => null);
+        if (browser && isBrowserConnected(browser)) throw err;
+        console.warn("[Queue Processor] PDF browser stopped; relaunching and retrying once.");
+        return await generateLoanNoticePDFBuffer(params, await getBrowser());
+      }
+    } finally {
+      active--;
+      waiting.shift()?.();
+    }
+  };
+
+  const close = async () => {
+    await Promise.all(launched.map(p => p.then(b => b.close()).catch(() => {})));
+  };
+
+  return { render, close };
+}
 
 // --- Modular Helper Functions ---
 
@@ -432,6 +487,8 @@ async function handleDispatch(req: NextRequest) {
   try {
     await alertDispatchFailures(await recoverInterruptedDispatches(db, now));
 
+    // ZeptoMail has no small hourly cap, so the hourly limit and send spacing apply only to the Zoho Mail API
+    const usingZepto = isZeptoMailConfigured();
     // One case forced by an admin is exempt from the volume guards
     const enforceSendLimits = !forceCaseId;
     let sendBudget = Infinity;
@@ -439,7 +496,7 @@ async function handleDispatch(req: NextRequest) {
       const pausedMessage = (await isEmailBreakerOpen(db, now))
         ? "Notice sending is paused for up to 1 hour after repeated email failures."
         : null;
-      if (!pausedMessage) sendBudget = await getHourlySendBudget(db, now);
+      if (!pausedMessage && !usingZepto) sendBudget = await getHourlySendBudget(db, now);
       if (pausedMessage || sendBudget === 0) {
         return NextResponse.json({
           success: true,
@@ -514,7 +571,7 @@ async function handleDispatch(req: NextRequest) {
 
     const paceNextDispatch = async () => {
       const waitMs = lastDispatchAt + MIN_SEND_GAP_MS - Date.now();
-      if (lastDispatchAt > 0 && waitMs > 0) {
+      if (!usingZepto && lastDispatchAt > 0 && waitMs > 0) {
         await new Promise(resolve => setTimeout(resolve, waitMs));
       }
       lastDispatchAt = Date.now();
@@ -525,24 +582,32 @@ async function handleDispatch(req: NextRequest) {
       consecutiveEmailFailures = emailSent ? 0 : consecutiveEmailFailures + 1;
     };
 
-    for (const caseDoc of casesToProcess) {
+    const loanPdfRenderer = createLoanPdfRenderer();
+    let stopDispatching = false;
+
+    const processCase = async (caseDoc: any): Promise<void> => {
+      if (stopDispatching) return;
       if (dispatchesStarted >= sendBudget || Date.now() - now.getTime() > RUN_TIME_BUDGET_MS) {
         deferred = true;
-        break;
+        stopDispatching = true;
+        return;
       }
 
       if (enforceSendLimits && consecutiveEmailFailures >= EMAIL_BREAKER_THRESHOLD) {
-        await openEmailBreaker(db, now);
-        breakerOpened = true;
+        stopDispatching = true;
         deferred = true;
-        console.error(`[Queue Processor] ${consecutiveEmailFailures} emails failed in a row. Pausing notice sending.`);
-        break;
+        if (!breakerOpened) {
+          breakerOpened = true;
+          await openEmailBreaker(db, now);
+          console.error(`[Queue Processor] ${consecutiveEmailFailures} emails failed in a row. Pausing notice sending.`);
+        }
+        return;
       }
 
       const stepIndex = (caseDoc.currentStep || 1) - 1;
       if (stepIndex < 0 || stepIndex > 3 || !caseDoc.timeline) {
         console.warn(`[Queue Processor] Case ${caseDoc.caseId} has an invalid step configuration.`);
-        continue;
+        return;
       }
 
       const activeStep = caseDoc.timeline[stepIndex];
@@ -557,7 +622,7 @@ async function handleDispatch(req: NextRequest) {
       const isTimePassed = hasForceCases || userIdFilter ? true : (new Date(activeStep.scheduledAt) <= now);
 
       if (!isDue || !isTimePassed) {
-        continue;
+        return;
       }
 
       // 2. Concurrency Control: Acquire an atomic lock on the step
@@ -578,7 +643,7 @@ async function handleDispatch(req: NextRequest) {
 
       if (lockResult.modifiedCount === 0) {
         console.log(`[Queue Processor] Lock skipped/already acquired for Case ${caseDoc.caseId}`);
-        continue;
+        return;
       }
 
       processedCount++;
@@ -652,7 +717,7 @@ async function handleDispatch(req: NextRequest) {
           };
           
           if (caseDoc.category === 'loan-recovery') {
-            pdfBuffer = await generateLoanNoticePDFBuffer(pdfParams);
+            pdfBuffer = await loanPdfRenderer.render(pdfParams);
           } else {
             pdfBuffer = await generateNoticePDFBuffer(pdfParams);
           }
@@ -662,7 +727,7 @@ async function handleDispatch(req: NextRequest) {
           // Revert step status back to allow future retries
           const failure = await recordFailedDispatchAttempt(db, caseDoc, stepIndex, "failed", `PDF generation failed: ${pdfErr.message}.`, now);
           if (failure) permanentFailures.push(failure);
-          continue;
+          return;
         }
 
         const cleanDefaulterName = caseDoc.defaulterName.replace(/[^a-zA-Z0-9]/g, "_");
@@ -680,10 +745,8 @@ async function handleDispatch(req: NextRequest) {
         let emailSent = !isEmailPending;
         let whatsappSent = !isWhatsappPending;
 
-        let combinedCcEmails = complainantEmail || "";
-        if (caseDoc.ccEmails) {
-          combinedCcEmails = combinedCcEmails ? `${combinedCcEmails},${caseDoc.ccEmails}` : caseDoc.ccEmails;
-        }
+        // The client is always copied; a client email also saved in the case's CC list is not copied twice.
+        const combinedCcEmails = validEmails(complainantEmail, caseDoc.ccEmails).join(",");
 
         await paceNextDispatch();
         try {
@@ -903,7 +966,7 @@ async function handleDispatch(req: NextRequest) {
           };
           await db.collection("dispatch_logs").insertOne(ledgerEntry);
           
-          continue;
+          return;
         }
 
         // Step 4: SHO Criminal Police Complaint (Direct Email to SHO & Accused, CC Client)
@@ -911,7 +974,7 @@ async function handleDispatch(req: NextRequest) {
           console.error(`[Queue Processor] Client email missing for Case ${caseDoc.caseId}`);
           const failure = await recordFailedDispatchAttempt(db, caseDoc, 3, "failed", "Client email not found.", now);
           if (failure) permanentFailures.push(failure);
-          continue;
+          return;
         }
 
         const complainantEmail = caseDoc.clientEmail || clientUser?.email || caseDoc.clientEmail;
@@ -947,7 +1010,7 @@ async function handleDispatch(req: NextRequest) {
           };
           
           if (caseDoc.category === 'loan-recovery') {
-            pdfBuffer = await generateLoanNoticePDFBuffer(pdfParams);
+            pdfBuffer = await loanPdfRenderer.render(pdfParams);
           } else {
             pdfBuffer = await generateNoticePDFBuffer(pdfParams);
           }
@@ -955,16 +1018,13 @@ async function handleDispatch(req: NextRequest) {
           console.error(`[Queue Processor] Step 4 PDF Generation failed for Case ${caseDoc.caseId}:`, pdfErr);
           const failure = await recordFailedDispatchAttempt(db, caseDoc, 3, "failed", `PDF generation failed: ${pdfErr.message}.`, now);
           if (failure) permanentFailures.push(failure);
-          continue;
+          return;
         }
 
         const cleanDefaulterName = caseDoc.defaulterName.replace(/[^a-zA-Z0-9]/g, "_");
         const pdfFilename = `${cleanDefaulterName}_Police_Complaint_${formatDateString(now)}.pdf`;
 
-        let combinedCcEmails = clientEmail || "";
-        if (caseDoc.ccEmails) {
-          combinedCcEmails = combinedCcEmails ? `${combinedCcEmails},${caseDoc.ccEmails}` : caseDoc.ccEmails;
-        }
+        const combinedCcEmails = validEmails(clientEmail, caseDoc.ccEmails).join(",");
 
         // AMA accounts send step 4 to the accused only, so it goes by WhatsApp alone when the accused has no usable email
         const accusedEmails = validEmails(caseDoc.email, caseDoc.email2);
@@ -1082,7 +1142,30 @@ async function handleDispatch(req: NextRequest) {
           console.warn(`[Queue Processor] Step 4 dispatch failed for Case ${caseDoc.caseId}`);
         }
       }
+    };
+
+    // Workers take cases off a shared queue so several are dispatched at once under ZeptoMail
+    const pending = [...casesToProcess];
+    const workerCount = Math.max(1, Math.min(usingZepto ? ZEPTO_DISPATCH_CONCURRENCY : 1, pending.length));
+    try {
+      await Promise.all(Array.from({ length: workerCount }, async () => {
+        while (!stopDispatching && pending.length > 0) {
+          const caseDoc = pending.shift();
+          try {
+            await processCase(caseDoc);
+          } catch (caseErr) {
+            // The step stays locked as "processing"; recoverInterruptedDispatches schedules a retry on a later run
+            console.error(`[Queue Processor] Unexpected error for Case ${caseDoc?.caseId}:`, caseErr);
+          }
+        }
+      }));
+    } finally {
+      await loanPdfRenderer.close();
     }
+
+    // ZeptoMail copies of notices land in the mailbox Inbox; file them in Sent.
+    // Copies still in transit when a run ends are picked up by the next run (the cron runs every 15 minutes).
+    if (usingZepto) await fileSentCopiesInSentFolder();
 
     await alertDispatchFailures(permanentFailures, breakerOpened);
 
@@ -1090,6 +1173,8 @@ async function handleDispatch(req: NextRequest) {
       success: true,
       processed: processedCount,
       deferred,
+      // Tells the batch screen it may send several groups at once (no hourly limit or send spacing to respect)
+      parallelSafe: usingZepto,
       message: deferred
         ? `Processed ${processedCount} notices. The rest were held back to stay within sending limits and can be sent later.`
         : `Successfully processed ${processedCount} notices.`

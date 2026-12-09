@@ -1,6 +1,7 @@
 // Zoho Email notifications dispatcher utility
 import nodemailer from "nodemailer";
 import { sendEmailViaZohoAPI } from "./zoho-mail";
+import { isZeptoMailConfigured, sendViaZeptoMail } from "./zeptomail";
 
 const emailUser = process.env.NOTIFY_EMAIL;
 const emailPassword = process.env.NOTIFY_EMAIL_PASSWORD;
@@ -216,6 +217,33 @@ export async function sendPaymentSuccessEmail(toEmail: string, userName: string,
   }
 }
 
+/**
+ * Sends a notice-mailbox email through ZeptoMail, from the notice address under the mailbox's own display name.
+ * The notice mailbox is BCC'd so its copy can be filed in Sent (see fileSentCopiesInSentFolder).
+ * There is no Zoho Mail fallback: a bulk batch falling back to the mailbox would exceed its hourly limit,
+ * so a failed send is left to the dispatcher's own retry schedule instead.
+ */
+async function sendNoticeMailboxEmailViaZepto(
+  toEmail: string,
+  subject: string,
+  bodyText: string,
+  ccEmail?: string,
+  attachment?: { content: Buffer; filename: string }
+): Promise<boolean> {
+  const noticeMailbox = process.env.NOTICE_EMAIL || "notice@amalegalsolutions.com";
+  const result = await sendViaZeptoMail({
+    to: toEmail,
+    cc: ccEmail,
+    bcc: noticeMailbox,
+    subject,
+    body: bodyText,
+    fromAddress: noticeMailbox,
+    fromName: process.env.NOTICE_FROM_NAME || "Notice",
+    attachment,
+  });
+  return result.ok;
+}
+
 export async function sendNoticeEmail(
   toEmail: string,
   subject: string,
@@ -224,6 +252,10 @@ export async function sendNoticeEmail(
   pdfFilename: string,
   ccEmail?: string
 ): Promise<boolean> {
+  if (isZeptoMailConfigured()) {
+    return sendNoticeMailboxEmailViaZepto(toEmail, subject, bodyText, ccEmail, { content: pdfBuffer, filename: pdfFilename });
+  }
+
   console.log(`[Email Dispatcher] Attempting to send Notice Email to ${toEmail} via Zoho Mail REST API...`);
   
   // Try sending via the new Zoho Mail REST API first
@@ -306,6 +338,10 @@ export async function sendClientNotificationEmail(
   subject: string,
   bodyText: string
 ): Promise<boolean> {
+  if (isZeptoMailConfigured()) {
+    return sendNoticeMailboxEmailViaZepto(toEmail, subject, bodyText);
+  }
+
   console.log(`[Email Dispatcher] Attempting to send Client Notification to ${toEmail} via Zoho Mail REST API...`);
 
   // Try sending via the new Zoho Mail REST API first

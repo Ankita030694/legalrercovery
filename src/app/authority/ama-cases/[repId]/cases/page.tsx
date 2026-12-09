@@ -380,33 +380,48 @@ export default function ScopedRepresentationCasesPage() {
 
     try {
       const chunkSize = 5;
+      // Groups sent at once when the server reports it has no hourly limit to respect (ZeptoMail)
+      const parallelGroups = 3;
+      const chunks: string[][] = [];
+      for (let i = 0; i < ids.length; i += chunkSize) chunks.push(ids.slice(i, i + chunkSize));
+
       let processedTotal = 0;
       let stoppedEarly = false;
+      let stopReason = "";
+      let nextChunk = 0;
 
-      for (let i = 0; i < ids.length; i += chunkSize) {
-        const chunk = ids.slice(i, i + chunkSize);
-        setBatchDispatchStatus(`Dispatching ${i + 1} to ${Math.min(i + chunkSize, ids.length)} of ${count}...`);
-
+      const dispatchChunk = async (chunk: string[]): Promise<boolean> => {
         const res = await fetch("/api/cron/dispatch-queue", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ forceCaseIds: chunk })
         });
-
-        if (res.ok) {
-          const data = await res.json();
-          processedTotal += (data.processed ?? chunk.length);
-          if (data.deferred) {
-            stoppedEarly = true;
-            break;
-          }
-        } else {
+        if (!res.ok) {
           console.error("Batch dispatch chunk error:", await res.text());
+          return false;
         }
-      }
+        const data = await res.json();
+        processedTotal += (data.processed ?? chunk.length);
+        setBatchDispatchStatus(`Dispatched ${processedTotal} of ${count}...`);
+        if (data.deferred) {
+          stoppedEarly = true;
+          stopReason = data.message || "";
+        }
+        return Boolean(data.parallelSafe);
+      };
+
+      // The first group goes alone; it tells us whether the rest can go several at a time
+      setBatchDispatchStatus(`Dispatching 1 to ${Math.min(chunkSize, ids.length)} of ${count}...`);
+      const parallelSafe = await dispatchChunk(chunks[nextChunk++]);
+      const lanes = parallelSafe ? parallelGroups : 1;
+      await Promise.all(Array.from({ length: lanes }, async () => {
+        while (!stoppedEarly && nextChunk < chunks.length) {
+          await dispatchChunk(chunks[nextChunk++]);
+        }
+      }));
 
       alert(stoppedEarly
-        ? `Sending stopped early to stay within email limits. ${processedTotal} of ${count} cases were dispatched. Run this batch again in about an hour for the rest.`
+        ? `Sending stopped early. ${stopReason} ${processedTotal} of ${count} cases were dispatched. Run this batch again in about an hour for the rest.`
         : `Batch dispatch complete! Successfully triggered 1st notice dispatch for ${processedTotal} cases.`);
       await fetchData();
     } catch (err: any) {
