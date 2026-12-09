@@ -1,13 +1,14 @@
 /**
  * Messages for the conciliation add-on: WhatsApp templates (WATI) and the email bodies.
  *
- * WATI templates these send (create them in WATI and get them approved before launch):
- *   Notice account (NOTICE_WATI_*), to the accused:
- *     conciliation_notice_accused   {{1}} accused name, {{2}} client name, {{3}} amount, {{4}} call date, {{5}} call time, {{6}} join link
- *     conciliation_reminder_accused {{1}} accused name, {{2}} client name, {{3}} call date, {{4}} call time, {{5}} join link
- *   Main account (WATI_*), to the user:
- *     conciliation_booked_client    {{1}} user name, {{2}} accused name, {{3}} call date, {{4}} call time, {{5}} join link
- *     conciliation_reminder_client  {{1}} user name, {{2}} accused name, {{3}} call date, {{4}} call time, {{5}} join link
+ * WATI templates these send, all on the AMA WATI notice account (NOTICE_WATI_*), submitted 2026-12-09.
+ * Each takes named variables (sent by name and by position):
+ *   To the accused:
+ *     conciliation_notice_accused   accused_name, client_name, claim_amount, call_date, call_time, join_link
+ *     conciliation_reminder_accused accused_name, client_name, call_date, call_time, join_link
+ *   To the user:
+ *     conciliation_booked_client    client_name, accused_name, call_date, call_time, join_link
+ *     conciliation_reminder_client  client_name, accused_name, call_date, call_time, join_link
  */
 
 import { sendLegalRecoveryEmail } from "./email";

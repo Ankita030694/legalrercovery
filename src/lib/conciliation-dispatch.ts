@@ -223,7 +223,7 @@ async function sendNotice(db: Db, caseDoc: any, now: Date, result: ConciliationR
   const booked = clientBookedEmail(d, links.client);
   if (client.email) await sendNoticeEmail(client.email, booked.subject, booked.html, pdf, pdfName).catch(() => false);
   if (client.phone) {
-    await sendWatiTemplate("main", client.phone, "conciliation_booked_client", {
+    await sendWatiTemplate("notice", client.phone, "conciliation_booked_client", {
       client_name: client.name,
       accused_name: caseDoc.defaulterName,
       call_date: d.dateText,
@@ -294,7 +294,7 @@ async function sendReminders(db: Db, caseDoc: any, now: Date, result: Conciliati
     await sendLegalRecoveryEmail(client.email, m.subject, m.html).catch(() => false);
   }
   if (client.phone) {
-    await sendWatiTemplate("main", client.phone, "conciliation_reminder_client", {
+    await sendWatiTemplate("notice", client.phone, "conciliation_reminder_client", {
       client_name: client.name,
       accused_name: caseDoc.defaulterName,
       call_date: d.dateText,
