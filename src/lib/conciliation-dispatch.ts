@@ -2,16 +2,18 @@
  * Runs the conciliation add-on on a schedule (see /api/cron/conciliation):
  * - the day after notice 2: books the earliest slot if the user never picked one, sends the conciliation
  *   notice to the accused (email + WhatsApp), creates the Google Calendar event with a Meet link (Google
- *   emails the invite), and emails/WhatsApps the user and both advocates their join links;
+ *   emails the invite), and emails/WhatsApps the user and the team their join links;
  * - on the day of the call: reminds the user and the accused;
  * - after the call: marks it completed.
  */
 
 import { ObjectId, type Db } from "mongodb";
 import {
+  CONCILIATION_CONTACT_EMAIL,
+  CONCILIATION_CONTACT_PHONE,
+  CONCILIATION_PLATFORM,
+  CONCILIATION_TEAM,
   CONCILIATORS,
-  CONCILIATOR_NAMES,
-  NOTICE_ISSUING_ADVOCATE,
   autoBookEarliestSlot,
   formatCallDate,
   generateJoinCode,
@@ -41,7 +43,6 @@ const MIN_NOTICE_TO_CALL_MS = 6 * HOUR;
 const REMINDER_BEFORE_MS = 3 * HOUR;
 const COMPLETE_AFTER_END_MS = 2 * HOUR;
 const MAX_SEND_ATTEMPTS = 3;
-const ADVOCATE_ADDRESS = "Block-G, Sector-57, Gurugram, Haryana India-122001";
 
 export interface ConciliationRunResult {
   noticesSent: number;
@@ -50,14 +51,6 @@ export interface ConciliationRunResult {
   completed: number;
   cancelled: number;
   problems: string[];
-}
-
-function ddmmyyyy(value?: string): string | undefined {
-  if (!value) return undefined;
-  const d = new Date(value);
-  if (isNaN(d.getTime())) return undefined;
-  const [y, m, day] = new Date(d.getTime() + 330 * 60000).toISOString().slice(0, 10).split("-");
-  return `${day}-${m}-${y}`;
 }
 
 async function loadClient(db: Db, caseDoc: any) {
@@ -82,7 +75,8 @@ function callDetails(caseDoc: any, clientName: string): CallDetails {
     amount: Number(caseDoc.stuckAmount) || 0,
     dateText: formatCallDate(b.date),
     timeText: slotLabel(b.slotId),
-    advocates: CONCILIATOR_NAMES,
+    contactEmail: CONCILIATION_CONTACT_EMAIL,
+    contactPhone: CONCILIATION_CONTACT_PHONE,
   };
 }
 
@@ -103,8 +97,8 @@ async function makeCalendarEvent(db: Db, caseDoc: any, clientName: string, clien
     eventId: conciliationEventId(String(caseDoc._id), b.date, b.slotId),
     summary: `Conciliation: ${clientName} and ${caseDoc.defaulterName} (Ref ${caseDoc.caseId}-CN)`,
     description:
-      `Mediation/conciliation session about the dues claimed by ${clientName} from ${caseDoc.defaulterName}, ` +
-      `conducted by ${CONCILIATOR_NAMES}.\n\nJoin with the Google Meet link in this invite at the scheduled time.`,
+      `Video conciliation meeting about the dues claimed by ${clientName} from ${caseDoc.defaulterName}, ` +
+      `facilitated by ${CONCILIATION_TEAM}.\n\nJoin with the Google Meet link in this invite at the scheduled time.`,
     startAt: new Date(b.startAt),
     endAt: new Date(b.endAt),
     attendees,
@@ -143,21 +137,18 @@ async function sendNotice(db: Db, caseDoc: any, now: Date, result: ConciliationR
   const pdf = await generateConciliationNoticePDF({
     noticeDate: now,
     noticeRef: d.noticeRef,
-    issuingAdvocate: NOTICE_ISSUING_ADVOCATE,
-    advocateAddress: ADVOCATE_ADDRESS,
-    conciliatorNames: CONCILIATORS.map(c => c.name),
     accusedName: caseDoc.defaulterName,
     accusedPhone: caseDoc.phone,
+    accusedEmail: validEmails(caseDoc.email, caseDoc.email2)[0],
     accusedAddress: caseDoc.address,
     clientName: client.name,
     amount: d.amount,
-    invoiceNo: caseDoc.invoiceNo || caseDoc.invoices?.[0]?.invoiceNo,
-    dueDate: caseDoc.dueDate,
-    notice1Date: ddmmyyyy(caseDoc.timeline?.[0]?.completedAt),
-    notice2Date: ddmmyyyy(caseDoc.timeline?.[1]?.completedAt),
-    callDateText: d.dateText,
+    callDateKey: b.date,
     callTimeText: d.timeText,
+    platform: CONCILIATION_PLATFORM,
     joinUrl: links.accused,
+    contactPhone: CONCILIATION_CONTACT_PHONE,
+    contactEmail: CONCILIATION_CONTACT_EMAIL,
   });
   const pdfName = `${String(caseDoc.defaulterName).replace(/[^a-zA-Z0-9]/g, "_")}_Conciliation_Notice.pdf`;
 
@@ -219,7 +210,7 @@ async function sendNotice(db: Db, caseDoc: any, now: Date, result: ConciliationR
     );
   }
 
-  // 3. The user and the advocates
+  // 3. The user and the team
   const booked = clientBookedEmail(d, links.client);
   if (client.email) await sendNoticeEmail(client.email, booked.subject, booked.html, pdf, pdfName).catch(() => false);
   if (client.phone) {

@@ -1,9 +1,9 @@
 "use client";
 
 import React, { useCallback, useEffect, useMemo, useState } from "react";
-import { CalendarClock, CheckCircle2, ChevronDown, Loader2, Scale, Video } from "lucide-react";
-import { CONCILIATION_FEE_PER_PARTY } from "@/lib/conciliation-pricing";
-import { ConciliationExplainer } from "@/components/ConciliationChoice";
+import { CalendarClock, CheckCircle2, Loader2, Scale, Video } from "lucide-react";
+import { CONCILIATION_FEE_PER_PARTY, CONCILIATION_SERVICE_NAME } from "@/lib/conciliation-pricing";
+import { ConciliationPoints } from "@/components/ConciliationChoice";
 
 interface SlotOption {
   date: string;
@@ -69,7 +69,6 @@ export const CaseConciliationPanel: React.FC<{ caseDoc: any; onChanged?: () => v
   const [loading, setLoading] = useState(false);
   const [busy, setBusy] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [showDetails, setShowDetails] = useState(false);
   const [justPaid, setJustPaid] = useState(false);
 
   useEffect(() => {
@@ -163,24 +162,14 @@ export const CaseConciliationPanel: React.FC<{ caseDoc: any; onChanged?: () => v
   if (!con) {
     return shell(
       <>
-        <p className="text-sm font-black text-[#111827]">Get two advocates to talk to {caseDoc.defaulterName} directly</p>
-        <p className="text-xs font-semibold text-slate-500 mt-1 leading-relaxed">
-          Before your police complaint, Advocate Shrey Arora and Advocate Anuj Anand Malik meet {caseDoc.defaulterName} on a
-          video call, with you, and press for payment. Available until your second notice goes out.
+        <p className="text-sm font-black text-[#111827]">{CONCILIATION_SERVICE_NAME} with {caseDoc.defaulterName}</p>
+        <ConciliationPoints className="mt-1.5" />
+        <p className="text-[11px] font-semibold text-slate-500 mt-2 leading-relaxed">
+          Available until your second notice goes out.{" "}
+          <a href="/conciliation" target="_blank" rel="noopener noreferrer" className="text-[#DC2626] font-bold hover:underline">
+            How it works
+          </a>
         </p>
-        <button
-          type="button"
-          onClick={() => setShowDetails(d => !d)}
-          className="mt-2 text-[12px] font-bold text-[#DC2626] hover:text-[#B91C1C] flex items-center gap-1 cursor-pointer"
-        >
-          What is conciliation and how does it work?
-          <ChevronDown className={`w-3.5 h-3.5 transition-transform ${showDetails ? "rotate-180" : ""}`} />
-        </button>
-        {showDetails && (
-          <div className="mt-2 rounded-xl border border-[#E5E7EB] bg-white p-3">
-            <ConciliationExplainer compact />
-          </div>
-        )}
         <button
           type="button"
           onClick={buy}

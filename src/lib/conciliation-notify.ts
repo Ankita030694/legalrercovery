@@ -107,22 +107,22 @@ export interface CallDetails {
   amount: number;
   dateText: string;
   timeText: string;
-  advocates: string;
+  contactEmail: string;
+  contactPhone?: string;
 }
 
 const amountText = (n: number) => `₹${Math.round(Number(n) || 0).toLocaleString("en-IN")}`;
 
 export function accusedNoticeEmail(d: CallDetails, joinLink: string) {
   return {
-    subject: `Mediation/Conciliation Notice – Non-Payment of Dues | Urgent Response Required (Ref: ${d.noticeRef})`,
+    subject: `Conciliation Notice – Invitation to Video Conciliation Meeting on ${d.dateText} (Ref: ${d.noticeRef})`,
     html: wrap(`
-  <p>Dear ${esc(d.accusedName)},</p>
-  <p>Please find attached a Mediation/Conciliation Notice issued on behalf of our client, <strong>${esc(d.clientName)}</strong>, regarding the outstanding amount of <strong>${amountText(d.amount)}</strong> pending against you.</p>
-  <p>Our client is willing to resolve the matter amicably. A mediation session has been scheduled online through Google Meet on <strong>${esc(d.dateText)}</strong>, from <strong>${esc(d.timeText)} (IST)</strong>, in the presence of <strong>${esc(d.advocates)}</strong>.</p>
-  <p>Kindly confirm your willingness to participate within <strong>7 (seven) days</strong> by replying to this email, and join the session at the scheduled time:</p>
-  ${joinButton(joinLink)}
-  <p>Failure to respond or attend shall be treated as refusal to participate in mediation, and our client shall be at liberty to initiate appropriate civil and criminal proceedings against you without further notice.</p>
-  <p>This communication is issued without prejudice to all rights, remedies, and claims available to our client under applicable law, all of which are expressly reserved.</p>
+  <p>Madam/Sir,</p>
+  <p>Under instructions from and on behalf of our client, <strong>${esc(d.clientName)}</strong>, please find attached a Conciliation Notice addressed to <strong>${esc(d.accusedName)}</strong> regarding an amount of <strong>${amountText(d.amount)}</strong> which remains due / disputed.</p>
+  <p>Before initiating appropriate legal proceedings, we invite you to attend a Video Conference Conciliation Meeting facilitated by AMA Legal Solutions on <strong>${esc(d.dateText)}</strong>, from <strong>${esc(d.timeText)} (IST)</strong>, on Google Meet. During the meeting you may express your concerns, present your position and discuss an amicable settlement.</p>
+  ${joinButton(joinLink, "Join the conciliation meeting")}
+  <p>If you face any difficulty in attending, please contact our office at ${esc([d.contactPhone, d.contactEmail].filter(Boolean).join(" / "))}, or reply to this email, to confirm your willingness to participate and your availability.</p>
+  <p>Please note that if you fail to respond to the Conciliation Notice or fail to participate within <strong>Seven (7) working days</strong> from its receipt, we shall have instructions from our client to initiate appropriate Civil and Criminal legal proceedings against you, entirely at your risk, cost and consequences.</p>
   ${AMA_SIGNATURE}`),
   };
 }
@@ -132,13 +132,13 @@ export function clientBookedEmail(d: CallDetails, joinLink: string) {
     subject: `Your conciliation call is on ${d.dateText} (Case ${d.caseRef})`,
     html: wrap(`
   <p>Dear ${esc(d.clientName)},</p>
-  <p>Our advocates have sent the conciliation notice to <strong>${esc(d.accusedName)}</strong> by email and WhatsApp (copy attached). The call is fixed:</p>
+  <p>AMA Legal Solutions has sent the Conciliation Notice to <strong>${esc(d.accusedName)}</strong> by email and WhatsApp (copy attached). The video call is fixed:</p>
   <p style="background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 14px 16px;">
-    <strong>${esc(d.dateText)}</strong><br />${esc(d.timeText)} (IST), on Google Meet<br />With ${esc(d.advocates)}
+    <strong>${esc(d.dateText)}</strong><br />${esc(d.timeText)} (IST), on Google Meet<br />Facilitated by AMA Legal Solutions
   </p>
   ${joinButton(joinLink)}
-  <p><strong>Before the call:</strong> keep your invoices, agreement, payment reminders and any messages with ${esc(d.accusedName)} ready. Our advocates lead the conversation; you only need to confirm facts and say what settlement you would accept.</p>
-  <p>The link opens the call 15 minutes before it starts. You will also get a Google Calendar invite from our conciliation account. If the other party agrees to pay, tell the advocates on the call and they will record the terms. Your third notice and the police complaint stay on schedule unless you stop the case from your dashboard.</p>
+  <p><strong>Before the call:</strong> keep your invoices, agreement, payment reminders and any messages with ${esc(d.accusedName)} ready. Our team leads the discussion on your behalf; you only need to confirm facts and say what settlement you would accept.</p>
+  <p>The link opens the call 15 minutes before it starts. You will also get a Google Calendar invite from our conciliation account. If the other party agrees to pay, the terms are noted on the call. Your third notice and the police complaint stay on schedule unless you stop the case from your dashboard.</p>
   <p>Legal Recovery</p>`),
   };
 }
@@ -147,7 +147,7 @@ export function advocatesBriefEmail(d: CallDetails, joinLink: string, meetUrl: s
   return {
     subject: `Conciliation call ${d.dateText}, ${d.timeText}: ${d.clientName} v. ${d.accusedName} (${d.caseRef})`,
     html: wrap(`
-  <p>Dear Advocates,</p>
+  <p>Dear Team,</p>
   <p>A conciliation call is scheduled on <strong>${esc(d.dateText)}, ${esc(d.timeText)} (IST)</strong>.</p>
   <table cellpadding="6" style="border-collapse: collapse; font-size: 14px;">
     <tr><td style="color:#6b7280">Case</td><td><strong>${esc(d.caseRef)}</strong></td></tr>
@@ -166,7 +166,7 @@ export function reminderEmail(name: string, d: CallDetails, joinLink: string) {
     subject: `Reminder: conciliation call today at ${d.timeText.split(" – ")[0]} (Ref: ${d.noticeRef})`,
     html: wrap(`
   <p>Dear ${esc(name)},</p>
-  <p>This is a reminder that the conciliation call between <strong>${esc(d.clientName)}</strong> and <strong>${esc(d.accusedName)}</strong> is today, <strong>${esc(d.dateText)}</strong>, from <strong>${esc(d.timeText)} (IST)</strong>, with ${esc(d.advocates)}.</p>
+  <p>This is a reminder that the conciliation call between <strong>${esc(d.clientName)}</strong> and <strong>${esc(d.accusedName)}</strong> is today, <strong>${esc(d.dateText)}</strong>, from <strong>${esc(d.timeText)} (IST)</strong>, on Google Meet, facilitated by AMA Legal Solutions.</p>
   ${joinButton(joinLink)}
   ${AMA_SIGNATURE}`),
   };

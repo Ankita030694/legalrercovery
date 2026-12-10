@@ -12,3 +12,16 @@ export function calculateConciliationFee(oppositionCount: number, optedIn: boole
 export function parseConciliationChoice(value: unknown): boolean | null {
   return typeof value === "boolean" ? value : null;
 }
+
+/** The service as it is described to users, at checkout, on the dashboard and on /conciliation. */
+export const CONCILIATION_SERVICE_NAME = "Video Call Conciliation";
+
+export const CONCILIATION_SUMMARY =
+  "Our team facilitates video call discussions with the concerned party to help resolve payment disputes and recover outstanding amounts through amicable conciliation.";
+
+export const CONCILIATION_POINTS = [
+  "Scheduled video calls with the opposite party on your behalf.",
+  "Professional representation of your payment or recovery concerns.",
+  "Facilitation of discussions to resolve disputed amounts.",
+  "Negotiation to reach mutually agreeable payment or settlement terms.",
+];

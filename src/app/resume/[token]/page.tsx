@@ -661,7 +661,7 @@ export default function ExpressResumeCheckoutPage() {
 
               {livePricing.conciliationFee > 0 && (
                 <div className="flex items-center justify-between text-xs text-slate-300 font-semibold">
-                  <span>Conciliation call with advocates (no discount)</span>
+                  <span>Video call conciliation (no discount)</span>
                   <span className="font-bold text-white">
                     + ₹{livePricing.conciliationFee.toLocaleString("en-IN")}
                   </span>

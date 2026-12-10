@@ -1,9 +1,11 @@
 /**
  * Conciliation add-on (₹699 per opposing party).
  *
- * The day after notice 2 goes out, the accused gets a conciliation notice from our advocates. The user,
- * the accused and both advocates then meet on Google Meet in a slot the user picked, on a day between
- * the conciliation notice and notice 3. Notice 3 and the police complaint stay on schedule.
+ * The day after notice 2 goes out, the accused gets a Conciliation Notice on the AMA Legal Solutions
+ * letterhead. Our team then holds a video call with the accused on the user's behalf, on Google Meet, in a
+ * slot the user picked, on a day between the conciliation notice and notice 3. Notice 3 and the police
+ * complaint stay on schedule. To users and the accused the call is "facilitated by AMA Legal Solutions":
+ * never describe it as two advocates, and never name them.
  *
  * Only general-recovery cases have it: loan-recovery cases file the police complaint on day 3.
  */
@@ -23,16 +25,20 @@ export {
 const advocateTestInbox =
   process.env.NODE_ENV !== "production" ? process.env.CONCILIATION_TEST_ADVOCATE_EMAIL?.trim() : undefined;
 
-/** Both advocates join every call, so a slot holds one call. */
+/** The advocates invited to every call, so a slot holds one call. Internal: they get the brief and the invite. */
 export const CONCILIATORS = [
   { name: "Advocate Shrey Arora", email: "shreyarora17@gmail.com", phone: "7042813171" },
   { name: "Advocate Anuj Anand Malik", email: "advanujmalik@gmail.com", phone: "8700343611" },
 ].map(c => (advocateTestInbox ? { ...c, email: advocateTestInbox } : c));
 
-export const CONCILIATOR_NAMES = CONCILIATORS.map(c => c.name).join(" and ");
+/** How the people running the call are named to users and the other party. Never name the advocates there. */
+export const CONCILIATION_TEAM = "AMA Legal Solutions";
 
-/** The advocate named in the header of every conciliation notice. The conciliators above still run the call. */
-export const NOTICE_ISSUING_ADVOCATE = "Advocate Lavanya Dhawan";
+/** The office contact printed in the conciliation notice for the other party. Both are printed in point 5 of the notice. */
+export const CONCILIATION_CONTACT_EMAIL = "notice@amalegalsolutions.com";
+export const CONCILIATION_CONTACT_PHONE = "8700343611";
+
+export const CONCILIATION_PLATFORM = "Google Meet";
 
 export const CONCILIATION_SLOTS = [
   { id: "1100", startHour: 11, endHour: 12, label: "11:00 am – 12:00 pm" },

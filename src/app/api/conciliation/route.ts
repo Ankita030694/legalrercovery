@@ -3,7 +3,7 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { loadOwnCase } from "@/lib/conciliation-access";
 import {
   CONCILIATION_FEE_PER_PARTY,
-  CONCILIATOR_NAMES,
+  CONCILIATION_TEAM,
   bookSlot,
   canAddConciliation,
   getConciliationWindow,
@@ -19,7 +19,7 @@ function describe(caseDoc: any, slots: Awaited<ReturnType<typeof listSlotOptions
   const window = getConciliationWindow(caseDoc);
   return {
     fee: CONCILIATION_FEE_PER_PARTY,
-    advocates: CONCILIATOR_NAMES,
+    advocates: CONCILIATION_TEAM,
     canAdd: canAddConciliation(caseDoc),
     conciliation: c
       ? {

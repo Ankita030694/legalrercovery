@@ -15,7 +15,7 @@ function page(title: string, body: string, status = 200, refreshSeconds?: number
 <div style="max-width:460px;margin:0 auto;padding:48px 20px">
 <div style="font-weight:900;font-size:18px;margin-bottom:28px"><span style="color:#DC2626">Legal</span> Recovery</div>
 <div style="background:#fff;border:1px solid #E5E7EB;border-radius:16px;padding:28px">${body}</div>
-<p style="font-size:12px;color:#6B7280;margin-top:18px">Conciliation calls are held on Google Meet with advocates of AMA Legal Solutions.</p>
+<p style="font-size:12px;color:#6B7280;margin-top:18px">Conciliation calls are held on Google Meet and facilitated by AMA Legal Solutions.</p>
 </div></body></html>`,
     { status, headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" } }
   );

@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CalendarClock, CheckCircle2, FileText, Scale, ShieldCheck, Video } from "lucide-react";
-import { CONCILIATION_FEE_PER_PARTY } from "@/lib/conciliation-pricing";
+import {
+  CONCILIATION_FEE_PER_PARTY,
+  CONCILIATION_POINTS,
+  CONCILIATION_SERVICE_NAME,
+  CONCILIATION_SUMMARY,
+} from "@/lib/conciliation-pricing";
 
-const TITLE = "Conciliation Call with Advocates | Legal Recovery";
+const TITLE = "Video Call Conciliation Add-on | Legal Recovery";
 const DESCRIPTION =
-  "Add a conciliation call to your legal notice: two advocates meet the other party on Google Meet, with you, before your police complaint, and press for payment.";
+  "Add video call conciliation to your legal notice: our team holds a video call with the other party on your behalf to resolve the payment dispute and recover the outstanding amount.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -22,32 +27,32 @@ const steps = [
   },
   {
     Icon: Scale,
-    title: "Our advocates send a Conciliation Notice",
-    body: "The day after your second notice, Advocate Shrey Arora and Advocate Anuj Anand Malik send the other party a formal Mediation / Conciliation Notice with the date, the time and a joining link, by email and WhatsApp.",
+    title: "We send a Conciliation Notice",
+    body: "The day after your second notice, AMA Legal Solutions sends the other party a Conciliation Notice on its letterhead, inviting them to the video meeting with the date, the time and a joining link, by email and WhatsApp.",
   },
   {
     Icon: Video,
-    title: "Everyone meets on Google Meet",
-    body: "You, the other party and both advocates join the call from a phone or laptop. The advocates lead the conversation and press for a payment date. You only confirm the facts and say what settlement you would accept.",
+    title: "The video call is held on Google Meet",
+    body: "Our team runs the discussion with the other party on your behalf: it puts your payment concern to them, works through any disputed amount and negotiates payment or settlement terms. You get a joining link too.",
   },
   {
     Icon: CheckCircle2,
     title: "Settle, or keep going",
-    body: "If the other party agrees to pay, the terms are noted on the call. If they refuse or don't turn up, that is on record, and your third notice and police complaint go ahead on schedule.",
+    body: "If terms are agreed, they are noted on the call. If the other party refuses or does not join, your third notice and police complaint go ahead on schedule.",
   },
 ];
 
 const reasons = [
-  "A notice can sit unread in an inbox. Two advocates speaking to the other party directly is much harder to ignore.",
-  "It shows that you tried to settle before going to the police, which helps your case later.",
-  "Nothing slows down. Your notices and police complaint stay on schedule; the call adds pressure in between.",
+  "A notice can sit unread in an inbox. A scheduled video call asks the other party to respond in person.",
+  "It gives both sides a way to settle a disputed amount without a court case.",
+  "Nothing slows down. Your notices and police complaint stay on schedule; the call sits in between.",
   "No travel and no court date. It is a one-hour video call.",
 ];
 
 const faqs = [
-  { q: "What is conciliation?", a: "A formal, structured conversation to settle a money dispute without going to court. It is a recognised process under the Arbitration and Conciliation Act, 1996. Here it happens on a video call with our advocates." },
-  { q: "Who joins the call?", a: "You, the person or company that owes you, Advocate Shrey Arora and Advocate Anuj Anand Malik." },
-  { q: "What if the other party doesn't join?", a: "Their refusal is on record. Your third notice and the police complaint go out on their usual dates." },
+  { q: "What is conciliation?", a: "A structured discussion to settle a money dispute by agreement, without going to court. Here it happens on a video call facilitated by AMA Legal Solutions." },
+  { q: "Who joins the call?", a: "The AMA Legal Solutions team, the person or company that owes you, and you or your representative." },
+  { q: "What if the other party doesn't join?", a: "The Conciliation Notice tells them that legal proceedings may follow if they do not respond or take part. Your third notice and the police complaint go out on their usual dates." },
   { q: "Do I need a Google account?", a: "No. You get a personal joining link by email and WhatsApp, and a Google Calendar invite. The link opens the call 15 minutes before it starts." },
   { q: "Can I change the time?", a: "Yes, from your dashboard, until the Conciliation Notice is sent. If you don't pick a time, we book the earliest free slot for you." },
   { q: "When can I add it?", a: "At checkout, or later from your dashboard until your second notice goes out." },
@@ -61,12 +66,21 @@ export default function ConciliationPage() {
           <Scale className="w-3.5 h-3.5" /> Add-on · ₹{CONCILIATION_FEE_PER_PARTY} per party
         </span>
         <h1 className="mt-4 text-3xl sm:text-5xl font-black leading-tight">
-          Two advocates. One video call. <span className="text-[#DC2626]">Before the police complaint.</span>
+          {CONCILIATION_SERVICE_NAME}. <span className="text-[#DC2626]">Before the police complaint.</span>
         </h1>
         <p className="mt-4 text-base sm:text-lg font-semibold text-slate-600 max-w-2xl leading-relaxed">
-          Conciliation adds a step between your legal notices: our advocates sit the other party down on Google Meet, with you on the
-          call, and press them to pay.
+          {CONCILIATION_SUMMARY}
         </p>
+        <ol className="mt-6 grid sm:grid-cols-2 gap-3 max-w-3xl">
+          {CONCILIATION_POINTS.map((point, i) => (
+            <li key={point} className="flex gap-3 bg-white border border-[#E5E7EB] rounded-2xl p-4 text-sm font-semibold text-slate-700 leading-relaxed">
+              <span className="w-6 h-6 shrink-0 rounded-full bg-red-50 border border-red-100 text-[#DC2626] text-xs font-black flex items-center justify-center">
+                {i + 1}
+              </span>
+              {point}
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="max-w-4xl mx-auto px-5 pb-12">
@@ -139,7 +153,7 @@ export default function ConciliationPage() {
         <div className="bg-[#111827] text-white rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <p className="text-lg font-black">₹{CONCILIATION_FEE_PER_PARTY} for each party</p>
-            <p className="text-sm text-slate-300 font-semibold mt-1">Tick &ldquo;Add a conciliation call&rdquo; at checkout, or add it later from your dashboard.</p>
+            <p className="text-sm text-slate-300 font-semibold mt-1">Tick &ldquo;Video Call Conciliation&rdquo; at checkout, or add it later from your dashboard.</p>
           </div>
           <Link href="/recover-my-money" className="px-5 py-3 rounded-xl bg-[#DC2626] hover:bg-[#B91C1C] font-black text-sm text-center">
             Start recovery

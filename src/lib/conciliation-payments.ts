@@ -52,7 +52,7 @@ export async function applyConciliationAddonPayment(db: Db, pending: any, txnid:
       const html = `<div style="font-family: Arial, sans-serif; font-size: 15px; color: #1f2937; line-height: 1.6; max-width: 600px;">
   <p>Dear ${pending.name || "Client"},</p>
   <p>We received your payment of <strong>₹${fee.toLocaleString("en-IN")}</strong> for the conciliation call on case <strong>${pending.conciliationCaseRef || ""}</strong>.</p>
-  <p>Next step: open the case in your dashboard and pick a day and time for the call. Our advocates will send the conciliation notice to the other party the day after your second notice goes out.</p>
+  <p>Next step: open the case in your dashboard and pick a day and time for the call. AMA Legal Solutions will send the Conciliation Notice to the other party the day after your second notice goes out.</p>
   <p><a href="https://legalrecovery.in/user/dashboard" style="color: #DC2626; font-weight: bold;">Open my dashboard</a></p>
   <p>Legal Recovery</p>
 </div>`;

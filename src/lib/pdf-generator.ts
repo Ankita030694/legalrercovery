@@ -190,7 +190,7 @@ function drawFooter(page: PDFPage, fontBold: PDFFont, stampImage: PDFImage | nul
 
 // --- Notice Canvas Programmatic Writer Class ---
 
-class NoticePDFWriter {
+export class NoticePDFWriter {
   private pdfDoc: PDFDocument;
   private currentPage!: PDFPage;
   public currentY!: number;
@@ -235,6 +235,13 @@ class NoticePDFWriter {
       this.noticeDate
     );
     drawFooter(this.currentPage, this.fontBold, this.stampImage);
+  }
+
+  /** Starts a new page unless a block of this height still fits above the footer. Keeps a table in one piece. */
+  ensureSpace(height: number) {
+    if (this.currentY - height < 65) {
+      this.addNewPage();
+    }
   }
 
   // pdf-lib measures text with kerning but draws it without, so add up single-glyph widths
@@ -751,6 +758,55 @@ class NoticePDFWriter {
 
 // --- Main Programmatic PDF Generator ---
 
+/** Loads the letterhead logo, stamps and signature from public/notices. A missing file is skipped. */
+async function loadNoticeAssets(pdfDoc: PDFDocument) {
+  let headerImage: PDFImage | null = null;
+  let stampImage: PDFImage | null = null;
+  let signatureImage: PDFImage | null = null;
+  let barStampImage: PDFImage | null = null;
+
+  try {
+    const publicPath = path.join(/*turbopackIgnore: true*/ process.cwd(), 'public');
+
+    const headerPath = path.join(publicPath, 'notices', 'header logo AMA .png');
+    if (fs.existsSync(headerPath)) {
+      headerImage = await pdfDoc.embedPng(fs.readFileSync(headerPath));
+    }
+
+    const stampPath = path.join(publicPath, 'notices', 'AMA stamp logo.png');
+    if (fs.existsSync(stampPath)) {
+      stampImage = await pdfDoc.embedPng(fs.readFileSync(stampPath));
+    }
+
+    const sigPath = path.join(publicPath, 'notices', 'Signature.png');
+    if (fs.existsSync(sigPath)) {
+      signatureImage = await pdfDoc.embedPng(fs.readFileSync(sigPath));
+    }
+
+    const barStampPath = path.join(publicPath, 'notices', 'bar_stamp.png');
+    if (fs.existsSync(barStampPath)) {
+      barStampImage = await pdfDoc.embedPng(fs.readFileSync(barStampPath));
+    }
+  } catch (e) {
+    console.warn('[PDF-Generator] Warning: Could not load PNG asset:', e);
+  }
+
+  return { headerImage, stampImage, signatureImage, barStampImage };
+}
+
+/**
+ * A blank notice on the AMA Legal Solutions letterhead (logo, advocates, Ref and Date on every page,
+ * cities footer), for notices whose wording lives outside this file. Call writer methods, then pdfDoc.save().
+ */
+export async function createLetterheadNotice(noticeRef: string, noticeDate: string) {
+  const pdfDoc = await PDFDocument.create();
+  const fontRegular = await pdfDoc.embedFont(StandardFonts.TimesRoman);
+  const fontBold = await pdfDoc.embedFont(StandardFonts.TimesRomanBold);
+  const { headerImage, stampImage, signatureImage } = await loadNoticeAssets(pdfDoc);
+  const writer = new NoticePDFWriter(pdfDoc, fontRegular, fontBold, headerImage, stampImage, signatureImage, noticeRef, noticeDate);
+  return { pdfDoc, writer };
+}
+
 export async function generateNoticePDFBuffer(params: PDFGeneratorParams): Promise<Buffer> {
   const {
     defaulterName,
@@ -781,37 +837,7 @@ export async function generateNoticePDFBuffer(params: PDFGeneratorParams): Promi
   const fontRegular = await pdfDoc.embedFont(StandardFonts.TimesRoman);
   const fontBold = await pdfDoc.embedFont(StandardFonts.TimesRomanBold);
 
-  let headerImage: PDFImage | null = null;
-  let stampImage: PDFImage | null = null;
-  let signatureImage: PDFImage | null = null;
-  let barStampImage: PDFImage | null = null;
-
-  // Load logo, stamp, and signature assets dynamically
-  try {
-    const publicPath = path.join(/*turbopackIgnore: true*/ process.cwd(), 'public');
-    
-    const headerPath = path.join(publicPath, 'notices', 'header logo AMA .png');
-    if (fs.existsSync(headerPath)) {
-      headerImage = await pdfDoc.embedPng(fs.readFileSync(headerPath));
-    }
-    
-    const stampPath = path.join(publicPath, 'notices', 'AMA stamp logo.png');
-    if (fs.existsSync(stampPath)) {
-      stampImage = await pdfDoc.embedPng(fs.readFileSync(stampPath));
-    }
-    
-    const sigPath = path.join(publicPath, 'notices', 'Signature.png');
-    if (fs.existsSync(sigPath)) {
-      signatureImage = await pdfDoc.embedPng(fs.readFileSync(sigPath));
-    }
-
-    const barStampPath = path.join(publicPath, 'notices', 'bar_stamp.png');
-    if (fs.existsSync(barStampPath)) {
-      barStampImage = await pdfDoc.embedPng(fs.readFileSync(barStampPath));
-    }
-  } catch (e) {
-    console.warn('[PDF-Generator] Warning: Could not load PNG asset:', e);
-  }
+  const { headerImage, stampImage, signatureImage, barStampImage } = await loadNoticeAssets(pdfDoc);
 
   const noticeDate = formatDate(params.noticeDateIso || new Date().toISOString());
   const noticeRef = params.noticeRef || `LR-0000-0000-${step === 4 ? 'C4' : 'N' + step}`;
