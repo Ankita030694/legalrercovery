@@ -197,7 +197,7 @@ export default function UserPortalLayoutClient({
   };
 
   return (
-    <div className="min-h-screen bg-[#F8F9FB] flex flex-col lg:flex-row relative text-[#111827] font-sans antialiased overflow-x-hidden">
+    <div data-clarity-mask="true" className="min-h-screen bg-[#F8F9FB] flex flex-col lg:flex-row relative text-[#111827] font-sans antialiased overflow-x-hidden">
       
       {/* ── MOBILE TOP HEADER ── */}
       <header className="lg:hidden h-16 bg-white border-b border-[#E5E7EB]/60 flex items-center justify-between px-5 fixed top-0 left-0 right-0 z-40">
