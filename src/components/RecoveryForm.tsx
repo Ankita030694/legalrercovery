@@ -16,7 +16,10 @@ import { ConciliationChoice } from "@/components/ConciliationChoice";
 import { calculateConciliationFee } from "@/lib/conciliation-pricing";
 
 interface RecoveryFormProps {
-  /** "quick" splits the details into two short steps and assumes 1 party with no Speed Post (for ad landing pages). */
+  /**
+   * Every form asks for the details in two short steps (name, phone, what to recover; then the rest).
+   * "quick" also assumes 1 party with no Speed Post and highlights the price (for ad landing pages).
+   */
   variant?: "default" | "quick";
 }
 
@@ -37,8 +40,8 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
   const [physicalDispatch, setPhysicalDispatch] = useState<boolean | null>(isQuick ? false : null);
   const [conciliation, setConciliation] = useState<boolean>(false);
   const [quickStep, setQuickStep] = useState<1 | 2>(1);
-  const showBasicsStep = !isQuick || quickStep === 1;
-  const showContactStep = !isQuick || quickStep === 2;
+  const showBasicsStep = quickStep === 1;
+  const showContactStep = quickStep === 2;
   const [quickStepMotion, setQuickStepMotion] = useState<"forward" | "back" | null>(null);
   const quickStepAnimation = quickStepMotion ? `quick-step-${quickStepMotion}` : "";
   const quickTopRef = useRef<HTMLDivElement>(null);
@@ -172,7 +175,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
     setFormTouched(true);
     setSubmitError(null);
 
-    if (isQuick && quickStep === 1) {
+    if (quickStep === 1) {
       if (name.trim().length > 0 && isPhoneValid && recoveryType !== "") {
         setFormTouched(false);
         setQuickStepMotion("forward");
@@ -432,15 +435,13 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
     <>
       <div ref={quickTopRef} className="text-center mb-6 scroll-mt-4">
         <p key={quickStep} className={`text-xl sm:text-2xl font-black text-[#111827] mb-2 tracking-tight ${quickStepAnimation}`}>
-          {payuSession ? "Secure Payment" : step === 1 ? (!isQuick ? "Complete Details" : quickStep === 1 ? "Start Your Recovery" : "Just 2 More Details") : step === 2 ? "Verify Identity" : "Welcome Back!"}
+          {payuSession ? "Secure Payment" : step === 1 ? (quickStep === 1 ? "Start Your Recovery" : isQuick ? "Just 2 More Details" : "Almost Done") : step === 2 ? "Verify Identity" : "Welcome Back!"}
         </p>
         <p key={`subtitle-${quickStep}`} className={`text-xs sm:text-sm text-slate-500 font-semibold ${quickStepAnimation}`}>
           {payuSession
             ? "Your identity has been verified. Redirecting you to PayU..."
             : step === 1 
-            ? (!isQuick
-              ? "Enter your details to initiate secure legal recovery setup."
-              : quickStep === 1
+            ? (quickStep === 1
               ? "Step 1 of 2. Takes about a minute."
               : "Step 2 of 2. We'll send your OTP to WhatsApp and email.")
             : step === 2
@@ -450,7 +451,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
             : "You've used all your current case slots."
           }
         </p>
-        {isQuick && step === 1 && !payuSession && (
+        {step === 1 && !payuSession && (
           <div className="flex gap-1.5 mt-3" aria-hidden="true">
             <span className="h-1.5 flex-1 rounded-full bg-[#DC2626]" />
             <span className="h-1.5 flex-1 rounded-full bg-slate-200 overflow-hidden">
@@ -652,7 +653,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
             </>
           )}
 
-          {!isQuick && (
+          {!isQuick && showContactStep && (
             <>
               {/* Opposition Count Dropdown */}
               <div className="flex flex-col text-left">
@@ -709,7 +710,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
                   <Loader2 className="w-4 h-4 animate-spin" />
                   Sending OTP...
                 </>
-              ) : isQuick && quickStep === 1 ? (
+              ) : quickStep === 1 ? (
                 <>
                   Continue
                   <ArrowRight className="w-4 h-4" />
@@ -721,7 +722,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
                 </>
               )}
             </button>
-            {isQuick && quickStep === 2 && (
+            {quickStep === 2 && (
               <button
                 type="button"
                 onClick={() => {

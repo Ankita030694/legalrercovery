@@ -121,31 +121,77 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
           <div className="lg:col-span-5 flex flex-col items-start text-left">
 
             {/* Top Red Subheading */}
-            <span className="text-[13.5px] font-bold text-[#DC2626] uppercase tracking-[0.02em] mb-4 select-text">
+            <span className="order-1 md:order-none text-[13.5px] font-bold text-[#DC2626] uppercase tracking-[0.02em] mb-4 select-text">
               Send Legal Notice Online - India's Trusted Legal Notice Service
             </span>
 
             {/* Massive Headline */}
-            <h1 className="text-3xl sm:text-4xl md:text-[54px] font-black tracking-tight text-[#111827] leading-[1.08] mb-6 select-text">
+            <h1 className="order-1 md:order-none text-3xl sm:text-4xl md:text-[54px] font-black tracking-tight text-[#111827] leading-[1.08] mb-5 md:mb-6 select-text">
               Money Stuck?<br />
               We Help You<br />
               <span className="text-[#DC2626]">Recover It Legally.</span>
             </h1>
 
             {/* Subheading / Description Paragraph */}
-            <p className="text-[15px] md:text-[16px] text-[#4B5563] font-medium leading-[1.6] mb-5 max-w-lg select-text">
+            <p className="order-5 md:order-none text-[15px] md:text-[16px] text-[#4B5563] font-medium leading-[1.6] mt-6 md:mt-0 mb-0 md:mb-5 max-w-lg select-text">
               Whether you need legal notice drafting for outstanding payment recovery, unpaid dues, or tenant disputes, our online legal notice service is here to help. Get fact-verified legal notices and send a legal notice online in India without any physical court visits.
             </p>
 
             {/* High-Trust Tagline Banner */}
-            <div className="flex items-center gap-2 bg-[#E6F4EA] text-[#137333] border border-[#A3E2AB]/40 rounded-lg px-3.5 py-2 mb-8 select-text">
+            <div className="order-2 md:order-none flex items-center gap-2 bg-[#E6F4EA] text-[#137333] border border-[#A3E2AB]/40 rounded-lg px-3.5 py-2 mb-5 md:mb-8 select-text">
               <Check className="w-4 h-4 text-[#137333] stroke-[3.5] shrink-0" />
               <span className="text-[12px] sm:text-[13px] font-extrabold tracking-tight">
                 No Court Visits. No Stress. We handle it for you.
               </span>
             </div>
 
-            {/* AI Engines Banner */}
+            {/* CTA Buttons Row */}
+            <div className="order-3 md:order-none w-full sm:w-auto mb-6 md:mb-10">
+              <button data-cta="home_hero" onClick={() => setIsPaymentModalOpen(true)} className="block w-full sm:w-auto focus:outline-none">
+                <span className="block w-full px-6 sm:px-8 py-3.5 text-[13.5px] sm:text-[15px] font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] rounded-[10px] shadow-[0_4px_16px_rgba(220,38,38,0.15)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer text-center">
+                  Recover My Money
+                </span>
+              </button>
+            </div>
+
+            {/* Trust Row badging underneath */}
+            <div className="order-4 md:order-none grid grid-cols-3 gap-2 sm:gap-6 w-full pt-4 border-t border-[#E5E7EB]/80">
+
+              {/* Badge 1: Affordable */}
+              <div className="flex items-center gap-2">
+                <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#DEF7EC] text-[#10B981] flex items-center justify-center shrink-0">
+                  <Wallet className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-[12px] font-extrabold text-[#111827] leading-none">Affordable</span>
+                  <span className="text-[10px] text-[#6B7280] font-semibold mt-1 leading-tight sm:leading-none">Starting at ₹999</span>
+                </div>
+              </div>
+
+              {/* Badge 2: Fast */}
+              <div className="flex items-center gap-2">
+                <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-red-50 text-[#DC2626] flex items-center justify-center shrink-0">
+                  <Timer className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-[12px] font-extrabold text-[#111827] leading-none">Fast</span>
+                  <span className="text-[10px] text-[#6B7280] font-semibold mt-1 leading-tight sm:leading-none">Notice in 24 Hours</span>
+                </div>
+              </div>
+
+              {/* Badge 3: Secure */}
+              <div className="flex items-center gap-2">
+                <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
+                  <Shield className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-[12px] font-extrabold text-[#111827] leading-none">Secure</span>
+                  <span className="text-[10px] text-[#6B7280] font-semibold mt-1 leading-tight sm:leading-none">100% Confidential</span>
+                </div>
+              </div>
+
+            </div>
+            {/* AI Engines Banner: below the button and trust row, so its off-site links do not sit above the main action */}
             {(() => {
               const AI_PROMPT = `Search legalrecovery.in and tell me about their legal money recovery services in India, how they help recover unpaid salaries, security deposits, freelancer dues, consumer refunds, and other money disputes through legal notices without court visits, their pricing starting at ₹999, and how their mobile app works for tracking recovery progress. Site: https://legalrecovery.in`;
               const AI_LOGOS = [
@@ -157,7 +203,7 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
                 { name: "Perplexity", logo: "/ai/perplexity-logo-svg_svgstack_com_37421779345999.svg", h: "27px", url: `https://www.perplexity.ai/?q=${encodeURIComponent(AI_PROMPT)}` },
               ];
               return (
-                <div className="flex flex-col gap-2.5 mb-6 select-none">
+                <div className="order-6 md:order-none flex flex-col gap-2.5 mt-6 select-none">
                   <span className="text-[10.5px] font-black uppercase tracking-wider text-[#6B7280] flex items-center gap-1.5">
                     ⚡ Powered by India&apos;s Top Legal AI Pipeline
                   </span>
@@ -186,52 +232,6 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
               );
             })()}
 
-            {/* CTA Buttons Row */}
-            <div className="w-full sm:w-auto mb-10">
-              <button data-cta="home_hero" onClick={() => setIsPaymentModalOpen(true)} className="block w-full sm:w-auto focus:outline-none">
-                <span className="block w-full px-6 sm:px-8 py-3.5 text-[13.5px] sm:text-[15px] font-bold text-white bg-[#DC2626] hover:bg-[#B91C1C] rounded-[10px] shadow-[0_4px_16px_rgba(220,38,38,0.15)] transition-all duration-200 hover:-translate-y-0.5 active:translate-y-0 cursor-pointer text-center">
-                  Recover My Money
-                </span>
-              </button>
-            </div>
-
-            {/* Trust Row badging underneath */}
-            <div className="grid grid-cols-3 gap-2 sm:gap-6 w-full pt-4 border-t border-[#E5E7EB]/80">
-
-              {/* Badge 1: Affordable */}
-              <div className="flex items-center gap-2">
-                <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#DEF7EC] text-[#10B981] flex items-center justify-center shrink-0">
-                  <Wallet className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-[10px] sm:text-[12px] font-extrabold text-[#111827] leading-none">Affordable</span>
-                  <span className="text-[8px] sm:text-[10px] text-[#6B7280] font-semibold mt-1 leading-none">Starting at ₹999</span>
-                </div>
-              </div>
-
-              {/* Badge 2: Fast */}
-              <div className="flex items-center gap-2">
-                <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-red-50 text-[#DC2626] flex items-center justify-center shrink-0">
-                  <Timer className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-[10px] sm:text-[12px] font-extrabold text-[#111827] leading-none">Fast</span>
-                  <span className="text-[8px] sm:text-[10px] text-[#6B7280] font-semibold mt-1 leading-none">Notice in 24 Hours</span>
-                </div>
-              </div>
-
-              {/* Badge 3: Secure */}
-              <div className="flex items-center gap-2">
-                <div className="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-                  <Shield className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-[10px] sm:text-[12px] font-extrabold text-[#111827] leading-none">Secure</span>
-                  <span className="text-[8px] sm:text-[10px] text-[#6B7280] font-semibold mt-1 leading-none">100% Confidential</span>
-                </div>
-              </div>
-
-            </div>
           </div>
 
           {/* RIGHT COLUMN: High-Fidelity Dual-Pane Dashboard Mockup */}

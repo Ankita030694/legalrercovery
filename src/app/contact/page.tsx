@@ -249,17 +249,24 @@ export default function ContactPage() {
         </nav>
 
         {/* Hero Section */}
-        <div className="text-left w-full mb-10 md:mb-14">
+        <div className="text-left w-full mb-6 lg:mb-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#FEF2F2] rounded-full border border-[#FECACA] mb-4">
             <span className="w-2 h-2 rounded-full bg-[#DC2626] animate-pulse" />
             <span className="text-[11px] font-black text-[#DC2626] uppercase tracking-[0.14em]">
               Legal Recovery Desk • 100% Fact-Verified
             </span>
           </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] font-black tracking-tight text-[#111827] leading-[1.12] mb-4 select-text">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] font-black tracking-tight text-[#111827] leading-[1.12] select-text">
             Contact Legal Recovery & <br />
             <span className="text-[#DC2626]">Money Dispute Resolution Desk</span>
           </h1>
+        </div>
+
+        {/* Split Columns Grid: Left details + Right Form */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start relative mb-16 md:mb-24">
+          
+          {/* Intro and highlights: above the two columns on desktop, below the form on phones so the form starts on the first screen */}
+          <div className="lg:col-span-12 order-2 lg:order-none text-left w-full lg:mb-4">
           <p className="text-sm sm:text-base md:text-lg text-[#4B5563] font-medium leading-relaxed max-w-3xl select-text">
             Need urgent legal assistance recovering unpaid wages, bounced cheques, delayed freelance dues, or withheld security deposits? Submit your case below or reach our support team. We prepare, fact-verify, and dispatch formal legal notices across India within 24 to 48 hours.
           </p>
@@ -283,13 +290,10 @@ export default function ContactPage() {
               <span className="text-xs font-bold text-[#1F2937]">Free Case Analysis</span>
             </div>
           </div>
-        </div>
+          </div>
 
-        {/* Split Columns Grid: Left details + Right Form */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start relative mb-16 md:mb-24">
-          
           {/* Left Column: Office details & Support hubs */}
-          <div className="lg:col-span-5 flex flex-col gap-6 order-2 lg:order-1">
+          <div className="lg:col-span-5 flex flex-col gap-6 order-3 lg:order-1">
             
             {/* Card 1: Contact Operations */}
             <div className="bg-white border border-[#E5E7EB] rounded-2xl p-6 md:p-8 shadow-[0_4px_24px_rgba(0,0,0,0.02)] flex flex-col gap-5">
@@ -428,7 +432,7 @@ export default function ContactPage() {
                   Submit Your Dispute Details
                 </h2>
                 <p className="text-xs sm:text-sm text-[#6B7280] font-medium mt-1">
-                  Start with a 100% free initial merit assessment by our team.
+                  Two short steps. You see the full price before you pay.
                 </p>
               </div>
               <div className="hidden sm:flex items-center gap-1.5 text-xs text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-full border border-emerald-200 font-bold shrink-0">
