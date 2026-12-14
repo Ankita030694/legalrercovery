@@ -186,7 +186,9 @@ export async function generateLoanNoticePDFBuffer(params: PDFGeneratorParams, sh
       policeStationName: policeStationName || 'Station House Officer',
       policeStationAddress: policeStationAddress || 'Jurisdictional Police Station',
       policeStationEmail: policeStationEmail || '',
-      disbursementDate: disbursementDate || (invoices?.[0]?.invoiceDate ? formatDate(invoices[0].invoiceDate) : '__________'),
+      disbursementDate: templateArgs.disbursementDate || (invoices?.[0]?.invoiceDate ? formatDate(invoices[0].invoiceDate) : '__________'),
+      // Same contact number the notices print, not the phone saved on the client's account.
+      complainantPhone: clientAuthRepPhone || '7082058774',
     };
     html = fillLoanRecoveryPoliceComplaintTemplate(policeTemplateArgs as any);
   } else if (step === 3) {

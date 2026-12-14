@@ -1,4 +1,5 @@
 import { getTimesFontFaceCSS, getBookmanFontFaceCSS } from './noticeFonts'
+import { formatOverdueDays } from './loanRecoveryNoticeShared'
 
 export interface LoanRecoveryPoliceComplaintData {
   clientName: string
@@ -30,6 +31,8 @@ export interface LoanRecoveryPoliceComplaintData {
   clientAuthRepName?: string
   clientAuthRepPhone?: string
   disbursedAmount?: number | string
+  repaymentDate?: string
+  overdueDays?: number | null
 }
 
 export function fillLoanRecoveryPoliceComplaintTemplate(data: LoanRecoveryPoliceComplaintData): string {
@@ -52,6 +55,8 @@ export function fillLoanRecoveryPoliceComplaintTemplate(data: LoanRecoveryPolice
     invoiceDate,
     disbursementDate,
     disbursedAmount,
+    repaymentDate,
+    overdueDays,
     headerLogoBase64,
     stampLogoBase64,
     barStampLogoBase64,
@@ -83,6 +88,7 @@ export function fillLoanRecoveryPoliceComplaintTemplate(data: LoanRecoveryPolice
   
   // Clean up the formatting for the number
   const formattedAmount = amountPending
+  const overdueText = formatOverdueDays(overdueDays)
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -218,7 +224,9 @@ export function fillLoanRecoveryPoliceComplaintTemplate(data: LoanRecoveryPolice
     <li><strong>Loan ID:</strong> ${invoiceNo || "__________"}</li>
     <li><strong>Disbursement Date:</strong> ${disbursementDate || "__________"}</li>
     <li><strong>Loan Amount:</strong> INR ${disbursedAmount ? parseFloat(String(disbursedAmount)).toLocaleString('en-IN') : "__________"}/-</li>
-    <li><strong>Outstanding Amount including 2% Penalty:</strong> INR ${formattedAmount}/- (Rupees ${pendingWords} Only)</li>
+    <li><strong>Repayment Amount:</strong> INR ${formattedAmount}/- (Rupees ${pendingWords} Only) + (Penalties as applicable)</li>
+    ${repaymentDate ? `<li><strong>Repayment Date:</strong> ${repaymentDate}</li>` : ''}
+    ${overdueText ? `<li><strong>Overdue Period:</strong> ${overdueText}, calculated from the Repayment Date as on ${noticeDate}</li>` : ''}
   </ul>
   
   <p>The Accused was contractually and legally bound to repay the loan amount together with applicable interest, charges and other amounts payable under the agreed repayment schedule.</p>
@@ -226,7 +234,7 @@ export function fillLoanRecoveryPoliceComplaintTemplate(data: LoanRecoveryPolice
   <p class="section-heading">2. DEFAULT IN REPAYMENT</p>
   <p>That despite having availed and utilised the loan facility extended by Our Client, the Accused has failed and neglected to honour the agreed repayment obligations and has committed persistent default in repayment of the outstanding dues.</p>
   
-  <p>The amount presently outstanding and payable by the Accused is <strong>INR ${formattedAmount}/- (Rupees ${pendingWords} Only)</strong>, excluding such further interest, applicable charges and other contractual amounts as may continue to accrue in accordance with the governing loan documents.</p>
+  <p>The Repayment Amount presently outstanding and payable by the Accused is <strong>INR ${formattedAmount}/- (Rupees ${pendingWords} Only) + (Penalties as applicable)</strong>, excluding such further interest, applicable charges and other contractual amounts as may continue to accrue in accordance with the governing loan documents.</p>
   
   <p>The default is not a mere isolated delay but constitutes a continuing failure to discharge the financial obligations undertaken by the Accused towards Our Client.</p>
 
