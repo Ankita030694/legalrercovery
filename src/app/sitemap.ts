@@ -1354,6 +1354,7 @@ const STATIC_ROUTES: {
   { path: "/blog", changeFrequency: "daily", priority: 0.9 },
   { path: "/privacy-policy", changeFrequency: "yearly", priority: 0.3 },
   { path: "/terms-and-conditions", changeFrequency: "yearly", priority: 0.3 },
+  { path: "/delete-account", changeFrequency: "yearly", priority: 0.2 },
   { path: "/sitemap", changeFrequency: "weekly", priority: 0.8 },
   { path: "/legal-recovery-by-city", changeFrequency: "weekly", priority: 0.8 },
   { path: "/legal-notice-services", changeFrequency: "weekly", priority: 0.8 },

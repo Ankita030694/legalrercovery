@@ -43,6 +43,7 @@ const resourceLinks = [
 const legalLinks = [
   { label: "Privacy Policy", href: "/privacy-policy" },
   { label: "Terms & Conditions", href: "/terms-and-conditions" },
+  { label: "Delete Account", href: "/delete-account" },
   { label: "Bulk Recovery Solutions", href: "/bulk-recovery-cases-all-in-one-affordable-solutions" },
   { label: "Bulk Legal Notice Dispatch", href: "/bulk-recovery-notice-send-through-email-whatsapp-speedpost-solution" },
   { label: "Business Unpaid Dues Recovery", href: "/recovery-of-unpaid-dues-for-my-business" },
