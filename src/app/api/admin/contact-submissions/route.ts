@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { getDbAndBucket } from "@/lib/mongodb";
 import { getServerSession } from "next-auth/next";
 import { authOptions } from "@/lib/auth";
+import { normalizePhoneTenDigits } from "@/lib/funnel-config";
+import { STEP1_LEAD_SOURCE, type Step1LeadProgress } from "@/lib/step1-lead";
 
 export const dynamic = "force-dynamic";
 
@@ -91,6 +93,31 @@ export async function GET(req: NextRequest) {
       }
     });
 
+    // Step 1 leads: check whether the same number went on to the OTP step, the payment step or paid
+    const step1Phones = Array.from(
+      new Set(
+        docs
+          .filter((doc: any) => doc.source === STEP1_LEAD_SOURCE)
+          .map((doc: any) => normalizePhoneTenDigits(doc.phone || ""))
+          .filter(Boolean)
+      )
+    );
+    const progressByPhone = new Map<string, Step1LeadProgress>();
+    if (step1Phones.length > 0) {
+      const variants = step1Phones.flatMap((p) => [p, `0${p}`, `91${p}`, `+91${p}`]);
+      const byPhone = { phone: { $in: variants } };
+      const onlyPhone = { projection: { phone: 1 } };
+      const [otpDocs, paymentDocs, paidDocs] = await Promise.all([
+        db.collection("pending_verification").find(byPhone, onlyPhone).toArray(),
+        db.collection("pending_payment").find(byPhone, onlyPhone).toArray(),
+        db.collection("users").find({ ...byPhone, isPaid: true }, onlyPhone).toArray(),
+      ]);
+      // Later stages overwrite earlier ones
+      for (const d of otpDocs) progressByPhone.set(normalizePhoneTenDigits(d.phone || ""), "otp_step");
+      for (const d of paymentDocs) progressByPhone.set(normalizePhoneTenDigits(d.phone || ""), "payment_step");
+      for (const d of paidDocs) progressByPhone.set(normalizePhoneTenDigits(d.phone || ""), "paid");
+    }
+
     const items = docs.map((doc: any) => ({
       id: doc._id.toString(),
       name: doc.name || "Anonymous",
@@ -100,6 +127,10 @@ export async function GET(req: NextRequest) {
       state: doc.state || "Not Specified",
       message: doc.message || "",
       source: doc.source || "contact-form",
+      progress:
+        doc.source === STEP1_LEAD_SOURCE
+          ? progressByPhone.get(normalizePhoneTenDigits(doc.phone || "")) || "step1_only"
+          : null,
       userAgent: doc.userAgent || "",
       ip: doc.ip || "",
       createdAt: doc.createdAt || new Date().toISOString()

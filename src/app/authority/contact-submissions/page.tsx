@@ -21,6 +21,8 @@ interface ContactSubmission {
   state: string;
   message: string;
   source: string;
+  /** Step 1 sign-up leads only: how far the same phone number got afterwards. */
+  progress?: "step1_only" | "otp_step" | "payment_step" | "paid" | null;
   userAgent: string;
   ip: string;
   createdAt: string;
@@ -32,6 +34,13 @@ interface Summary {
 }
 
 const ITEMS_PER_PAGE = 50;
+
+const STEP1_PROGRESS: Record<string, { label: string; className: string }> = {
+  step1_only: { label: "Left after step 1", className: "border-amber-200 bg-amber-50 text-amber-800" },
+  otp_step: { label: "Reached OTP step", className: "border-blue-200 bg-blue-50 text-blue-800" },
+  payment_step: { label: "Reached payment step", className: "border-indigo-200 bg-indigo-50 text-indigo-800" },
+  paid: { label: "Paid", className: "border-emerald-200 bg-emerald-50 text-emerald-800" },
+};
 
 /* ── Component ───────────────────────────────────────── */
 
@@ -336,8 +345,20 @@ export default function ContactSubmissions() {
                               </div>
                               <div className="text-[10px] text-slate-400 font-semibold mt-0.5 flex flex-wrap gap-x-3">
                                 <span>📞 {item.phone}</span>
-                                <span>📧 {item.email}</span>
+                                {item.email && <span>📧 {item.email}</span>}
                               </div>
+                              {item.source === "signup-step1" && (
+                                <div className="mt-1.5 flex flex-wrap gap-1.5">
+                                  <span className="text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full border border-red-200 bg-red-50 text-red-700">
+                                    Sign-up step 1
+                                  </span>
+                                  {item.progress && STEP1_PROGRESS[item.progress] && (
+                                    <span className={`text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full border ${STEP1_PROGRESS[item.progress].className}`}>
+                                      {STEP1_PROGRESS[item.progress].label}
+                                    </span>
+                                  )}
+                                </div>
+                              )}
                             </td>
                             <td className="py-4 px-6">
                               <span className="inline-flex items-center gap-1.5 text-[9px] font-black uppercase tracking-wider px-2.5 py-1 rounded-full border border-gray-200 bg-gray-50 text-gray-700">

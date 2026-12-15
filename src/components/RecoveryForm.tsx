@@ -170,6 +170,21 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
       `₹${amount}`
     );
 
+  // Step 1 is saved for the team to follow up if the visitor leaves before paying. The form does
+  // not wait for it and ignores a failure. No Meta "Lead" here: that still fires once the OTP is sent.
+  const saveStep1Lead = () => {
+    try {
+      fetch("/api/users/step1-lead", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        keepalive: true,
+        body: JSON.stringify({ name, phone, recoveryType, attribution: getStoredAttribution(), ...getSignupEntry(!!(window as any).__isPaymentModalOpen) }),
+      }).catch(() => {});
+    } catch {
+      // ignore
+    }
+  };
+
   const handleSendOtp = async (e: React.FormEvent) => {
     e.preventDefault();
     setFormTouched(true);
@@ -177,6 +192,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
 
     if (quickStep === 1) {
       if (name.trim().length > 0 && isPhoneValid && recoveryType !== "") {
+        saveStep1Lead();
         setFormTouched(false);
         setQuickStepMotion("forward");
         setQuickStep(2);
@@ -738,7 +754,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
           </div>
           
           <p className="text-[10px] sm:text-[11px] text-center text-slate-500 font-semibold mt-2 px-1 leading-relaxed">
-            By clicking submit, you agree to share these details with us for the purpose of contacting you regarding our services. Please read our <Link href="/privacy-policy" className="text-[#DC2626] hover:text-[#B91C1C] transition-colors">Privacy Policy</Link> for more details.
+            {quickStep === 1 ? "By continuing" : "By clicking submit"}, you agree to share these details with us for the purpose of contacting you regarding our services. Please read our <Link href="/privacy-policy" className="text-[#DC2626] hover:text-[#B91C1C] transition-colors">Privacy Policy</Link> for more details.
           </p>
           <p className="text-[10px] text-center text-slate-400 font-semibold mt-1">
             Payments are securely processed by PayU.
