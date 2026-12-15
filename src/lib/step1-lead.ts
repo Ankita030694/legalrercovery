@@ -1,8 +1,8 @@
 /**
- * Step 1 of the sign-up form (name, phone, what to recover) is saved to `contact_submissions`
- * under this source when the visitor presses "Continue". See /api/users/step1-lead.
+ * Step 1 of the sign-up form (name, phone, what to recover) is saved here when the visitor presses
+ * "Continue". Shown on the Conversion Funnel page (/authority/conversion-funnel) as its own panel.
+ *
+ * It is a separate collection on purpose: `pending_verification` and `pending_payment` feed the
+ * automated WhatsApp and email follow-ups, which need an email address. Nothing automated reads this one.
  */
-export const STEP1_LEAD_SOURCE = "signup-step1";
-
-/** How far a step 1 lead got afterwards, worked out when the team's list is loaded. */
-export type Step1LeadProgress = "step1_only" | "otp_step" | "payment_step" | "paid";
+export const STEP1_LEADS = "signup_step1_leads";

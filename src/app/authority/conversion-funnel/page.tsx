@@ -33,6 +33,7 @@ import {
 } from "lucide-react";
 import { ATTRIBUTION_CHANNELS, LeadAttribution } from "@/lib/attribution";
 import WhatsAppBotPanel from "./WhatsAppBotPanel";
+import Step1LeadsPanel from "./Step1LeadsPanel";
 
 const channelLabel = (channel: string) =>
   ATTRIBUTION_CHANNELS.find((c) => c.value === channel)?.label || channel;
@@ -777,6 +778,9 @@ export default function ConversionFunnel() {
 
       {/* ── WhatsApp chatbot progress ── */}
       <WhatsAppBotPanel />
+
+      {/* ── Sign-up form: filled the first screen, then left ── */}
+      <Step1LeadsPanel />
 
       {/* ── 6-Stage KPI Pipeline Bar (Click Any Stage to Filter) ── */}
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5 mb-8">
