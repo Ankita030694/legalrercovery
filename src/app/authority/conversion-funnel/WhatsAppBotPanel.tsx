@@ -44,6 +44,7 @@ interface BotData {
 }
 
 const GROWTH_PLAN_API_CALLS = 10_000;
+const COLLAPSED_KEY = "lr_funnel_whatsapp_panel_collapsed";
 
 function timeAgo(iso: string | null): string {
   if (!iso) return "—";
@@ -81,6 +82,26 @@ export default function WhatsAppBotPanel() {
   const [days, setDays] = useState(30);
   const [showAll, setShowAll] = useState(false);
   const [expanded, setExpanded] = useState<string | null>(null);
+  // Whole panel folded away or open; remembered on this browser
+  const [collapsed, setCollapsed] = useState(false);
+
+  useEffect(() => {
+    try {
+      setCollapsed(window.localStorage.getItem(COLLAPSED_KEY) === "1");
+    } catch {
+      // storage blocked: stay open
+    }
+  }, []);
+
+  const toggleCollapsed = () => {
+    const next = !collapsed;
+    setCollapsed(next);
+    try {
+      window.localStorage.setItem(COLLAPSED_KEY, next ? "1" : "0");
+    } catch {
+      // ignore
+    }
+  };
 
   const load = useCallback(async () => {
     setLoading(true);
@@ -128,18 +149,35 @@ export default function WhatsAppBotPanel() {
 
   return (
     <section className="mb-8 bg-white border border-slate-200/80 rounded-2xl p-5 sm:p-6 text-left">
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 mb-5">
+      <div className={`flex flex-col lg:flex-row lg:items-center justify-between gap-3 ${collapsed ? "" : "mb-5"}`}>
         <div>
-          <div className="flex items-center gap-2">
-            <MessageSquare className="w-5 h-5 text-emerald-600" />
+          <button
+            type="button"
+            onClick={toggleCollapsed}
+            aria-expanded={!collapsed}
+            aria-controls="whatsapp-bot-panel-body"
+            title={collapsed ? "Show the WhatsApp chatbot leads" : "Hide the WhatsApp chatbot leads"}
+            className="flex items-center gap-2 text-left cursor-pointer"
+          >
+            <MessageSquare className="w-5 h-5 text-emerald-600 shrink-0" />
             <h2 className="text-lg font-black text-[#111827]">WhatsApp chatbot</h2>
-          </div>
+            <span className="inline-flex items-center gap-1 text-[11px] font-black px-2.5 py-1 rounded-full border border-slate-200 bg-slate-50 text-slate-600">
+              {collapsed ? "Show" : "Hide"}
+              {collapsed ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronUp className="w-3.5 h-3.5" />}
+            </span>
+          </button>
           <p className="text-xs text-slate-500 font-semibold mt-1">
-            Where each person is in the sign-up bot. Updated from WATI every 30 minutes
-            {data?.sync.lastRunAt ? ` · last update ${timeAgo(data.sync.lastRunAt)}` : " · not updated yet"}.
+            {collapsed ? (
+              data ? `${data.total} ${data.total === 1 ? "person" : "people"} in the last ${data.days} days. Press Show to open the list.` : "Press Show to open the list."
+            ) : (
+              <>
+                Where each person is in the sign-up bot. Updated from WATI every 30 minutes
+                {data?.sync.lastRunAt ? ` · last update ${timeAgo(data.sync.lastRunAt)}` : " · not updated yet"}.
+              </>
+            )}
           </p>
         </div>
-        <div className="flex items-center gap-2 flex-wrap">
+        <div className={`flex items-center gap-2 flex-wrap ${collapsed ? "hidden" : ""}`}>
           <select
             value={days}
             onChange={(e) => setDays(Number(e.target.value))}
@@ -166,6 +204,7 @@ export default function WhatsAppBotPanel() {
         </div>
       </div>
 
+      <div id="whatsapp-bot-panel-body" className={collapsed ? "hidden" : ""}>
       {error && (
         <div className="mb-4 text-xs font-bold text-red-700 bg-red-50 border border-red-200 rounded-xl px-3 py-2">
           {error}
@@ -307,6 +346,7 @@ export default function WhatsAppBotPanel() {
           )}
         </>
       )}
+      </div>
     </section>
   );
 }
