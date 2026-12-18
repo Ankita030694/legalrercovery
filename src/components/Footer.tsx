@@ -55,6 +55,7 @@ const guideLinks = [
   { label: "Legal Notice for Recovery of Money Sample & Draft", href: "/legal-notice-for-recovery-of-money-sample" },
   { label: "How to Send a Legal Notice for Money Recovery in India", href: "/how-to-send-a-legal-notice-for-recovery-of-money-in-india" },
   { label: "How to Draft a Legal Notice for Money Recovery", href: "/how-to-draft-a-legal-notice-for-recovery-of-money" },
+  { label: "Online Legal Notice Services", href: "/online-legal-notice" },
   { label: "Send Legal Notice Online in India", href: "/send-legal-notice-online-india" },
   { label: "Legal Notice Categories & Directory in India", href: "/send-a-legal-notice" },
   { label: "Vakil Online Portal & Consultations", href: "/vakil-online" },

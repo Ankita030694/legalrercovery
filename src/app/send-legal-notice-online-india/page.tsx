@@ -2,11 +2,10 @@ import { Metadata } from "next";
 import SendLegalNoticeClient from "./SendLegalNoticeClient";
 
 export const metadata: Metadata = {
-  title: "Send a Legal Notice Online in India (Kaise Bheje): Steps",
+  title: "Send Legal Notice Online in India: Draft & Dispatch",
   description: "How to send a legal notice online: do you need a lawyer, drafting charges, Speed Post delivery and the 15-day notice period, step by step.",
   keywords: [
     "how to send legal notice to someone",
-    "online legal notice kaise bheje",
     "how to send legal notice in india",
     "legal notice drafting charges India",
     "advocate notice via speed post",
@@ -18,7 +17,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.legalrecovery.in/send-legal-notice-online-india',
   },
   openGraph: {
-    title: "Send a Legal Notice Online in India (Kaise Bheje): Steps",
+    title: "Send Legal Notice Online in India: Draft & Dispatch",
     description: "How to send a legal notice online: do you need a lawyer, drafting charges, Speed Post delivery and the 15-day notice period, step by step.",
     url: "https://www.legalrecovery.in/send-legal-notice-online-india",
     type: "article",
@@ -27,13 +26,13 @@ export const metadata: Metadata = {
         url: "https://www.legalrecovery.in/blog_money_recovery.png",
         width: 1200,
         height: 630,
-        alt: "Send a Legal Notice Online in India (Kaise Bheje): Steps",
+        alt: "Send Legal Notice Online in India: Draft & Dispatch",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Send a Legal Notice Online in India (Kaise Bheje): Steps",
+    title: "Send Legal Notice Online in India: Draft & Dispatch",
     description:
       "How to send a legal notice online: do you need a lawyer, drafting charges, Speed Post delivery and the 15-day notice period, step by step.",
     site: "@legalrecoveryin",

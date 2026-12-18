@@ -1448,6 +1448,7 @@ const STATIC_ROUTES: {
   { path: "/freelancer-payment-recovery-legal-options-india", changeFrequency: "weekly", priority: 0.85 },
   { path: "/how-freelancer-can-send-legal-notice-to-client-india", changeFrequency: "weekly", priority: 0.85 },
   { path: "/freelancer-consumer-forum-or-civil-court-case-india", changeFrequency: "weekly", priority: 0.85 },
+  { path: "/online-legal-notice", changeFrequency: "weekly", priority: 0.9 },
   { path: "/send-legal-notice-online-india", changeFrequency: "weekly", priority: 0.85 },
   { path: "/freelancer-payment-recovery-guide", changeFrequency: "weekly", priority: 0.85 },
   { path: "/how-to-recover-unpaid-salary-legally", changeFrequency: "weekly", priority: 0.85 },

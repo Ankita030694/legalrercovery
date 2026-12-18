@@ -1152,7 +1152,7 @@ export default function FlipkartRefundComplaintPage() {
                 </Link>
                 <span>•</span>
                 <Link
-                  href="/send-legal-notice-online-india"
+                  href="/online-legal-notice"
                   className="text-[#DC2626] hover:underline font-medium"
                 >
                   Serving a fact-verified online legal notice

@@ -46,18 +46,6 @@ const faqs = [
     answer: "At LegalRecovery, we follow a transparent, flat-pricing model for online legal notices. Unlike traditional law firms that charge hourly consultation rates, our online process includes fact verification by our team, preparation of the notice, digital dispatch via email and WhatsApp, and real-time tracking updates, all for a single, upfront flat fee. Speed Post is optional and charged separately per party. The full price breakdown is on our legal notice charges page. This makes professional legal notices accessible to individuals, startups, and small businesses alike."
   },
   {
-    question: "How can I check or track a legal notice online in India?",
-    answer: "It depends on what kind of notice it is. For an advocate's legal notice sent before a case, track the physical copy with its 13-digit India Post Speed Post or Registered Post consignment number (for example EDxxxxxxxxxIN) on the India Post website, and check the WhatsApp or email copy for delivery and read receipts. If you have received a court summons or judicial notice, verify it on the official e-Courts Services portal (services.ecourts.gov.in) using the CNR number, case number or party name. If you are unsure whether a notice you received is genuine, check the advocate's enrolment number with the State Bar Council."
-  },
-  {
-    question: "What is a Section 63 BSA certificate and when do I need it for an online notice?",
-    answer: "The Bharatiya Sakshya Adhiniyam, 2023 (BSA) replaced the Indian Evidence Act, 1872 and governs electronic evidence. Section 63 of the BSA (previously Section 65B) requires that an electronic record, such as WhatsApp screenshots, blue ticks or email delivery logs, be filed with a signed certificate confirming that the device was working properly and the records were not altered. You need it when you rely on WhatsApp or email delivery as proof of service in court. Without it, the court can refuse to accept the electronic proof."
-  },
-  {
-    question: "Can a criminal notice under the BNSS be served only on WhatsApp?",
-    answer: "No. The Supreme Court has held that in criminal matters electronic service cannot replace the physical modes of service the statute prescribes. Notices such as those under Section 35 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (which replaced Section 41A CrPC) must be served in person or by post. WhatsApp and email service is useful for civil, pre-litigation legal notices like money recovery demands, ideally alongside Speed Post."
-  },
-  {
     question: "Can I recover the cost of the legal notice from the other side?",
     answer: "Often, yes. Your notice can demand that the recipient pay the cost of drafting and sending it along with the principal amount. If the matter goes to court, Section 35 of the Code of Civil Procedure gives the court discretion to award costs to the winning party, which can include the cost of the notice where the other side's default forced you to sue."
   },
@@ -370,7 +358,7 @@ export default function SendLegalNoticeClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">3. Step-by-Step Procedure to Draft Online</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Drafting a legal notice requires a high degree of precision. Any factual error, incorrect date, or vague allegation can be exploited by the recipient&apos;s legal counsel if the matter reaches a court. At LegalRecovery, we have streamlined the online drafting process into a simple, secure workflow that ensures maximum legal accuracy:
+                      Drafting a legal notice requires a high degree of precision. Any factual error, incorrect date, or vague allegation can be exploited by the recipient&apos;s legal counsel if the matter reaches a court. At LegalRecovery, we have streamlined the online drafting process into a simple, secure workflow that ensures maximum legal accuracy. For what the service covers and how electronic service holds up in court, see our <Link href="/online-legal-notice" className="text-[#DC2626] hover:underline font-medium">online legal notice services</Link> page. The steps are:
                     </p>
                     <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 space-y-6 text-sm text-slate-650">
                       <div>

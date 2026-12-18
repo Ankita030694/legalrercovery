@@ -3717,6 +3717,13 @@ export const ALL_SITEMAP_PAGES: SitemapItem[] = [
     timestamp: 1793001500000,
   },
   {
+    title: "Online Legal Notice Services in India",
+    href: "/online-legal-notice",
+    category: "Guides",
+    date: "25 Oct 2026",
+    timestamp: 1792915200000,
+  },
+  {
     title: "Send Legal Notice Online in India (Statutory Procedure)",
     href: "/send-legal-notice-online-india",
     category: "Guides",

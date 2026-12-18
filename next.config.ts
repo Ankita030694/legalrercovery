@@ -180,12 +180,9 @@ const nextConfig: NextConfig = {
         destination: "/is-an-email-or-whatsapp-message-considered-a-valid-legal-notice-in-indian-courts",
         permanent: true,
       },
-      // "Send legal notice online" cluster (consolidated 2026-11-21): one page for the head term.
-      {
-        source: "/online-legal-notice",
-        destination: "/send-legal-notice-online-india",
-        permanent: true,
-      },
+      // Head-term cluster. /online-legal-notice is the service page ("online legal notice");
+      // /send-legal-notice-online-india is the how-to-send page. The 2026-11-21 merge of the
+      // two was reversed on 2026-12-18 after the head terms dropped from ~pos 9 to ~pos 50.
       {
         source: "/online-lawyer-to-send-legal-notice",
         destination: "/send-legal-notice-online-india",
@@ -193,7 +190,7 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/legal-notice-online",
-        destination: "/send-legal-notice-online-india",
+        destination: "/online-legal-notice",
         permanent: true,
       },
       {
