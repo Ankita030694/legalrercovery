@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { trackMetaEvent } from "@/lib/metaPixel";
+import { trackClarityEvent } from "@/lib/clarity";
 import { buildWhatsAppStartUrl, showsWhatsAppButton } from "@/lib/whatsapp-chat";
 
 /** Floating "Chat on WhatsApp" button on the pages listed in lib/whatsapp-chat.ts. */
@@ -15,9 +16,10 @@ export default function WhatsAppChatButton() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Legal Recovery on WhatsApp"
-      onClick={() =>
-        trackMetaEvent("Contact", { content_name: "WhatsApp chat button", content_category: pathname })
-      }
+      onClick={() => {
+        trackMetaEvent("Contact", { content_name: "WhatsApp chat button", content_category: pathname });
+        trackClarityEvent("whatsapp_button_click");
+      }}
       className="fixed right-4 sm:right-6 z-[35] flex items-center gap-2 rounded-full bg-[#25D366] hover:bg-[#1EBE5A] text-white font-bold text-sm pl-3.5 pr-4 py-3 shadow-lg shadow-black/15 transition-colors focus:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/40"
       // --sticky-cta-offset is set by the sign-up bar (TimedPopupModal) while it is showing.
       style={{ bottom: "calc(1.25rem + var(--sticky-cta-offset, 0px) + env(safe-area-inset-bottom, 0px))" }}

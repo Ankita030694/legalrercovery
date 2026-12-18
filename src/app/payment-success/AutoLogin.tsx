@@ -2,6 +2,7 @@
 import { useEffect, useRef } from "react";
 import { signIn } from "next-auth/react";
 import { markOnce, trackMetaEvent, waitForMetaPixel } from "@/lib/metaPixel";
+import { trackClarityEvent } from "@/lib/clarity";
 
 export type PurchaseInfo = {
   value: number;
@@ -30,6 +31,8 @@ export default function AutoLogin({
     attempted.current = true;
 
     (async () => {
+      trackClarityEvent("payment_success");
+
       // ── Meta Pixel: Purchase (deduped by txnid across refreshes; eventID dedupes in Meta) ──
       if (txnid && purchase && purchase.value > 0 && markOnce(`purchase_${txnid}`)) {
         const loaded = await waitForMetaPixel(2500);

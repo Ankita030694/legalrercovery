@@ -4,6 +4,7 @@ import React, { useEffect } from "react";
 import { X } from "lucide-react";
 import { RecoveryForm } from "./RecoveryForm";
 import { captureSignupEntryOnOpen } from "@/lib/signupEntry";
+import { trackClarityEvent } from "@/lib/clarity";
 
 interface PaymentModalProps {
   isOpen: boolean;
@@ -16,6 +17,7 @@ export const PaymentModal = ({ isOpen, onClose }: PaymentModalProps) => {
   useEffect(() => {
     if (isOpen) {
       captureSignupEntryOnOpen();
+      trackClarityEvent("signup_form_opened");
       document.body.style.overflow = 'hidden';
       if (typeof window !== "undefined") {
         (window as any).__isPaymentModalOpen = true;

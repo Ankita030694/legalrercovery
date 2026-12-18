@@ -7,6 +7,7 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { ObjectId } from "mongodb";
 
 export const metadata: Metadata = {
+  title: { absolute: "My Dashboard | Legal Recovery" },
   robots: {
     index: false,
     follow: false,

@@ -8,6 +8,7 @@ import { User, Mail, Phone, MapPin, CheckCircle, AlertCircle, Loader2, Shield, A
 import { fetchWithRetry } from "@/lib/fetchWithRetry";
 import { RECOVERY_TYPES } from "@/lib/recoveryTypes";
 import { trackMetaEvent } from "@/lib/metaPixel";
+import { setClarityTag, tagClarityLead, trackClarityEvent } from "@/lib/clarity";
 import { getStoredAttribution } from "@/lib/attribution";
 import { getSignupEntry } from "@/lib/signupEntry";
 import { PhysicalDispatchChoice } from "@/components/PhysicalDispatchChoice";
@@ -98,6 +99,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
       });
 
       document.body.appendChild(form);
+      trackClarityEvent("signup_payment_redirect");
       // Use prototype.submit to guarantee execution regardless of any input field names
       HTMLFormElement.prototype.submit.call(form);
     } catch (err) {
@@ -193,6 +195,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
     if (quickStep === 1) {
       if (name.trim().length > 0 && isPhoneValid && recoveryType !== "") {
         saveStep1Lead();
+        trackClarityEvent("signup_details_saved");
         setFormTouched(false);
         setQuickStepMotion("forward");
         setQuickStep(2);
@@ -220,6 +223,8 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
 
       if (data.pendingId) {
         setPendingId(data.pendingId);
+        tagClarityLead(data.pendingId);
+        trackClarityEvent("signup_otp_sent");
         setStep(2); // Transition to OTP Verification step
         setResendCooldown(60); // 60s cooldown
 
@@ -338,6 +343,9 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
         setIsSubmitting(false);
         return;
       }
+
+      setClarityTag("signup_user", data.isExistingUser ? "existing" : "new");
+      trackClarityEvent("signup_otp_verified");
 
       // ── EXISTING USER DETECTED ──
       if (data.isExistingUser) {
