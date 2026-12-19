@@ -26,7 +26,7 @@ export default function Section43bhNoticeCTA({ variant = 'primary' }: Section43b
               Buyer Holding Your MSE Invoice Past 15 / 45 Days?
             </p>
             <p className="text-xs text-slate-300 max-w-xl leading-relaxed">
-              Serve a fact-verified statutory notice citing Income-tax Act Section 43B(h) (100% expense disallowance), Form 3CD Clause 22 disclosure, and MSMED Act Section 16 (3× RBI Bank Rate compound interest) to the buyer&apos;s Directors and CFO.
+              Serve an advocate-drafted statutory notice citing Income-tax Act Section 43B(h) (100% expense disallowance), Form 3CD Clause 22 disclosure, and MSMED Act Section 16 (3× RBI Bank Rate compound interest) to the buyer&apos;s Directors and CFO.
             </p>
           </div>
           <button

@@ -158,28 +158,7 @@ const jsonLd = {
         "price": "999",
         "availability": "https://schema.org/InStock",
         "priceValidUntil": "2027-12-31"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "127"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Gupta"
-          },
-          "reviewBody": "Sent a legal notice to Flipkart for a wrong phone delivery. I got my full refund within 12 days. The team verified the facts and prepared a very strong notice."
-        }
-      ]
+      }
     }
   ]
 };
@@ -633,7 +612,7 @@ export default function WrongProductDeliveredClient() {
                 <img src="/lrlogo.svg" alt="LegalRecovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-10 max-w-3xl font-medium">
-                Legal Recovery is India&apos;s trusted consumer protection and legal tech platform. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled 15,000+ people on consumer disputes, defective products, and e-commerce frauds. Legal Recovery focuses on fast out-of-court settlements through fact-verified legal notices.
+                Legal Recovery is India&apos;s trusted consumer protection and legal tech platform. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled 15,000+ people on consumer disputes, defective products, and e-commerce frauds. Legal Recovery focuses on fast out-of-court settlements through advocate-drafted legal notices.
               </p>
 
               <div className="border-t border-slate-100 pt-10">

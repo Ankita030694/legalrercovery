@@ -187,7 +187,7 @@ const FAQS = [
   {
     question: "How does LegalRecovery assist recruitment consultancies facing multiple backdoor hiring defaults?",
     answer:
-      "LegalRecovery provides a dedicated institutional recovery desk for recruitment agencies and executive search firms. Agencies upload disputed placements via CSV or self-serve portal. Our team cross-checks candidate employment data, prepares fact-verified statutory notices incorporating Section 63 BSA electronic evidence certificates, dispatches notices via Speed Post RPAD and email/WhatsApp, and initiates nationwide Summary Suits under Order XXXVII CPC or MSME Samadhaan arbitrations to enforce immediate financial settlement.",
+      "LegalRecovery provides a dedicated institutional recovery desk for recruitment agencies and executive search firms. Agencies upload disputed placements via CSV or self-serve portal. Our team cross-checks candidate employment data, prepares advocate-drafted statutory notices incorporating Section 63 BSA electronic evidence certificates, dispatches notices via Speed Post RPAD and email/WhatsApp, and initiates nationwide Summary Suits under Order XXXVII CPC or MSME Samadhaan arbitrations to enforce immediate financial settlement.",
   },
 ];
 
@@ -778,7 +778,7 @@ export default function BackdoorHiringPlacementFeeRecoveryPage() {
                     <span className="w-5 h-5 rounded-full bg-red-600 text-white flex items-center justify-center text-[10px] font-bold">4</span>
                     <span className="text-xs font-bold text-red-300 uppercase">Stage 4 &bull; Statutory Legal Notice</span>
                   </div>
-                  <p className="text-xs text-slate-200">Serve a fact-verified Legal Notice via Speed Post RPAD and email citing Contract Act s.70 (Quantum Meruit) and s.73 breach damages.</p>
+                  <p className="text-xs text-slate-200">Serve an advocate-drafted Legal Notice via Speed Post RPAD and email citing Contract Act s.70 (Quantum Meruit) and s.73 breach damages.</p>
                 </div>
                 <div className="p-4 rounded-xl bg-slate-900 text-white border border-slate-800">
                   <div className="flex items-center gap-2 mb-1.5">
@@ -1033,7 +1033,7 @@ export default function BackdoorHiringPlacementFeeRecoveryPage() {
                 </h2>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 mb-6">
-                Corporate legal departments routinely rely on predictable boilerplate objections. Here is how our fact-verified recovery notices neutralize each defense upfront:
+                Corporate legal departments routinely rely on predictable boilerplate objections. Here is how our advocate-drafted recovery notices neutralize each defense upfront:
               </p>
 
               <div className="overflow-x-auto rounded-xl border border-slate-200 shadow-xs">

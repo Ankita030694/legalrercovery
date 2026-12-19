@@ -451,7 +451,7 @@ const FAQS = [
     question:
       "Can a hospital or diagnostic chain test LegalRecovery.in on one unpaid case before onboarding CSV batches?",
     answer:
-      "Yes. Under our dual-track onboarding model, hospital Medical Superintendents, clinic founders, or RCM heads can pilot a single overdue post-discharge file, stop-payment cheque, or diagnostic ledger for ₹999 via the self-serve intake form. After reviewing the fact-verified notice, Section 63 BSA 2023 server certificate, and Speed Post RPAD tracking proof, institutions can onboard 10 to 10,000+ receivables in bulk via CSV and Representee mandates.",
+      "Yes. Under our dual-track onboarding model, hospital Medical Superintendents, clinic founders, or RCM heads can pilot a single overdue post-discharge file, stop-payment cheque, or diagnostic ledger for ₹999 via the self-serve intake form. After reviewing the advocate-drafted notice, Section 63 BSA 2023 server certificate, and delivery proof (Speed Post RPAD tracking if you add it), institutions can onboard 10 to 10,000+ receivables in bulk via CSV and Representee mandates.",
   },
 ];
 
@@ -1076,7 +1076,7 @@ export default function HospitalsDoctorsHealthcareRecoveryPage() {
                   05
                 </span>
                 <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug">
-                  Fact-Verified Discharge Desk, TPA Batch &amp; Representee Vault
+                  Advocate-Drafted Discharge Desk, TPA Batch &amp; Representee Vault
                 </h2>
               </div>
 

@@ -32,7 +32,7 @@ const COHORT_SCENARIOS: CohortScenario[] = [
       {
         step: "Day 15–30 DPD: Automated Advocate Email + WhatsApp Blue-Tick Notice",
         detail:
-          "Dispatch fact-verified demand notice carrying a borrower-specific QR/UPI settlement link and explicit 30-day Credit Bureau (CIBIL/Experian/CRIF/Equifax) DPD reporting schedule.",
+          "Dispatch advocate-drafted demand notice carrying a borrower-specific QR/UPI settlement link and explicit 30-day Credit Bureau (CIBIL/Experian/CRIF/Equifax) DPD reporting schedule.",
       },
       {
         step: "Day 31–45 DPD: CIC Pre-Adverse Escalation & Lok Adalat Screening",

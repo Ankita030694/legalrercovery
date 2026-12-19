@@ -48,7 +48,7 @@ export default function HospitalsHubCTA() {
               Test 1 Live Overdue Patient, Doctor or Clinic Case
             </p>
             <p className="text-xs text-slate-300 leading-relaxed mb-4">
-              Fact-verified demand notice citing Article-21 compliant discharge undertakings,
+              Advocate-drafted demand notice citing Article-21 compliant discharge undertakings,
               Section 138 NI Act, or Section 73 Contract Act—served simultaneously via Email,
               WhatsApp, and Speed Post RPAD with BSA 2023 s.63 proof.
             </p>

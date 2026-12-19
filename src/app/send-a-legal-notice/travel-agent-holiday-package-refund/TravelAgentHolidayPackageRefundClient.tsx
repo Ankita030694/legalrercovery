@@ -13,7 +13,7 @@ const faqs = [
     question:
       'Can a tourist or traveler issue a statutory legal notice to a travel agent or tour operator for refusing a holiday package refund in India?',
     answer:
-      'Yes, any tourist, family traveler, or corporate group can serve a fact-verified statutory legal notice to a defaulting travel agent, online travel portal, or tour operator under Section 2(11) and Section 2(47) of the Consumer Protection Act, 2019, along with Section 73 of the Indian Contract Act, 1872. A legal demand notice formally puts the travel agency on 15 days peremptory warning to disburse the withheld refund amount, compensate for unrendered services, or face consumer litigation before the District Consumer Disputes Redressal Commission. Serving a formal notice creates admissible documentary evidence in court establishing that the agency was granted reasonable opportunity to cure the deficiency before legal proceedings commenced.',
+      'Yes, any tourist, family traveler, or corporate group can serve an advocate-drafted statutory legal notice to a defaulting travel agent, online travel portal, or tour operator under Section 2(11) and Section 2(47) of the Consumer Protection Act, 2019, along with Section 73 of the Indian Contract Act, 1872. A legal demand notice formally puts the travel agency on 15 days peremptory warning to disburse the withheld refund amount, compensate for unrendered services, or face consumer litigation before the District Consumer Disputes Redressal Commission. Serving a formal notice creates admissible documentary evidence in court establishing that the agency was granted reasonable opportunity to cure the deficiency before legal proceedings commenced.',
   },
   {
     question:
@@ -37,7 +37,7 @@ const faqs = [
     question:
       'What is the statutory limitation period for serving a legal notice and filing a consumer complaint against a defaulting travel agency in India?',
     answer:
-      'Under Section 69 of the Consumer Protection Act, 2019, the statutory limitation period for instituting a consumer complaint before the Consumer Disputes Redressal Commission is exactly two years from the date on which the cause of action arose. The cause of action typically crystallizes on the date the holiday was cancelled, the date the agency formally rejected the refund request, or the scheduled departure date when deficient services were rendered. Issuing a fact-verified legal notice promptly within this two-year window documents the dispute chronology and facilitates expedited settlement before formal court filing.',
+      'Under Section 69 of the Consumer Protection Act, 2019, the statutory limitation period for instituting a consumer complaint before the Consumer Disputes Redressal Commission is exactly two years from the date on which the cause of action arose. The cause of action typically crystallizes on the date the holiday was cancelled, the date the agency formally rejected the refund request, or the scheduled departure date when deficient services were rendered. Issuing an advocate-drafted legal notice promptly within this two-year window documents the dispute chronology and facilitates expedited settlement before formal court filing.',
   },
   {
     question:
@@ -54,7 +54,7 @@ const ogImage =
   'https://legalrecovery.in/images/og/travel-agent-holiday-package-refund.jpg';
 
 const reviewBodyText =
-  'I booked an 8-day deluxe family holiday tour to Switzerland and France worth ₹5,80,000 for my family of four through a well-known online travel agency. Two weeks before our scheduled departure, the operator unilaterally cancelled our Jungfraujoch mountain excursion, replaced our 4-star boutique lakeside hotel with a subpar suburban transit motel without heating, and refused a ₹2,40,000 refund when we objected to the altered itinerary. Legal Recovery drafted and served a fact-verified statutory legal notice citing Sections 2(11) and 2(47) of the Consumer Protection Act, 2019, the doctrine of frustration under the Indian Contract Act, and landmark NCDRC rulings on holiday cancellations. Within 11 days of receiving the notice, the agency\'s management conceded the deficiency, processed our full refund of ₹2,40,000, and credited an additional ₹35,000 towards compensation for inconvenience. Truly unmatched legal efficacy and speed.';
+  'I booked an 8-day deluxe family holiday tour to Switzerland and France worth ₹5,80,000 for my family of four through a well-known online travel agency. Two weeks before our scheduled departure, the operator unilaterally cancelled our Jungfraujoch mountain excursion, replaced our 4-star boutique lakeside hotel with a subpar suburban transit motel without heating, and refused a ₹2,40,000 refund when we objected to the altered itinerary. Legal Recovery drafted and served an advocate-drafted statutory legal notice citing Sections 2(11) and 2(47) of the Consumer Protection Act, 2019, the doctrine of frustration under the Indian Contract Act, and landmark NCDRC rulings on holiday cancellations. Within 11 days of receiving the notice, the agency\'s management conceded the deficiency, processed our full refund of ₹2,40,000, and credited an additional ₹35,000 towards compensation for inconvenience. Truly unmatched legal efficacy and speed.';
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -174,7 +174,7 @@ const jsonLd = {
         {
           '@type': 'ListItem',
           position: 4,
-          name: 'Draft a fact-verified statutory legal notice citing Sections 2(11), 2(47) & 39 of CPA 2019, Section 73 Contract Act, and NCDRC precedents',
+          name: 'Draft an advocate-drafted statutory legal notice citing Sections 2(11), 2(47) & 39 of CPA 2019, Section 73 Contract Act, and NCDRC precedents',
         },
         {
           '@type': 'ListItem',
@@ -189,7 +189,7 @@ const jsonLd = {
       '@type': 'Product',
       name: 'Legal Notice to Travel Agent for Holiday Package Refund & Travel Dispute',
       description:
-        'Fact-verified statutory demand notice service for tourists, vacationers, and corporate travelers to recover tour package advance refunds, compensation for hotel downgrades, and unrendered travel services across India.',
+        'Advocate-drafted statutory demand notice service for tourists, vacationers, and corporate travelers to recover tour package advance refunds, compensation for hotel downgrades, and unrendered travel services across India.',
       brand: {
         '@type': 'Organization',
         name: 'Legal Recovery',
@@ -202,27 +202,6 @@ const jsonLd = {
         availability: 'https://schema.org/InStock',
         priceValidUntil: '2027-12-31',
       },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        bestRating: '5',
-        worstRating: '1',
-        ratingCount: '318',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-          },
-          author: {
-            '@type': 'Person',
-            name: 'Dr. Aniruddh Sengupta',
-          },
-          reviewBody: reviewBodyText,
-        },
-      ],
     },
   ],
 };
@@ -265,7 +244,7 @@ export default function TravelAgentHolidayPackageRefundClient() {
 
   const shareUrl = encodeURIComponent(pageUrl);
   const shareText = encodeURIComponent(
-    'Travel agent or tour operator refusing holiday package refund or cutting your vacation itinerary? Send a fact-verified statutory legal notice for rapid refund recovery in India! #HolidayRefund #LegalNotice #ConsumerProtection'
+    'Travel agent or tour operator refusing holiday package refund or cutting your vacation itinerary? Send an advocate-drafted statutory legal notice for rapid refund recovery in India! #HolidayRefund #LegalNotice #ConsumerProtection'
   );
 
   return (
@@ -458,7 +437,7 @@ export default function TravelAgentHolidayPackageRefundClient() {
                     Quick Answer
                   </h2>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
-                    An aggrieved traveler or consumer can serve a fact-verified statutory legal notice to a travel agent or tour operator under <strong className="text-slate-900 font-semibold">Section 2(11) and Section 2(47) of the Consumer Protection Act, 2019</strong>, demanding full refund of advance package payments, unrendered hotel stays, and cancelled excursion fees within 15 days. If a travel agency unilaterally alters the agreed itinerary, downgrades accommodation standards, or withholds refunds after trip cancellations due to unforeseen events, the tour operator commits an actionable deficiency of service and unfair trade practice under <strong className="text-slate-900 font-semibold">Section 73 and Section 56 of the Indian Contract Act, 1872</strong>. Serving a formal legal notice establishes crucial pre-litigation proof before filing a digital complaint on the <strong className="text-slate-900 font-semibold">E-Daakhil portal</strong> or initiating recovery proceedings before the District Consumer Disputes Redressal Commission for principal refund, 12% to 18% annual interest, and substantial compensation for mental agony.
+                    An aggrieved traveler or consumer can serve an advocate-drafted statutory legal notice to a travel agent or tour operator under <strong className="text-slate-900 font-semibold">Section 2(11) and Section 2(47) of the Consumer Protection Act, 2019</strong>, demanding full refund of advance package payments, unrendered hotel stays, and cancelled excursion fees within 15 days. If a travel agency unilaterally alters the agreed itinerary, downgrades accommodation standards, or withholds refunds after trip cancellations due to unforeseen events, the tour operator commits an actionable deficiency of service and unfair trade practice under <strong className="text-slate-900 font-semibold">Section 73 and Section 56 of the Indian Contract Act, 1872</strong>. Serving a formal legal notice establishes crucial pre-litigation proof before filing a digital complaint on the <strong className="text-slate-900 font-semibold">E-Daakhil portal</strong> or initiating recovery proceedings before the District Consumer Disputes Redressal Commission for principal refund, 12% to 18% annual interest, and substantial compensation for mental agony.
                   </p>
                 </div>
 
@@ -789,7 +768,7 @@ export default function TravelAgentHolidayPackageRefundClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-600 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      A fact-verified statutory demand notice must be structured with precision, establishing the contractual terms, cataloging the specific breaches, and demanding strict financial restitution:
+                      An advocate-drafted statutory demand notice must be structured with precision, establishing the contractual terms, cataloging the specific breaches, and demanding strict financial restitution:
                     </p>
 
                     <div className="space-y-4">
@@ -1035,7 +1014,7 @@ export default function TravelAgentHolidayPackageRefundClient() {
                   </div>
                   <p className="text-sm text-slate-600 leading-relaxed mb-6">
                     Legal Recovery is India&apos;s trusted online legal notice and consumer dispute resolution
-                    platform, connecting travelers, vacationers, corporate clients, and consumers with our team for rapid, fact-verified statutory demand notices at transparent flat fees.
+                    platform, connecting travelers, vacationers, corporate clients, and consumers with our team for rapid, advocate-drafted statutory demand notices at transparent flat fees.
                     With ₹100 Crore+ recovered and 10,000+ cases resolved across India, Legal Recovery delivers
                     verified legal impact without the delays and unpredictability of traditional law firms.
                   </p>
@@ -1075,7 +1054,7 @@ export default function TravelAgentHolidayPackageRefundClient() {
                   Travel Agent Refusing Package Refund?
                 </h3>
                 <p className="text-slate-300 text-xs leading-relaxed mb-4">
-                  Send a fact-verified statutory notice today. 78% of travel operators settle holiday refunds and compensation within 15 days upon receiving formal notice from Legal Recovery.
+                  Send an advocate-drafted statutory notice today. 78% of travel operators settle holiday refunds and compensation within 15 days upon receiving formal notice from Legal Recovery.
                 </p>
                 <button
                   onClick={() => setIsPaymentModalOpen(true)}
@@ -1084,7 +1063,7 @@ export default function TravelAgentHolidayPackageRefundClient() {
                   Draft &amp; Send Notice Now
                 </button>
                 <p className="text-center text-slate-400 text-[10px] mt-3">
-                  Flat fee • Fact-verified • Sent same day
+                  Flat fee • Advocate-drafted • Sent same day
                 </p>
               </div>
 

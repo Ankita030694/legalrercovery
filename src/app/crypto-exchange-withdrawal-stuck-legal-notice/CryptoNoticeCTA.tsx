@@ -65,7 +65,7 @@ export default function CryptoNoticeCTA({
                 </button>
                 <div className="text-center sm:text-left">
                   <p className="text-xs font-semibold text-slate-200">
-                    Fact-Verified Notice from ₹{basePrice}
+                    Advocate-Drafted Notice from ₹{basePrice}
                   </p>
                   <p className="text-[11px] text-slate-400">
                     Drafted &amp; dispatched within 24–48 working hours
@@ -84,7 +84,7 @@ export default function CryptoNoticeCTA({
                 Break the Support Ticket Loop with a Formal Legal Notice
               </h4>
               <p className="text-xs sm:text-sm text-slate-600 mt-1 max-w-xl">
-                Cryptocurrency platforms routinely ignore customer support tickets. A fact-verified demand notice places the exchange management on notice under the Consumer Protection Act and Bharatiya Nagarik Suraksha Sanhita.
+                Cryptocurrency platforms routinely ignore customer support tickets. An advocate-drafted demand notice places the exchange management on notice under the Consumer Protection Act and Bharatiya Nagarik Suraksha Sanhita.
               </p>
             </div>
             <button

@@ -137,86 +137,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "670"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Sengupta"
-      },
-      "reviewBody": "My previous company deducted PF from my salary for 8 months but never deposited it in my UAN. LegalRecovery drafted a formal notice citing BNS Criminal Breach of Trust. Within 15 days of receiving the notice, the directors cleared all the backlog in my EPFO portal. Saved my retirement funds!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Kiran Nair"
-      },
-      "reviewBody": "After resigning, my startup refused to clear my 1 year of pending PF deposits. LegalRecovery helped me file a detailed grievance on the EPFiGMS portal and served a legal notice to the founders. The EPFO initiated an inquiry, and the company deposited my dues with interest. Exceptional legal support!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Madhuri Joshi"
-      },
-      "reviewBody": "A software firm withheld my PF and relieving documents because I raised a voice against delayed salaries. LegalRecovery's notice made them realize they face up to 3 years in jail for PF default. HR released the relieving letter and deposited all PF arrears within a week."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Abhishek Goel"
-      },
-      "reviewBody": "Highly professional legal tech platform. They audited my salary slips, calculated the exact PF default, and prepared my petition. The EPFO Commissioner issued bank attachment notices, and my employer finally cleared the dues. Highly recommended!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Srinivas Murthy"
-      },
-      "reviewBody": "I had a complicated PF dispute with an employer who claimed my CTC structure didn't cover PF. LegalRecovery analyzed the contract, cited the EPF Act applicability limits, and sent a strong notice. The company processed the backlog without any litigation."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Ritu Malhotra"
-      },
-      "reviewBody": "The best service for employee rights. They handled my unpaid PF and gratuity dues simultaneously. Their legal notice reached the corporate directors and board members, prompting them to clear my entire FNF dues within 12 days. Very grateful!"
-    }
-  ]
+  }
 };
 
 export default function PfAmountClient() {
@@ -579,7 +500,7 @@ export default function PfAmountClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">Serving Legal Notice</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      When informal follow-ups and escalation emails fail to yield results, serving a formal <strong>Legal Notice</strong> is the next logical step. A legal notice is a structured, fact-verified communication sent to the developer, declaring the builder&apos;s default, demanding a full refund within a specific window (usually 15 days), and detailing the civil and criminal actions that will be initiated if they fail to comply.
+                      When informal follow-ups and escalation emails fail to yield results, serving a formal <strong>Legal Notice</strong> is the next logical step. A legal notice is a structured, advocate-drafted communication sent to the developer, declaring the builder&apos;s default, demanding a full refund within a specific window (usually 15 days), and detailing the civil and criminal actions that will be initiated if they fail to comply.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the facts of your case. We highlight the developer&apos;s violations under RERA, the Consumer Protection Act, and the Indian Contract Act. The notice is digitally dispatched via verified email and WhatsApp to the builder&apos;s corporate office. Crucially, we copy the notice to the personal residential addresses of the company&apos;s active directors. This personal delivery pierces the corporate veil, signaling to the management that they can be held personally liable for the company&apos;s defaults.
@@ -709,7 +630,7 @@ export default function PfAmountClient() {
                       LegalRecovery is India&apos;s leading tech-enabled recovery platform. We combine fact verification by our team with advanced workflow automation to deliver unmatched speed, transparency, and resolution rates. Here is what sets us apart:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Quality:</strong> Our team verifies your case facts, and your notice is prepared with precise statutory citations tailored to those facts.</li>
+                      <li><strong>Advocate-Drafted Quality:</strong> Our team verifies your case facts, and your notice is prepared with precise statutory citations tailored to those facts.</li>
                       <li><strong>VC/Director Escalation:</strong> We do not just email HR. We dispatch physical registered letters to the registered company office and personal residences of all active directors, maximizing pressure.</li>
                       <li><strong>Digital Dashboard:</strong> Track the drafting progress, post dispatch tracking, and delivery status of your legal notices in real-time from your secure client dashboard.</li>
                       <li><strong>Transparent Flat Pricing:</strong> No hourly bills, no retention fee surprises. You pay a single transparent flat fee for the entire notice pipeline.</li>

@@ -724,7 +724,7 @@ export default function HandlingContinuousDefaultersPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve Fact-Verified Statutory Legal Demand Notice
+                        Serve Advocate-Drafted Statutory Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         Engage a banking recovery advocate to draft and dispatch a formal statutory legal demand notice granting 15 calendar days to discharge outstanding dues in full. Dispatched via Registered Speed Post with Acknowledgment Due (RPAD) and Section 63 BSA-certified electronic mail, the notice invokes Order 37 CPC and Section 25 PSSA, establishing non-compliance.

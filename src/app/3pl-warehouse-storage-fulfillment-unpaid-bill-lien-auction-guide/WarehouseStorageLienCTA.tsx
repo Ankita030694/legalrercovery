@@ -56,7 +56,7 @@ export default function WarehouseStorageLienCTA({
                     Test 1 Live Overdue Case Now (₹{basePrice})
                   </p>
                   <p className="text-xs text-slate-300 leading-relaxed mb-4">
-                    Fact-verified 15-Day Statutory Bailee Lien &amp; Intended Public Auction Notice under Section 170 Indian Contract Act and Order XXXVII CPC. Dispatched simultaneously via Speed Post RPAD, WhatsApp &amp; Email with cryptographic BSA 2023 Section 63 delivery certificates.
+                    Advocate-drafted 15-Day Statutory Bailee Lien &amp; Intended Public Auction Notice under Section 170 Indian Contract Act and Order XXXVII CPC. Dispatched simultaneously via Speed Post RPAD, WhatsApp &amp; Email with cryptographic BSA 2023 Section 63 delivery certificates.
                   </p>
                 </div>
 

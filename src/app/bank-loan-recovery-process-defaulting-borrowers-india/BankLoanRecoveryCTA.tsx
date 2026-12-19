@@ -31,7 +31,7 @@ export default function BankLoanRecoveryCTA({
                 Accelerate NPA Recovery Across Secured &amp; Unsecured Portfolios
               </h3>
               <p className="text-slate-300 text-xs sm:text-sm md:text-base leading-relaxed mb-6">
-                Onboard with our institutional recovery desk for loan portfolio recovery. We support Scheduled Commercial Banks, Regional Rural Banks, NBFCs, and FinTech lenders across India with fact-verified pre-litigation notices ahead of SARFAESI Section 13(2)/13(4) actions, DRT Original Applications, Section 138 NI Act proceedings, Section 25 PSSA auto-debit disputes, and Commercial Summary Suits.
+                Onboard with our institutional recovery desk for loan portfolio recovery. We support Scheduled Commercial Banks, Regional Rural Banks, NBFCs, and FinTech lenders across India with advocate-drafted pre-litigation notices ahead of SARFAESI Section 13(2)/13(4) actions, DRT Original Applications, Section 138 NI Act proceedings, Section 25 PSSA auto-debit disputes, and Commercial Summary Suits.
               </p>
               <div className="flex flex-col sm:flex-row sm:items-center gap-4">
                 <button

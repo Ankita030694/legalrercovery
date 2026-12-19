@@ -34,7 +34,7 @@ const SCENARIOS: ScenarioTab[] = [
       {
         step: "Serve a Notice of Licence Revocation & Section 51 Infringement",
         description:
-          "Dispatch a fact-verified legal notice revoking any implied review licence, notifying the client that continued display without clearing the invoice within 7 days constitutes actionable copyright infringement under Sections 51 and 63.",
+          "Dispatch an advocate-drafted legal notice revoking any implied review licence, notifying the client that continued display without clearing the invoice within 7 days constitutes actionable copyright infringement under Sections 51 and 63.",
       },
       {
         step: "Put Hosting, App Store & Social Platforms on Takedown Alert",

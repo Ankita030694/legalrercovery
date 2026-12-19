@@ -594,7 +594,7 @@ export default function DripIrrigationAgriMachineryRecoveryPage() {
                     stage: "STAGE 3 · STATUTORY NOTICE",
                     title: "15-Day NI s.138 / MSMED Notice or 60-Day CPC s.80 Notice",
                     detail:
-                      "Serve synchronized Fact-verified notices via Email, WhatsApp, and Speed Post RPAD—triggering 40%–65% pre-litigation settlements.",
+                      "Serve synchronized Advocate-drafted notices via Email, WhatsApp, and Speed Post RPAD—triggering 40%–65% pre-litigation settlements.",
                   },
                   {
                     stage: "STAGE 4 · ESCALATION",

@@ -226,7 +226,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       position: 2,
       name: "Serve Arbitration s.21 / Gate-Pass Demobilization Notice",
-      text: "Dispatch a tri-channel Fact-Verified Notice (RPAD, Email, WhatsApp) demanding release of certified RA bills, reversal of arbitrary HSD cuts, and immediate HEMM gate passes.",
+      text: "Dispatch a tri-channel Advocate-Drafted Notice (RPAD, Email, WhatsApp) demanding release of certified RA bills, reversal of arbitrary HSD cuts, and immediate HEMM gate passes.",
     },
     {
       "@type": "HowToStep",

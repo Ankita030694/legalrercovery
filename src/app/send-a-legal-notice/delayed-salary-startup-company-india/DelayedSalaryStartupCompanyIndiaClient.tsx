@@ -12,12 +12,12 @@ const faqs = [
   {
     question: 'Can a startup employee or tech professional send a legal notice for delayed or unpaid salary in India?',
     answer:
-      'Yes, any tech employee, manager, software engineer, or retained consultant can issue a fact-verified statutory legal notice to a startup employer under Section 17 of the Code on Wages, 2019 and Section 73 of the Indian Contract Act, 1872. Unpaid salary constitutes an undisputed actionable debt when substantiated by employment contracts, monthly pay slips, bank statements, or official email communications from founders and HR representatives. Serving a formal demand notice mandates the startup company and its active directors to disburse all outstanding wage arrears, bonuses, and contractual interest within a strict 15-day statutory compliance period.',
+      'Yes, any tech employee, manager, software engineer, or retained consultant can issue an advocate-drafted statutory legal notice to a startup employer under Section 17 of the Code on Wages, 2019 and Section 73 of the Indian Contract Act, 1872. Unpaid salary constitutes an undisputed actionable debt when substantiated by employment contracts, monthly pay slips, bank statements, or official email communications from founders and HR representatives. Serving a formal demand notice mandates the startup company and its active directors to disburse all outstanding wage arrears, bonuses, and contractual interest within a strict 15-day statutory compliance period.',
   },
   {
     question: 'What is the statutory limitation period for demanding delayed salary from a startup in Indian courts?',
     answer:
-      'Under Article 7 and Article 102 of the Limitation Act, 1963, the statutory limitation period to serve a legal demand notice and institute legal recovery proceedings for unpaid wages is exactly three years from the date the wages fell due. Employees must issue a fact-verified demand notice promptly within this three-year statutory window to ensure their legal claim remains actionable before labor tribunals, civil courts, or the National Company Law Tribunal (NCLT). Serving a formal legal notice containing explicit references to written email acknowledgments from startup founders also acts to renew and extend the limitation period under Section 18 of the Limitation Act.',
+      'Under Article 7 and Article 102 of the Limitation Act, 1963, the statutory limitation period to serve a legal demand notice and institute legal recovery proceedings for unpaid wages is exactly three years from the date the wages fell due. Employees must issue an advocate-drafted demand notice promptly within this three-year statutory window to ensure their legal claim remains actionable before labor tribunals, civil courts, or the National Company Law Tribunal (NCLT). Serving a formal legal notice containing explicit references to written email acknowledgments from startup founders also acts to renew and extend the limitation period under Section 18 of the Limitation Act.',
   },
   {
     question: 'Can a startup legally force employees to accept ESOPs or equity shares in lieu of delayed cash salaries?',
@@ -37,7 +37,7 @@ const faqs = [
   {
     question: 'Can a startup withhold an employee\'s Relieving Letter or Experience Certificate due to salary disputes?',
     answer:
-      'Startup management cannot legally withhold an employee\'s Relieving Letter, Experience Certificate, or Form 16 as an instrument of coercion to force them into waiving accrued salary arrears or notice pay. The High Courts of Delhi, Bombay, and Karnataka have consistently held that service certificates are fundamental statutory employment records and withholding them unlawfully prejudices a professional\'s fundamental right to livelihood under Article 21 of the Constitution of India. A fact-verified statutory legal notice demands the immediate, unconditional issuance of all exit credentials alongside full salary disbursement.',
+      'Startup management cannot legally withhold an employee\'s Relieving Letter, Experience Certificate, or Form 16 as an instrument of coercion to force them into waiving accrued salary arrears or notice pay. The High Courts of Delhi, Bombay, and Karnataka have consistently held that service certificates are fundamental statutory employment records and withholding them unlawfully prejudices a professional\'s fundamental right to livelihood under Article 21 of the Constitution of India. An advocate-drafted statutory legal notice demands the immediate, unconditional issuance of all exit credentials alongside full salary disbursement.',
   },
 ];
 
@@ -168,7 +168,7 @@ const jsonLd = {
         {
           '@type': 'ListItem',
           position: 4,
-          name: 'Draft a fact-verified statutory demand notice citing Section 17 Code on Wages 2019, Section 73 Contract Act, Order 37 CPC, and criminal breach of trust',
+          name: 'Draft an advocate-drafted statutory demand notice citing Section 17 Code on Wages 2019, Section 73 Contract Act, Order 37 CPC, and criminal breach of trust',
         },
         {
           '@type': 'ListItem',
@@ -183,7 +183,7 @@ const jsonLd = {
       '@type': 'Product',
       name: 'Legal Notice to Startup Company for Unpaid & Delayed Salary',
       description:
-        'Fact-verified statutory demand notice service for tech professionals, startup employees, engineers, and executives to recover delayed monthly salaries, withheld Full and Final settlements, and bonuses across India.',
+        'Advocate-drafted statutory demand notice service for tech professionals, startup employees, engineers, and executives to recover delayed monthly salaries, withheld Full and Final settlements, and bonuses across India.',
       brand: {
         '@type': 'Organization',
         name: 'Legal Recovery',
@@ -196,27 +196,6 @@ const jsonLd = {
         availability: 'https://schema.org/InStock',
         priceValidUntil: '2027-12-31',
       },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        bestRating: '5',
-        worstRating: '1',
-        ratingCount: '248',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-          },
-          author: {
-            '@type': 'Person',
-            name: 'Aniruddh Deshmukh',
-          },
-          reviewBody: reviewBodyText,
-        },
-      ],
     },
   ],
 };
@@ -259,7 +238,7 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
 
   const shareUrl = encodeURIComponent(pageUrl);
   const shareText = encodeURIComponent(
-    'Startup delaying your salary or forcing equity swaps? Send a fact-verified statutory legal notice for swift recovery in India! #LegalNotice #StartupSalary #DelayedSalary #EmployeeRights'
+    'Startup delaying your salary or forcing equity swaps? Send an advocate-drafted statutory legal notice for swift recovery in India! #LegalNotice #StartupSalary #DelayedSalary #EmployeeRights'
   );
 
   return (
@@ -434,7 +413,7 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
                     Quick Answer
                   </h2>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
-                    An aggrieved employee, software engineer, or executive can serve a fact-verified statutory legal notice to a startup company for delayed or unpaid salary under{' '}
+                    An aggrieved employee, software engineer, or executive can serve an advocate-drafted statutory legal notice to a startup company for delayed or unpaid salary under{' '}
                     <span className="font-semibold text-slate-800">Section 17 of the Code on Wages, 2019</span>{' '}
                     and{' '}
                     <span className="font-semibold text-slate-800">Section 73 of the Indian Contract Act, 1872</span>
@@ -590,7 +569,7 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      If a startup fails to disburse delayed salary arrears within the mandatory 15-day compliance window specified in the fact-verified legal notice, the employee has multiple high-impact judicial and quasi-judicial remedies across civil, labor, corporate, and criminal jurisdictions:
+                      If a startup fails to disburse delayed salary arrears within the mandatory 15-day compliance window specified in the advocate-drafted legal notice, the employee has multiple high-impact judicial and quasi-judicial remedies across civil, labor, corporate, and criminal jurisdictions:
                     </p>
 
                     <div className="space-y-4 my-6">
@@ -705,7 +684,7 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      A generic letter or unstructured email demand lacks the legal teeth necessary to compel startup boards and investors to prioritize an employee payout. A fact-verified statutory demand notice must incorporate specific, precision-crafted legal clauses:
+                      A generic letter or unstructured email demand lacks the legal teeth necessary to compel startup boards and investors to prioritize an employee payout. An advocate-drafted statutory demand notice must incorporate specific, precision-crafted legal clauses:
                     </p>
 
                     <div className="space-y-4 my-6">
@@ -751,7 +730,7 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Legal Recovery follows a streamlined, fact-verified recovery protocol engineered specifically for tech professionals, executives, and startup employees facing delayed remuneration:
+                      Legal Recovery follows a streamlined, advocate-drafted recovery protocol engineered specifically for tech professionals, executives, and startup employees facing delayed remuneration:
                     </p>
 
                     <div className="relative border-l-2 border-[#DC2626] ml-4 pl-6 space-y-8 my-8">
@@ -944,7 +923,7 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
                   <p className="text-sm text-slate-650 leading-relaxed mb-6">
                     Legal Recovery is India&apos;s trusted online legal notice and dispute resolution
                     platform, connecting tech professionals, engineers, executives, contractors,
-                    and employees with our team for rapid, fact-verified statutory
+                    and employees with our team for rapid, advocate-drafted statutory
                     demand notices at transparent flat fees. With ₹100 Crore+ recovered and 10,000+
                     cases resolved across India, Legal Recovery delivers verified legal impact
                     without the delays and unpredictability of traditional law firms.
@@ -985,7 +964,7 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
                   Startup Delaying Your Earned Salary?
                 </h3>
                 <p className="text-slate-300 text-xs leading-relaxed mb-4">
-                  Send a fact-verified statutory notice today. 82% of venture-backed startups and companies settle pending salary dues within 15 days upon receiving formal legal notice from Legal Recovery.
+                  Send an advocate-drafted statutory notice today. 82% of venture-backed startups and companies settle pending salary dues within 15 days upon receiving formal legal notice from Legal Recovery.
                 </p>
                 <button
                   onClick={() => setIsPaymentModalOpen(true)}
@@ -994,7 +973,7 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
                   Draft &amp; Send Notice Now
                 </button>
                 <p className="text-center text-slate-400 text-[10px] mt-3">
-                  Flat fee • Fact-verified • Sent same day
+                  Flat fee • Advocate-drafted • Sent same day
                 </p>
               </div>
 

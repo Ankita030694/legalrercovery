@@ -46,7 +46,7 @@ export default function InstitutionalDefaultsCTA({
                   <span>•</span>
                   <span>✓ High-Volume Dispatch</span>
                   <span>•</span>
-                  <span>✓ 100% Fact-Verified Notices</span>
+                  <span>✓ 100% Advocate-Drafted Notices</span>
                 </div>
               </div>
             </div>

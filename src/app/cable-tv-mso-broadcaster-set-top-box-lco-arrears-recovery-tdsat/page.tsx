@@ -901,7 +901,7 @@ export default function MsoLcoArrearsRecoveryPage() {
                   {
                     title: "Vendor & B2B Invoice Recovery Services",
                     href: "/services/vendor-and-invoice-recoveries",
-                    desc: "Fact-verified tri-channel demand notices for B2B service providers and channel partners.",
+                    desc: "Advocate-drafted tri-channel demand notices for B2B service providers and channel partners.",
                   },
                 ].map((link) => (
                   <Link

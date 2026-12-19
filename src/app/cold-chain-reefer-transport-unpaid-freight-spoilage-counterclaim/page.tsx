@@ -310,7 +310,7 @@ export default function ColdChainReeferFreightRecoveryPage() {
         "@type": "HowToStep",
         position: 5,
         name: "Issue Formal Rebuttal & Strike Down Unilateral Debit Notes",
-        text: "Serve a fact-verified demand notice citing the Supreme Court's Raman Iron Foundry ruling, rendering unilateral freight set-offs illegal.",
+        text: "Serve an advocate-drafted demand notice citing the Supreme Court's Raman Iron Foundry ruling, rendering unilateral freight set-offs illegal.",
       },
       {
         "@type": "HowToStep",
@@ -1008,8 +1008,8 @@ export default function ColdChainReeferFreightRecoveryPage() {
                   },
                   {
                     step: "05",
-                    title: "Serve Fact-Verified Legal Notice Dismantling Unilateral Debit Notes",
-                    desc: "Dispatch a fact-verified legal demand notice citing Raman Iron Foundry and Gangotri Enterprises. Formally reject the unilateral debit note, demand payment of all clean freight bills within 15 days, and notify them of 3x RBI compound interest liability under the MSMED Act, 2006.",
+                    title: "Serve Advocate-Drafted Legal Notice Dismantling Unilateral Debit Notes",
+                    desc: "Dispatch an advocate-drafted legal demand notice citing Raman Iron Foundry and Gangotri Enterprises. Formally reject the unilateral debit note, demand payment of all clean freight bills within 15 days, and notify them of 3x RBI compound interest liability under the MSMED Act, 2006.",
                   },
                   {
                     step: "06",

@@ -543,7 +543,7 @@ export default function SecurityChequePresentationNoticePage() {
                   </h2>
                 </div>
                 <span className="text-xs font-semibold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">
-                  Fact-Verified Drafts
+                  Advocate-Drafted Drafts
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">

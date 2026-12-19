@@ -103,7 +103,7 @@ const CASE_CITATIONS = [
     citation: "Civil Writ Petition No. 1845/2021, High Court of Judicature at Bombay",
     date: "Order Dated 14 July 2021",
     facts:
-      "SBI referred a chronic retail loan default to the National Lok Adalat. Following fact-verified conciliation, the borrower executed a mutually agreed One-Time Settlement (OTS) compromise agreement. Later, the borrower defaulted on the structured installment plan and attempted to challenge the Lok Adalat settlement by filing a fresh civil suit, alleging lack of jurisdiction.",
+      "SBI referred a chronic retail loan default to the National Lok Adalat. Following advocate-drafted conciliation, the borrower executed a mutually agreed One-Time Settlement (OTS) compromise agreement. Later, the borrower defaulted on the structured installment plan and attempted to challenge the Lok Adalat settlement by filing a fresh civil suit, alleging lack of jurisdiction.",
     holding:
       "The High Court dismissed the borrower's suit, affirming that under Section 21 of the Legal Services Authorities Act, 1987, an award passed by a Lok Adalat holds the status of a final civil court decree. No appeal lies against a Lok Adalat award under Section 96(2) of the Code of Civil Procedure (CPC). If a borrower reneges on a Lok Adalat settlement, the lender is entitled to immediate execution and attachment under Order 21 CPC without having to re-litigate the merits.",
     amount: "Immediate Civil Decree Execution under Order 21 CPC + 100% Court Fee Refund",
@@ -172,7 +172,7 @@ const FAQS = [
   {
     question: "How does our legal recovery infrastructure ensure 100% compliance with RBI recovery agent guidelines?",
     answer:
-      "Our entire operational workflow is fact-verified, ethical, and strictly anchored in Indian statutory frameworks. We do not engage tele-calling muscle agencies, unvetted field agents, or off-hours calling. Every communication is an official, fact-verified statutory legal document or a formal judicial notice issued through courts, Lok Adalats, or tribunals. This eliminates consumer forum harassment litigation, protects institutional brand equity, and aligns 100% with RBI Master Directions on Fair Practices Code.",
+      "Our entire operational workflow is advocate-drafted, ethical, and strictly anchored in Indian statutory frameworks. We do not engage tele-calling muscle agencies, unvetted field agents, or off-hours calling. Every communication is an official, advocate-drafted statutory legal document or a formal judicial notice issued through courts, Lok Adalats, or tribunals. This eliminates consumer forum harassment litigation, protects institutional brand equity, and aligns 100% with RBI Master Directions on Fair Practices Code.",
   },
 ];
 
@@ -818,7 +818,7 @@ export default function EndToEndLegalRecoveryPage() {
                         Automated Legal Notice Dispatch with Section 63 BSA Certification
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
-                        Generate individualized, fact-verified statutory demand notices customized by loan type (unsecured personal, credit card, commercial, or cheque bounce). Notices are dispatched simultaneously via India Post Registered Speed Post and digital channels (Email and WhatsApp) with timestamped delivery certificates under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023.
+                        Generate individualized, advocate-drafted statutory demand notices customized by loan type (unsecured personal, credit card, commercial, or cheque bounce). Notices are dispatched simultaneously via India Post Registered Speed Post and digital channels (Email and WhatsApp) with timestamped delivery certificates under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023.
                       </p>
                       <p className="text-xs text-slate-500 font-medium">
                         Review detailed fee benchmarks on our{" "}

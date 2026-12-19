@@ -143,7 +143,7 @@ const FAQS = [
   {
     question: "How do bulk legal notices ensure 100% compliance with RBI Fair Practices and Outsourcing Guidelines?",
     answer:
-      "Under the Reserve Bank of India (RBI) Master Directions on Managing Risks and Code of Conduct in Outsourcing of Financial Services and the RBI Fair Practices Code for Lenders, commercial lenders face severe regulatory fines and reputational audits if recovery communications involve coercive tactics or unverified agents. Our institutional law firm retainership replaces rogue call-center harassment with fact-verified statutory legal demand notices dispatched under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 via speed post and certified electronic channels. Every communication is strictly documented, auditable, and legally defensible before banking ombudsmen.",
+      "Under the Reserve Bank of India (RBI) Master Directions on Managing Risks and Code of Conduct in Outsourcing of Financial Services and the RBI Fair Practices Code for Lenders, commercial lenders face severe regulatory fines and reputational audits if recovery communications involve coercive tactics or unverified agents. Our institutional law firm retainership replaces rogue call-center harassment with advocate-drafted statutory legal demand notices dispatched under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 via speed post and certified electronic channels. Every communication is strictly documented, auditable, and legally defensible before banking ombudsmen.",
   },
   {
     question: "Can banks file Section 138 or Section 25 PSS cases in bulk without physical presence in every district?",
@@ -491,7 +491,7 @@ export default function BulkDebtRecoveryServicesForBanksIndiaPage() {
                       Severe Penal Exposure Under RBI Outsourcing Norms
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                      The Reserve Bank of India has repeatedly penalised scheduled commercial banks and NBFCs for coercive recovery tactics employed by contracted collection agencies. By shifting high-volume delinquent borrower communication to formal fact-verified statutory demand notices, institutional banks insulate their leadership against regulatory reprimand and banking ombudsman penalties.
+                      The Reserve Bank of India has repeatedly penalised scheduled commercial banks and NBFCs for coercive recovery tactics employed by contracted collection agencies. By shifting high-volume delinquent borrower communication to formal advocate-drafted statutory demand notices, institutional banks insulate their leadership against regulatory reprimand and banking ombudsman penalties.
                     </p>
                   </div>
 

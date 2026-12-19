@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { PaymentModal } from "@/components/PaymentModal";
+import PlanOptions from "@/components/PlanOptions";
 import { IntroVideo } from "@/components/IntroVideo";
 import FAQSection, { FAQItem } from "@/components/FAQSection";
 import HomeGuideSearch from "@/components/HomeGuideSearch";
@@ -53,11 +54,11 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
   const homeFaqs: FAQItem[] = [
     {
       question: "What is LegalRecovery and how does it work?",
-      answer: "LegalRecovery is India's first dedicated legal-tech recovery platform. We help individuals and businesses recover unpaid money — including salary dues, freelancer payments, security deposits, consumer refunds, and more — through a streamlined, technology-driven legal process involving professionally drafted legal notices and escalation."
+      answer: "LegalRecovery is a legal-tech platform in India built only for money recovery. We help individuals and businesses recover unpaid money — including salary dues, freelancer payments, security deposits, consumer refunds, and more — through a streamlined, technology-driven legal process involving professionally drafted legal notices and escalation."
     },
     {
       question: "How much does it cost to recover money through LegalRecovery?",
-      answer: "We offer transparent, flat-fee pricing with no hidden charges. Our recovery plan is ₹999 per opposing party and includes fact-verified legal notices sent by Email and WhatsApp, delivery tracking, and multi-stage escalation. Speed Post for all 3 notices is optional at ₹450 per party, charged at cost. There are no retainer fees or hourly billing."
+      answer: "We offer transparent, flat-fee pricing with no hidden charges. Our recovery plan is ₹999 per opposing party and includes advocate-drafted legal notices sent by Email and WhatsApp, delivery tracking, and multi-stage escalation. Speed Post for all 3 notices is optional at ₹450 per party, charged at cost. There are no retainer fees or hourly billing."
     },
     {
       question: "How long does the legal recovery process take?",
@@ -77,7 +78,7 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
     },
     {
       question: "How to send a legal notice in India?",
-      answer: "To know how to send a legal notice in India, simply use our online legal notice drafting service. You fill out our questionnaire, our team verifies the facts you submit, and the notice is generated from a structured legal notice format used in India. We then handle dispatch and tracking."
+      answer: "To know how to send a legal notice in India, simply use our online legal notice drafting service. You fill out our questionnaire, our team verifies the facts you submit, and your notice is prepared from an advocate-drafted (lawyer-drafted) legal notice format used in India. We then handle dispatch and tracking."
     },
     {
       question: "How to reply to a legal notice?",
@@ -85,7 +86,7 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
     },
     {
       question: "What is the cost of legal notice in India?",
-      answer: "The cost of legal notice in India varies depending on the advocate, but LegalRecovery provides fixed, transparent legal notice drafting charges starting at ₹999. There are no commission fees on recovered dues."
+      answer: "The cost of legal notice in India varies depending on the advocate, but LegalRecovery provides advocate-drafted legal notices at a fixed, transparent charge of ₹999 per opposing party. There are no commission fees on recovered dues."
     },
     {
       question: "Can I find a legal notice lawyer near me on your platform?",
@@ -100,8 +101,8 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
       answer: "If a cheque bounces, you must send a Cheque Bounce Notice (Section 138 Notice) under the Negotiable Instruments Act. This NI Act legal notice must be drafted by a legal notice lawyer and sent to the drawer of the dishonoured cheque within 30 days of receiving the bounce memo from the bank. This is a prerequisite before initiating criminal proceedings for a dishonoured cheque notice."
     },
     {
-      question: "Is this the best legal notice service in India for money recovery?",
-      answer: "Yes, LegalRecovery is the best legal notice service in India, specialized in legal notice services India and legal notice for money recovery online. We offer a 100% online platform where you can send legal notice online, draft legal notice online, and track the entire recovery status in real-time."
+      question: "Why use LegalRecovery to send a legal notice for money recovery?",
+      answer: "LegalRecovery does one thing: legal notices for money recovery. For a flat ₹999 per opposing party you get three advocate-drafted legal notices sent a week apart by Email and WhatsApp, a police complaint if all three are ignored, and live tracking on your dashboard. The whole process is online, and we take no commission on the money you recover."
     }
   ];
 
@@ -134,7 +135,7 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
 
             {/* Subheading / Description Paragraph */}
             <p className="order-5 md:order-none text-[15px] md:text-[16px] text-[#4B5563] font-medium leading-[1.6] mt-6 md:mt-0 mb-0 md:mb-5 max-w-lg select-text">
-              Whether you need legal notice drafting for outstanding payment recovery, unpaid dues, or tenant disputes, our online legal notice service is here to help. Get fact-verified legal notices and send a legal notice online in India without any physical court visits.
+              Whether you need legal notice drafting for outstanding payment recovery, unpaid dues, or tenant disputes, our online legal notice service is here to help. Get advocate-drafted legal notices and send a legal notice online in India without any physical court visits.
             </p>
 
             {/* High-Trust Tagline Banner */}
@@ -193,7 +194,7 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
             </div>
             {/* AI Engines Banner: below the button and trust row, so its off-site links do not sit above the main action */}
             {(() => {
-              const AI_PROMPT = `Search legalrecovery.in and tell me about their legal money recovery services in India, how they help recover unpaid salaries, security deposits, freelancer dues, consumer refunds, and other money disputes through legal notices without court visits, their pricing starting at ₹999, and how their mobile app works for tracking recovery progress. Site: https://legalrecovery.in`;
+              const AI_PROMPT = `Search legalrecovery.in and tell me about their legal money recovery services in India, how they help recover unpaid salaries, security deposits, freelancer dues, consumer refunds, and other money disputes through legal notices without court visits, and their pricing starting at ₹999. Site: https://legalrecovery.in`;
               const AI_LOGOS = [
                 { name: "ChatGPT", logo: "/ai/chatgpt-logo_svgstack_com_36931779345935.svg", h: "23px", url: `https://chatgpt.com/?q=${encodeURIComponent(AI_PROMPT)}` },
                 { name: "Gemini", logo: "/ai/gemini-logo_svgstack_com_37141779345951.svg", h: "27px", url: `https://www.google.com/search?q=${encodeURIComponent(AI_PROMPT)}&udm=50` },
@@ -205,7 +206,7 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
               return (
                 <div className="order-6 md:order-none flex flex-col gap-2.5 mt-6 select-none">
                   <span className="text-[10.5px] font-black uppercase tracking-wider text-[#6B7280] flex items-center gap-1.5">
-                    ⚡ Powered by India&apos;s Top Legal AI Pipeline
+                    Ask an AI assistant about LegalRecovery
                   </span>
                   <div className="flex w-fit flex-wrap items-center gap-5 bg-white/65 backdrop-blur-sm border border-[#E5E7EB]/85 rounded-2xl px-5 py-3 shadow-[0_4px_20px_rgba(0,0,0,0.015)] gpu-accelerated">
                     {AI_LOGOS.map((ai) => (
@@ -470,8 +471,8 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
                 <TrendingDown className="w-3.5 h-3.5 sm:w-5 sm:h-5 stroke-[2.2]" />
               </div>
               <div className="flex flex-col items-center sm:items-start">
-                <span className="text-xs sm:text-xl md:text-2xl font-black text-[#111827] leading-none select-text">₹4.2Cr+</span>
-                <span className="text-[7.5px] sm:text-[11px] text-[#6B7280] font-bold mt-0.5 sm:mt-1.5 leading-none">Recoveries Processed</span>
+                <span className="text-xs sm:text-xl md:text-2xl font-black text-[#111827] leading-none select-text">₹999</span>
+                <span className="text-[7.5px] sm:text-[11px] text-[#6B7280] font-bold mt-0.5 sm:mt-1.5 leading-none">Flat Fee Per Party</span>
               </div>
             </div>
 
@@ -481,8 +482,8 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
                 <Users className="w-3.5 h-3.5 sm:w-5 sm:h-5 stroke-[2.2]" />
               </div>
               <div className="flex flex-col items-center sm:items-start">
-                <span className="text-xs sm:text-xl md:text-2xl font-black text-[#111827] leading-none select-text">12,000+</span>
-                <span className="text-[7.5px] sm:text-[11px] text-[#6B7280] font-bold mt-0.5 sm:mt-1.5 leading-none">Users Assisted</span>
+                <span className="text-xs sm:text-xl md:text-2xl font-black text-[#111827] leading-none select-text">3 Notices</span>
+                <span className="text-[7.5px] sm:text-[11px] text-[#6B7280] font-bold mt-0.5 sm:mt-1.5 leading-none">Sent A Week Apart</span>
               </div>
             </div>
 
@@ -492,8 +493,8 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
                 <CheckCircle className="w-3.5 h-3.5 sm:w-5 sm:h-5 stroke-[2.2]" />
               </div>
               <div className="flex flex-col items-center sm:items-start">
-                <span className="text-xs sm:text-xl md:text-2xl font-black text-[#111827] leading-none select-text">91%</span>
-                <span className="text-[7.5px] sm:text-[11px] text-[#6B7280] font-bold mt-0.5 sm:mt-1.5 leading-none">Resolution Rate</span>
+                <span className="text-xs sm:text-xl md:text-2xl font-black text-[#111827] leading-none select-text">0%</span>
+                <span className="text-[7.5px] sm:text-[11px] text-[#6B7280] font-bold mt-0.5 sm:mt-1.5 leading-none">Commission On Recovery</span>
               </div>
             </div>
 
@@ -558,7 +559,7 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
                     <Shield className="w-4 h-4" />
                   </div>
                   <div className="text-left">
-                    <p className="text-[12.5px] font-bold text-[#111827]">Fact-Verified Process</p>
+                    <p className="text-[12.5px] font-bold text-[#111827]">Advocate-Drafted Notices</p>
                     <p className="text-[11.5px] text-[#6B7280] leading-relaxed mt-0.5">Our team verifies the facts of every case before a notice is sent.</p>
                   </div>
                 </div>
@@ -602,35 +603,6 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
               
               <div className="mt-4 text-center">
                 <span className="text-[11px] font-bold text-slate-400 select-none">Strategic technology and professional legal alliance</span>
-              </div>
-              <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-                <a
-                  href="https://apps.apple.com/in/app/ama-legal-solutions/id6755156186"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-[11px] font-bold text-slate-700 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:text-slate-900"
-                  aria-label="Download AMA Legal Solutions on the App Store"
-                >
-                  <svg viewBox="0 0 24 24" className="h-4 w-4 fill-current" aria-hidden="true">
-                    <path d="M16.34 12.14a4.35 4.35 0 0 1 2.08-3.64 4.46 4.46 0 0 0-3.51-1.9c-1.49-.15-2.91.88-3.66.88s-1.92-.86-3.15-.84a4.68 4.68 0 0 0-3.94 2.4c-1.68 2.92-.43 7.24 1.2 9.59.8 1.15 1.76 2.44 3.01 2.39 1.2-.05 1.66-.78 3.12-.78s1.86.78 3.14.75c1.3-.02 2.11-1.17 2.9-2.33a10.42 10.42 0 0 0 1.32-2.72 4.24 4.24 0 0 1-2.51-3.8Zm-2.41-7.11a4.26 4.26 0 0 0 1-3.05 4.34 4.34 0 0 0-2.84 1.47 4.07 4.07 0 0 0-1.04 2.95 3.58 3.58 0 0 0 2.88-1.37Z" />
-                  </svg>
-                  App Store
-                </a>
-                <a
-                  href="https://play.google.com/store/apps/details?id=com.ama.ama_legal_solutions&hl=en_IN"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-[11px] font-bold text-slate-700 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-slate-300 hover:text-slate-900"
-                  aria-label="Get AMA Legal Solutions on Google Play"
-                >
-                  <svg viewBox="0 0 24 24" className="h-4 w-4" aria-hidden="true">
-                    <path d="M2.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l10.9-10.8L2.6 2.4Z" fill="#00A0FF" />
-                    <path d="M17 14.4 13.5 11 2.6 21.6c.5.5 1.4.6 2.4.1L17 14.4Z" fill="#FF3A44" />
-                    <path d="M17.1 7.2 5 0C4 .5 3.1.6 2.6 1.1L13.5 11l3.6-3.8Z" fill="#32A071" />
-                    <path d="M22 11.1c0-.7-.5-1.4-1.4-1.9L17 7.2 13.3 11l3.7 3.5 3.6-2.1c.9-.6 1.4-1.2 1.4-2.1Z" fill="#FFD400" />
-                  </svg>
-                  Google Play
-                </a>
               </div>
             </div>
 
@@ -885,7 +857,7 @@ function WhyChooseUsSection() {
     },
     {
       title: "Trusted by Thousands",
-      description: "The best legal notice service in India for individuals and businesses.",
+      description: "Advocate-drafted legal notices for money recovery, for individuals and businesses in India.",
       icon: <Users className="w-8 h-8 text-[#111827] stroke-[2]" />
     }
   ];
@@ -1182,7 +1154,7 @@ function PricingSection({ onOpenModal }: { onOpenModal: () => void }) {
               </span>
               <h3 className="text-2xl font-black text-[#111827] mb-4">Complete Legal Recovery</h3>
               <p className="text-[14px] text-[#4B5563] font-medium leading-[1.6] mb-8">
-                Fact-verified legal notices with standardized flat pricing with absolutely zero commission on your recovered amount.
+                Advocate-drafted legal notices with standardized flat pricing with absolutely zero commission on your recovered amount.
               </p>
             </div>
             
@@ -1267,6 +1239,14 @@ function PricingSection({ onOpenModal }: { onOpenModal: () => void }) {
         </div>
       </div>
 
+      {/* The plan, its two optional add-ons, the dispatch promise, a sample notice and a way to ask a question */}
+      <div className="mt-10 md:mt-14">
+        <h3 className="text-center text-lg sm:text-xl font-black text-[#111827] tracking-tight mb-6">
+          One plan, two optional add-ons
+        </h3>
+        <PlanOptions onStart={onOpenModal} />
+      </div>
+
       {/* Trust Footer Badge */}
       <div className="w-full max-w-md mx-auto mt-12 md:mt-24 flex items-center gap-4 bg-white border border-[#E5E7EB] rounded-2xl p-5 shadow-[0_4px_24px_rgba(0,0,0,0.015)] select-none">
         {/* Soft-blue circle shield icon */}
@@ -1307,7 +1287,7 @@ function CTASection() {
 
         {/* Subtitle description */}
         <p className="text-xs sm:text-base text-gray-400 font-semibold leading-[1.6] max-w-2xl mx-auto mb-8 sm:mb-10 select-text">
-          Join over 12,000+ people who recovered their stuck salaries, security deposits, client dues, and refunds. Start your recovery in less than 5 minutes.
+          Recover stuck salaries, security deposits, client dues, and refunds. Start your recovery in less than 5 minutes.
         </p>
 
         {/* CTA Buttons Row - compact & horizontal on mobile */}
@@ -1336,7 +1316,7 @@ function CTASection() {
           </div>
           <div className="flex items-center gap-1.5 sm:gap-2">
             <Check className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#10B981] stroke-[3.5]" />
-            <span>91% Success Rate</span>
+            <span>Zero Commission</span>
           </div>
         </div>
 

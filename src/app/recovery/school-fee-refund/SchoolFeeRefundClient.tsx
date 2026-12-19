@@ -140,50 +140,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "410"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Deepa Krishnamurthy" },
-      "reviewBody": "The school withheld my daughter's TC and refused to refund ₹68,000 in fees when we relocated to Pune. LegalRecovery's legal notice got us the TC and full refund within 18 days. Absolutely brilliant service."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Rajesh Agarwal" },
-      "reviewBody": "A private school in Delhi collected ₹1.5 lakh as 'building fund donation' from us. LegalRecovery identified this as an illegal capitation fee and filed a consumer complaint. We got the full amount back plus ₹25,000 compensation."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Sunita Mehta" },
-      "reviewBody": "My son's school shut down in March after collecting annual fees in April. LegalRecovery joined us with 15 other parents in a joint complaint. All of us recovered our proportionate fees within 6 weeks."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Vikram Choudhary" },
-      "reviewBody": "The school deducted 60% as 'admin charges' when I withdrew my son before classes began. LegalRecovery challenged this in the consumer forum and I received 95% of the fees back. Their knowledge of consumer law is exceptional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-      "author": { "@type": "Person", "name": "Anjali Singh" },
-      "reviewBody": "Recovered my caution deposit of ₹20,000 that the school had been sitting on for two years after my child left. LegalRecovery sent one legal notice and the school immediately transferred the amount with interest."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Harish Nambiar" },
-      "reviewBody": "My daughter had a serious illness and could not continue school mid-session. The management showed zero empathy and refused any refund. LegalRecovery recovered ₹82,000 for the unused semester plus mental harassment compensation."
-    }
-  ]
+  }
 };
 
 export default function SchoolFeeRefundClient() {

@@ -22,6 +22,17 @@ export function buildWhatsAppStartUrl(message = WHATSAPP_START_MESSAGE): string 
 }
 
 /**
+ * Opening line for someone who wants to ask a person a question before paying. It is worded
+ * differently from WHATSAPP_START_MESSAGE on purpose, so it does not start the sign-up chatbot
+ * and lands in the team inbox instead.
+ */
+export const WHATSAPP_QUESTION_MESSAGE = "Hi, I have a question before I pay for my recovery case";
+
+export function buildWhatsAppQuestionUrl(): string {
+  return buildWhatsAppStartUrl(WHATSAPP_QUESTION_MESSAGE);
+}
+
+/**
  * Pages that show the floating button: the 20 pages with the most Google search clicks,
  * 27 Oct – 24 Nov 2026 (Search Console). Add or remove paths here.
  */

@@ -165,7 +165,7 @@ const FAQS = [
   {
     question: "Can I file a case on e-Jagriti against a fake job consultancy without hiring a private lawyer?",
     answer:
-      "Yes. The e-Jagriti portal (e-jagriti.gov.in) enables any consumer to file, upload evidence, and track a consumer complaint entirely online before the District Consumer Disputes Redressal Commission without mandatory advocate representation. You pay a nominal filing fee (zero fee for claims up to ₹5 lakh). However, serving a well-drafted statutory fact-verified legal notice beforehand gives the agency a 15-day window to refund your money voluntarily, which frequently resolves the dispute without ever needing to go to court.",
+      "Yes. The e-Jagriti portal (e-jagriti.gov.in) enables any consumer to file, upload evidence, and track a consumer complaint entirely online before the District Consumer Disputes Redressal Commission without mandatory advocate representation. You pay a nominal filing fee (zero fee for claims up to ₹5 lakh). However, serving a well-drafted statutory advocate-drafted legal notice beforehand gives the agency a 15-day window to refund your money voluntarily, which frequently resolves the dispute without ever needing to go to court.",
   },
 ];
 
@@ -838,7 +838,7 @@ export default function FakeJobOfferRefundPage() {
                       <ul className="list-disc pl-4 space-y-1 text-slate-600 text-xs">
                         <li><strong>Day 1:</strong> Filed an online complaint with the Karnataka Cyber Crime Police and obtained an NCRP acknowledgment slip.</li>
                         <li><strong>Day 4:</strong> Extracted MCA Master Data showing names and residential addresses of the two directors.</li>
-                        <li><strong>Day 7:</strong> Engaged LegalRecovery to issue a Fact-Verified Statutory Legal Notice citing Section 318(4) BNS and Section 2(47) CPA 2019.</li>
+                        <li><strong>Day 7:</strong> Engaged LegalRecovery to issue an Advocate-Drafted Statutory Legal Notice citing Section 318(4) BNS and Section 2(47) CPA 2019.</li>
                       </ul>
                     </div>
                   </div>
@@ -849,7 +849,7 @@ export default function FakeJobOfferRefundPage() {
                       The Resolution &amp; Financial Outcome:
                     </strong>
                     <p className="leading-relaxed">
-                      Within 5 days of receiving the fact-verified legal notice at their registered office and director residential addresses via Registered Speed Post, the managing director contacted Rohit. Facing imminent criminal prosecution under BNS 318(4) and trade license cancellation proceedings before the Bruhat Bengaluru Mahanagara Palike (BBMP), the agency executed a full NEFT reversal of ₹28,500 plus ₹3,000 towards incidental expenses, executing a written settlement agreement.
+                      Within 5 days of receiving the advocate-drafted legal notice at their registered office and director residential addresses via Registered Speed Post, the managing director contacted Rohit. Facing imminent criminal prosecution under BNS 318(4) and trade license cancellation proceedings before the Bruhat Bengaluru Mahanagara Palike (BBMP), the agency executed a full NEFT reversal of ₹28,500 plus ₹3,000 towards incidental expenses, executing a written settlement agreement.
                     </p>
                   </div>
                 </div>
@@ -1003,7 +1003,7 @@ export default function FakeJobOfferRefundPage() {
                       className="px-3 py-1.5 bg-slate-200 text-slate-600 rounded-lg border border-slate-300 font-semibold"
                       title="Guide on legal notice costs and transparency"
                     >
-                      Transparent Legal Notice Charges (Flat ₹1,499)
+                      Transparent Legal Notice Charges (Flat ₹999 per party)
                     </span>
                   </div>
                 </div>

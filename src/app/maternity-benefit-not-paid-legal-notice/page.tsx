@@ -689,7 +689,7 @@ export default function MaternityBenefitLegalNoticePage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         Have a comprehensive legal demand notice prepared and served through LegalRecovery.in to the company and individual directors. Dispatched via Registered Speed Post with tracking and email, the notice cites Section 12 (prohibition of dismissal), Section 21 (penal imprisonment), and demands full 26 weeks salary plus 18% penal interest within a mandatory 15-day window.
@@ -841,7 +841,7 @@ export default function MaternityBenefitLegalNoticePage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 9 following receipt of the fact-verified legal notice, the company&apos;s external legal counsel advised immediate compliance. The employer retracted the separation notice, deposited ₹6,63,500 in full to Priya&apos;s salary account with zero deductions, restored her active employment status, and issued a formal written letter confirming her role upon return from maternity leave.
+                      On Day 9 following receipt of the advocate-drafted legal notice, the company&apos;s external legal counsel advised immediate compliance. The employer retracted the separation notice, deposited ₹6,63,500 in full to Priya&apos;s salary account with zero deductions, restored her active employment status, and issued a formal written letter confirming her role upon return from maternity leave.
                     </div>
                   </div>
                 </div>

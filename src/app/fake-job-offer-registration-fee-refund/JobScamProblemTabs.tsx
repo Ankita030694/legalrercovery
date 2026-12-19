@@ -37,7 +37,7 @@ const PROBLEMS: ProblemTab[] = [
           "Send an email demanding a 100% refund of the registration fee due to complete non-performance of placement services within the agreed timeframe.",
       },
       {
-        step: "Serve a Fact-Verified Statutory Legal Notice",
+        step: "Serve an Advocate-Drafted Statutory Legal Notice",
         description:
           "If the agency refuses or claims the fee is 'non-refundable', serve a formal legal notice. Under consumer court precedents, unilateral 'non-refundable' clauses in consumer contracts are void ab initio.",
       },
@@ -118,7 +118,7 @@ const PROBLEMS: ProblemTab[] = [
           "File a formal complaint with the regional POE office under the Ministry of External Affairs, which has statutory powers to suspend agency licenses and initiate police prosecution.",
       },
       {
-        step: "Serve Fact-Verified Legal Notice & Consumer Complaint",
+        step: "Serve Advocate-Drafted Legal Notice & Consumer Complaint",
         description:
           "If the consultancy has an operational office in India, serve an advocate legal notice citing Section 24 Emigration Act and file a petition before the District Consumer Commission on e-Jagriti.",
       },

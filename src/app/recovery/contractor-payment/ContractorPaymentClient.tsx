@@ -125,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Contractor Payment Recovery Services",
   "image": "https://www.legalrecovery.in/og-contractor-payment.png",
-  "description": "Fact-verified legal assistance for recovering outstanding contractor payments, B2B project fees, and MSME Samadhaan disputes in India.",
+  "description": "Advocate-drafted legal assistance for recovering outstanding contractor payments, B2B project fees, and MSME Samadhaan disputes in India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -137,11 +137,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "495"
   },
   "review": [
     {
@@ -263,7 +258,7 @@ export default function ContractorPaymentClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -415,7 +410,7 @@ export default function ContractorPaymentClient() {
                       The recovery process for unpaid contractor invoices should begin with a structured pre-litigation escalation strategy. This involves building a clear documentary record of the debt. You should compile all relevant records, including the contractor agreement, purchase orders, work completion certificates, raised invoices, proof of GST filing, and client communication logs. You should send a formal final demand email to the client&apos;s finance team and senior management, attaching a detailed statement of accounts and requesting a resolution within a specific timeframe.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If internal escalation is ignored, the next step is to serve a formal <strong>Fact-Verified Legal Notice</strong>. A legal notice is a structured legal document sent to the debtor, setting out the facts of your transaction, detailing the payment default, calculating the interest due under the contract or the Interest Act, 1978, and warning of the civil, regulatory, and criminal actions that will follow if they fail to comply. Serving a legal notice is a mandatory step before filing a summary suit or MSME claim, as it establishes your cause of action and forms part of the court record.
+                      If internal escalation is ignored, the next step is to serve a formal <strong>Advocate-Drafted Legal Notice</strong>. A legal notice is a structured legal document sent to the debtor, setting out the facts of your transaction, detailing the payment default, calculating the interest due under the contract or the Interest Act, 1978, and warning of the civil, regulatory, and criminal actions that will follow if they fail to comply. Serving a legal notice is a mandatory step before filing a summary suit or MSME claim, as it establishes your cause of action and forms part of the court record.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the specific details of your contractor dispute. We do not use generic templates. Instead, we highlight the contract terms, the provisions of the MSMED Act or the Contract Act, and the personal liability of the company&apos;s directors. We digitally dispatch the notice via verified email and WhatsApp to the company&apos;s registered corporate office, and send copies to the personal residential addresses of the directors. Piercing the corporate veil in this manner ensures that the directors are personally aware of the dispute, which often prompts the company&apos;s legal team to propose a settlement to protect their management from litigation.

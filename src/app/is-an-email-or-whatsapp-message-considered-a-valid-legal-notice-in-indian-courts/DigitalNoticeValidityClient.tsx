@@ -177,24 +177,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1410"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": String(rev.rating)
-    },
-    "author": {
-      "@type": "Person",
-      "name": rev.name
-    },
-    "reviewBody": rev.review
-  }))
+  }
 };
 
 export default function DigitalNoticeValidityClient() {
@@ -561,7 +544,7 @@ export default function DigitalNoticeValidityClient() {
                         </p>
                       </div>
                       <div className="bg-slate-50 p-6 rounded-2xl border border-slate-100">
-                        <span className="font-extrabold text-slate-900 block mb-2 text-sm">Fact-Verified Notices</span>
+                        <span className="font-extrabold text-slate-900 block mb-2 text-sm">Advocate-Drafted Notices</span>
                         <p className="text-xs text-slate-600 leading-relaxed">
                           Your notice is prepared on facts verified by our team and cites the appropriate local statutes. For court proceedings, you can engage an advocate separately.
                         </p>

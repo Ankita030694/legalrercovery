@@ -80,7 +80,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "How does LegalRecovery.in handle both a ₹60 Lakh franchisee default and 400 bounced student NACH mandates?",
-    a: "You can test a single high-value franchise termination, Section 21 arbitration, and NI s.138 notice via our ₹999 self-serve advocate desk, or upload a CSV of 10 to 10,000+ bounced student e-NACH/PDC installments and defaulting centres through our Institutional Representee Portal for automated Email, WhatsApp, and Speed Post RPAD dispatch.",
+    a: "You can test a single high-value franchise termination, Section 21 arbitration, and NI s.138 notice via our ₹999 self-serve advocate desk, or upload a CSV of 10 to 10,000+ bounced student e-NACH/PDC installments and defaulting centres through our Institutional Representee Portal for automated Email and WhatsApp (Speed Post RPAD optional) dispatch.",
   },
 ];
 

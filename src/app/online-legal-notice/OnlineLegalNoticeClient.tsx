@@ -6,6 +6,7 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { PaymentModal } from "@/components/PaymentModal";
+import PlanOptions from "@/components/PlanOptions";
 
 // FAQ data for rendering and Schema
 const faqs = [
@@ -35,7 +36,7 @@ const faqs = [
   },
   {
     question: "What are the fees for sending an online legal notice in India?",
-    answer: "Manual notice dispatch through traditional law chambers can cost between ₹3,000 to ₹10,000, including consulting and postage charges. On LegalRecovery, we offer fact-verified notice preparation and dispatch starting at a transparent flat fee of ₹999 per opposing party. This fee includes fact verification by our team and electronic service by email and WhatsApp. Speed Post is optional at ₹450 per party."
+    answer: "Manual notice dispatch through traditional law chambers can cost between ₹3,000 to ₹10,000, including consulting and postage charges. On LegalRecovery, we offer advocate-drafted notice preparation and dispatch starting at a transparent flat fee of ₹999 per opposing party. This fee includes fact verification by our team and electronic service by email and WhatsApp. Speed Post is optional at ₹450 per party."
   },
   {
     question: "Is my personal data safe when submitting a case online?",
@@ -142,11 +143,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1040"
-  },
   "review": [
     {
       "@type": "Review",
@@ -235,6 +231,7 @@ export default function OnlineLegalNoticeClient() {
   };
 
   const tocSections = [
+    { id: "pricing", title: "Price & What You Get" },
     { id: "digital-shift", title: "1. The Digital Shift in Legal Notice Service" },
     { id: "legal-validity", title: "2. Legal Validity of Electronic Notice Service" },
     { id: "anatomy-processing", title: "3. Anatomy & Processing of an Online Notice" },
@@ -268,7 +265,7 @@ export default function OnlineLegalNoticeClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -323,6 +320,16 @@ export default function OnlineLegalNoticeClient() {
               <div className="bg-white p-6 md:p-12 rounded-3xl shadow-sm space-y-12 border border-slate-100">
                 
                 {/* Section 1: The Digital Shift in Legal Notice Service */}
+                <section id="pricing" className="scroll-mt-32">
+                  <h2 className="text-xl sm:text-2xl font-black text-[#111827] tracking-tight mb-2">
+                    Online Legal Notice Price: What You Pay and What You Get
+                  </h2>
+                  <p className="text-sm text-[#4B5563] leading-relaxed mb-6">
+                    One flat fee per opposing party covers three advocate-drafted legal notices sent a week apart and a police complaint if all three are ignored. Speed Post and a video call with the other side are optional.
+                  </p>
+                  <PlanOptions onStart={() => setIsPaymentModalOpen(true)} />
+                </section>
+
                 <section id="digital-shift" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">
                     1. The Digital Shift in Legal Notice Service
@@ -482,7 +489,7 @@ export default function OnlineLegalNoticeClient() {
                           </tr>
                           <tr>
                             <td className="p-3 font-bold text-slate-900">Processing Speed</td>
-                            <td className="p-3">Prepared, fact-verified, and dispatched within 24 to 48 hours.</td>
+                            <td className="p-3">Prepared, advocate-drafted, and dispatched within 24 to 48 hours.</td>
                             <td className="p-3">Usually takes 7 to 10 days due to multiple office visits and scheduling.</td>
                           </tr>
                           <tr>
@@ -531,7 +538,7 @@ export default function OnlineLegalNoticeClient() {
                           <span className="text-[#DC2626] text-xs font-black uppercase tracking-wider">Case 1: Friendly Loan Dispute</span>
                           <h4 className="font-extrabold text-sm text-slate-900 mt-2 mb-3">Recovered ₹3.5 Lakhs personal loan</h4>
                           <p className="text-xs text-slate-650 leading-relaxed">
-                            A lender in Pune had given a ₹3.5L friendly loan to a colleague. The borrower went silent, evading physical service at their residential address. We prepared a fact-verified notice and served it via WhatsApp. The read status (double blue ticks) was certified under Section 63 BSA. The debtor settled the loan within 10 days of delivery.
+                            A lender in Pune had given a ₹3.5L friendly loan to a colleague. The borrower went silent, evading physical service at their residential address. We prepared an advocate-drafted notice and served it via WhatsApp. The read status (double blue ticks) was certified under Section 63 BSA. The debtor settled the loan within 10 days of delivery.
                           </p>
                         </div>
                       </div>

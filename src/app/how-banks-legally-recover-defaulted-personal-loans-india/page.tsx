@@ -299,7 +299,7 @@ export default function BankPersonalLoanRecoveryPage() {
                 Statutory Summary (Unsecured Loan Recovery Framework)
               </p>
               <p>
-                Under Indian law, banks recover defaulted unsecured personal loans without collateral by issuing fact-verified loan recall notices, prosecuting dishonoured e-NACH mandates under Section 25 of the Payment and Settlement Systems Act, 2007, filing cheque bounce complaints under Section 138 of the Negotiable Instruments Act, 1881, instituting Commercial Summary Suits under Order XXXVII of the CPC, and referring retail accounts to National Lok Adalat for non-appealable civil court execution decrees.
+                Under Indian law, banks recover defaulted unsecured personal loans without collateral by issuing advocate-drafted loan recall notices, prosecuting dishonoured e-NACH mandates under Section 25 of the Payment and Settlement Systems Act, 2007, filing cheque bounce complaints under Section 138 of the Negotiable Instruments Act, 1881, instituting Commercial Summary Suits under Order XXXVII of the CPC, and referring retail accounts to National Lok Adalat for non-appealable civil court execution decrees.
               </p>
             </div>
 
@@ -656,7 +656,7 @@ export default function BankPersonalLoanRecoveryPage() {
                         Issue Formal Loan Recall Notice &amp; Statutory Demand
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
-                        Dispatch a fact-verified legal demand notice terminating the loan facility, accelerating the full outstanding balance (principal, contractual interest, and penal charges), and granting a strict 15-day cure window. Dispatched via Registered Speed Post with tracking and sent to verified borrower email addresses.
+                        Dispatch an advocate-drafted legal demand notice terminating the loan facility, accelerating the full outstanding balance (principal, contractual interest, and penal charges), and granting a strict 15-day cure window. Dispatched via Registered Speed Post with tracking and sent to verified borrower email addresses.
                       </p>
                       <p className="text-xs text-slate-500 font-medium">
                         Read more about institutional fee schedules on our <Link href="/legal-notice-charges" className="text-blue-700 underline">legal notice charges</Link> page.

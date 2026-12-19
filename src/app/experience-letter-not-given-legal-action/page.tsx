@@ -150,7 +150,7 @@ const FAQS = [
   {
     question: "Can I take legal action against an employer for delaying or denying my experience letter?",
     answer:
-      "Yes. You have four established legal remedies: (1) Serve a Fact-Verified Legal Demand Notice giving a 15-day compliance window; (2) File an online or offline conciliation complaint before the Labour Commissioner or on the state Samadhan portal; (3) File a civil suit for mandatory injunction under Section 39 of the Specific Relief Act, 1963, claiming damages for professional loss; or (4) If the employer demands money under threat of tarnishing your career or background verification (BGV), file a criminal complaint for extortion and criminal breach of trust under Sections 308 and 316 of the Bharatiya Nyaya Sanhita, 2023.",
+      "Yes. You have four established legal remedies: (1) Serve an Advocate-Drafted Legal Demand Notice giving a 15-day compliance window; (2) File an online or offline conciliation complaint before the Labour Commissioner or on the state Samadhan portal; (3) File a civil suit for mandatory injunction under Section 39 of the Specific Relief Act, 1963, claiming damages for professional loss; or (4) If the employer demands money under threat of tarnishing your career or background verification (BGV), file a criminal complaint for extortion and criminal breach of trust under Sections 308 and 316 of the Bharatiya Nyaya Sanhita, 2023.",
   },
   {
     question: "Experience letter employer nahi de raha toh kya legal notice bhej sakte hain?",
@@ -456,7 +456,7 @@ export default function ExperienceLetterNotGivenPage() {
                   </table>
                 </div>
                 <p className="text-xs text-slate-500 italic">
-                  Note on pricing: Fact-verified legal notice drafting fees follow our published{" "}
+                  Note on pricing: Advocate-drafted legal notice drafting fees follow our published{" "}
                   <Link href="/legal-notice-charges" className="text-blue-700 underline font-semibold">
                     legal notice charges schedule
                   </Link>
@@ -503,7 +503,7 @@ export default function ExperienceLetterNotGivenPage() {
                     </p>
                     <div className="p-3 bg-slate-50 rounded-xl border border-slate-100 text-xs text-slate-700">
                       <strong className="text-slate-900 block mb-1">Recommended Move:</strong>
-                      Serve an immediate <strong>15-day statutory fact-verified legal notice</strong>. In parallel, share your EPFO electronic service passbook and Form 16 with your new HR under Section 63 BSA as interim proof.
+                      Serve an immediate <strong>15-day statutory advocate-drafted legal notice</strong>. In parallel, share your EPFO electronic service passbook and Form 16 with your new HR under Section 63 BSA as interim proof.
                     </div>
                   </div>
 
@@ -541,7 +541,7 @@ export default function ExperienceLetterNotGivenPage() {
                     </p>
                     <div className="p-3 bg-slate-50 rounded-xl border border-slate-100 text-xs text-slate-700">
                       <strong className="text-slate-900 block mb-1">Recommended Move:</strong>
-                      Serve a fact-verified notice invoking <strong>Section 27 of the Contract Act</strong> and warning against civil and criminal defamation under Section 356 BNS 2023, coupled with an interim civil court injunction petition.
+                      Serve an advocate-drafted notice invoking <strong>Section 27 of the Contract Act</strong> and warning against civil and criminal defamation under Section 356 BNS 2023, coupled with an interim civil court injunction petition.
                     </div>
                   </div>
                 </div>
@@ -1158,7 +1158,7 @@ export default function ExperienceLetterNotGivenPage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 9 following delivery of the fact-verified legal notice via Registered Speed Post, the company&apos;s corporate legal counsel instructed HR to resolve the matter. The firm expunged the absconding remark, adjusted the 60-day notice shortfall against her earned incentives, credited the net remaining salary balance of ₹84,200 to her HDFC bank account, and issued an official, stamped Experience Certificate and Relieving Letter certifying her 3.4-year tenure. Her new employment onboarding proceeded without interruption.
+                      On Day 9 following delivery of the advocate-drafted legal notice via Registered Speed Post, the company&apos;s corporate legal counsel instructed HR to resolve the matter. The firm expunged the absconding remark, adjusted the 60-day notice shortfall against her earned incentives, credited the net remaining salary balance of ₹84,200 to her HDFC bank account, and issued an official, stamped Experience Certificate and Relieving Letter certifying her 3.4-year tenure. Her new employment onboarding proceeded without interruption.
                     </div>
                   </div>
                 </div>

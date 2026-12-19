@@ -713,7 +713,7 @@ export default function BlinkitLegalNoticePage() {
                 </span>
                 <div className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-3 mb-1">
                   <h3 className="text-base sm:text-lg font-bold text-slate-900">
-                    Day 10: Serve a Formal Fact-Verified Legal Notice (15-Day Statutory Window)
+                    Day 10: Serve a Formal Advocate-Drafted Legal Notice (15-Day Statutory Window)
                   </h3>
                   <span className="text-xs font-semibold text-slate-500 bg-slate-100 px-2 py-0.5 rounded">
                     Decisive Legal Step
@@ -1206,7 +1206,7 @@ export default function BlinkitLegalNoticePage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-green-600 font-bold">✓</span>
-                    <span>Draft and serve a formal, fact-verified pre-litigation legal demand notice delivered by email and WhatsApp, with optional Speed Post.</span>
+                    <span>Draft and serve a formal, advocate-drafted pre-litigation legal demand notice delivered by email and WhatsApp, with optional Speed Post.</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-green-600 font-bold">✓</span>

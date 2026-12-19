@@ -670,7 +670,7 @@ export default function MakeMyTripLegalNoticePage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Joint Statutory Fact-Verified Legal Demand Notice
+                        Serve a Joint Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         If 14 to 30 days pass without bank receipt, instruct an advocate to serve a formal statutory legal demand notice jointly to MakeMyTrip (India) Private Limited at its corporate headquarters (DLF Cyber City, Gurugram) and registered address (Greater Kailash-I, New Delhi), as well as the carrying airline or hotel chain. The notice demands the principal refund, 18% annual penal interest, and compensation for deficiency in service, granting a strict 15-day compliance window.
@@ -809,7 +809,7 @@ export default function MakeMyTripLegalNoticePage() {
                   id="heading-worked-example-title"
                   className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight"
                 >
-                  Case Study: Recovers ₹58,400 Booking via Fact-Verified Notice
+                  Case Study: Recovers ₹58,400 Booking via Advocate-Drafted Notice
                 </h2>
                 <div className="bg-slate-900 text-white rounded-2xl p-5 sm:p-8 shadow-xl space-y-4 sm:space-y-5 w-full overflow-hidden">
                   <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
@@ -831,7 +831,7 @@ export default function MakeMyTripLegalNoticePage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 11 following delivery of the fact-verified notice, MakeMyTrip&apos;s Senior Legal Grievance Manager responded with an ARN bank reference. The complete sum of ₹58,400 (including 100% of the flight fare and hotel tariff) was credited directly back to Rohan&apos;s Axis Bank credit card account, averting formal consumer commission litigation.
+                      On Day 11 following delivery of the advocate-drafted notice, MakeMyTrip&apos;s Senior Legal Grievance Manager responded with an ARN bank reference. The complete sum of ₹58,400 (including 100% of the flight fare and hotel tariff) was credited directly back to Rohan&apos;s Axis Bank credit card account, averting formal consumer commission litigation.
                     </div>
                   </div>
                 </div>

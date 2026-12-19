@@ -585,7 +585,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         desc: "Court-tested s.25 PSS Act notice with UMRN, NPCI return memo & Suman Sethi dual-demand safeguard.",
       },
       {
-        title: "Enterprise Collection SaaS vs Fact-Verified Bulk Legal Desk (NBFCs)",
+        title: "Enterprise Collection SaaS vs Advocate-Drafted Bulk Legal Desk (NBFCs)",
         href: "/credgenics-spocto-alternative-mid-market-nbfc-legal-notice-platform",
         tag: "IND-02 CFO Guide",
         desc: "Compare Credgenics/Spocto annual SaaS lock-in vs zero-lock-in Advocate Notice + Email/WATI WhatsApp/Speed Post RPAD + Reply Triage.",
@@ -624,7 +624,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "Bank Loan Recall cum Guarantee Invocation Notice Format (RBI Compliant)",
         href: "/templates/bank-loan-recall-cum-guarantee-invocation-notice",
         tag: "Bank Notice Template",
-        desc: "Fact-verified loan recall and Contract Act s.126/128 guarantee invocation draft with uncompounded RBI Penal Charges Schedule A and Word (.doc) export.",
+        desc: "Advocate-drafted loan recall and Contract Act s.126/128 guarantee invocation draft with uncompounded RBI Penal Charges Schedule A and Word (.doc) export.",
       },
       {
         title: "SARFAESI, DRT Fee & Bank Recovery Forum Calculator India",
@@ -648,7 +648,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "India NBFC & Digital Lending Legal Recovery Benchmarks (2026)",
         href: "/reports/nbfc-digital-lending-legal-recovery-benchmarks-india",
         tag: "IND-02 Benchmark",
-        desc: "Empirical B2B benchmark study mapping SMA-0 to NPA DPD-bucket cure windows, Email vs. WhatsApp vs. RPAD service validity, and ₹999–₹1,449 ROI.",
+        desc: "Empirical B2B benchmark study mapping SMA-0 to NPA DPD-bucket cure windows, Email vs. WhatsApp vs. RPAD service validity, and ₹999 flat-fee ROI.",
       },
       {
         title: "Section 25 (PSS Act) e-NACH & AutoPay Bounce Deadline Calculator",
@@ -1180,7 +1180,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "Legal Notice to Recover Friendly Loan from Friend or Relative",
         href: "/legal-notice-to-recovery-my-loan-from-friend",
         tag: "Friendly Loan",
-        desc: "Draft and serve a Fact-Verified Legal Notice to recover personal loans within 15 days.",
+        desc: "Draft and serve an Advocate-Drafted Legal Notice to recover personal loans within 15 days.",
       },
       {
         title: "MSME ODR Portal Step by Step: From Registration to Award",
@@ -1549,7 +1549,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "Bulk Recovery Cases: All-in-One Institutional Solutions",
         href: "/bulk-recovery-cases-all-in-one-affordable-solutions",
         tag: "Multi-Buyer CSV Desk",
-        desc: "Dispatch 10 to 10,000+ tri-channel fact-verified notices for industrial dealers, job-work buyers & OEM ledgers.",
+        desc: "Dispatch 10 to 10,000+ tri-channel advocate-drafted notices for industrial dealers, job-work buyers & OEM ledgers.",
       },
     ],
   },
@@ -1804,7 +1804,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "Pharma & Surgical Stockist Unpaid Ledger Legal Notice Format",
         href: "/templates/pharma-surgical-stockist-ledger-demand-legal-notice",
         tag: "Pharma Stockist Template",
-        desc: "Fact-verified demand notice for pharma/surgical ledgers: Order XXXVII invoice schedule, Drug License Form 20B/21B lock & s.20 NI Act security cheque notice.",
+        desc: "Advocate-drafted demand notice for pharma/surgical ledgers: Order XXXVII invoice schedule, Drug License Form 20B/21B lock & s.20 NI Act security cheque notice.",
       },
       {
         title: "Veterinary Pharma, AYUSH & Nutraceutical Distributor Recovery",
@@ -1982,7 +1982,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "Send Legal Notice for Business to Recover Unpaid Dues",
         href: "/send-a-legal-notice/for-business-to-recover-their-unpaid-dues",
         tag: "B2B Notice Portal",
-        desc: "Dispatch fact-verified corporate demand notices to brand CMOs, CFOs, and defaulting corporate debtors.",
+        desc: "Dispatch advocate-drafted corporate demand notices to brand CMOs, CFOs, and defaulting corporate debtors.",
       },
       {
         title: "Section 43B(h): The MSME 45-Day Payment Rule for Buyers",
@@ -2118,7 +2118,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "Hotel BTC & IATA Travel Agent Credit Legal Notice Pack",
         href: "/templates/hotel-btc-and-iata-travel-agent-corporate-credit-legal-notice",
         tag: "Notice Template",
-        desc: "Fact-verified notice pack with Guest Folio, BTC Voucher, 13-digit Airline Ticket & GDS PNR schedules plus GSTR-2B estoppel.",
+        desc: "Advocate-drafted notice pack with Guest Folio, BTC Voucher, 13-digit Airline Ticket & GDS PNR schedules plus GSTR-2B estoppel.",
       },
       {
         title: "Hotels, Banquets & Corporate Travel (TMC) Debt Recovery",
@@ -2249,7 +2249,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "IT, Software & SaaS MSA Payment Default Legal Notice",
         href: "/templates/it-software-saas-msa-payment-default-legal-notice",
         tag: "SaaS Notice Template",
-        desc: "Fact-verified MSA payment default & license suspension notice format with Section 63 BSA electronic log clauses.",
+        desc: "Advocate-drafted MSA payment default & license suspension notice format with Section 63 BSA electronic log clauses.",
       },
       {
         title: "MSME Delayed Payment Interest Calculator (3x RBI Rate)",
@@ -2296,7 +2296,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "IT, Software & SaaS MSA Payment Default Legal Notice",
         href: "/templates/it-software-saas-msa-payment-default-legal-notice",
         tag: "SaaS / Tech Notice",
-        desc: "Fact-verified MSA payment default & suspension notice template with BSA 2023 Section 63 electronic log clauses.",
+        desc: "Advocate-drafted MSA payment default & suspension notice template with BSA 2023 Section 63 electronic log clauses.",
       },
       {
         title: "MSME Delayed Payment Interest Calculator (3x RBI Rate)",
@@ -2698,7 +2698,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         title: "Unpaid B2B Invoices & Commercial Ledger Recovery",
         href: "/recovery/unpaid-invoices",
         tag: "B2B Invoices",
-        desc: "Fact-verified demand notices, GSTR-2B reconciliation, and multi-channel Email, WhatsApp & RPAD dispatch.",
+        desc: "Advocate-drafted demand notices, GSTR-2B reconciliation, and multi-channel Email, WhatsApp & RPAD dispatch.",
       },
       {
         title: "MSME 3x RBI Delayed Payment Interest Calculator",

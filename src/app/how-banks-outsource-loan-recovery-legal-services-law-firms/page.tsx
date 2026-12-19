@@ -679,7 +679,7 @@ export default function HowBanksOutsourceLoanRecoveryPage() {
                         Establish Encrypted Data Integration &amp; 48-Hour Notice Dispatch Pipelines
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
-                        Set up automated batch transmission via SFTP or REST APIs. Delinquent accounts (cheque bounces, NACH failures) are converted into fact-verified demand notices with barcoded Speed Post and Section 63 BSA electronic dispatch within 48 hours of ingestion. Explore our dedicated portal for <Link href="/send-a-legal-notice/for-banks-to-recover-their-unpaid-dues" className="text-blue-700 underline font-semibold">sending bank recovery legal notices for unpaid dues</Link>.
+                        Set up automated batch transmission via SFTP or REST APIs. Delinquent accounts (cheque bounces, NACH failures) are converted into advocate-drafted demand notices with barcoded Speed Post and Section 63 BSA electronic dispatch within 48 hours of ingestion. Explore our dedicated portal for <Link href="/send-a-legal-notice/for-banks-to-recover-their-unpaid-dues" className="text-blue-700 underline font-semibold">sending bank recovery legal notices for unpaid dues</Link>.
                       </p>
                     </div>
                   </li>

@@ -57,7 +57,7 @@ const SCENARIOS: ScenarioTab[] = [
     legalBasis:
       "Criminal Breach of Trust under Section 316 and Dishonest Misappropriation of Property under Section 314 of the Bharatiya Nyaya Sanhita, 2023 (formerly IPC Sections 403 & 406). Retention of mistakenly paid money is an actionable civil and criminal offence.",
     recoveryStep:
-      "Serve a fact-verified Statutory Legal Demand Notice giving a strict 15-day deadline to refund the amount with 18% statutory interest. If they fail to comply, lodge an e-FIR / police complaint for dishonest misappropriation and file a Summary Suit under Order 37 of the CPC.",
+      "Serve an advocate-drafted Statutory Legal Demand Notice giving a strict 15-day deadline to refund the amount with 18% statutory interest. If they fail to comply, lodge an e-FIR / police complaint for dishonest misappropriation and file a Summary Suit under Order 37 of the CPC.",
     successRate: "Very High (94% of defiant recipients settle and transfer the amount back once an advocate notice arrives).",
   },
   {

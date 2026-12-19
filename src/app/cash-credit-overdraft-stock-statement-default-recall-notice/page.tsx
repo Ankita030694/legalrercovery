@@ -240,7 +240,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       position: 3,
       name: "Dispatch Composite CC/OD Loan Recall & Guarantee Invocation Notice",
-      text: "Serve a fact-verified Working Capital Facility Recall-cum-Guarantee Notice via Email, WhatsApp, and Speed Post RPAD demanding full repayment within 7 to 15 days and citing exclusive routing breaches and drawing power shortfall defaults.",
+      text: "Serve an advocate-drafted Working Capital Facility Recall-cum-Guarantee Notice via Email, WhatsApp, and Speed Post RPAD demanding full repayment within 7 to 15 days and citing exclusive routing breaches and drawing power shortfall defaults.",
     },
     {
       "@type": "HowToStep",
@@ -1137,7 +1137,7 @@ export default function CashCreditOverdraftRecallPage() {
                       Editable P1 Notice Pack
                     </span>
                     <p className="text-sm font-bold text-slate-900 mt-1 group-hover:text-[#DC2626]">
-                      Fact-Verified Loan Recall cum Personal/Corporate Guarantee Invocation Notice &rarr;
+                      Advocate-Drafted Loan Recall cum Personal/Corporate Guarantee Invocation Notice &rarr;
                     </p>
                   </Link>
 

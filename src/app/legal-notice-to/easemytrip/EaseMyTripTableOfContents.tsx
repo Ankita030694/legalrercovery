@@ -229,7 +229,7 @@ export default function EaseMyTripTableOfContents({
             </div>
             <div>
               <p className="text-[10px] text-slate-400 uppercase font-semibold">Advocate Notice Flat Fee</p>
-              <p className="font-bold text-amber-300 text-xs">₹1,499 All-Inclusive</p>
+              <p className="font-bold text-amber-300 text-xs">₹999 Flat Fee</p>
             </div>
           </div>
         </div>

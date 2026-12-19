@@ -169,24 +169,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1250"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": String(rev.rating)
-    },
-    "author": {
-      "@type": "Person",
-      "name": rev.name
-    },
-    "reviewBody": rev.review
-  }))
+  }
 };
 
 export default function FnfSettlementClient() {
@@ -534,7 +517,7 @@ export default function FnfSettlementClient() {
                       <div className="border-t border-slate-200 pt-4">
                         <span className="font-extrabold text-sm text-[#DC2626] uppercase">Stage 3: Executive Legal Notice (Days 16 to 30)</span>
                         <p className="text-sm text-slate-600 leading-relaxed mt-1">
-                          If the company leadership ignores your representation, engage our legal-tech platform to serve a fact-verified demand notice to the company and the board of directors.
+                          If the company leadership ignores your representation, engage our legal-tech platform to serve an advocate-drafted demand notice to the company and the board of directors.
                         </p>
                       </div>
                     </div>
@@ -745,7 +728,7 @@ export default function FnfSettlementClient() {
                       LegalRecovery is India&apos;s leading tech-enabled recovery platform. We combine the legal authority of veteran labor advocates with advanced workflow automation to deliver unmatched speed, transparency, and resolution rates. Here is what sets us apart:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Quality:</strong> Your notice is individually reviewed and drafted by a qualified legal professional, ensuring precise statutory citations tailored to your specific case facts.</li>
+                      <li><strong>Advocate-Drafted Quality:</strong> Your notice is individually reviewed and drafted by a qualified legal professional, ensuring precise statutory citations tailored to your specific case facts.</li>
                       <li><strong>VC/Director Escalation:</strong> We do not just email HR. We dispatch physical registered letters to the registered company office and personal residences of all active directors, maximizing pressure.</li>
                       <li><strong>Digital Dashboard:</strong> Track the drafting progress, post dispatch tracking, and delivery status of your legal notices in real-time from your secure client dashboard.</li>
                       <li><strong>Transparent Flat Pricing:</strong> No hourly bills, no retention fee surprises. You pay a single transparent flat fee for the entire notice pipeline.</li>

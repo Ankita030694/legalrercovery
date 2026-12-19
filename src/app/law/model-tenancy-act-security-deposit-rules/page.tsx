@@ -175,7 +175,7 @@ const FAQS = [
   {
     question: "Makan malik ya PG owner vacating ke baad security deposit wapas na kare toh legal notice kaise bheje?",
     answer:
-      "Agar flat ya PG khali karne aur chabi (keys) dene ke baad bhi makan malik (landlord) aapka security deposit rok le ya painting ke naam par 1 mahine ka kiraya kaat le, toh aap ek formal Fact-Verified Legal Notice bhej sakte hain. LegalRecovery.in par hamari team aapke state ke kanoon (jaise UP Tenancy Act Section 11 ya Transfer of Property Act Section 108 aur Contract Act Section 74) ke tehat Registered Speed Post, email aur WhatsApp par 15 din ka fact-verified statutory demand notice bhejti hai, jisse 18% byaj (interest) ke saath bina lambi court tareekh ke paisa wapas milne ka rasta khulta hai.",
+      "Agar flat ya PG khali karne aur chabi (keys) dene ke baad bhi makan malik (landlord) aapka security deposit rok le ya painting ke naam par 1 mahine ka kiraya kaat le, toh aap ek formal Advocate-Drafted Legal Notice bhej sakte hain. LegalRecovery.in par hamari team aapke state ke kanoon (jaise UP Tenancy Act Section 11 ya Transfer of Property Act Section 108 aur Contract Act Section 74) ke tehat Registered Speed Post, email aur WhatsApp par 15 din ka advocate-drafted statutory demand notice bhejti hai, jisse 18% byaj (interest) ke saath bina lambi court tareekh ke paisa wapas milne ka rasta khulta hai.",
   },
 ];
 
@@ -1243,7 +1243,7 @@ export default function ModelTenancyActDepositRulesPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a 15-Day Statutory Fact-Verified Legal Demand Notice
+                        Serve a 15-Day Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         When a landlord stops answering calls or refuses to release the deposit after 7 days, serve a formal 15-day statutory demand notice via Registered Speed Post (RPAD) and electronic mail/WhatsApp under Section 63 BSA, 2023. In UP, Tamil Nadu, Assam, and AP, the notice invokes <strong>Section 11(2) and Section 15 of the state Tenancy Act</strong>; in Bengaluru, Mumbai, Pune, Delhi, and Gurugram, it invokes <strong>Section 108 TPA, Section 73/74 Contract Act, and 18% p.a. penal interest</strong> under <em>Uberoisons</em> and <em>H.S. Bedi</em>.
@@ -1320,7 +1320,7 @@ export default function ModelTenancyActDepositRulesPage() {
                     </ul>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 11 after receiving the fact-verified notice by Speed Post, the landlord—realising that the Noida Rent Authority (Additional District Collector) strictly enforces the Second Schedule and that the flat had already been let out to a new tenant without any ₹46,000 renovation—transferred the remaining <strong>₹44,500</strong> (after a mutually agreed ₹1,500 actual tap replacement bill) directly to Siddharth&apos;s bank account via NEFT.
+                      On Day 11 after receiving the advocate-drafted notice by Speed Post, the landlord—realising that the Noida Rent Authority (Additional District Collector) strictly enforces the Second Schedule and that the flat had already been let out to a new tenant without any ₹46,000 renovation—transferred the remaining <strong>₹44,500</strong> (after a mutually agreed ₹1,500 actual tap replacement bill) directly to Siddharth&apos;s bank account via NEFT.
                     </div>
                   </div>
                 </div>

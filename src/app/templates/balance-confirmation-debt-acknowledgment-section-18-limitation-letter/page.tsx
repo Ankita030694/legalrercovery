@@ -351,7 +351,7 @@ export default function BalanceConfirmationLimitationPage() {
                 >
                   how limitation is extended by acknowledgment and part-payment
                 </Link>{" "}
-                by giving credit controllers four fact-verified, downloadable Word formats: a
+                by giving credit controllers four advocate-drafted, downloadable Word formats: a
                 March 31 / quarterly <strong>Section 18 Balance Confirmation Letter</strong>, an{" "}
                 <strong>Email &amp; WhatsApp acknowledgment prompt</strong>, a{" "}
                 <strong>Section 19 Part-Payment Receipt</strong>, and the rarely used{" "}

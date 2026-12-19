@@ -150,11 +150,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "540"
-  },
   "review": [
     {
       "@type": "Review",
@@ -275,7 +270,7 @@ export default function MSMEInterestClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -440,7 +435,7 @@ export default function MSMEInterestClient() {
                       The recovery of unpaid MSME interest begins with a structured pre-litigation escalation strategy. This involves building a clear documentary record of the debt and the interest calculation. Suppliers should compile all relevant records, including the contract, commercial invoices, delivery challans, Udyam certificates, bank ledger statements showing payment dates, and buyer correspondence. A final demand email should be sent to the buyer's finance team and senior management, attaching a detailed statement of accounts and requesting a resolution within a specific timeframe.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If internal escalation is ignored, the next step is to serve a formal <strong>Fact-Verified Legal Notice</strong> citing the MSMED Act. A legal notice is a structured legal document sent to the buyer, setting out the facts of the transaction, detailing the payment default, calculating the compound interest due under Section 16, and warning of the civil, regulatory, and arbitration actions that will follow if they fail to comply. Serving a legal notice is a critical step, as it establishes your cause of action and forms part of the regulatory record for the MSEFC or courts.
+                      If internal escalation is ignored, the next step is to serve a formal <strong>Advocate-Drafted Legal Notice</strong> citing the MSMED Act. A legal notice is a structured legal document sent to the buyer, setting out the facts of the transaction, detailing the payment default, calculating the compound interest due under Section 16, and warning of the civil, regulatory, and arbitration actions that will follow if they fail to comply. Serving a legal notice is a critical step, as it establishes your cause of action and forms part of the regulatory record for the MSEFC or courts.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the specific details of your MSME dispute. We do not use generic templates. Instead, we include a detailed, month-by-month compound interest statement of account, calculated at 3x the RBI bank rate. This statement leaves no room for the buyer to dispute the calculation and immediately shows them the mounting financial liability. We also outline the tax consequences under Section 23 and the balance sheet disclosure requirements under Section 22 and CARO 2020. Piercing the corporate veil by sending copies to the personal residential addresses of the directors ensures that the board is aware of the dispute, which often prompts their legal team to propose a settlement to protect their management from audits and litigation.

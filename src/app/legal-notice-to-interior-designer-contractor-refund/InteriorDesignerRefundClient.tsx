@@ -68,7 +68,7 @@ const reviews = [
   {
     author: "Aditya Hegde (Hyderabad)",
     rating: "5",
-    text: "We did not have a formal contract, only an email quotation and WhatsApp chats. The designer took 5 Lakhs advance and vanished. By compiling all WhatsApp chats, payment slips, and photos of the empty flat, we sent a fact-verified notice for recovery of money. The designer realized the evidence was solid and agreed to a settlement, paying back the advance in three installments. I highly recommend compiling digital records immediately."
+    text: "We did not have a formal contract, only an email quotation and WhatsApp chats. The designer took 5 Lakhs advance and vanished. By compiling all WhatsApp chats, payment slips, and photos of the empty flat, we sent an advocate-drafted notice for recovery of money. The designer realized the evidence was solid and agreed to a settlement, paying back the advance in three installments. I highly recommend compiling digital records immediately."
   }
 ];
 
@@ -155,24 +155,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function InteriorDesignerRefundClient() {

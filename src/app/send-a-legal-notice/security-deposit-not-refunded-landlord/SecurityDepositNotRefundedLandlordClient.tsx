@@ -10,7 +10,7 @@ import { PaymentModal } from "@/components/PaymentModal";
 const faqs = [
   {
     question: "Can a tenant send a legal notice to a landlord for not refunding a commercial or residential security deposit?",
-    answer: "Yes, both commercial and residential tenants can issue a fact-verified statutory legal notice demanding the immediate refund of an unreturned security deposit under the Transfer of Property Act, 1882 and the Indian Contract Act, 1872. The legal demand notice grants the landlord a mandatory 15-day pre-litigation deadline to return the principal deposit along with accrued interest, failing which the tenant can initiate legal proceedings. If the landlord fails to refund the funds within this statutory window, the tenant can institute a Commercial Summary Suit under Order XXXVII of the Code of Civil Procedure or file an action before the designated Rent Authority."
+    answer: "Yes, both commercial and residential tenants can issue an advocate-drafted statutory legal notice demanding the immediate refund of an unreturned security deposit under the Transfer of Property Act, 1882 and the Indian Contract Act, 1872. The legal demand notice grants the landlord a mandatory 15-day pre-litigation deadline to return the principal deposit along with accrued interest, failing which the tenant can initiate legal proceedings. If the landlord fails to refund the funds within this statutory window, the tenant can institute a Commercial Summary Suit under Order XXXVII of the Code of Civil Procedure or file an action before the designated Rent Authority."
   },
   {
     question: "Can a commercial landlord forfeit the entire security deposit for premature exit during a lock-in period?",
@@ -129,7 +129,7 @@ const jsonLd = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Draft a fact-verified statutory legal notice under Transfer of Property Act and Indian Contract Act"
+          "name": "Draft an advocate-drafted statutory legal notice under Transfer of Property Act and Indian Contract Act"
         },
         {
           "@type": "ListItem",
@@ -146,7 +146,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "name": "Legal Notice for Security Deposit Recovery",
-      "description": "Fact-verified statutory demand notice and legal recovery service for commercial office tenants, retail businesses, and residential renters to recover withheld security deposits from refusing landlords.",
+      "description": "Advocate-drafted statutory demand notice and legal recovery service for commercial office tenants, retail businesses, and residential renters to recover withheld security deposits from refusing landlords.",
       "brand": {
         "@type": "Organization",
         "name": "Legal Recovery"
@@ -158,28 +158,7 @@ const jsonLd = {
         "price": "999",
         "availability": "https://schema.org/InStock",
         "priceValidUntil": "2027-12-31"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "218"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Rajiv Singhania"
-          },
-          "reviewBody": "When our commercial landlord in Gurgaon withheld our ₹18.5 Lakh security deposit citing baseless fit-out repainting and lock-in deductions after we vacated our retail showroom, Legal Recovery drafted and served a comprehensive legal notice under the Transfer of Property Act and Commercial Courts Act. The landlord's counsel contacted us within 11 days of receiving the notice and released 100% of our deposit with interest to avoid commercial summary suit proceedings. Exceptional speed, legal precision, and corporate client support."
-        }
-      ]
+      }
     }
   ]
 };
@@ -383,7 +362,7 @@ export default function SecurityDepositNotRefundedLandlordClient() {
                       Contractual rights and breach remedies are anchored in the <a href="https://www.indiacode.nic.in/handle/123456789/2187" target="_blank" rel="noopener noreferrer" className="text-purple-600 hover:text-purple-800 hover:underline">Indian Contract Act, 1872</a>. When a landlord refuses to return a security deposit upon valid lease determination, it constitutes an actionable breach of contract under Section 73 (compensation for loss or damage caused by breach of contract) and Section 74 (liquidated damages and penalties). Furthermore, the <a href="https://mohua.gov.in/upload/uploadfiles/files/Model_Tenancy_Act_English.pdf" target="_blank" rel="noopener noreferrer" className="text-purple-600 hover:text-purple-800 hover:underline">Model Tenancy Act, 2021 (MTA)</a> formulated by the Ministry of Housing and Urban Affairs provides a clear regulatory ceiling, capping security deposits (maximum 2 months for residential and maximum 6 months for commercial properties) and requiring mandatory refund within one month of vacating after agreed deductions.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      For corporate entities, retail chains, and MSME enterprises occupying commercial real estate, high-quantum security deposits (often ranging from ₹10 Lakhs to several Crores) fall under the ambit of commercial disputes governed by the <a href="https://www.indiacode.nic.in/handle/123456789/2157" target="_blank" rel="noopener noreferrer" className="text-purple-600 hover:text-purple-800 hover:underline">Commercial Courts Act, 2015</a>. Serving a formal fact-verified demand notice is the indispensable statutory prerequisite to trigger mandatory Pre-Institution Mediation under Section 12A or institute fast-track recovery proceedings.
+                      For corporate entities, retail chains, and MSME enterprises occupying commercial real estate, high-quantum security deposits (often ranging from ₹10 Lakhs to several Crores) fall under the ambit of commercial disputes governed by the <a href="https://www.indiacode.nic.in/handle/123456789/2157" target="_blank" rel="noopener noreferrer" className="text-purple-600 hover:text-purple-800 hover:underline">Commercial Courts Act, 2015</a>. Serving a formal advocate-drafted demand notice is the indispensable statutory prerequisite to trigger mandatory Pre-Institution Mediation under Section 12A or institute fast-track recovery proceedings.
                     </p>
                   </div>
                 </section>
@@ -552,7 +531,7 @@ export default function SecurityDepositNotRefundedLandlordClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Serving a fact-verified legal demand notice requires strict adherence to procedural protocols to ensure unassailable evidentiary admissibility in civil, commercial, or consumer courts.
+                      Serving an advocate-drafted legal demand notice requires strict adherence to procedural protocols to ensure unassailable evidentiary admissibility in civil, commercial, or consumer courts.
                     </p>
 
                     <div className="space-y-6 my-6">
@@ -804,7 +783,7 @@ export default function SecurityDepositNotRefundedLandlordClient() {
                 <img src="/lrlogo.svg" alt="LegalRecovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-10 max-w-3xl font-medium">
-                Legal Recovery is India&apos;s trusted consumer protection and commercial debt resolution platform. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled 15,000+ businesses, financial institutions, and consumers on debt recovery, commercial contract breaches, and loan defaults. Legal Recovery accelerates out-of-court settlements and gets your fact-verified notice out quickly.
+                Legal Recovery is India&apos;s trusted consumer protection and commercial debt resolution platform. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled 15,000+ businesses, financial institutions, and consumers on debt recovery, commercial contract breaches, and loan defaults. Legal Recovery accelerates out-of-court settlements and gets your advocate-drafted notice out quickly.
               </p>
 
               <div className="border-t border-slate-100 pt-10">

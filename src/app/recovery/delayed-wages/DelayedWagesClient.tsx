@@ -129,7 +129,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Delayed Wages Recovery Services",
   "image": "https://www.legalrecovery.in/og-delayed-wages.png",
-  "description": "Fact-verified legal assistance for recovering delayed salaries, claiming late payment interest, and representing employees in wage disputes across India.",
+  "description": "Advocate-drafted legal assistance for recovering delayed salaries, claiming late payment interest, and representing employees in wage disputes across India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -142,11 +142,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "512"
-  },
   "review": [
     {
       "@type": "Review",
@@ -158,7 +153,7 @@ const reviewSchema = {
         "@type": "Person",
         "name": "Harish Verma"
       },
-      "reviewBody": "My previous employer delayed my monthly salary for four consecutive months, claiming that their series A funding was stuck. The delay caused me to default on my home loan EMIs. LegalRecovery helped me draft and serve a fact-verified notice demanding the salary along with 12% interest under the Interest Act. The company cleared all my dues within a week of receiving the notice. Truly professional service!"
+      "reviewBody": "My previous employer delayed my monthly salary for four consecutive months, claiming that their series A funding was stuck. The delay caused me to default on my home loan EMIs. LegalRecovery helped me draft and serve an advocate-drafted notice demanding the salary along with 12% interest under the Interest Act. The company cleared all my dues within a week of receiving the notice. Truly professional service!"
     },
     {
       "@type": "Review",
@@ -267,7 +262,7 @@ export default function DelayedWagesClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -413,7 +408,7 @@ export default function DelayedWagesClient() {
                       Before initiating formal legal proceedings in a labor court or civil court, it is important to follow a structured pre-litigation escalation process. This process establishes a clear paper trail, documents the employer&apos;s default, and shows the court that the employee made every effort to resolve the dispute amicably. The first step is to send a formal written grievance to the HR department and the finance team, attaching a detailed statement of delayed wages and requesting a specific date for disbursement. If this grievance is ignored or receives an evasive reply, the employee should escalate the matter to senior management, including the Chief Financial Officer (CFO), Managing Director, and Chief Executive Officer (CEO).
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If internal escalation fails to resolve the issue, the next step is to serve a formal <strong>Fact-Verified Legal Notice</strong>. A legal notice is a structured legal document that sets out the facts of your employment, details the period and amount of delayed wages, calculates the interest due under the Interest Act, and outlines the statutory violations committed by the employer. The notice demands that the employer clear all outstanding dues within a specific period (typically 15 days) and warns of the legal actions—civil, regulatory, and criminal—that will follow if they fail to comply.
+                      If internal escalation fails to resolve the issue, the next step is to serve a formal <strong>Advocate-Drafted Legal Notice</strong>. A legal notice is a structured legal document that sets out the facts of your employment, details the period and amount of delayed wages, calculates the interest due under the Interest Act, and outlines the statutory violations committed by the employer. The notice demands that the employer clear all outstanding dues within a specific period (typically 15 days) and warns of the legal actions—civil, regulatory, and criminal—that will follow if they fail to comply.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the specific facts of your wage delay. We avoid generic templates, focusing instead on the contract terms, the provisions of the Payment of Wages Act, and the personal liability of the company&apos;s directors. We digitally dispatch the notice via verified email and WhatsApp to the company&apos;s registered corporate office, and send additional copies to the personal residential addresses of the directors. Piercing the corporate veil in this manner ensures that the directors are personally aware of the dispute, which often prompts the company&apos;s legal team to propose a settlement to protect their management from litigation.

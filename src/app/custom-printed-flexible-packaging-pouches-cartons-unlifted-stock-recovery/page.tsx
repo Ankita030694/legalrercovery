@@ -192,7 +192,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       position: 2,
       name: "Serve Ready-for-Dispatch & 15-Day Final Lifting Notice (Sale of Goods s.44)",
-      text: "Dispatch a formal Fact-Verified Legal Notice via Email, WhatsApp, and Speed Post RPAD fixing a 15-day deadline to lift remaining printed rolls/cartons and triggering monthly Section 44 godown storage rent.",
+      text: "Dispatch a formal Advocate-Drafted Legal Notice via Email, WhatsApp, and Speed Post RPAD fixing a 15-day deadline to lift remaining printed rolls/cartons and triggering monthly Section 44 godown storage rent.",
     },
     {
       "@type": "HowToStep",
@@ -753,7 +753,7 @@ export default function CustomPrintedPackagingUnliftedStockRecoveryPage() {
                   },
                   {
                     stage: "Stage 2 · 15-Day Lifting & s.44 Rent Notice",
-                    text: "Serve a formal Ready-for-Dispatch Fact-Verified Notice via Email, WhatsApp, and Speed Post RPAD setting a 15-day final lifting window and activating monthly godown storage charges.",
+                    text: "Serve a formal Ready-for-Dispatch Advocate-Drafted Notice via Email, WhatsApp, and Speed Post RPAD setting a 15-day final lifting window and activating monthly godown storage charges.",
                   },
                   {
                     stage: "Stage 3 · Cylinder Lien & s.43B(h) Pressure",

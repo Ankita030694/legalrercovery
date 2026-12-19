@@ -667,7 +667,7 @@ export default function LabourCommissionerSalaryPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         If the 7-day email fails, engage an advocate to draft and serve an official legal demand notice invoking Section 17 of the Code on Wages, 2019, and the relevant State Shops and Establishments Act. Served via Registered Speed Post with tracking and Section 63 BSA electronic mail, the notice demands full settlement within 15 calendar days and puts directors on notice of personal liability. See our <Link href="/legal-notice-for-full-and-final-settlement-delay" className="text-blue-700 underline font-semibold">FnF settlement legal notice guide</Link> and <Link href="/legal-notice-charges" className="text-blue-700 underline font-semibold">transparent legal notice fees</Link>.

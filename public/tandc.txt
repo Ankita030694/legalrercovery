@@ -12,7 +12,7 @@ LegalRecovery is an online platform for drafting legal notices.
 
 We generate notices using structured templates based on the case details you enter. We do not accept document or evidence uploads.
 
-These templates were prepared by an advocate. Your individual notice is not drafted, reviewed, or customised by an advocate for your specific situation. Our team verifies the facts you submit before the notice is sent; that is the only verification we perform.
+These templates are drafted by an advocate, so every notice we send is an advocate-drafted notice. Your individual notice is generated from the advocate-drafted template using the facts you submit; it is not individually reviewed or customised by an advocate for your specific situation. Our team verifies the facts you submit before the notice is sent; that is the only verification we perform.
 
 LegalRecovery does not provide full courtroom representation unless you hire an advocate separately.
 
@@ -26,6 +26,7 @@ Your claim is honest and not fabricated or defamatory.
 Your dispute is genuine and suitable for a legal notice.
 You take full legal responsibility for any false statements.
 We cannot issue refunds once fact verification begins. No refunds are given for incorrect recipient details or after a notice is issued.
+24-hour dispatch promise: if we do not send your first notice within 24 hours of receiving your payment and complete, correct case details, you may ask for a full refund of the fee for that case at any time before that notice is sent. Delays caused by missing or incorrect details are not covered. If our team cannot verify the facts of your case and no notice is sent, we refund the fee for that case in full.
 
 3. SCOPE LIMITATION
 

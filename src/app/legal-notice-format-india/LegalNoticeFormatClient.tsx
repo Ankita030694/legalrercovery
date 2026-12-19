@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     question: "Can a legal notice be sent without hiring an advocate?",
-    answer: "Yes, a legal notice can be sent by a person directly, without hiring an advocate. This is known as a personal legal notice. However, it is highly recommended to have a notice prepared on verified facts. A fact-verified notice carries the lawyer's letterhead, which adds legal weight and seriousness to the demand. Furthermore, advocates possess the professional expertise to structure the legal arguments, specify the exact provisions of the relevant acts (such as the Indian Contract Act or the Code of Civil Procedure), and avoid errors that could damage the subsequent lawsuit. Any admissions made in a legal notice are legally binding, so professional drafting is critical."
+    answer: "Yes, a legal notice can be sent by a person directly, without hiring an advocate. This is known as a personal legal notice. However, it is highly recommended to have a notice prepared on verified facts. An advocate-drafted notice carries the lawyer's letterhead, which adds legal weight and seriousness to the demand. Furthermore, advocates possess the professional expertise to structure the legal arguments, specify the exact provisions of the relevant acts (such as the Indian Contract Act or the Code of Civil Procedure), and avoid errors that could damage the subsequent lawsuit. Any admissions made in a legal notice are legally binding, so professional drafting is critical."
   },
   {
     question: "What is the typical notice period given in a legal notice for recovery of money?",
@@ -50,7 +50,7 @@ const reviews = [
   {
     author: "Vikramaditya Sen (Kolkata)",
     rating: "5",
-    text: "I was struggling to recover 4.5 Lakhs from a client who kept ignoring my invoices. I downloaded generic templates online, but they were full of old English and lacked specific statutory provisions. After consulting with the legal team, we sent a highly structured, fact-verified notice detailing the breach. The client paid the full amount within 10 days of receiving the notice. Having the right format and citing the Contract Act was the turning point."
+    text: "I was struggling to recover 4.5 Lakhs from a client who kept ignoring my invoices. I downloaded generic templates online, but they were full of old English and lacked specific statutory provisions. After consulting with the legal team, we sent a highly structured, advocate-drafted notice detailing the breach. The client paid the full amount within 10 days of receiving the notice. Having the right format and citing the Contract Act was the turning point."
   },
   {
     author: "Meera Deshmukh (Pune)",
@@ -147,24 +147,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function LegalNoticeFormatClient() {

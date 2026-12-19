@@ -150,11 +150,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "620"
-  },
   "review": [
     {
       "@type": "Review",
@@ -275,7 +270,7 @@ export default function FriendlyLoanClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -453,7 +448,7 @@ export default function FriendlyLoanClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">5. Advocate Notices &amp; Debt Settlement Strategies</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      The most effective and cost-efficient step in recovering a friendly loan is the service of a formal <strong>fact-verified legal notice</strong>. Before any court filing, a well-drafted legal notice often resolves the dispute within 15 to 30 days. The legal notice is not merely a letter of demand — it is a structured legal document that establishes the lender&apos;s cause of action, provides the borrower with a formal opportunity to settle, and creates the evidentiary foundation for all subsequent legal proceedings. In our experience at LegalRecovery, approximately 70% to 80% of friendly loan disputes are resolved at the legal notice stage, making it the highest-return legal intervention for personal debt recovery.
+                      The most effective and cost-efficient step in recovering a friendly loan is the service of a formal <strong>advocate-drafted legal notice</strong>. Before any court filing, a well-drafted legal notice often resolves the dispute within 15 to 30 days. The legal notice is not merely a letter of demand — it is a structured legal document that establishes the lender&apos;s cause of action, provides the borrower with a formal opportunity to settle, and creates the evidentiary foundation for all subsequent legal proceedings. In our experience at LegalRecovery, approximately 70% to 80% of friendly loan disputes are resolved at the legal notice stage, making it the highest-return legal intervention for personal debt recovery.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       A properly drafted legal notice for friendly loan recovery should contain several critical elements: the full facts of the loan transaction (date, amount, mode of transfer, any agreed repayment terms); a detailed statement of the evidence available with the lender (bank transfer records, UPI receipts, promissory note details, WhatsApp messages citing specific dates and content); a clear demand for repayment of the principal amount along with interest calculated from the date the repayment was due; and an explicit warning of the specific legal consequences that will follow non-compliance — including a Summary Suit under Order 37 CPC, a criminal complaint under Section 138 NI Act (if a cheque was involved), or a complaint under Section 316/318 BNS (if elements of fraud or breach of trust are present). The notice must also specify a clear deadline for compliance, typically 15 days from receipt.

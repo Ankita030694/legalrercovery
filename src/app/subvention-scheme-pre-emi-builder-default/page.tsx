@@ -165,7 +165,7 @@ const FAQS = [
   {
     question: "Subvention scheme mein builder Pre-EMI nahi bhar raha aur bank mujhe notice bhej raha hai, toh legal notice kaise bheje?",
     answer:
-      "Agar aapne 'No EMI till possession' (80:20 ya 75:25 subvention scheme) mein flat book kiya tha aur builder ne Pre-EMI dena band kar diya hai, toh turant Builder aur Bank dono ko ek formal Fact-Verified Legal Notice bhejna zaroori hai. LegalRecovery.in par verified real-estate advocate Tripartite Agreement, RERA Section 18, aur RBI ke 03.09.2013 circular (upfront loan disbursal violation) ke tehat Builder se 100% refund + Pre-EMI harjana maangte hain aur Bank ko CIBIL kharab karne ya coercive action lene se rokte hain.",
+      "Agar aapne 'No EMI till possession' (80:20 ya 75:25 subvention scheme) mein flat book kiya tha aur builder ne Pre-EMI dena band kar diya hai, toh turant Builder aur Bank dono ko ek formal Advocate-Drafted Legal Notice bhejna zaroori hai. LegalRecovery.in par verified real-estate advocate Tripartite Agreement, RERA Section 18, aur RBI ke 03.09.2013 circular (upfront loan disbursal violation) ke tehat Builder se 100% refund + Pre-EMI harjana maangte hain aur Bank ko CIBIL kharab karne ya coercive action lene se rokte hain.",
   },
 ];
 
@@ -1080,7 +1080,7 @@ export default function SubventionSchemeBuilderDefaultPage() {
                       <strong>RERA Section 18 Refund Is Unconditional:</strong> Once the agreement possession date passes, you can demand 100% refund of your down payment + paid EMIs with SBI MCLR + 2% interest AND a direction forcing the builder to close the bank loan.
                     </li>
                     <li>
-                      <strong>Honest Scope — What LegalRecovery Can &amp; Cannot Do:</strong> LegalRecovery.in drafts and dispatches fact-verified statutory legal notices to both the defaulting builder and the lending bank/HFC, and prepares your pre-litigation RBI Ombudsman and RERA documentation. If a builder is already undergoing corporate insolvency (CIRP) before NCLT with zero attachable assets outside moratorium, a legal notice alone will not produce an instant cash payout—you must also file Form CA before the Resolution Professional while using our notice to contest the bank&apos;s coercive recovery.
+                      <strong>Honest Scope — What LegalRecovery Can &amp; Cannot Do:</strong> LegalRecovery.in drafts and dispatches advocate-drafted statutory legal notices to both the defaulting builder and the lending bank/HFC, and prepares your pre-litigation RBI Ombudsman and RERA documentation. If a builder is already undergoing corporate insolvency (CIRP) before NCLT with zero attachable assets outside moratorium, a legal notice alone will not produce an instant cash payout—you must also file Form CA before the Resolution Professional while using our notice to contest the bank&apos;s coercive recovery.
                     </li>
                   </ul>
                 </aside>

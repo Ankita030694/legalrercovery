@@ -224,7 +224,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       position: 2,
       name: "Formal Scientific Neutrality Demand Notice",
-      text: "Issue fact-verified demand invoking ISO/IEC 17025 Clause 4.1, GLP anti-contingency rules, Contract Act Section 23, and MSMED Act 45-day payment ceiling.",
+      text: "Issue advocate-drafted demand invoking ISO/IEC 17025 Clause 4.1, GLP anti-contingency rules, Contract Act Section 23, and MSMED Act 45-day payment ceiling.",
     },
     {
       "@type": "HowToStep",
@@ -868,7 +868,7 @@ export default function CroNablTestingLabRecoveryPage() {
                     Launch Your CRO Recovery Notice or Bulk Lab Receivables Drive
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
-                    Fact-verified scientific neutrality demands, data lien notices, or bulk enterprise recovery
+                    Advocate-drafted scientific neutrality demands, data lien notices, or bulk enterprise recovery
                   </p>
                 </div>
 

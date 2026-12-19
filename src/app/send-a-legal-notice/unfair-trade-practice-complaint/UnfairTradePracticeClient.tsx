@@ -160,28 +160,7 @@ const jsonLd = {
         "price": "999",
         "availability": "https://schema.org/InStock",
         "priceValidUntil": "2027-12-31"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "142"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Vikram Singh"
-          },
-          "reviewBody": "A prominent real estate builder hit me with hidden charges that were never disclosed in the brochure. Sent a legal notice for an unfair trade practice complaint through Legal Recovery. The builder waived the charges immediately to avoid litigation."
-        }
-      ]
+      }
     }
   ]
 };
@@ -624,7 +603,7 @@ export default function UnfairTradePracticeClient() {
                 <img src="/lrlogo.svg" alt="LegalRecovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-10 max-w-3xl font-medium">
-                Legal Recovery is India&apos;s trusted consumer protection and legal tech platform. We specialize in holding corporations accountable for unfair trade practices, deceptive marketing, and commercial fraud. With over 15,000 customers counselled, our mission is to provide fast, out-of-court resolutions through fact-verified legal notices sent without delay.
+                Legal Recovery is India&apos;s trusted consumer protection and legal tech platform. We specialize in holding corporations accountable for unfair trade practices, deceptive marketing, and commercial fraud. With over 15,000 customers counselled, our mission is to provide fast, out-of-court resolutions through advocate-drafted legal notices sent without delay.
               </p>
 
               <div className="border-t border-slate-100 pt-10">

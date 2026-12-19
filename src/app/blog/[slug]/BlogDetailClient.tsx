@@ -7,6 +7,7 @@ import TableOfContents from '../../../components/TableOfContents';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faStar, faUser, faQuoteLeft, faCheckCircle, faShieldAlt, faChartLine, faBolt, faSearch } from '@fortawesome/free-solid-svg-icons';
 import { formatAltText } from '@/lib/site';
+import { pillarLinkForBlog } from '@/lib/blog-pillar-links';
 
 // Lazy load heavy components
 const LazyImage = dynamic(() => import('next/image'), {
@@ -393,6 +394,21 @@ const ArticleDetail = memo(function ArticleDetail({ blog, faqs, reviews, related
 
             <div className="bg-white p-6 md:p-12 rounded-3xl border border-gray-100 shadow-[0_4px_30px_rgba(0,0,0,0.015)] space-y-12">
 
+              {/* Pointer to the main page this post shares a topic with */}
+              {(() => {
+                const pillar = pillarLinkForBlog(blog.slug);
+                if (!pillar) return null;
+                return (
+                  <p className="rounded-xl border border-red-100 bg-red-50/60 px-4 py-3 text-sm font-medium text-gray-700">
+                    {pillar.lead}{' '}
+                    <Link href={pillar.href} className="font-bold text-[#DC2626] underline">
+                      {pillar.anchor}
+                    </Link>
+                    .
+                  </p>
+                );
+              })()}
+
               {/* Article Content - Part 1 */}
               <div
                 className="prose prose-lg max-w-none text-gray-700 tiptap-content"
@@ -653,7 +669,7 @@ const ArticleDetail = memo(function ArticleDetail({ blog, faqs, reviews, related
                     <img src="/lrlogo.svg" alt="LegalRecovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
                   </div>
                   <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-8 max-w-3xl font-medium">
-                    Legal Recovery is India&apos;s trusted consumer protection and legal tech platform. We specialize in holding corporations accountable for unfair trade practices, deceptive marketing, and commercial fraud. With over 15,000 customers counselled, our mission is to provide fast, out-of-court resolutions by preparing and dispatching fact-verified legal notices for immediate action.
+                    Legal Recovery is India&apos;s trusted consumer protection and legal tech platform. We specialize in holding corporations accountable for unfair trade practices, deceptive marketing, and commercial fraud. With over 15,000 customers counselled, our mission is to provide fast, out-of-court resolutions by preparing and dispatching advocate-drafted legal notices for immediate action.
                   </p>
 
                   {/* Achievements / Key Metrics Grid */}

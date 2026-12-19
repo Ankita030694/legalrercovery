@@ -642,7 +642,7 @@ export default function BankLoanRecoveryProcessPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Dispatch Multi-Pronged Fact-Verified Demand Notice (SARFAESI + NI Act)
+                        Dispatch Multi-Pronged Advocate-Drafted Demand Notice (SARFAESI + NI Act)
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         Engage empanelled banking litigation counsel to draft and serve the statutory 60-day demand notice under Section 13(2) of the SARFAESI Act, 2002 via Registered Post AD and Section 63 BSA electronic mail. Concurrently, if EMI cheques or NACH auto-debits were dishonoured, issue a statutory demand notice under Section 138 of the Negotiable Instruments Act and Section 25 of the Payment and Settlement Systems Act, 2007.

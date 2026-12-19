@@ -122,86 +122,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1580"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Johar"
-      },
-      "reviewBody": "Using this online platform to recover my unpaid salary was incredibly smooth. The flat-fee pricing of ₹999 was transparent, and the draft was ready in 24 hours. The employer paid within a week of getting the digital notice."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rashmi Sen"
-      },
-      "reviewBody": "Highly professional. I was struggling to recover my rental security deposit from my previous landlord in Bangalore. The online portal drafted the notice citing the local Rent Act, and the tracking ID kept me updated. Landlord refunded my money immediately."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aditya Verma"
-      },
-      "reviewBody": "As a freelance designer, I was tired of chasing clients for unpaid invoices. This service allowed me to submit details online and connect with an advocate instantly. Digital copy sent via WhatsApp worked wonders!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Divya Nair"
-      },
-      "reviewBody": "Drafted a notice for a builder booking refund. The platform targeted active directors by extracting details from ROC. The builder settled the booking amount within 12 days. Highly effective."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Nitin Goel"
-      },
-      "reviewBody": "Great interface and tracking support. They provided the verified digital delivery receipt on the client dashboard. Excellent service for small businesses seeking invoice recoveries."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Pooja Reddy"
-      },
-      "reviewBody": "Extremely satisfied. The legal notice was drafted with precision, citing variables and statutory dues. The company accepted the notice and cleared my FNF. Zero office visits required!"
-    }
-  ]
+  }
 };
 
 export default function LandlordNoticeClient() {
@@ -271,7 +192,7 @@ export default function LandlordNoticeClient() {
               Can I Send a Legal Notice <span className="text-[#DC2626]">to My Landlord for the Deposit?</span>
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Understand the legal framework, drafting prerequisites, and delivery rules to serve a fact-verified legal notice to a landlord withholding your rental security deposit.
+              Understand the legal framework, drafting prerequisites, and delivery rules to serve an advocate-drafted legal notice to a landlord withholding your rental security deposit.
             </p>
             <button 
               onClick={() => setIsPaymentModalOpen(true)}
@@ -380,7 +301,7 @@ export default function LandlordNoticeClient() {
                       Legally, an advocate notice is drafted with precise statutory citations, referencing the Model Tenancy Act, the state Rent Control Act, the Interest Act, 1978, and the Code of Civil Procedure. Advocates are trained to present the facts in a structured, court-admissible manner, avoiding emotional arguments and focusing strictly on the contractual breach. This structure makes the advocate notice an excellent piece of evidence in subsequent litigation, as it clearly defines your cause of action from day one.
                     </p>
                     <p>
-                      While hiring a traditional senior advocate can be expensive, modern tech-enabled legal platforms like LegalRecovery have democratized access to legal dispatches. We connect tenants with a panel of qualified advocates who review your case and draft professional notices on their letterhead for a transparent, flat fee. This approach provides tenants with the full strategic weight of a professional fact-verified notice at a fraction of the cost, making it the most efficient way to initiate your rental deposit recovery.
+                      While hiring a traditional senior advocate can be expensive, modern tech-enabled legal platforms like LegalRecovery have democratized access to legal dispatches. We connect tenants with a panel of qualified advocates who review your case and draft professional notices on their letterhead for a transparent, flat fee. This approach provides tenants with the full strategic weight of a professional advocate-drafted notice at a fraction of the cost, making it the most efficient way to initiate your rental deposit recovery.
                     </p>
                   </div>
                 </section>
@@ -647,7 +568,7 @@ export default function LandlordNoticeClient() {
                 <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
                 <h3 className="text-sm font-black mb-3">Recover Rental Deposit</h3>
                 <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                  Serve a formal fact-verified legal notice to your landlord for withholding your security deposit.
+                  Serve a formal advocate-drafted legal notice to your landlord for withholding your security deposit.
                 </p>
                 <button 
                   onClick={() => setIsPaymentModalOpen(true)}

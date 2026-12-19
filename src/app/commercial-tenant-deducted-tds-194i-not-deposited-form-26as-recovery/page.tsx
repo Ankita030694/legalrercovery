@@ -170,7 +170,7 @@ const FAQS = [
   {
     question: "How does LegalRecovery assist commercial property owners and REITs with bulk TDS defaults?",
     answer:
-      "LegalRecovery provides a specialized institutional B2B recovery desk for Grade-A commercial developers, REITs, mall operators, and co-working chains. Through our Bulk CSV Desk, property managers can upload multi-tenant rent ledgers to instantly identify PAN mismatches and unpaid quarters. We issue automated High Court fact-verified demand notices across India via registered Speed Post RPAD and digital channels, file standardized Section 205 protective petitions before Assessing Officers, and draft collective CIT-TDS complaint dossiers.",
+      "LegalRecovery provides a specialized institutional B2B recovery desk for Grade-A commercial developers, REITs, mall operators, and co-working chains. Through our Bulk CSV Desk, property managers can upload multi-tenant rent ledgers to instantly identify PAN mismatches and unpaid quarters. We issue automated High Court advocate-drafted demand notices across India via registered Speed Post RPAD and digital channels, file standardized Section 205 protective petitions before Assessing Officers, and draft collective CIT-TDS complaint dossiers.",
   },
 ];
 
@@ -257,7 +257,7 @@ const HOWTO_SCHEMA = {
     {
       "@type": "HowToStep",
       position: 3,
-      name: "Issue 7-Day High Court Fact-Verified Statutory Demand Notice",
+      name: "Issue 7-Day High Court Advocate-Drafted Statutory Demand Notice",
       text: "Serve formal legal notice on the tenant's Board of Directors warning of Section 201(1A) 1.5% interest, Section 271C 100% penalty, and Section 276B criminal prosecution.",
     },
     {
@@ -609,7 +609,7 @@ export default function CommercialTenantTdsRecoveryPage() {
                         Stage 3: Dispatch High Court Advocate 7-Day Statutory Demand Notice
                       </p>
                       <p className="text-xs sm:text-sm text-slate-600 mt-1">
-                        Issue a formal Fact-Verified Notice via Speed Post RPAD, email, and WhatsApp to the tenant company and each individual director. Demand Challan ITNS 281 proof of deposit within 7 days. Give notice that non-compliance will trigger a Section 276B criminal prosecution complaint and a lease default cure notice under Section 106 of the Transfer of Property Act.
+                        Issue a formal Advocate-Drafted Notice via Speed Post RPAD, email, and WhatsApp to the tenant company and each individual director. Demand Challan ITNS 281 proof of deposit within 7 days. Give notice that non-compliance will trigger a Section 276B criminal prosecution complaint and a lease default cure notice under Section 106 of the Transfer of Property Act.
                       </p>
                     </div>
                   </div>

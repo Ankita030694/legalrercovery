@@ -31,7 +31,7 @@ export default function ApplianceWarrantyNoticeCTA({
                 Force Brand to Replace Defective Appliance or Refund 100% Price
               </h3>
               <p className="text-slate-300 text-xs sm:text-sm md:text-base leading-relaxed mb-6">
-                Have an experienced consumer lawyer draft and serve a formal statutory fact-verified legal demand notice to the appliance manufacturer (Samsung, LG, Whirlpool, Sony, Haier, IFB, Voltas, Daikin) and authorized dealer. Served by email and WhatsApp under Section 63 of Bharatiya Sakshya Adhiniyam, 2023. Speed Post is optional at ₹450 per party.
+                Have an experienced consumer lawyer draft and serve a formal statutory advocate-drafted legal demand notice to the appliance manufacturer (Samsung, LG, Whirlpool, Sony, Haier, IFB, Voltas, Daikin) and authorized dealer. Served by email and WhatsApp under Section 63 of Bharatiya Sakshya Adhiniyam, 2023. Speed Post is optional at ₹450 per party.
               </p>
               <div className="flex flex-col sm:flex-row sm:items-center gap-4">
                 <button

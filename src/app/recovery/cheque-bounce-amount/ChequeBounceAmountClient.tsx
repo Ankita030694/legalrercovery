@@ -130,11 +130,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1680"
-  },
   "review": [
     {
       "@type": "Review",
@@ -260,7 +255,7 @@ export default function ChequeBounceAmountClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -393,7 +388,7 @@ export default function ChequeBounceAmountClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      A statutory legal notice under Section 138 is a formal, fact-verified document that serves as the mandatory prelude to criminal litigation. The notice must be drafted carefully to include all essential legal details, as any technical flaw can cause the court to reject your subsequent complaint.
+                      A statutory legal notice under Section 138 is a formal, advocate-drafted document that serves as the mandatory prelude to criminal litigation. The notice must be drafted carefully to include all essential legal details, as any technical flaw can cause the court to reject your subsequent complaint.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       The legal notice must specify:

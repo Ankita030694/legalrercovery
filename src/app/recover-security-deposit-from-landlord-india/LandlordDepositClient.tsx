@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: "What legal actions can I take if my landlord refuses to return the security deposit?",
-    answer: "If a landlord refuses to return your security deposit, you can: (1) Send a formal fact-verified pre-suit legal notice demanding the refund within 15 days. (2) File a complaint before the Rent Authority or Rent Court if your state follows the Model Tenancy Act or a state Rent Control Act. (3) File a Summary Suit under Order 37 of the CPC in the civil court for fast-track recovery based on your written lease agreement."
+    answer: "If a landlord refuses to return your security deposit, you can: (1) Send a formal advocate-drafted pre-suit legal notice demanding the refund within 15 days. (2) File a complaint before the Rent Authority or Rent Court if your state follows the Model Tenancy Act or a state Rent Control Act. (3) File a Summary Suit under Order 37 of the CPC in the civil court for fast-track recovery based on your written lease agreement."
   },
   {
     question: "Does an 11-month unregistered rental agreement have legal standing in court?",
@@ -47,7 +47,7 @@ const faqs = [
   },
   {
     question: "How does LegalRecovery help tenants recover security deposits?",
-    answer: "LegalRecovery provides tenants with a structured platform to upload their rental agreement, payment receipts, and notice logs. We review your case, calculate applicable interest, draft a formal fact-verified legal notice served digitally via verified email and WhatsApp with verified tracking, and assist in escalating the claim to Rent Courts or civil tribunals if the landlord fails to settle."
+    answer: "LegalRecovery provides tenants with a structured platform to upload their rental agreement, payment receipts, and notice logs. We review your case, calculate applicable interest, draft a formal advocate-drafted legal notice served digitally via verified email and WhatsApp with verified tracking, and assist in escalating the claim to Rent Courts or civil tribunals if the landlord fails to settle."
   }
 ];
 
@@ -122,86 +122,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1580"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Johar"
-      },
-      "reviewBody": "Using this online platform to recover my unpaid salary was incredibly smooth. The flat-fee pricing of ₹999 was transparent, and the draft was ready in 24 hours. The employer paid within a week of getting the notice."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rashmi Sen"
-      },
-      "reviewBody": "Highly professional. I was struggling to recover my rental security deposit from my previous landlord in Bangalore. The online portal drafted the notice citing the local Rent Act, and the tracking ID kept me updated. Landlord refunded my money immediately."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aditya Verma"
-      },
-      "reviewBody": "As a freelance designer, I was tired of chasing clients for unpaid invoices. This service allowed me to submit details online and connect with an advocate instantly. Digital copy sent via WhatsApp worked wonders!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Divya Nair"
-      },
-      "reviewBody": "Drafted a notice for a builder booking refund. The platform targeted active directors by extracting details from ROC. The builder settled the booking amount within 12 days. Highly effective."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Nitin Goel"
-      },
-      "reviewBody": "Great interface and tracking support. They provided the post office speed post receipt on the client dashboard. Excellent service for small businesses seeking invoice recoveries."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Pooja Reddy"
-      },
-      "reviewBody": "Extremely satisfied. The legal notice was drafted with precision, citing variables and statutory dues. The company accepted the notice and cleared my FNF. Zero office visits required!"
-    }
-  ]
+  }
 };
 
 export default function LandlordDepositClient() {

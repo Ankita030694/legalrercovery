@@ -10,7 +10,7 @@ import { PaymentModal } from "@/components/PaymentModal";
 const faqs = [
   {
     question: "How does a business initiate bulk recovery of unpaid dues from multiple defaulting clients?",
-    answer: "A business initiates bulk recovery of unpaid dues by aggregating delinquent invoices, verifying delivery acknowledgments, and dispatching fact-verified demand notices simultaneously across all defaulting entities. Each formal notice establishes a strict 15-day settlement deadline and warns of statutory compound interest under the MSMED Act or commercial summary suits. This coordinated multi-debtor workflow standardizes legal costs and resolves over 75% of commercial payment defaults prior to court intervention."
+    answer: "A business initiates bulk recovery of unpaid dues by aggregating delinquent invoices, verifying delivery acknowledgments, and dispatching advocate-drafted demand notices simultaneously across all defaulting entities. Each formal notice establishes a strict 15-day settlement deadline and warns of statutory compound interest under the MSMED Act or commercial summary suits. This coordinated multi-debtor workflow standardizes legal costs and resolves over 75% of commercial payment defaults prior to court intervention."
   },
   {
     question: "Can MSMEs claim compound interest on bulk unpaid invoices under Indian law?",
@@ -137,7 +137,7 @@ const jsonLd = {
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Draft customized fact-verified statutory demand notices with compound interest"
+          "name": "Draft customized advocate-drafted statutory demand notices with compound interest"
         },
         {
           "@type": "ListItem",
@@ -171,28 +171,7 @@ const jsonLd = {
         "price": "2499",
         "availability": "https://schema.org/InStock",
         "priceValidUntil": "2027-12-31"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "184"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Mehta"
-          },
-          "reviewBody": "We had 38 defaulting B2B distributors owing over ₹64 lakhs. Legal Recovery handled the entire bulk legal notice dispatch in 48 hours. Within 30 days, we recovered 72% of our outstanding dues without stepping into a courtroom."
-        }
-      ]
+      }
     }
   ]
 };
@@ -259,7 +238,7 @@ export default function BulkRecoveryCasesClient() {
               Bulk Recovery Cases: <span className="text-[#DC2626]">All-in-One Affordable Solutions</span>
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Recover unpaid commercial dues, unfreeze working capital, and resolve multiple delinquent corporate accounts simultaneously through fact-verified bulk legal notices, statutory MSME enforcement, and summary recovery.
+              Recover unpaid commercial dues, unfreeze working capital, and resolve multiple delinquent corporate accounts simultaneously through advocate-drafted bulk legal notices, statutory MSME enforcement, and summary recovery.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <button
@@ -386,7 +365,7 @@ export default function BulkRecoveryCasesClient() {
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
                   <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
                   <p className="text-sm md:text-base text-slate-700 font-medium leading-relaxed">
-                    Recovery of unpaid dues for business across multiple defaulting debtors is achieved through a structured bulk legal notice framework supported by statutory enforcement under Indian commercial statutes. Creditors issue fact-verified statutory demand notices simultaneously to defaulting buyers, establishing a strict 15-day compliance window and invoking compound interest under Section 16 of the MSMED Act, 2006, summary suits under Order 37 of the Code of Civil Procedure, 1908, or criminal prosecution under Section 138 of the Negotiable Instruments Act, 1881. Consolidating multi-debtor commercial claims into an all-in-one recovery system lowers legal costs by up to 85% and prompts rapid out-of-court settlements without protracted trial litigation.
+                    Recovery of unpaid dues for business across multiple defaulting debtors is achieved through a structured bulk legal notice framework supported by statutory enforcement under Indian commercial statutes. Creditors issue advocate-drafted statutory demand notices simultaneously to defaulting buyers, establishing a strict 15-day compliance window and invoking compound interest under Section 16 of the MSMED Act, 2006, summary suits under Order 37 of the Code of Civil Procedure, 1908, or criminal prosecution under Section 138 of the Negotiable Instruments Act, 1881. Consolidating multi-debtor commercial claims into an all-in-one recovery system lowers legal costs by up to 85% and prompts rapid out-of-court settlements without protracted trial litigation.
                   </p>
                 </div>
 
@@ -403,7 +382,7 @@ export default function BulkRecoveryCasesClient() {
                       When debtors defer payments beyond agreed credit windows, vendors struggle to meet payroll schedules, default on statutory GST liabilities, and incur bank overdraft interest. Over 68% of MSMEs report that delayed buyer payments restrict operational growth and daily production.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      Traditional collection calls yield diminishing returns after 60 days, while hiring bespoke litigation counsel for each invoice is cost-prohibitive. Modern commercial recovery requires an all-in-one programmatic methodology executing fact-verified statutory demands in bulk while cutting per-case overhead costs.
+                      Traditional collection calls yield diminishing returns after 60 days, while hiring bespoke litigation counsel for each invoice is cost-prohibitive. Modern commercial recovery requires an all-in-one programmatic methodology executing advocate-drafted statutory demands in bulk while cutting per-case overhead costs.
                     </p>
                   </div>
                 </section>
@@ -508,7 +487,7 @@ export default function BulkRecoveryCasesClient() {
                       <ul className="list-disc list-inside text-xs md:text-sm text-slate-650 space-y-1.5">
                         <li><strong>Batch Ingestion:</strong> Creditors upload ledgers, invoices, purchase orders, and transport receipts in unified digital batches.</li>
                         <li><strong>Algorithmic Triage:</strong> The system segments debtors into aging buckets (30, 60, 90, 180+ days) and verifies corporate status on MCA and GST portals.</li>
-                        <li><strong>Dynamic Drafting:</strong> Notices are prepared from fact-verified data with invoice breakdowns, delivery dates, and compound interest calculations.</li>
+                        <li><strong>Dynamic Drafting:</strong> Notices are prepared from advocate-drafted data with invoice breakdowns, delivery dates, and compound interest calculations.</li>
                         <li><strong>Dual-Track Dispatch:</strong> Notices are printed on advocate letterheads, posted via RPAD, and transmitted electronically via email and WhatsApp.</li>
                         <li><strong>Tracking &amp; Proof of Service:</strong> Real-time postal logs generate delivery certificates admissible under Section 65B of the Evidence Act / Section 63 BSA.</li>
                         <li><strong>Settlement Conciliation:</strong> Pre-litigation desks negotiate binding installment plans and compromise deeds without court fees.</li>
@@ -1058,7 +1037,7 @@ export default function BulkRecoveryCasesClient() {
                   Send a Legal Notice Online
                 </h3>
                 <p className="text-xs text-slate-500 line-clamp-2">
-                  Explore our full suite of fact-verified legal notice services, optional speed post dispatch, and digital tracking for businesses.
+                  Explore our full suite of advocate-drafted legal notice services, optional speed post dispatch, and digital tracking for businesses.
                 </p>
               </Link>
               <Link
@@ -1082,7 +1061,7 @@ export default function BulkRecoveryCasesClient() {
                 <img src="/lrlogo.svg" alt="LegalRecovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-650 leading-relaxed mb-10 max-w-3xl font-medium">
-                Legal Recovery is India&apos;s trusted commercial recovery and legal tech platform. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled 15,000+ businesses and individuals on debt recovery, commercial dispute resolution, and contractual enforcement. Legal Recovery focuses on fast out-of-court settlements and prepares and sends fact-verified notices for you.
+                Legal Recovery is India&apos;s trusted commercial recovery and legal tech platform. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled 15,000+ businesses and individuals on debt recovery, commercial dispute resolution, and contractual enforcement. Legal Recovery focuses on fast out-of-court settlements and prepares and sends advocate-drafted notices for you.
               </p>
 
               <div className="border-t border-slate-100 pt-10">

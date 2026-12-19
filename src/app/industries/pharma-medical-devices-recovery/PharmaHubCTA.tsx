@@ -30,7 +30,7 @@ export default function PharmaHubCTA({ className = "" }: PharmaHubCTAProps) {
                 Audit legal notice precision on one stuck chemist ledger, unbilled hospital implant consignment, or overdue CDMO invoice before committing portfolio volume. Served via verified Email, Business WhatsApp, and Speed Post RPAD with Section 63 BSA certification.
               </p>
               <ul className="space-y-1.5 text-xs text-slate-200 mb-6">
-                <li>&check; Fact-verified Order 37 / s.43B(h) / s.138 demand notice</li>
+                <li>&check; Advocate-drafted Order 37 / s.43B(h) / s.138 demand notice</li>
                 <li>&check; Multi-invoice batch &amp; Drug License (Form 20B/21B) schedule</li>
                 <li>&check; Simultaneous Email + WhatsApp + Speed Post RPAD tracking</li>
               </ul>

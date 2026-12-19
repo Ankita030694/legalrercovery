@@ -853,7 +853,7 @@ export default function CoLivingDepositRefundLegalNoticePage() {
                     <div className="space-y-1.5 w-full">
                       <div className="flex flex-wrap items-center justify-between gap-2">
                         <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                          Serve a 15-Day Statutory Fact-Verified Legal Demand Notice
+                          Serve a 15-Day Statutory Advocate-Drafted Legal Demand Notice
                         </h3>
                         <time dateTime="P15D" className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded bg-red-50 text-red-700">
                           15 Calendar Days Cure Window

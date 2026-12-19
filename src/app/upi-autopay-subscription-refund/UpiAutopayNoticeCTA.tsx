@@ -11,7 +11,7 @@ interface UpiAutopayNoticeCTAProps {
 }
 
 export default function UpiAutopayNoticeCTA({
-  buttonText = "Draft Fact-Verified Notice for UPI AutoPay Refund",
+  buttonText = "Draft Advocate-Drafted Notice for UPI AutoPay Refund",
   className = "",
   variant = "primary",
 }: UpiAutopayNoticeCTAProps) {

@@ -201,7 +201,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       position: 4,
       name: "Serve Composite Advocate Demand & BSA s.63 Dossier",
-      text: "Dispatch a fact-verified notice via Email, WhatsApp, and Speed Post RPAD invoking s.140 subrogation, s.42 acceptance, MSMED s.16 / s.43B(h), and IBC s.8 Form 3 (for >= ₹1 Cr).",
+      text: "Dispatch an advocate-drafted notice via Email, WhatsApp, and Speed Post RPAD invoking s.140 subrogation, s.42 acceptance, MSMED s.16 / s.43B(h), and IBC s.8 Form 3 (for >= ₹1 Cr).",
     },
     {
       "@type": "HowToStep",

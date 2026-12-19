@@ -121,7 +121,7 @@ const SCENARIOS = [
     statutoryOdds: "92% Recovery Success Rate",
     badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200",
     legalGround: "Section 2(11) CPA 2019 (Deficiency in Service) & Rule 5(3)(b) CPA E-Commerce Rules 2020",
-    solution: "Send a formal time-revocation notice. If delivery is not completed within 48 hours, cancel the contract and demand an immediate 100% bank refund. Escalate via fact-verified legal notice.",
+    solution: "Send a formal time-revocation notice. If delivery is not completed within 48 hours, cancel the contract and demand an immediate 100% bank refund. Escalate via advocate-drafted legal notice.",
   },
   {
     id: "scenario-damaged",
@@ -556,7 +556,7 @@ export default function FurnitureRefundPage() {
 
               {/* Mid-Page Call to Action */}
               <div className="py-2">
-                <FurnitureNoticeCTA buttonText="Draft Fact-Verified Notice for Furniture Refund" />
+                <FurnitureNoticeCTA buttonText="Draft Advocate-Drafted Notice for Furniture Refund" />
               </div>
 
               {/* Section 5: Step-by-Step Resolution Rail */}
@@ -628,7 +628,7 @@ export default function FurnitureRefundPage() {
                     </span>
                     <div className="space-y-1 text-xs sm:text-sm">
                       <h3 className="font-bold text-slate-900 text-sm sm:text-base">
-                        Serve a Statutory Fact-Verified Demand Notice (Physical Speed Post + Digital BSA 63)
+                        Serve a Statutory Advocate-Drafted Demand Notice (Physical Speed Post + Digital BSA 63)
                       </h3>
                       <p className="text-slate-600 leading-relaxed">
                         If the brand refuses a refund or ignores NCH within 7 days, issue a formal legal demand notice. Dispatched via India Post Registered Speed Post to the registered corporate office and digitally transmitted via email and WhatsApp with delivery confirmation certificates. If the vendor is an aggregator or home-service company, compare with our{" "}

@@ -256,7 +256,7 @@ export default function OtsDefaultRevocationPage() {
         "@type": "HowToStep",
         position: 2,
         name: "Issue Formal OTS Revocation & Full Liability Revival Notice",
-        text: "Dispatch a fact-verified OTS Cancellation Notice via Speed Post RPAD, registered email, and WhatsApp citing SBI v. Arvindra Electronics (2023) 1 SCC 540 and formally revoking all concessions ab initio.",
+        text: "Dispatch an advocate-drafted OTS Cancellation Notice via Speed Post RPAD, registered email, and WhatsApp citing SBI v. Arvindra Electronics (2023) 1 SCC 540 and formally revoking all concessions ab initio.",
       },
       {
         "@type": "HowToStep",
@@ -1164,7 +1164,7 @@ export default function OtsDefaultRevocationPage() {
                     Send Legal Notice for Banks to Recover Unpaid Dues &rarr;
                   </h3>
                   <p className="text-xs text-slate-600 leading-relaxed">
-                    Fact-verified institutional notices with tri-channel proof for NPA recall, OTS revocation, and guarantee invocation.
+                    Advocate-drafted institutional notices with tri-channel proof for NPA recall, OTS revocation, and guarantee invocation.
                   </p>
                 </Link>
 

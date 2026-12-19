@@ -114,7 +114,7 @@ export default function TextileRecoveryCTA() {
                   Batch Notice Generation
                 </span>
                 <p className="text-xs text-slate-300">
-                  Fact-verified batch drafting across 100+ defaulting parties and commission agents simultaneously.
+                  Advocate-drafted batch drafting across 100+ defaulting parties and commission agents simultaneously.
                 </p>
               </div>
               <div className="space-y-1">

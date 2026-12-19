@@ -10,11 +10,11 @@ import { PaymentModal } from "@/components/PaymentModal";
 const faqs = [
   {
     question: "How long should a consumer wait before sending a legal notice to Zomato for an uncredited refund?",
-    answer: "Consumers should wait 3 to 7 business days following an order cancellation, failed transaction, or customer support dispute for automated payment gateway reversal. If Zomato customer support refuses the refund, issues an unhelpful chatbot rejection, or fails to credit the funds within this statutory timeframe, an aggrieved consumer can immediately issue a formal fact-verified legal notice. Promptly serving a legal notice establishes an unalterable paper trail and legally documents the service deficiency under the Consumer Protection Act, 2019."
+    answer: "Consumers should wait 3 to 7 business days following an order cancellation, failed transaction, or customer support dispute for automated payment gateway reversal. If Zomato customer support refuses the refund, issues an unhelpful chatbot rejection, or fails to credit the funds within this statutory timeframe, an aggrieved consumer can immediately issue a formal advocate-drafted legal notice. Promptly serving a legal notice establishes an unalterable paper trail and legally documents the service deficiency under the Consumer Protection Act, 2019."
   },
   {
     question: "Can Zomato legally deduct a 100% cancellation charge if the order is canceled due to delivery delay?",
-    answer: "Zomato cannot legally enforce a 100% cancellation fee when the cancellation arises from unreasonable restaurant preparation delays, delivery partner unavailability, or merchant delivery failures. Rule 4(11) of the Consumer Protection (E-Commerce) Rules, 2020 strictly prohibits digital e-commerce platforms from imposing arbitrary cancellation penalties unless the consumer bears sole fault and the platform demonstrates actual incurred costs. A fact-verified legal notice formally challenges these one-sided platform cancellation policies as void unfair trade practices under Section 2(47) of the Consumer Protection Act."
+    answer: "Zomato cannot legally enforce a 100% cancellation fee when the cancellation arises from unreasonable restaurant preparation delays, delivery partner unavailability, or merchant delivery failures. Rule 4(11) of the Consumer Protection (E-Commerce) Rules, 2020 strictly prohibits digital e-commerce platforms from imposing arbitrary cancellation penalties unless the consumer bears sole fault and the platform demonstrates actual incurred costs. An advocate-drafted legal notice formally challenges these one-sided platform cancellation policies as void unfair trade practices under Section 2(47) of the Consumer Protection Act."
   },
   {
     question: "Who bears legal liability for defective food or missing items: Zomato or the partner restaurant?",
@@ -162,28 +162,7 @@ const jsonLd = {
         "price": "999",
         "availability": "https://schema.org/InStock",
         "priceValidUntil": "2027-12-31"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "1380"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Rohan Malhotra"
-          },
-          "reviewBody": "Zomato deducted ₹2,940 for an order that was marked delivered but never reached my doorstep. Customer support closed the chat repeatedly. Legal Recovery served a fact-verified legal notice to Zomato Limited's Gurugram headquarters, and my entire refund plus compensation was transferred to my bank within 5 days. Truly phenomenal legal support!"
-        }
-      ]
+      }
     }
   ]
 };
@@ -247,7 +226,7 @@ export default function ZomatoRefundNotRecievedClient() {
               Legal Notice for <span className="text-[#DC2626]">Zomato Refund Not Received</span>
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Has Zomato wrongfully withheld your refund, levied an arbitrary 100% cancellation penalty, delivered spoiled food, or failed to deliver an order? Issue a formal fact-verified legal notice under the Consumer Protection Act, 2019 to recover your money with statutory interest and damages.
+              Has Zomato wrongfully withheld your refund, levied an arbitrary 100% cancellation penalty, delivered spoiled food, or failed to deliver an order? Issue a formal advocate-drafted legal notice under the Consumer Protection Act, 2019 to recover your money with statutory interest and damages.
             </p>
             <button
               onClick={() => setIsPaymentModalOpen(true)}
@@ -680,7 +659,7 @@ export default function ZomatoRefundNotRecievedClient() {
 
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      A poorly structured legal notice will be dismissed by corporate legal counsel as an informal grievance. To carry legal enforceability before consumer courts, a fact-verified notice must incorporate the following foundational clauses:
+                      A poorly structured legal notice will be dismissed by corporate legal counsel as an informal grievance. To carry legal enforceability before consumer courts, an advocate-drafted notice must incorporate the following foundational clauses:
                     </p>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -825,7 +804,7 @@ export default function ZomatoRefundNotRecievedClient() {
                     <span className="text-xs font-bold text-slate-800">Rohan Malhotra</span>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed italic">
-                    &ldquo;Zomato deducted ₹2,940 for an order that was marked delivered but never reached my doorstep. Customer support closed the chat repeatedly. Legal Recovery served a fact-verified legal notice to Zomato Limited&rsquo;s Gurugram headquarters, and my entire refund plus compensation was transferred to my bank within 5 days. Truly phenomenal legal support!&rdquo;
+                    &ldquo;Zomato deducted ₹2,940 for an order that was marked delivered but never reached my doorstep. Customer support closed the chat repeatedly. Legal Recovery served an advocate-drafted legal notice to Zomato Limited&rsquo;s Gurugram headquarters, and my entire refund plus compensation was transferred to my bank within 5 days. Truly phenomenal legal support!&rdquo;
                   </p>
                 </div>
               </div>
@@ -859,7 +838,7 @@ export default function ZomatoRefundNotRecievedClient() {
               </Link>
               <Link href="/send-a-legal-notice" className="group block p-6 rounded-2xl bg-white border border-slate-200 hover:border-[#DC2626] hover:shadow-md transition-all">
                 <h3 className="text-sm font-bold text-slate-900 group-hover:text-[#DC2626] mb-2">All Legal Notice Services</h3>
-                <p className="text-xs text-slate-500 line-clamp-2">Browse the full repository of fact-verified statutory legal notice solutions for money recovery.</p>
+                <p className="text-xs text-slate-500 line-clamp-2">Browse the full repository of advocate-drafted statutory legal notice solutions for money recovery.</p>
               </Link>
             </div>
           </div>
@@ -871,7 +850,7 @@ export default function ZomatoRefundNotRecievedClient() {
                 <img src="/lrlogo.svg" alt="Legal Recovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-650 leading-relaxed mb-10 max-w-3xl font-medium">
-                Legal Recovery is India&rsquo;s trusted tech-legal platform empowering consumers and businesses to resolve disputes, recover pending dues, and send fact-verified notices with speed and authority. Our team verifies your facts so your voice is heard and your rights are protected.
+                Legal Recovery is India&rsquo;s trusted tech-legal platform empowering consumers and businesses to resolve disputes, recover pending dues, and send advocate-drafted notices with speed and authority. Our team verifies your facts so your voice is heard and your rights are protected.
               </p>
 
               <div className="border-t border-slate-100 pt-10">

@@ -202,7 +202,7 @@ export default function FranchiseePosCashSkimmingPage() {
         "@type": "HowToStep",
         position: 5,
         name: "Serve Dual-Track Penal Royalty & PSS s.25 Demand Notice",
-        text: "Dispatch a Fact-Verified Legal Notice claiming unpaid royalty, Contract Act s.74 audit costs, and separate PSS Act s.25 notice within 30 days of e-NACH bounce.",
+        text: "Dispatch an Advocate-Drafted Legal Notice claiming unpaid royalty, Contract Act s.74 audit costs, and separate PSS Act s.25 notice within 30 days of e-NACH bounce.",
       },
     ],
   };

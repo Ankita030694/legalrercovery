@@ -169,11 +169,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "910"
-  },
   "review": reviews.map(rev => ({
     "@type": "Review",
     "reviewRating": {
@@ -236,7 +231,7 @@ export default function SalaryRecoveryGuideClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -444,7 +439,7 @@ export default function SalaryRecoveryGuideClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">8. The Legal Notice Strategy &amp; Mediation</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      A <strong>Legal Notice</strong> is a formal, fact-verified communication that acts as the mandatory prelude to litigation. It is designed to establish a clear cause of action, demand the payment of outstanding dues within a strict window (typically 15 days), and lay down the evidentiary foundation for future court proceedings. Serving a legal notice is not just a procedural formality; it is a critical strategic move that notifies the employer of impending civil and criminal actions.
+                      A <strong>Legal Notice</strong> is a formal, advocate-drafted communication that acts as the mandatory prelude to litigation. It is designed to establish a clear cause of action, demand the payment of outstanding dues within a strict window (typically 15 days), and lay down the evidentiary foundation for future court proceedings. Serving a legal notice is not just a procedural formality; it is a critical strategic move that notifies the employer of impending civil and criminal actions.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our panel of experienced labor attorneys drafts custom notices tailored to the specific violations in your case. We do not use generic templates. Instead, we cite precise statutes—such as the relevant state&apos;s Shops and Establishments Act, the Payment of Wages Act, 1936, and the Indian Contract Act, 1872. The notice is digitally dispatched via verified email and WhatsApp to the company’s registered office and is copied to the personal residential addresses of all active directors to establish personal liability.

@@ -112,7 +112,7 @@ const FAQS = [
     question:
       "What if site security demands a 'No-Dues Certificate' or 'Indemnity Waiver' before letting our piling rig exit?",
     answer:
-      "Refuse to sign any unconditional waiver. Withholding capital machinery worth ₹2–5 Crore to coerce a rental vendor into waiving earned hire charges is unlawful economic duress under Sections 15 and 16 of the Indian Contract Act, 1872. Issue an immediate 'Without Prejudice' protest and serve a Fact-Verified Notice warning of Tortious Conversion damages and BNS Section 316 criminal proceedings.",
+      "Refuse to sign any unconditional waiver. Withholding capital machinery worth ₹2–5 Crore to coerce a rental vendor into waiving earned hire charges is unlawful economic duress under Sections 15 and 16 of the Indian Contract Act, 1872. Issue an immediate 'Without Prejudice' protest and serve an Advocate-Drafted Notice warning of Tortious Conversion damages and BNS Section 316 criminal proceedings.",
   },
   {
     question:
@@ -976,7 +976,7 @@ export default function CraneGatePassDemobilizationPage() {
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-6">
                   Every 24 hours your crane or piling rig sits trapped behind a
                   builder&rsquo;s gate costs you EMI, depreciation, and lost
-                  deployment revenue. Dispatch a Fact-verified notice via
+                  deployment revenue. Dispatch an Advocate-drafted notice via
                   Email, WhatsApp, and Speed Post RPAD—or onboard multiple
                   defaulting sites through our{" "}
                   <Link

@@ -289,7 +289,7 @@ export default function RecruitmentBackdoorNoticePage() {
               <span className="block text-[10px] sm:text-xs uppercase tracking-widest text-red-400 font-bold mb-1.5">
                 Executive Creditor Summary
               </span>
-              Download fact-verified, court-ready legal demand notices for recruitment agencies, flexi-staffing firms, and security contractors facing candidate circumvention or unpaid monthly payroll invoices. Rooted in{" "}
+              Download advocate-drafted, court-ready legal demand notices for recruitment agencies, flexi-staffing firms, and security contractors facing candidate circumvention or unpaid monthly payroll invoices. Rooted in{" "}
               <Link
                 href="/industries/staffing-recruitment-manpower-recovery"
                 className="text-white font-bold underline hover:text-red-400 transition-colors"
@@ -364,7 +364,7 @@ export default function RecruitmentBackdoorNoticePage() {
                 </p>
 
                 <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
-                  When agencies serve standard consumer-style legal notices, corporate debtors routinely deflect liability by claiming that &ldquo;no bilateral agreement was physically stamped,&rdquo; that &ldquo;the HR manager lacked corporate authority,&rdquo; or that &ldquo;the candidate was sourced from an internal database.&rdquo; This fact-verified Notice Pack dismantles those defenses at the pre-litigation stage. By coupling{" "}
+                  When agencies serve standard consumer-style legal notices, corporate debtors routinely deflect liability by claiming that &ldquo;no bilateral agreement was physically stamped,&rdquo; that &ldquo;the HR manager lacked corporate authority,&rdquo; or that &ldquo;the candidate was sourced from an internal database.&rdquo; This advocate-drafted Notice Pack dismantles those defenses at the pre-litigation stage. By coupling{" "}
                   <Link
                     href="/backdoor-hiring-candidate-circumvention-placement-fee-recovery-india"
                     className="text-[#DC2626] font-bold underline hover:text-[#B91C1C]"

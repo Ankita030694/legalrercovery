@@ -162,7 +162,7 @@ const FAQS = [
   {
     question: "Air India ticket refund nahi mila ya delay ho raha hai toh advocate legal notice kaise bheje?",
     answer:
-      "Agar Air India flight cancellation ke baad aapka refund statutory 7 din ke andar bank account mein credit na kare ya booking agent ke saath blame game kare, toh aap ek formal fact-verified statutory legal notice bhej sakte hain. LegalRecovery.in ke verified aviation advocates DGCA CAR aur Supreme Court rules ke tehat Air India Limited ke New Delhi registered office par Speed Post aur email dwara demand notice bhejte hain, jismein 15 din ka strict payment deadline hota hai.",
+      "Agar Air India flight cancellation ke baad aapka refund statutory 7 din ke andar bank account mein credit na kare ya booking agent ke saath blame game kare, toh aap ek formal advocate-drafted statutory legal notice bhej sakte hain. LegalRecovery.in ke verified aviation advocates DGCA CAR aur Supreme Court rules ke tehat Air India Limited ke New Delhi registered office par Speed Post aur email dwara demand notice bhejte hain, jismein 15 din ka strict payment deadline hota hai.",
   },
 ];
 
@@ -458,7 +458,7 @@ export default function AirIndiaLegalNoticePage() {
                     <span className="text-xs text-red-600 font-bold">Recommended Legal Weapon</span>
                   </div>
                   <h3 className="text-lg font-bold text-slate-900 mb-2">
-                    Serve Statutory Fact-Verified Legal Notice to Air India Limited Registered Office
+                    Serve Statutory Advocate-Drafted Legal Notice to Air India Limited Registered Office
                   </h3>
                   <p className="text-slate-600 text-sm leading-relaxed mb-3">
                     When AirSewa complaints trigger generic bureaucratic responses or your booking portal and Air India blame each other, dispatch a formal legal notice through LegalRecovery.in. The notice is served via Registered Speed Post with legal tracking to Air India Limited&apos;s Registered Office at Airlines House, New Delhi and Gurugram HQ, alongside electronic delivery under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023.

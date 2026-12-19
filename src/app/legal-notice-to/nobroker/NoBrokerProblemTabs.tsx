@@ -37,7 +37,7 @@ const PROBLEMS: ClauseProblemTab[] = [
           "Email hello@nobroker.in and grievance@nobroker.in quoting your Plan Invoice ID, stating clearly that NoBroker breached its core service obligation to provide verified, available properties matching your criteria.",
       },
       {
-        step: "Issue Fact-Verified Statutory Notice Challenging Unfair Terms",
+        step: "Issue Advocate-Drafted Statutory Notice Challenging Unfair Terms",
         description:
           "If support refuses to refund the plan amount or deducts arbitrary 'RM service charges', serve a 15-day advocate demand notice to NoBroker Technologies Solutions Pvt. Ltd. invoking Section 2(46) and Section 2(11) CPA 2019.",
       },
@@ -118,7 +118,7 @@ const PROBLEMS: ClauseProblemTab[] = [
           "Do not accept nominal goodwill credits in the app if they require signing a full-and-final waiver. Reply by email rejecting the token offer and attaching repair/replacement invoices.",
       },
       {
-        step: "Serve Fact-Verified Notice for Full Booking Refund & Damages",
+        step: "Serve Advocate-Drafted Notice for Full Booking Refund & Damages",
         description:
           "Send a formal legal notice to NoBroker Technologies Solutions Pvt. Ltd. demanding 100% advance refund or actual item repair/replacement cost plus mental harassment compensation.",
       },

@@ -129,86 +129,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1180"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sanjay Dutt"
-      },
-      "reviewBody": "Our factory workers were denied the 20% statutory bonus by the management, citing losses. LegalRecovery drafted a formal representation under Section 21 of the Payment of Bonus Act, and we recovered our dues through the collector's certificate."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karishma Kapoor"
-      },
-      "reviewBody": "As an executive, my ₹6 Lakh contractual annual performance bonus was withheld under an arbitrary 'on the rolls' clause after I resigned. LegalRecovery served a notice pointing out unjust enrichment, and the company paid the dues."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Govinda Ahuja"
-      },
-      "reviewBody": "The employer unilaterally reduced my bonus allocation after I achieved all target metrics. LegalRecovery challenged this retrospective adjustment. The employer settled the dispute by releasing the full amount."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Madhuri Dixit"
-      },
-      "reviewBody": "Successfully recovered ₹4.5 Lakhs in accrued bonus withheld during my notice period. The advocate team served a direct notice to the active board of directors, which resolved the issue immediately."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Akshay Kumar"
-      },
-      "reviewBody": "Excellent tech-enabled service. They drafted the notice quickly, cited the Payment of Bonus Act and Section 9 disqualifications, and the employer credited the refund in FNF."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Raveena Tandon"
-      },
-      "reviewBody": "Highly professional. I was denied my pro-rata bonus for completing 9 months of the financial cycle. Serviced a legal notice and the corporate management settled the dues within 20 days."
-    }
-  ]
+  }
 };
 
 export default function UnpaidBonusClient() {
@@ -779,7 +700,7 @@ export default function UnpaidBonusClient() {
                       LegalRecovery is India&apos;s leading platform for resolving employment-related disputes. We combine fact verification by our team with advanced workflow automation to deliver speed, transparency, and resolution rates that traditional law firms cannot match. Here is what sets us apart:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Notices:</strong> Our team verifies the facts you submit, and your notice is prepared with precise statutory citations.</li>
+                      <li><strong>Advocate-Drafted Notices:</strong> Our team verifies the facts you submit, and your notice is prepared with precise statutory citations.</li>
                       <li><strong>Multi-Channel Escalations:</strong> We do not just email employers. We dispatch physical registered letters to their registered address and local residences to maximize pressure.</li>
                       <li><strong>Real-Time Tracking:</strong> Track the drafting progress, post office dispatch status, and delivery of your legal notices in real-time from your secure client dashboard.</li>
                       <li><strong>Transparent Flat Pricing:</strong> No hourly bills, no hidden surprises. You pay a single transparent flat fee for the entire notice pipeline.</li>

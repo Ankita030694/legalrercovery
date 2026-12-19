@@ -31,7 +31,7 @@ export default function MyntraNoticeCTA({
                 Recover Your Withheld Myntra Refund or Challenge Return Rejection
               </h3>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
-                Serve a fact-verified legal notice directly to Myntra Designs Private Limited and the registered merchant. Served by email and WhatsApp under Section 63 of Bharatiya Sakshya Adhiniyam, 2023. Speed Post is optional at ₹450 per party.
+                Serve an advocate-drafted legal notice directly to Myntra Designs Private Limited and the registered merchant. Served by email and WhatsApp under Section 63 of Bharatiya Sakshya Adhiniyam, 2023. Speed Post is optional at ₹450 per party.
               </p>
               <div className="flex flex-col sm:flex-row sm:items-center gap-4">
                 <button

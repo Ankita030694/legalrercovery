@@ -186,7 +186,7 @@ export default function RefundsComplaintsClient() {
           "@id": "https://www.legalrecovery.in/services/refunds-and-consumer-complaints"
         },
         "headline": "Recover Stuck Refunds & File Consumer Complaints Legally in India",
-        "description": "Reclaim stuck refunds, report defective products, fight deficient services, and handle warranty defaults legally in India under the Consumer Protection Act, 2019. 3 progressive notices, 1 police complaint draft, fact-verified.",
+        "description": "Reclaim stuck refunds, report defective products, fight deficient services, and handle warranty defaults legally in India under the Consumer Protection Act, 2019. 3 progressive notices, 1 police complaint draft, advocate-drafted.",
         "image": "https://www.legalrecovery.in/blog_money_recovery.png",
         "datePublished": "2026-05-27T00:00:00Z",
         "dateModified": "2026-05-27T00:00:00Z",
@@ -245,7 +245,7 @@ export default function RefundsComplaintsClient() {
         "@type": "Product",
         "@id": "https://www.legalrecovery.in/services/refunds-and-consumer-complaints#service",
         "name": "Refunds and Consumer Complaints Recovery Service",
-        "description": "Professional money recovery for e-commerce refund delays, defective consumer goods, deficient services, warranty disputes, insurance rejections, and travel overcharges using fact-verified notices.",
+        "description": "Professional money recovery for e-commerce refund delays, defective consumer goods, deficient services, warranty disputes, insurance rejections, and travel overcharges using advocate-drafted notices.",
         "brand": {
           "@type": "Organization",
           "name": "LegalRecovery",
@@ -259,25 +259,7 @@ export default function RefundsComplaintsClient() {
           "price": "999",
           "availability": "https://schema.org/InStock",
           "priceValidUntil": "2027-12-31"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "64"
-        },
-        "review": reviews.map(rev => ({
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": rev.name
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": String(rev.rating),
-            "bestRating": "5"
-          },
-          "reviewBody": rev.review
-        }))
+        }
       }
     ]
   };
@@ -445,7 +427,7 @@ export default function RefundsComplaintsClient() {
                   Consumers often face frustrating customer support when products fail. Automated chatbots and canned emails lead to endless delays. When sellers deliver broken items or refuse refunds, buyers feel powerless.
                 </p>
                 <p>
-                  LegalRecovery levels the playing field. Companies delay refunds because they assume you will give up. We replace endless follow-ups with a structured, fact-verified legal notice process. Our notices reach company directors and legal teams directly, compelling them to act.
+                  LegalRecovery levels the playing field. Companies delay refunds because they assume you will give up. We replace endless follow-ups with a structured, advocate-drafted legal notice process. Our notices reach company directors and legal teams directly, compelling them to act.
                 </p>
                 <blockquote>
                   <strong>Our Service Promise:</strong> We offer full consumer recovery support for a flat fee. We take <strong>zero commission</strong> on your recovered money. We draft and serve authoritative legal notices to resolve your claims fast.
@@ -600,7 +582,7 @@ export default function RefundsComplaintsClient() {
                   <li><strong>No Direct Board Access:</strong> Standard templates get buried in general support inboxes rather than reaching decision-makers.</li>
                 </ul>
                 <p>
-                  LegalRecovery delivers fact-verified, customized consumer notices. We track digital delivery so corporate teams cannot deny receiving your claim.
+                  LegalRecovery delivers advocate-drafted, customized consumer notices. We track digital delivery so corporate teams cannot deny receiving your claim.
                 </p>
 
                 {/* 6. Transparent Flat Pricing */}
@@ -625,7 +607,7 @@ export default function RefundsComplaintsClient() {
                           </span>
                           <h3 className="text-2xl font-black text-[#111827] mb-4">Complete Consumer Recovery</h3>
                           <p className="text-[14px] text-[#4B5563] font-medium leading-[1.6] mb-8">
-                            Get full-suite support from our fact-verified notice service. Standardized flat pricing with absolutely zero commission on your recovered amount.
+                            Get full-suite support from our advocate-drafted notice service. Standardized flat pricing with absolutely zero commission on your recovered amount.
                           </p>
                         </div>
                         
@@ -875,7 +857,7 @@ export default function RefundsComplaintsClient() {
               <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
               <h3 className="text-base font-extrabold mb-3 tracking-tight">Need Urgent Refund Recovery?</h3>
               <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                Get a fact-verified 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
+                Get an advocate-drafted 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
               </p>
               <Link 
                 href="/contact" 

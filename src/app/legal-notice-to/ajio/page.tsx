@@ -684,12 +684,12 @@ export default function AjioLegalNoticePage() {
                   <span className="text-xs text-red-700 font-bold">Statutory Legal Notice</span>
                 </div>
                 <h3 className="text-base sm:text-lg font-bold text-slate-900 mb-2">
-                  Serve a Fact-Verified Legal Demand Notice to Reliance Retail Limited
+                  Serve an Advocate-Drafted Legal Demand Notice to Reliance Retail Limited
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mb-4">
                   If the 15-day mark arrives with no refund, issue an official legal demand notice prepared on verified facts. The notice is served via Registered Speed Post with postal tracking to Reliance Retail&apos;s registered corporate office at Court House, Mumbai, and electronically to their legal compliance desk. The notice gives 15 days to refund the principal amount plus 9% annual interest and ₹10,000 compensation for mental harassment.
                 </p>
-                <AjioNoticeCTA buttonText="Draft Fact-Verified Notice to Reliance Retail" />
+                <AjioNoticeCTA buttonText="Draft Advocate-Drafted Notice to Reliance Retail" />
               </div>
             </li>
 
@@ -1308,7 +1308,7 @@ export default function AjioLegalNoticePage() {
         {/* Section 10: CTA Band (Archetype B4 Specification 7) */}
         <section className="py-12 sm:py-16 px-4 sm:px-6 md:px-12 bg-slate-900 text-white">
           <div className="max-w-5xl mx-auto">
-            <AjioNoticeCTA buttonText="Draft Fact-Verified Notice to Reliance Retail" />
+            <AjioNoticeCTA buttonText="Draft Advocate-Drafted Notice to Reliance Retail" />
           </div>
         </section>
 

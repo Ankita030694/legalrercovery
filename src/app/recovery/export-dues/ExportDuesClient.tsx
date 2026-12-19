@@ -137,7 +137,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Export Dues Recovery Services",
   "image": "https://www.legalrecovery.in/og-export-dues.png",
-  "description": "Fact-verified legal assistance for recovering outstanding export dues, international B2B trade payments, and ECGC claims in India.",
+  "description": "Advocate-drafted legal assistance for recovering outstanding export dues, international B2B trade payments, and ECGC claims in India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -149,11 +149,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "510"
   },
   "review": [
     {
@@ -275,7 +270,7 @@ export default function ExportDuesClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -444,7 +439,7 @@ export default function ExportDuesClient() {
                       The recovery of unpaid export dues begins with a structured pre-litigation escalation strategy. This involves building a clear documentary record of the debt. Exporters should compile all relevant records, including the contract, commercial invoices, packing lists, shipping bills, bills of lading, customs logs, and buyer correspondence. A final demand email should be sent to the buyer's finance team and senior management, attaching a detailed statement of accounts and requesting a resolution within a specific timeframe.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If internal escalation is ignored, the next step is to serve a formal <strong>Fact-Verified International Legal Notice</strong>. An international legal notice is a structured legal document sent to the foreign client, setting out the facts of the transaction, detailing the payment default, calculating the interest due under the contract or the Interest Act, 1978, and warning of the civil, regulatory, and arbitration actions that will follow if they fail to comply. Serving a legal notice is a critical step, as it establishes your cause of action and forms part of the regulatory record for your AD bank.
+                      If internal escalation is ignored, the next step is to serve a formal <strong>Advocate-Drafted International Legal Notice</strong>. An international legal notice is a structured legal document sent to the foreign client, setting out the facts of the transaction, detailing the payment default, calculating the interest due under the contract or the Interest Act, 1978, and warning of the civil, regulatory, and arbitration actions that will follow if they fail to comply. Serving a legal notice is a critical step, as it establishes your cause of action and forms part of the regulatory record for your AD bank.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom international notices tailored to the specific details of your export dispute. We do not use generic templates. Instead, we highlight the contract terms, the governing law provisions, the applicability of international conventions, and the personal liability of the company's directors. We send the notice digitally via verified email to the company's registered corporate address, and send copies to the personal email addresses of the directors. Piercing the corporate veil in this manner ensures that the directors are personally aware of the dispute, which often prompts the company's legal team to propose a settlement to protect their management from litigation.

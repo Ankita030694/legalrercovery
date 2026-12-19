@@ -695,7 +695,7 @@ export default function NationalConsumerHelplinePage() {
                     </span>
                     <div className="space-y-1 text-xs sm:text-sm text-slate-700">
                       <strong className="text-sm sm:text-base text-slate-900 font-bold block">
-                        Issue Formal 15-Day Statutory Fact-Verified Demand Notice
+                        Issue Formal 15-Day Statutory Advocate-Drafted Demand Notice
                       </strong>
                       <p className="leading-relaxed">
                         Dispatch a formal legal notice under CPA 2019 to the registered headquarters of the company and its board of directors. The notice explicitly quotes your NCH docket number, disproving any defence of ignorance and setting a strict 15-day deadline for full refund plus interest.
@@ -845,7 +845,7 @@ export default function NationalConsumerHelplinePage() {
                         <strong className="text-slate-900">NCH 1915 Filing:</strong> On 15 October 2025, Rajesh registered INGRAM Docket #4819203. On Day 22, the platform&apos;s convergence desk updated the ticket: &lsquo;Issue closed - outside 24h unboxing policy&rsquo;.
                       </p>
                       <p>
-                        <strong className="text-slate-900">Fact-Verified Notice Intervention:</strong> On 10 November 2025, an advocate on LegalRecovery.in drafted and served a statutory notice to the platform&apos;s directors. The notice highlighted that the technician unboxed the unit, quoted NCH Docket #4819203, and demanded ₹46,500 + ₹15,000 within 15 days under threat of e-Jagriti filing.
+                        <strong className="text-slate-900">Advocate-Drafted Notice Intervention:</strong> On 10 November 2025, an advocate on LegalRecovery.in drafted and served a statutory notice to the platform&apos;s directors. The notice highlighted that the technician unboxed the unit, quoted NCH Docket #4819203, and demanded ₹46,500 + ₹15,000 within 15 days under threat of e-Jagriti filing.
                       </p>
                     </div>
                   </div>

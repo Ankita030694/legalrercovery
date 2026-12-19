@@ -125,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Legal Notice Drafting Assistant",
   "image": "https://www.legalrecovery.in/og-how-to-draft-notice.png",
-  "description": "Professional fact-verified legal notice drafting assistance and template structures for debt recovery under Indian law.",
+  "description": "Professional advocate-drafted legal notice drafting assistance and template structures for debt recovery under Indian law.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -137,11 +137,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1040"
   },
   "review": [
     {
@@ -266,7 +261,7 @@ export default function HowToDraftLegalNoticeClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -400,7 +395,7 @@ export default function HowToDraftLegalNoticeClient() {
                       <div>
                         <h4 className="font-extrabold text-sm text-slate-900 mb-1">Module 6: Signature and Confirmed Sign-off</h4>
                         <p className="text-xs text-slate-650 leading-relaxed">
-                          The notice must be prepared on verified facts. Additionally, we strongly recommend including a <strong>Client Sign-off Block</strong> at the bottom of the last page, stating: <em>&quot;The contents of this legal notice have been read by me/explained to me, and I confirm the same to be true and correct.&quot;</em> followed by the client&apos;s signature. This prevents the debtor from claiming in court that the fact-verified unauthorized claims.
+                          The notice must be prepared on verified facts. Additionally, we strongly recommend including a <strong>Client Sign-off Block</strong> at the bottom of the last page, stating: <em>&quot;The contents of this legal notice have been read by me/explained to me, and I confirm the same to be true and correct.&quot;</em> followed by the client&apos;s signature. This prevents the debtor from claiming in court that the advocate-drafted unauthorized claims.
                         </p>
                       </div>
                     </div>
@@ -625,7 +620,7 @@ export default function HowToDraftLegalNoticeClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Using a professional, fact-verified notice has helped hundreds of clients recover outstanding money without resorting to expensive lawsuits. Below are three representative case studies:
+                      Using a professional, advocate-drafted notice has helped hundreds of clients recover outstanding money without resorting to expensive lawsuits. Below are three representative case studies:
                     </p>
                     
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-4">

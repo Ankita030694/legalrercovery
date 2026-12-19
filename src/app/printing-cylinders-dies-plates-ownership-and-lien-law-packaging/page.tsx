@@ -1133,7 +1133,7 @@ export default function PrintingCylindersLienLawPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-6">
-                Never send an informal WhatsApp refusal that a brand&rsquo;s counsel can twist into an illegal-detention allegation. Put a fact-verified statutory lien, MSME Section 43B(h), and Section 44 storage notice on the legal record immediately:
+                Never send an informal WhatsApp refusal that a brand&rsquo;s counsel can twist into an illegal-detention allegation. Put an advocate-drafted statutory lien, MSME Section 43B(h), and Section 44 storage notice on the legal record immediately:
               </p>
 
               <CylinderLienCTA />

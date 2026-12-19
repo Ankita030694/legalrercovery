@@ -1176,7 +1176,7 @@ export default function UnsignedTermsRecoveryPage() {
                   <div className="flex items-center gap-2">
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
                     <span className="font-bold uppercase tracking-wider text-slate-300">
-                      Fact-Verified Commentary &bull; Commercial Litigation Desk
+                      Advocate-Drafted Commentary &bull; Commercial Litigation Desk
                     </span>
                   </div>
                   <p className="text-slate-300 leading-relaxed">

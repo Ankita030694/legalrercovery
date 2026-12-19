@@ -11,7 +11,7 @@ interface LegalNoticeNoticeCTAProps {
 }
 
 export default function LegalNoticeNoticeCTA({
-  buttonText = "Send a Fact-Verified Legal Notice Online",
+  buttonText = "Send an Advocate-Drafted Legal Notice Online",
   className = "",
   variant = "primary",
 }: LegalNoticeNoticeCTAProps) {
@@ -31,7 +31,7 @@ export default function LegalNoticeNoticeCTA({
                 Recover Withheld Dues Without Entering Protracted Court Battles
               </h3>
               <p className="text-slate-300 text-xs sm:text-sm md:text-base leading-relaxed mb-6">
-                Our national outcomes study confirms that 72.8% of consumer, salary, rental and cheque bounce claims settle within 60 days following the delivery of a formal fact-verified legal notice. Prepared on verified facts, served by email and WhatsApp under Section 63 BSA 2023. Speed Post is optional at ₹450 per party.
+                Our national outcomes study confirms that 72.8% of consumer, salary, rental and cheque bounce claims settle within 60 days following the delivery of a formal advocate-drafted legal notice. Prepared on verified facts, served by email and WhatsApp under Section 63 BSA 2023. Speed Post is optional at ₹450 per party.
               </p>
               <div className="flex flex-col sm:flex-row sm:items-center gap-4">
                 <button

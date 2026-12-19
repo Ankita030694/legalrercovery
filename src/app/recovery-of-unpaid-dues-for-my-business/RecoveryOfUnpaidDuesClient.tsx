@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     question: "Can I initiate insolvency proceedings under the IBC if a corporate client ignores my legal notice?",
-    answer: "An operational creditor can initiate corporate insolvency resolution against a defaulting private or public limited corporate debtor under Section 9 of the Insolvency and Bankruptcy Code, 2016, provided the aggregate operational debt equals or exceeds ₹1 Crore and remains undisputed. The process requires serving a mandatory 10-day statutory demand notice in Form 3 or Form 4 under Section 8 of the Code before approaching the National Company Law Tribunal. Demonstrating pre-existing bona fide disputes prevents an IBC petition, making a meticulously drafted fact-verified legal notice indispensable to pre-empt fabricated defenses."
+    answer: "An operational creditor can initiate corporate insolvency resolution against a defaulting private or public limited corporate debtor under Section 9 of the Insolvency and Bankruptcy Code, 2016, provided the aggregate operational debt equals or exceeds ₹1 Crore and remains undisputed. The process requires serving a mandatory 10-day statutory demand notice in Form 3 or Form 4 under Section 8 of the Code before approaching the National Company Law Tribunal. Demonstrating pre-existing bona fide disputes prevents an IBC petition, making a meticulously drafted advocate-drafted legal notice indispensable to pre-empt fabricated defenses."
   },
   {
     question: "Is pre-institution mediation mandatory before filing a commercial suit for business dues?",
@@ -128,7 +128,7 @@ const jsonLd = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Issue a Fact-Verified Legal Notice with Statutory Demand and Strict 15-Day Ultimatum"
+          "name": "Issue an Advocate-Drafted Legal Notice with Statutory Demand and Strict 15-Day Ultimatum"
         },
         {
           "@type": "ListItem",
@@ -150,7 +150,7 @@ const jsonLd = {
     {
       "@type": "Product",
       "name": "Commercial Debt Recovery Legal Notice",
-      "description": "Fact-verified legal notice preparation and multi-channel statutory dispatch for commercial business debt recovery and unpaid B2B invoice collection in India.",
+      "description": "Advocate-drafted legal notice preparation and multi-channel statutory dispatch for commercial business debt recovery and unpaid B2B invoice collection in India.",
       "brand": {
         "@type": "Organization",
         "name": "Legal Recovery"
@@ -162,28 +162,7 @@ const jsonLd = {
         "price": "2499",
         "availability": "https://schema.org/InStock",
         "priceValidUntil": "2027-12-31"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "142"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Vikramaditya Singhania"
-          },
-          "reviewBody": "We recovered ₹18.4 Lakhs in pending B2B dues within 14 days of serving the fact-verified legal notice to a defaulting corporate vendor. The statutory precision and MSME interest calculation left them no room to delay payment."
-        }
-      ]
+      }
     }
   ]
 };
@@ -498,7 +477,7 @@ export default function RecoveryOfUnpaidDuesClient() {
                       <div className="flex items-start space-x-4">
                         <div className="bg-[#DC2626] text-white rounded-full w-8 h-8 flex items-center justify-center shrink-0 font-black text-sm">2</div>
                         <div>
-                          <h4 className="font-extrabold text-sm sm:text-base text-slate-900 mb-1">Dispatch Fact-Verified Legal Notice on Formal Letterhead</h4>
+                          <h4 className="font-extrabold text-sm sm:text-base text-slate-900 mb-1">Dispatch Advocate-Drafted Legal Notice on Formal Letterhead</h4>
                           <p className="text-xs sm:text-sm text-slate-650 leading-relaxed">
                             Have a formal legal notice prepared and dispatched through LegalRecovery.in after our team verifies the facts. The notice details invoice numbers, delivery dates, penal interest calculations, and provides a strict 15-day ultimatum for complete payment.
                           </p>
@@ -684,7 +663,7 @@ export default function RecoveryOfUnpaidDuesClient() {
               <div className="bg-[#111827] p-6 rounded-2xl shadow-sm text-white border border-slate-800 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
                 <span className="inline-block text-[#DC2626] text-[10px] font-black uppercase tracking-widest mb-2 bg-red-950/40 px-2.5 py-1 rounded-full border border-[#DC2626]/30">
-                  Fact-Verified Notices
+                  Advocate-Drafted Notices
                 </span>
                 <h3 className="text-sm font-black mb-2">Send Legal Notice</h3>
                 <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
@@ -723,7 +702,7 @@ export default function RecoveryOfUnpaidDuesClient() {
                     </div>
                   </div>
                   <p className="text-xs text-slate-600 leading-relaxed italic">
-                    &quot;We recovered ₹18.4 Lakhs in pending B2B dues within 14 days of serving the fact-verified legal notice to a defaulting corporate vendor. The statutory precision and MSME interest calculation left them no room to delay payment.&quot;
+                    &quot;We recovered ₹18.4 Lakhs in pending B2B dues within 14 days of serving the advocate-drafted legal notice to a defaulting corporate vendor. The statutory precision and MSME interest calculation left them no room to delay payment.&quot;
                   </p>
                 </div>
               </div>
@@ -813,7 +792,7 @@ export default function RecoveryOfUnpaidDuesClient() {
                 <img src="/lrlogo.svg" alt="Legal Recovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-10 max-w-3xl font-medium">
-                Legal Recovery is India&apos;s trusted commercial debt resolution and legal tech platform. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled 15,000+ businesses and entrepreneurs on B2B unpaid dues, delayed vendor invoices, MSME claims, and commercial contract enforcement. Legal Recovery prioritizes rapid pre-litigation settlements and helps enterprises send fact-verified legal notices directly.
+                Legal Recovery is India&apos;s trusted commercial debt resolution and legal tech platform. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled 15,000+ businesses and entrepreneurs on B2B unpaid dues, delayed vendor invoices, MSME claims, and commercial contract enforcement. Legal Recovery prioritizes rapid pre-litigation settlements and helps enterprises send advocate-drafted legal notices directly.
               </p>
 
               <div className="border-t border-slate-100 pt-10">

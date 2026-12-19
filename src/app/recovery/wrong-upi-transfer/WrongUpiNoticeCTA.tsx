@@ -57,7 +57,7 @@ export default function WrongUpiNoticeCTA({
               Unintended Recipient Refusing to Return Your Wrong Transfer?
             </h4>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 mb-4 max-w-xl mx-auto">
-              Retaining mistakenly credited funds is illegal under Section 72 of the Indian Contract Act. Issue a fact-verified demand notice to compel immediate restitution.
+              Retaining mistakenly credited funds is illegal under Section 72 of the Indian Contract Act. Issue an advocate-drafted demand notice to compel immediate restitution.
             </p>
             <button
               type="button"

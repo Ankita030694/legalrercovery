@@ -164,7 +164,7 @@ const FAQS = [
   {
     question: "Dost paise wapas nahi kar raha — kya police complaint ho sakti hai ya legal notice bhejna hoga?",
     answer:
-      "Agar aapne dost ya rishtedaar ko UPI ya cash se udhaar paisa diya hai aur woh wapas nahi de raha, toh police aamtaur par ise 'Civil Mamla' (Civil Dispute) bata kar FIR darj karne se mana kar deti hai. Criminal cheating case (BNS 318) tabhi banta hai jab dost ne shuru se hi jhooth bol kar paisa thaga ho (jaise nakli documents ya farzi scheme). Sahi kanooni tarika yeh hai ki pehle ek fact-verified 15 din ka formal Legal Notice bheja jaye. Agar phir bhi paisa na mile, toh civil court mein Order 37 CPC ke tehat Summary Suit daal kar court se decree aur bank account attach karwaya ja sakta hai.",
+      "Agar aapne dost ya rishtedaar ko UPI ya cash se udhaar paisa diya hai aur woh wapas nahi de raha, toh police aamtaur par ise 'Civil Mamla' (Civil Dispute) bata kar FIR darj karne se mana kar deti hai. Criminal cheating case (BNS 318) tabhi banta hai jab dost ne shuru se hi jhooth bol kar paisa thaga ho (jaise nakli documents ya farzi scheme). Sahi kanooni tarika yeh hai ki pehle ek advocate-drafted 15 din ka formal Legal Notice bheja jaye. Agar phir bhi paisa na mile, toh civil court mein Order 37 CPC ke tehat Summary Suit daal kar court se decree aur bank account attach karwaya ja sakta hai.",
   },
 ];
 
@@ -1077,7 +1077,7 @@ export default function BnsCheatingVsCivilPage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      Upon delivery of the fact-verified legal notice via Registered Speed Post and email, Rohan realised that his criminal exposure under BNS 318(4) carried up to 7 years non-bailable imprisonment. Facing imminent DCP inquiry and an Order 37 summary suit, Rohan engaged his counsel and entered into a formal registered settlement agreement, transferring ₹6,50,000 in full settlement within 14 days.
+                      Upon delivery of the advocate-drafted legal notice via Registered Speed Post and email, Rohan realised that his criminal exposure under BNS 318(4) carried up to 7 years non-bailable imprisonment. Facing imminent DCP inquiry and an Order 37 summary suit, Rohan engaged his counsel and entered into a formal registered settlement agreement, transferring ₹6,50,000 in full settlement within 14 days.
                     </div>
                   </div>
                 </div>

@@ -177,24 +177,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1290"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": String(rev.rating)
-    },
-    "author": {
-      "@type": "Person",
-      "name": rev.name
-    },
-    "reviewBody": rev.review
-  }))
+  }
 };
 
 export default function OnlineNoticeDeliveryClient() {

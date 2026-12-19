@@ -227,7 +227,7 @@ const FAQS = [
   {
     question: "Can a contractor recover an unpaid RA bill if the developer or PMC refuses to sign the Measurement Book?",
     answer:
-      "Yes. In Indian construction contracts, private developers and Project Management Consultants (PMCs) frequently stonewall joint measurement sign-offs to defer payment liabilities. However, contractors can establish deemed certification by compiling contemporaneous electronic site records certified under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 (BSA 2023)—including Daily Progress Reports (DPRs), concrete pour cards, joint level sheets, material gate-entry passes, and third-party laboratory test cubes. Serving a fact-verified deemed-certification notice puts the employer on 15-day notice under Section 55/70 of the Indian Contract Act, laying the mandatory evidentiary foundation for Section 21 arbitration or summary judgment under Order XIII-A of the Commercial Courts Act, 2015.",
+      "Yes. In Indian construction contracts, private developers and Project Management Consultants (PMCs) frequently stonewall joint measurement sign-offs to defer payment liabilities. However, contractors can establish deemed certification by compiling contemporaneous electronic site records certified under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 (BSA 2023)—including Daily Progress Reports (DPRs), concrete pour cards, joint level sheets, material gate-entry passes, and third-party laboratory test cubes. Serving an advocate-drafted deemed-certification notice puts the employer on 15-day notice under Section 55/70 of the Indian Contract Act, laying the mandatory evidentiary foundation for Section 21 arbitration or summary judgment under Order XIII-A of the Commercial Courts Act, 2015.",
   },
   {
     question: "If we signed a 'No-Claim Certificate' under pressure to get 60% of our Final Bill, are our remaining claims dead?",
@@ -257,7 +257,7 @@ const FAQS = [
   {
     question: "Can an EPC firm test LegalRecovery.in on one stuck bill before onboarding multiple project sites?",
     answer:
-      "Yes. EPC contractors, civil engineering firms, and MEP subcontractors can initiate a single overdue Running Account bill, retention release claim, or government department demand under our ₹999 Self-Serve Test Desk. An experienced construction recovery advocate reviews your contract clauses, MB records, and correspondence, drafts a statutory demand notice, and dispatches it via tracked Email, WhatsApp, and Speed Post RPAD with Section 63 BSA compliance. Once validated, enterprise contractors can onboard multiple SPVs, joint-venture divisions, and project sites via our Representees workspace and CSV bulk onboarding desk.",
+      "Yes. EPC contractors, civil engineering firms, and MEP subcontractors can initiate a single overdue Running Account bill, retention release claim, or government department demand under our ₹999 Self-Serve Test Desk. An experienced construction recovery advocate reviews your contract clauses, MB records, and correspondence, drafts a statutory demand notice, and dispatches it via tracked Email and WhatsApp (Speed Post RPAD optional) with Section 63 BSA compliance. Once validated, enterprise contractors can onboard multiple SPVs, joint-venture divisions, and project sites via our Representees workspace and CSV bulk onboarding desk.",
   },
 ];
 
@@ -890,7 +890,7 @@ export default function ConstructionEpcContractorRecoveryPage() {
                 </div>
 
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Whether you need an immediate fact-verified epc turnkey contractor unpaid bill legal notice for a single critical dispute or require an enterprise infrastructure to manage receivables across 50 SPVs, joint ventures, and municipal packages, LegalRecovery.in operates two synchronized engagement tracks. You can test a single case at ₹999 via our <Link href="/user/new-recovery" className="font-semibold text-[#DC2626] hover:underline">New Recovery Case Portal</Link>, manage multi-entity project sites via our <Link href="/user/representees" className="font-semibold text-[#DC2626] hover:underline">Representees Workspace</Link>, or upload high-volume arrears portfolios via our <Link href="/bulk-recovery-cases-all-in-one-affordable-solutions" className="font-semibold text-[#DC2626] hover:underline">Bulk Recovery Cases Solutions</Link>.
+                  Whether you need an immediate advocate-drafted epc turnkey contractor unpaid bill legal notice for a single critical dispute or require an enterprise infrastructure to manage receivables across 50 SPVs, joint ventures, and municipal packages, LegalRecovery.in operates two synchronized engagement tracks. You can test a single case at ₹999 via our <Link href="/user/new-recovery" className="font-semibold text-[#DC2626] hover:underline">New Recovery Case Portal</Link>, manage multi-entity project sites via our <Link href="/user/representees" className="font-semibold text-[#DC2626] hover:underline">Representees Workspace</Link>, or upload high-volume arrears portfolios via our <Link href="/bulk-recovery-cases-all-in-one-affordable-solutions" className="font-semibold text-[#DC2626] hover:underline">Bulk Recovery Cases Solutions</Link>.
                 </p>
 
                 <ConstructionHubCTA />

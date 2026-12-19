@@ -194,7 +194,7 @@ export default function HealthInsuranceTableOfContents({
             href="#heading-cta-block"
             className="inline-block w-full text-center px-3 py-2 bg-red-600 hover:bg-red-700 text-white rounded-lg text-xs font-bold transition-colors"
           >
-            Draft Demand Notice — ₹1,499
+            Draft Demand Notice — ₹999
           </a>
         </div>
       </aside>

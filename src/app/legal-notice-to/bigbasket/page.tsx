@@ -127,7 +127,7 @@ const FAQS = [
   {
     question: "BigBasket se kharab saman ya refund na milne par legal notice kaise bheje aur kitna kharcha lagta hai?",
     answer:
-      "Agar BigBasket kharab saman ya atke refund ka paisa na de, toh aap legal notice bhej sakte hain. LegalRecovery.in par hum ₹999 mein fact-verified notice tayyar karke email aur WhatsApp se bhejte hain (Speed Post optional, ₹450 per party), jismein 15 din ka payment time diya jata hai.",
+      "Agar BigBasket kharab saman ya atke refund ka paisa na de, toh aap legal notice bhej sakte hain. LegalRecovery.in par hum ₹999 mein advocate-drafted notice tayyar karke email aur WhatsApp se bhejte hain (Speed Post optional, ₹450 per party), jismein 15 din ka payment time diya jata hai.",
   },
 ];
 

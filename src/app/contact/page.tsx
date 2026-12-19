@@ -157,7 +157,7 @@ export default function ContactPage() {
         url: "https://www.legalrecovery.in/contact",
         name: "Contact Legal Recovery | Recover Your Money Legally",
         description:
-          "Contact Legal Recovery India for fact-verified legal notice drafting, money recovery consultation, and pre-litigation dispute resolution.",
+          "Contact Legal Recovery India for advocate-drafted legal notice drafting, money recovery consultation, and pre-litigation dispute resolution.",
         breadcrumb: {
           "@type": "BreadcrumbList",
           itemListElement: [
@@ -253,7 +253,7 @@ export default function ContactPage() {
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-[#FEF2F2] rounded-full border border-[#FECACA] mb-4">
             <span className="w-2 h-2 rounded-full bg-[#DC2626] animate-pulse" />
             <span className="text-[11px] font-black text-[#DC2626] uppercase tracking-[0.14em]">
-              Legal Recovery Desk • 100% Fact-Verified
+              Legal Recovery Desk • 100% Advocate-Drafted
             </span>
           </div>
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[52px] font-black tracking-tight text-[#111827] leading-[1.12] select-text">
@@ -711,7 +711,7 @@ export default function ContactPage() {
               </span>
             </div>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-black text-[#111827] tracking-tight">
-              Why 12,000+ Claimants Trust Legal Recovery Over Traditional Channels
+              Why Claimants Choose Legal Recovery Over Traditional Channels
             </h2>
             <p className="mt-3 text-xs sm:text-sm text-[#6B7280] leading-relaxed">
               We replaced the exhausting, opaque, and expensive traditional legal retainers with a fast, technology-driven dispute resolution platform.
@@ -767,10 +767,10 @@ export default function ContactPage() {
                   <Award className="w-5 h-5" />
                 </div>
                 <h3 className="text-sm font-black text-[#111827] mb-1">
-                  91% Pre-Court Resolution
+                  Three Chances To Settle Before Court
                 </h3>
                 <p className="text-xs text-[#4B5563] leading-relaxed">
-                  Over 91% of recipient defaulters settle outstanding dues within the statutory 15-day notice period to avoid formal criminal and civil court litigation.
+                  Three advocate-drafted notices go out a week apart, so the other side gets three clear chances to pay before you need to consider court.
                 </p>
               </div>
             </div>
@@ -828,7 +828,7 @@ export default function ContactPage() {
               Ready to Recover Your Stuck Money Legally?
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-6">
-              Do not let defaulters walk away with your hard-earned funds. Initiate a fact-verified legal notice in minutes and reclaim your money with full legal backing.
+              Do not let defaulters walk away with your hard-earned funds. Initiate an advocate-drafted legal notice in minutes and reclaim your money with full legal backing.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a

@@ -108,7 +108,7 @@ export default function RentalRecoveryClient() {
     {
       id: "faq-4",
       question: "What legal options do landlords have if a tenant refuses to pay rent and refuses to vacate?",
-      answer: "Landlords must follow legal steps. Cutting off water or electricity is illegal and invites police action. First, send a fact-verified legal notice demanding payment and lease termination within 15 days. If the tenant still stays, file an eviction petition with the Rent Authority or Civil Court."
+      answer: "Landlords must follow legal steps. Cutting off water or electricity is illegal and invites police action. First, send an advocate-drafted legal notice demanding payment and lease termination within 15 days. If the tenant still stays, file an eviction petition with the Rent Authority or Civil Court."
     },
     {
       id: "faq-5",
@@ -186,7 +186,7 @@ export default function RentalRecoveryClient() {
           "@id": "https://www.legalrecovery.in/services/security-deposits-and-rental-recoveries"
         },
         "headline": "Recover Stuck Security Deposits & File Rental Recoveries Legally in India",
-        "description": "Exhaustive legal guide on recovering unreturned rent security deposits, unpaid rent arrears, commercial lease defaults, and property damage recoveries in India under the Model Tenancy Act, 2021. 3 progressive notices, 1 police complaint draft, fact-verified.",
+        "description": "Exhaustive legal guide on recovering unreturned rent security deposits, unpaid rent arrears, commercial lease defaults, and property damage recoveries in India under the Model Tenancy Act, 2021. 3 progressive notices, 1 police complaint draft, advocate-drafted.",
         "image": "https://www.legalrecovery.in/blog_money_recovery.png",
         "datePublished": "2026-05-27T00:00:00Z",
         "dateModified": "2026-05-27T00:00:00Z",
@@ -245,7 +245,7 @@ export default function RentalRecoveryClient() {
         "@type": "Product",
         "@id": "https://www.legalrecovery.in/services/security-deposits-and-rental-recoveries#service",
         "name": "Security Deposit & Rental Recovery Service",
-        "description": "Professional money recovery for withheld security deposits, unpaid rent, commercial lease breaches, and property damage disputes using top-tier fact-verified notice campaigns.",
+        "description": "Professional money recovery for withheld security deposits, unpaid rent, commercial lease breaches, and property damage disputes using top-tier advocate-drafted notice campaigns.",
         "brand": {
           "@type": "Organization",
           "name": "LegalRecovery",
@@ -259,25 +259,7 @@ export default function RentalRecoveryClient() {
           "price": "999",
           "availability": "https://schema.org/InStock",
           "priceValidUntil": "2027-12-31"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "52"
-        },
-        "review": reviews.map(rev => ({
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": rev.name
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": String(rev.rating),
-            "bestRating": "5"
-          },
-          "reviewBody": rev.review
-        }))
+        }
       }
     ]
   };
@@ -309,7 +291,7 @@ export default function RentalRecoveryClient() {
               <span className="text-[#DC2626]">Recover It Legally.</span>
             </h1>
             <p className="text-[15px] md:text-[17px] text-[#4B5563] font-medium leading-[1.6] mb-6 max-w-xl select-text">
-              Reclaim stuck rent security deposits, recover outstanding commercial lease arrears, settle painting/cleaning deduction disputes, and penalize tenants who caused structural damages. We serve 3 fact-verified notices and provide 1 formal police complaint draft.
+              Reclaim stuck rent security deposits, recover outstanding commercial lease arrears, settle painting/cleaning deduction disputes, and penalize tenants who caused structural damages. We serve 3 advocate-drafted notices and provide 1 formal police complaint draft.
             </p>
 
             {/* High-Trust Tagline Banner */}
@@ -448,7 +430,7 @@ export default function RentalRecoveryClient() {
                   For <strong className="font-extrabold text-[#111827]">tenants</strong>, disputes usually happen when moving out. Many landlords withhold security deposits unfairly. They claim fake painting charges or normal wear and tear that is legally the landlord&apos;s job. For <strong className="font-extrabold text-[#111827]">landlords</strong>, problems arise when tenants stop paying rent, leave utility bills unpaid, or refuse to vacate.
                 </p>
                 <p>
-                  LegalRecovery helps resolve these disputes quickly. Going to civil rent court can take years. We replace slow court litigation with a fast, fact-verified escalation notice process. This compels the other party to settle quickly to avoid penalties and court action.
+                  LegalRecovery helps resolve these disputes quickly. Going to civil rent court can take years. We replace slow court litigation with a fast, advocate-drafted escalation notice process. This compels the other party to settle quickly to avoid penalties and court action.
                 </p>
                 <blockquote>
                   <strong>Our Service Promise:</strong> We provide full recovery support for a flat fee. We take <strong>zero commission</strong> on your recovered money. We draft, verify, and send legally binding notices directly to the opposite party.
@@ -603,7 +585,7 @@ export default function RentalRecoveryClient() {
                   <li><strong>No Compounding Pressure:</strong> A single generic letter is easily ignored. Without progressive escalations and criminal breach of trust drafts, the other party rarely acts.</li>
                 </ul>
                 <p>
-                  LegalRecovery provides fact-verified, state-specific notice campaigns. We track delivery in real time so the opposite party cannot claim non-receipt.
+                  LegalRecovery provides advocate-drafted, state-specific notice campaigns. We track delivery in real time so the opposite party cannot claim non-receipt.
                 </p>
 
                 {/* 6. Transparent Flat Pricing */}
@@ -878,7 +860,7 @@ export default function RentalRecoveryClient() {
               <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
               <h3 className="text-base font-extrabold mb-3 tracking-tight">Need Urgent Rental Recovery?</h3>
               <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                Get a fact-verified 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
+                Get an advocate-drafted 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
               </p>
               <Link 
                 href="/contact" 

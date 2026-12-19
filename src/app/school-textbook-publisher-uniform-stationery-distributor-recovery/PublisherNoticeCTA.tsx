@@ -33,7 +33,7 @@ export default function PublisherNoticeCTA() {
                 <span className="text-xl font-black text-white">₹999</span>
               </div>
               <h4 className="text-base font-bold text-white mb-2">
-                Test 1 Live Overdue Case Now (₹999 · Fact-Verified · Email + WhatsApp + Speed Post RPAD)
+                Test 1 Live Overdue Case Now (₹999 · Advocate-Drafted · Email + WhatsApp, Speed Post optional)
               </h4>
               <p className="text-xs text-slate-300 leading-relaxed mb-4">
                 Enter the details of one overdue school trust, campus bookshop, or regional distributor account. Our team verifies the facts and prepares a 15-day statutory demand notice covering your invoices, transporter bilties, and booklist POs.

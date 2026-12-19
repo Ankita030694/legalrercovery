@@ -23,7 +23,7 @@ const faqs = [
   },
   {
     question: "What legal actions can I take if my employer withholds my relieving letter due to a notice period dispute?",
-    answer: "Withholding a relieving letter, experience certificate, or form 16 is a form of coercion. You can: (1) serve a fact-verified legal notice; (2) file a complaint with the Labour Commissioner for unfair labor practices; or (3) file a civil suit for damages, as withholding these documents prevents you from taking up new employment, violating Section 27 of the Contract Act."
+    answer: "Withholding a relieving letter, experience certificate, or form 16 is a form of coercion. You can: (1) serve an advocate-drafted legal notice; (2) file a complaint with the Labour Commissioner for unfair labor practices; or (3) file a civil suit for damages, as withholding these documents prevents you from taking up new employment, violating Section 27 of the Contract Act."
   },
   {
     question: "How much notice period is legally mandated under state Shops and Establishments Acts?",
@@ -125,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Notice Period Salary Recovery Services",
   "image": "https://www.legalrecovery.in/og-notice-period-salary.png",
-  "description": "Fact-verified legal assistance for recovering unpaid notice period salaries, buy-out disputes, and wrongful termination notice pay in India.",
+  "description": "Advocate-drafted legal assistance for recovering unpaid notice period salaries, buy-out disputes, and wrongful termination notice pay in India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -137,11 +137,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "485"
   },
   "review": [
     {
@@ -178,7 +173,7 @@ const reviewSchema = {
         "@type": "Person",
         "name": "Anil Deshmukh"
       },
-      "reviewBody": "A manufacturing firm terminated my services without the contractually agreed 3-month notice pay, alleging performance issues without any proof. LegalRecovery sent a fact-verified notice pointing out that performance claims do not exempt them from paying notice salary. The firm settled out of court, transferring the entire amount with interest."
+      "reviewBody": "A manufacturing firm terminated my services without the contractually agreed 3-month notice pay, alleging performance issues without any proof. LegalRecovery sent an advocate-drafted notice pointing out that performance claims do not exempt them from paying notice salary. The firm settled out of court, transferring the entire amount with interest."
     },
     {
       "@type": "Review",
@@ -263,7 +258,7 @@ export default function NoticePeriodSalaryClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -409,7 +404,7 @@ export default function NoticePeriodSalaryClient() {
                       The recovery process for notice period salary should begin with a structured pre-litigation escalation strategy. This involves building a clear documentary record of the dispute. You should compile all relevant records, including your appointment letter, resignation email, manager approvals for early release, the termination letter, monthly payslips, and all HR correspondence. You should send a formal final email to HR and senior management (CEO, CFO, and Directors) detailing the unpaid notice pay and outstanding FNF dues, requesting resolution within a specific timeframe.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If internal escalation is ignored, the next step is to serve a formal <strong>Fact-Verified Legal Notice</strong>. A legal notice is a structured legal document sent to the employer, setting out the facts of your employment, detailing the notice period violations, calculating the interest due under the Interest Act, 1978, and warning of the civil and criminal actions that will follow if they fail to comply. Serving a legal notice is a mandatory step before filing a summary suit or labor complaint, as it establishes your cause of action and is part of the court record.
+                      If internal escalation is ignored, the next step is to serve a formal <strong>Advocate-Drafted Legal Notice</strong>. A legal notice is a structured legal document sent to the employer, setting out the facts of your employment, detailing the notice period violations, calculating the interest due under the Interest Act, 1978, and warning of the civil and criminal actions that will follow if they fail to comply. Serving a legal notice is a mandatory step before filing a summary suit or labor complaint, as it establishes your cause of action and is part of the court record.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the specific details of your notice pay dispute. We do not use generic templates. Instead, we highlight the contract terms, the provisions of state Shops and Establishments Acts, and the personal liability of the company&apos;s directors. We digitally dispatch the notice via verified email and WhatsApp to the company&apos;s registered office, and send copies to the personal residential addresses of the directors, ensuring they are personally aware of their legal exposure.

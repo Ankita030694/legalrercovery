@@ -1070,7 +1070,7 @@ export default function EvServiceDelayBatteryWarrantyPage() {
                     Our Legal Scope &amp; Connected Automotive Dispute Guides
                   </h4>
                   <p>
-                    LegalRecovery provides fact-verified statutory pre-litigation notices and dispute management. We assist EV owners in enforcing manufacturer warranty obligations, recovering alternative conveyance costs, and establishing evidence for e-Jagriti consumer filings. We do not provide physical mechanical towing or roadside battery extraction services.
+                    LegalRecovery provides advocate-drafted statutory pre-litigation notices and dispute management. We assist EV owners in enforcing manufacturer warranty obligations, recovering alternative conveyance costs, and establishing evidence for e-Jagriti consumer filings. We do not provide physical mechanical towing or roadside battery extraction services.
                   </p>
                   <div className="flex flex-wrap gap-2 pt-2">
                     <Link

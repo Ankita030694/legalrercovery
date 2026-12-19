@@ -137,86 +137,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "510"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikramaditya Roy"
-      },
-      "reviewBody": "I canceled my flat booking in Rajarhat because of a 12-month construction delay. The builder refused a refund and threatened to forfeit my ₹4 Lakhs. LegalRecovery drafted a formal notice citing RERA Section 18. Within 2 weeks, the builder cleared my refund. Outstanding job!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Reddy"
-      },
-      "reviewBody": "Had to cancel my booking for personal reasons. The builder wanted to deduct 20% of the flat cost. LegalRecovery explained the MahaRERA and Supreme Court 10% earnest money cap. They sent a notice, and the builder settled with just a nominal administrative fee. Thank you!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Mehta"
-      },
-      "reviewBody": "The builder issued a post-dated cheque for my flat cancellation refund, which subsequently bounced. LegalRecovery immediately filed a Section 138 criminal complaint against the directors. Fearing legal consequences, they cleared my dues via RTGS. Excellent work!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Anjali Nair"
-      },
-      "reviewBody": "Struggled to get a refund of ₹3.5 Lakhs from a developer who stopped work on a project. LegalRecovery helped me file a complaint under RERA, and the authority ordered a 100% refund with interest. Highly recommend their legal services."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Divya K."
-      },
-      "reviewBody": "The developer unilaterally changed the master plan of the society, deleting the park in front of my tower. I refused to sign the BBA and requested a refund. The builder refused. LegalRecovery's notice made them realize their mistake, and they returned my booking amount."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Siddharth Sen"
-      },
-      "reviewBody": "I was running around for 9 months to get my flat cancellation refund. LegalRecovery's portal kept me updated, and their advocate sent a strong legal notice to the builder's corporate office and directors. The refund was processed in 18 days."
-    }
-  ]
+  }
 };
 
 export default function FlatBookingCancellationRefundClient() {
@@ -505,7 +426,7 @@ export default function FlatBookingCancellationRefundClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">Serving Legal Notice</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      When informal follow-ups and escalation emails fail to yield results, serving a formal <strong>Legal Notice</strong> is the next logical step. A legal notice is a structured, fact-verified communication sent to the developer, declaring the builder&apos;s default, demanding a full refund within a specific window (usually 15 days), and detailing the civil and criminal actions that will be initiated if they fail to comply.
+                      When informal follow-ups and escalation emails fail to yield results, serving a formal <strong>Legal Notice</strong> is the next logical step. A legal notice is a structured, advocate-drafted communication sent to the developer, declaring the builder&apos;s default, demanding a full refund within a specific window (usually 15 days), and detailing the civil and criminal actions that will be initiated if they fail to comply.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the facts of your case. We highlight the developer&apos;s violations under RERA, the Consumer Protection Act, and the Indian Contract Act. The notice is digitally dispatched via verified email and WhatsApp to the builder&apos;s corporate office. Crucially, we copy the notice to the personal residential addresses of the company&apos;s active directors. This personal delivery pierces the corporate veil, signaling to the management that they can be held personally liable for the company&apos;s defaults.
@@ -741,7 +662,7 @@ export default function FlatBookingCancellationRefundClient() {
                       LegalRecovery is India&apos;s leading tech-enabled recovery platform. We combine our team's fact verification with advanced workflow automation to deliver unmatched speed, transparency, and resolution rates. Here is what sets us apart:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Quality:</strong> Our team verifies the facts you submit, and your notice is prepared with precise statutory citations tailored to your specific case facts.</li>
+                      <li><strong>Advocate-Drafted Quality:</strong> Our team verifies the facts you submit, and your notice is prepared with precise statutory citations tailored to your specific case facts.</li>
                       <li><strong>VC/Director Escalation:</strong> We do not just email HR. We dispatch physical registered letters to the registered company office and personal residences of all active directors, maximizing pressure.</li>
                       <li><strong>Digital Dashboard:</strong> Track the drafting progress, post dispatch tracking, and delivery status of your legal notices in real-time from your secure client dashboard.</li>
                       <li><strong>Transparent Flat Pricing:</strong> No hourly bills, no retention fee surprises. You pay a single transparent flat fee for the entire notice pipeline.</li>

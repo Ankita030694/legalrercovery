@@ -9,6 +9,7 @@ import { fetchWithRetry } from "@/lib/fetchWithRetry";
 import { RECOVERY_TYPES } from "@/lib/recoveryTypes";
 import { trackMetaEvent } from "@/lib/metaPixel";
 import { setClarityTag, tagClarityLead, trackClarityEvent } from "@/lib/clarity";
+import { buildWhatsAppQuestionUrl } from "@/lib/whatsapp-chat";
 import { getStoredAttribution } from "@/lib/attribution";
 import { getSignupEntry } from "@/lib/signupEntry";
 import { PhysicalDispatchChoice } from "@/components/PhysicalDispatchChoice";
@@ -766,6 +767,18 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
           </p>
           <p className="text-[10px] text-center text-slate-400 font-semibold mt-1">
             Payments are securely processed by PayU.
+          </p>
+          <p className="text-[11px] text-center text-slate-500 font-semibold mt-1">
+            Have a question first?{" "}
+            <a
+              href={buildWhatsAppQuestionUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackClarityEvent("signup_whatsapp_question_click")}
+              className="font-bold text-[#128C7E] underline"
+            >
+              Ask our team on WhatsApp
+            </a>
           </p>
         </form>
       ) : step === 2 ? (

@@ -125,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Pending Overtime Payment Recovery Services",
   "image": "https://www.legalrecovery.in/og-pending-overtime-payment.png",
-  "description": "Fact-verified legal assistance for recovering unpaid overtime wages, double rate overtime claims, and representation in labor disputes across India.",
+  "description": "Advocate-drafted legal assistance for recovering unpaid overtime wages, double rate overtime claims, and representation in labor disputes across India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -138,11 +138,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "468"
-  },
   "review": [
     {
       "@type": "Review",
@@ -154,7 +149,7 @@ const reviewSchema = {
         "@type": "Person",
         "name": "Siddharth Mehta"
       },
-      "reviewBody": "I worked as a Senior Quality Control Officer at a manufacturing plant. I regularly worked 12-hour shifts to meet production targets, but the management refused to pay me overtime, claiming my role was 'supervisory'. LegalRecovery helped me draft a fact-verified notice citing Factories Act Section 59. Facing statutory prosecution, the company paid my entire pending overtime dues within two weeks. Exceptional work!"
+      "reviewBody": "I worked as a Senior Quality Control Officer at a manufacturing plant. I regularly worked 12-hour shifts to meet production targets, but the management refused to pay me overtime, claiming my role was 'supervisory'. LegalRecovery helped me draft an advocate-drafted notice citing Factories Act Section 59. Facing statutory prosecution, the company paid my entire pending overtime dues within two weeks. Exceptional work!"
     },
     {
       "@type": "Review",
@@ -263,7 +258,7 @@ export default function PendingOvertimeClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -426,7 +421,7 @@ export default function PendingOvertimeClient() {
                       Once this evidence is compiled, you should send a formal written grievance to HR and senior management, requesting a reconciliation and payout.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If internal escalation is ignored, the next step is to serve a formal <strong>Fact-Verified Legal Notice</strong>. A legal notice is a structured legal document sent to the employer, setting out the facts of your employment, detailing the overtime hours worked, calculating the interest due under the Interest Act, 1978, and warning of the civil and criminal actions that will follow if they fail to comply. Serving a legal notice is a mandatory step before filing a summary suit or labor complaint, as it establishes your cause of action and forms part of the court record.
+                      If internal escalation is ignored, the next step is to serve a formal <strong>Advocate-Drafted Legal Notice</strong>. A legal notice is a structured legal document sent to the employer, setting out the facts of your employment, detailing the overtime hours worked, calculating the interest due under the Interest Act, 1978, and warning of the civil and criminal actions that will follow if they fail to comply. Serving a legal notice is a mandatory step before filing a summary suit or labor complaint, as it establishes your cause of action and forms part of the court record.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the specific details of your overtime dispute. We do not use generic templates. Instead, we highlight the contract terms, the provisions of the Factories Act or state Shops and Establishments Acts, and the personal liability of the company&apos;s directors. We digitally dispatch the notice via verified email and WhatsApp to the company&apos;s registered office, and send copies to the personal residential addresses of the directors, ensuring they are personally aware of their legal exposure.

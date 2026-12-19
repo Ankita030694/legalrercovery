@@ -25,7 +25,7 @@ export default function SebiOdrNoticeCTA({
           <div className="bg-gradient-to-br from-[#111827] via-[#1F2937] to-[#111827] text-white rounded-2xl p-5 sm:p-8 md:p-10 border border-slate-800 shadow-2xl w-full">
             <div className="max-w-3xl">
               <span className="inline-block px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold tracking-wide uppercase bg-slate-800 text-red-400 border border-slate-700 mb-3 sm:mb-4">
-                SEBI Regulations Compliant • Fact-Verified Statutory Demand Notice
+                SEBI Regulations Compliant • Advocate-Drafted Statutory Demand Notice
               </span>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-white mb-3">
                 Recover Trapped Funds, Reclaim Demat Securities or Challenge Illegal Square-Off

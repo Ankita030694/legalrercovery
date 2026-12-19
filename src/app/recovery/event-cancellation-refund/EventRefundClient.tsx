@@ -168,24 +168,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "620"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": String(rev.rating)
-    },
-    "author": {
-      "@type": "Person",
-      "name": rev.name
-    },
-    "reviewBody": rev.review
-  }))
+  }
 };
 
 export default function EventRefundClient() {
@@ -424,7 +407,7 @@ export default function EventRefundClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">6. Statutory Demand Legal Notice</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      A <strong>Legal Notice</strong> is a formal, fact-verified document that serves as the final warning to the defaulting party. It is not a template email. It is a precise legal instrument served to the registered corporate office of the ticketing platform and the personal addresses of the event organizer&apos;s directors.
+                      A <strong>Legal Notice</strong> is a formal, advocate-drafted document that serves as the final warning to the defaulting party. It is not a template email. It is a precise legal instrument served to the registered corporate office of the ticketing platform and the personal addresses of the event organizer&apos;s directors.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts customized notices citing:

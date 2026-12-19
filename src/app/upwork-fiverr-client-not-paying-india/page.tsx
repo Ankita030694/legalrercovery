@@ -118,7 +118,7 @@ const SCENARIO_CARDS = [
     situation:
       "You worked on an unfunded milestone, accepted a direct Slack/Wise/bank arrangement to save platform fees, or delivered extra scope on a 'will pay via bonus' promise, and the client disappeared.",
     route:
-      "Preserve Slack/WhatsApp/email approvals and Git/Figma logs under Section 63 BSA. Serve a 15-day Fact-Verified Demand Notice invoking Trimex digital contract bindingness, Section 70 Quantum Meruit, and IP revocation.",
+      "Preserve Slack/WhatsApp/email approvals and Git/Figma logs under Section 63 BSA. Serve a 15-day Advocate-Drafted Demand Notice invoking Trimex digital contract bindingness, Section 70 Quantum Meruit, and IP revocation.",
     statutoryHook: "Sec 10, 70 & 73 Contract Act + Trimex International (SC)",
     jumpHref: "#heading-worked-example",
     jumpLabel: "Read $4,950 Off-Platform Case Study →",
@@ -250,7 +250,7 @@ const FAQS = [
   {
     question: "Upwork, Fiverr ya direct freelance client payment nahi de raha kya kare?",
     answer:
-      "Agar Upwork ya Fiverr par escrow milestone funded hai toh hamesha official 'Submit Work' button se delivery upload karein aur refund request ko 7 din ke andar reject karke platform mediation/arbitration use karein. Agar client ne off-platform kaam karwake ya direct invoice par payment rok liya hai, toh apne WhatsApp/Slack chats, email approvals aur source files (Section 63 BSA) sambhal kar rakhein. LegalRecovery.in ke jariye aap client ko 15-din ka Fact-Verified Legal Notice aur Copyright Act Section 19 Notice bhej sakte hain, jisse client aapka code/design bina payment use nahi kar sakta.",
+      "Agar Upwork ya Fiverr par escrow milestone funded hai toh hamesha official 'Submit Work' button se delivery upload karein aur refund request ko 7 din ke andar reject karke platform mediation/arbitration use karein. Agar client ne off-platform kaam karwake ya direct invoice par payment rok liya hai, toh apne WhatsApp/Slack chats, email approvals aur source files (Section 63 BSA) sambhal kar rakhein. LegalRecovery.in ke jariye aap client ko 15-din ka Advocate-Drafted Legal Notice aur Copyright Act Section 19 Notice bhej sakte hain, jisse client aapka code/design bina payment use nahi kar sakta.",
   },
 ];
 
@@ -654,7 +654,7 @@ export default function UpworkFiverrClientNotPayingIndiaPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Section 19 Copyright Revocation &amp; 15-Day Fact-Verified Legal Demand Notice
+                        Serve a Formal Section 19 Copyright Revocation &amp; 15-Day Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         When work was done outside escrow, off-platform, or when a client cancels an order while keeping your files, serve a formal <Link href="/how-freelancer-can-send-legal-notice-to-client-india" className="text-blue-700 underline font-semibold">Freelancer Legal Demand &amp; IP Revocation Notice</Link>. The notice formally puts the client, its founders/directors, and its legal department on notice that: (a) under Section 19 of the Copyright Act, 1957 and platform ToS, <strong>no copyright or license has transferred</strong> due to non-payment; (b) any commercial deployment of your code, design, or content is unlawful infringement; and (c) full invoice payment plus 18% interest must be remitted within 15 calendar days.

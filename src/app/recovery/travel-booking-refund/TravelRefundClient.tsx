@@ -101,7 +101,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "415" },
   "review": [
     {
       "@type": "Review",
@@ -171,7 +170,7 @@ export default function TravelRefundClient() {
       <script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script id="review-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }} />
+      <script id="review-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }} />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
         
@@ -328,7 +327,7 @@ export default function TravelRefundClient() {
                       Our panel of consumer rights advocates, aviation experts, and data analysts handles the entire process: from verifying transaction logs and tracking RRN numbers to drafting and serving the statutory notices, managing the NCH escalation, and presenting your case before the Consumer Commissions. We operate on a transparent model to make consumer justice accessible to everyone in India.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      With a success rate of over 91% in pre-litigation settlements, we hold defaulting portals accountable. If a travel agent, portal, or hotel is withholding your refund, contact LegalRecovery today to start your recovery campaign.
+                      We hold defaulting portals accountable through three escalating legal notices. If a travel agent, portal, or hotel is withholding your refund, contact LegalRecovery today to start your recovery campaign.
                     </p>
                   </div>
                 </section>

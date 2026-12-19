@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     question: "What is the difference between a legal notice and a demand notice?",
-    answer: "While both are formal demands, a 'legal notice' is a broad term for any fact-verified communication outlining a claim and threatening legal action. A 'demand notice' is a specific statutory notice required under particular laws. For example, under Section 138 of the NI Act (cheque bounce) or Section 8 of the Insolvency and Bankruptcy Code (IBC), serving a specific 'Statutory Demand Notice' is a mandatory prerequisite, and the format is strictly defined by those acts."
+    answer: "While both are formal demands, a 'legal notice' is a broad term for any advocate-drafted communication outlining a claim and threatening legal action. A 'demand notice' is a specific statutory notice required under particular laws. For example, under Section 138 of the NI Act (cheque bounce) or Section 8 of the Insolvency and Bankruptcy Code (IBC), serving a specific 'Statutory Demand Notice' is a mandatory prerequisite, and the format is strictly defined by those acts."
   },
   {
     question: "Can I claim interest on friendly loans in a legal notice?",
@@ -137,11 +137,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1040"
   },
   "review": [
     {
@@ -267,7 +262,7 @@ export default function HowToSendLegalNoticeClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">

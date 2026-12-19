@@ -169,7 +169,7 @@ const FAQS = [
   {
     question: "Foreign company salary nahi de rahi aur remote work contract tha, toh India se legal notice kaise bheje?",
     answer:
-      "Agar aap India se kisi foreign company ke liye remote work kar rahe the aur unhone salary ya invoice payment rok di hai, toh aap India se formal statutory fact-verified legal notice bhej sakte hain. LegalRecovery.in par hamari team facts verify karke Section 20(c) CPC aur Indian Contract Act ke tehat foreign corporate headquarters aur registered agent ko International Registered Speed Post aur email se notice bhejti hai. Ismein Section 73 ke tehat 18% commercial interest aur breach of contract ke damages demand kiye jaate hain, jisse adhiktar foreign employers court action se pehle settlement kar lete hain.",
+      "Agar aap India se kisi foreign company ke liye remote work kar rahe the aur unhone salary ya invoice payment rok di hai, toh aap India se formal statutory advocate-drafted legal notice bhej sakte hain. LegalRecovery.in par hamari team facts verify karke Section 20(c) CPC aur Indian Contract Act ke tehat foreign corporate headquarters aur registered agent ko International Registered Speed Post aur email se notice bhejti hai. Ismein Section 73 ke tehat 18% commercial interest aur breach of contract ke damages demand kiye jaate hain, jisse adhiktar foreign employers court action se pehle settlement kar lete hain.",
   },
 ];
 
@@ -811,7 +811,7 @@ export default function ForeignEmployerUnpaidSalaryPage() {
                     </p>
                     <strong className="text-slate-900 font-bold block pt-2">The Legal Strategy:</strong>
                     <p className="leading-relaxed">
-                      LegalRecovery advocates performed corporate discovery on the Delaware Division of Corporations, identifying the startup&apos;s statutory registered agent in Wilmington, Delaware and cross-referencing SEC Form D filings to reveal two prominent Silicon Valley venture capital partners on the board of directors. A formal fact-verified statutory notice was served simultaneously via International Registered Post to the Delaware registered agent and certified electronic transmission under Section 63 BSA to the founders and board partners, establishing competent Indian jurisdiction under Section 20(c) CPC and demanding 18% statutory commercial interest.
+                      LegalRecovery advocates performed corporate discovery on the Delaware Division of Corporations, identifying the startup&apos;s statutory registered agent in Wilmington, Delaware and cross-referencing SEC Form D filings to reveal two prominent Silicon Valley venture capital partners on the board of directors. A formal advocate-drafted statutory notice was served simultaneously via International Registered Post to the Delaware registered agent and certified electronic transmission under Section 63 BSA to the founders and board partners, establishing competent Indian jurisdiction under Section 20(c) CPC and demanding 18% statutory commercial interest.
                     </p>
                     <div className="bg-emerald-50 border border-emerald-200 p-3.5 rounded-xl text-emerald-900 font-medium">
                       <strong>Result:</strong> Within 12 business days of notice receipt, the venture capital board representative directed the startup&apos;s finance director to initiate full wire transfer of the $19,500 principal along with $1,200 towards legal expenses, avoiding public litigation and board reputational exposure.

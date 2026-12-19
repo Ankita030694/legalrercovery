@@ -950,7 +950,7 @@ export default function HealthInsuranceClaimRejectionPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Statutory Fact-Verified Demand Notice (15-Day Ultimatum)
+                        Serve a Statutory Advocate-Drafted Demand Notice (15-Day Ultimatum)
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         If the GRO fails to resolve the dispute within 15 days or upholds the repudiation, dispatch a formal legal notice to the insurer&apos;s registered corporate office. Dispatched under Section 63 BSA and Speed Post, the notice cites Section 45 Insurance Act, IRDAI Master Circular 2024, and relevant Supreme Court rulings, demanding full payout plus 18% penal interest within 15 days.
@@ -1023,7 +1023,7 @@ export default function HealthInsuranceClaimRejectionPage() {
                         <th scope="row" className="py-3 px-3.5 sm:py-3.5 sm:px-4 font-semibold text-slate-900">
                           Advocate Legal Demand Notice
                         </th>
-                        <td className="py-3 px-3.5 sm:py-3.5 sm:px-4 text-slate-800 font-bold">Flat ₹1,499</td>
+                        <td className="py-3 px-3.5 sm:py-3.5 sm:px-4 text-slate-800 font-bold">Flat ₹999 per party</td>
                         <td className="py-3 px-3.5 sm:py-3.5 sm:px-4 text-emerald-700 font-bold">15 Calendar Days</td>
                         <td className="py-3 px-3.5 sm:py-3.5 sm:px-4">Unlimited claim amount</td>
                         <td className="py-3.5 px-4 text-xs">
@@ -1175,7 +1175,7 @@ export default function HealthInsuranceClaimRejectionPage() {
                     </ul>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Resolution:</strong>
-                      On Day 12 after delivery of the fact-verified legal demand notice via Speed Post, the insurer&apos;s Claims Review Committee reversed the repudiation order. The full hospital claim of ₹4,85,000 was settled directly to Krishnamurthy&apos;s bank account, alongside a formal email confirming continuation of his policy coverage without loading.
+                      On Day 12 after delivery of the advocate-drafted legal demand notice via Speed Post, the insurer&apos;s Claims Review Committee reversed the repudiation order. The full hospital claim of ₹4,85,000 was settled directly to Krishnamurthy&apos;s bank account, alongside a formal email confirming continuation of his policy coverage without loading.
                     </div>
                   </div>
                 </div>

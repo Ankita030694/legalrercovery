@@ -329,7 +329,7 @@ export default function AssuredReturnBuilderDefaultPage() {
                   {NOTICE_PRICE_FORMATTED}
                 </div>
                 <div className="text-xs text-slate-300 font-medium leading-snug">
-                  Flat fact-verified legal notice fee with email + WhatsApp service (Speed Post optional, ₹450)
+                  Flat advocate-drafted legal notice fee with email + WhatsApp service (Speed Post optional, ₹450)
                   dispatch to builder &amp; directors
                 </div>
               </div>

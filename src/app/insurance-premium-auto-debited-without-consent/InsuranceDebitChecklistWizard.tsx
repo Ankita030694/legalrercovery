@@ -80,7 +80,7 @@ const SCENARIO_TABS: ScenarioTab[] = [
       "Compare sanctioned loan amount versus actual disbursed net proceeds to identify the exact deducted premium.",
       "Send an email to the Bank Nodal Officer and Insurer within 30 days stating the insurance was forced as a pre-condition.",
       "Demand immediate cancellation and reversal of the premium with recalculation of loan amortisation schedule.",
-      "Serve a Fact-Verified Legal Notice if the branch refuses refund claiming 'mandatory bank policy'.",
+      "Serve an Advocate-Drafted Legal Notice if the branch refuses refund claiming 'mandatory bank policy'.",
     ],
   },
   {

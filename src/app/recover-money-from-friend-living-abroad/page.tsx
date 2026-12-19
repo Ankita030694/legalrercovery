@@ -168,7 +168,7 @@ const FAQS = [
   {
     question: "Agar dost videsh (abroad) chala gaya aur paise nahi de raha toh legal notice kaise bheje?",
     answer:
-      "Agar aapke dost ne India se paise udhar liye aur UK, Canada, Dubai ya America shift ho gaya, toh aap Section 20 CPC ke tehat India mein hi statutory legal notice bhej sakte hain. LegalRecovery.in par hamari team unke videshi address par International Speed Post, WhatsApp aur email par fact-verified demand notice bhejti hai, aur unke Indian parivaarik pate par bhi notice deliver karwaya jata hai jismein 15 din ka payment time diya jata hai.",
+      "Agar aapke dost ne India se paise udhar liye aur UK, Canada, Dubai ya America shift ho gaya, toh aap Section 20 CPC ke tehat India mein hi statutory legal notice bhej sakte hain. LegalRecovery.in par hamari team unke videshi address par International Speed Post, WhatsApp aur email par advocate-drafted demand notice bhejti hai, aur unke Indian parivaarik pate par bhi notice deliver karwaya jata hai jismein 15 din ka payment time diya jata hai.",
   },
 ];
 

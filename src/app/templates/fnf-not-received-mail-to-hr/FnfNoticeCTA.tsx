@@ -11,7 +11,7 @@ interface FnfNoticeCTAProps {
 }
 
 export default function FnfNoticeCTA({
-  buttonText = "Send a Fact-Verified Legal Notice to Employer",
+  buttonText = "Send an Advocate-Drafted Legal Notice to Employer",
   className = "",
   variant = "primary",
 }: FnfNoticeCTAProps) {
@@ -25,7 +25,7 @@ export default function FnfNoticeCTA({
           <div className="bg-gradient-to-br from-[#111827] via-[#1F2937] to-[#111827] text-white rounded-2xl p-5 sm:p-8 md:p-10 border border-slate-800 shadow-2xl w-full">
             <div className="max-w-3xl">
               <span className="inline-block px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold tracking-wide uppercase bg-slate-800 text-red-400 border border-slate-700 mb-3 sm:mb-4">
-                Section 17(2) Code on Wages • Fact-Verified Demand Notice
+                Section 17(2) Code on Wages • Advocate-Drafted Demand Notice
               </span>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-white mb-3">
                 Has HR Ignored Your FnF Email or Withheld Your Settlement Dues?

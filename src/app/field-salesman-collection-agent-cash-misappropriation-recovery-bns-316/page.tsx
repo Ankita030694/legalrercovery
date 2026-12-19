@@ -224,7 +224,7 @@ export default function FieldSalesmanMisappropriationRecoveryPage() {
         "@type": "HowToStep",
         position: 3,
         name: "Lodge Cognizable Police Complaint under BNS Section 316(4)",
-        text: "File a fact-verified complaint under Bharatiya Nyaya Sanhita Section 316(4) with the SP/DCP and Cyber Crime Cell under BNSS Section 173(1).",
+        text: "File an advocate-drafted complaint under Bharatiya Nyaya Sanhita Section 316(4) with the SP/DCP and Cyber Crime Cell under BNSS Section 173(1).",
       },
       {
         "@type": "HowToStep",

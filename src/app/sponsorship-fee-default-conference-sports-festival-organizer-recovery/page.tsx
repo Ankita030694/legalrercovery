@@ -137,8 +137,8 @@ export default function SponsorshipRecoveryPage() {
       {
         "@type": "HowToStep",
         position: 2,
-        name: "Serve Formal Fact-Verified Demand Notice",
-        text: "Issue a 15-day formal fact-verified demand notice under Order XXXVII CPC and Indian Contract Act Section 70 via Registered Speed Post AD, email, and WhatsApp.",
+        name: "Serve Formal Advocate-Drafted Demand Notice",
+        text: "Issue a 15-day formal advocate-drafted demand notice under Order XXXVII CPC and Indian Contract Act Section 70 via Registered Speed Post AD, email, and WhatsApp.",
       },
       {
         "@type": "HowToStep",

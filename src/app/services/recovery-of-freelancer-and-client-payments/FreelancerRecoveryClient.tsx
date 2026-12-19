@@ -186,7 +186,7 @@ export default function FreelancerRecoveryClient() {
           "@id": "https://www.legalrecovery.in/services/recovery-of-freelancer-and-client-payments"
         },
         "headline": "Recover Unpaid Freelancer & Client Payments Legally in India",
-        "description": "Exhaustive legal guide on recovering unpaid freelance invoices, milestone payouts, monthly retainer defaults, and contract breaches in India under the Indian Contract Act, 1872. 3 progressive notices, 1 police complaint draft, fact-verified.",
+        "description": "Exhaustive legal guide on recovering unpaid freelance invoices, milestone payouts, monthly retainer defaults, and contract breaches in India under the Indian Contract Act, 1872. 3 progressive notices, 1 police complaint draft, advocate-drafted.",
         "image": "https://www.legalrecovery.in/blog_money_recovery.png",
         "datePublished": "2026-05-27T00:00:00Z",
         "dateModified": "2026-05-27T00:00:00Z",
@@ -245,7 +245,7 @@ export default function FreelancerRecoveryClient() {
         "@type": "Product",
         "@id": "https://www.legalrecovery.in/services/recovery-of-freelancer-and-client-payments#service",
         "name": "Freelancer and Client Payments Recovery Service",
-        "description": "Professional money recovery for unpaid freelance invoices, milestone delays, monthly retainer defaults, and contract breaches using top-tier fact-verified notice campaigns.",
+        "description": "Professional money recovery for unpaid freelance invoices, milestone delays, monthly retainer defaults, and contract breaches using top-tier advocate-drafted notice campaigns.",
         "brand": {
           "@type": "Organization",
           "name": "LegalRecovery",
@@ -259,25 +259,7 @@ export default function FreelancerRecoveryClient() {
           "price": "999",
           "availability": "https://schema.org/InStock",
           "priceValidUntil": "2027-12-31"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "52"
-        },
-        "review": reviews.map(rev => ({
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": rev.name
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": String(rev.rating),
-            "bestRating": "5"
-          },
-          "reviewBody": rev.review
-        }))
+        }
       }
     ]
   };
@@ -448,7 +430,7 @@ export default function FreelancerRecoveryClient() {
                   Clients frequently stop replying once they receive the final deliverables. Others demand endless revisions or use draft work in production without paying. Some clients cancel contracts abruptly, violating agreed notice terms.
                 </p>
                 <p>
-                  Our <strong className="font-extrabold text-[#111827]">Freelancer and Client Payments Recovery Service</strong> evens the playing field. We turn payment recovery into an automated, fact-verified legal pipeline. We serve notices directly to founders, finance heads, and directors to resolve disputes fast.
+                  Our <strong className="font-extrabold text-[#111827]">Freelancer and Client Payments Recovery Service</strong> evens the playing field. We turn payment recovery into an automated, advocate-drafted legal pipeline. We serve notices directly to founders, finance heads, and directors to resolve disputes fast.
                 </p>
                 <blockquote>
                   <strong>Our Service Promise:</strong> We provide flat-fee recovery support with <strong>zero commission</strong> on your recovered money. We draft, verify, and deliver firm legal notices directly to company leadership.
@@ -612,7 +594,7 @@ export default function FreelancerRecoveryClient() {
                   Traditional lawyers charge high consultation fees and take percentages of your recovered money. We do not do that.
                 </p>
                 <p>
-                  We offer a complete, fact-verified freelancer recovery package for a flat fee of <strong className="font-extrabold text-[#111827]">₹999</strong>. You pay no commissions and face zero hidden charges.
+                  We offer a complete, advocate-drafted freelancer recovery package for a flat fee of <strong className="font-extrabold text-[#111827]">₹999</strong>. You pay no commissions and face zero hidden charges.
                 </p>
 
                 {/* Pixel-perfect reproduction of the home page unified pricing container */}
@@ -878,7 +860,7 @@ export default function FreelancerRecoveryClient() {
               <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
               <h3 className="text-base font-extrabold mb-3 tracking-tight">Need Urgent Freelance Recovery?</h3>
               <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                Get a fact-verified 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
+                Get an advocate-drafted 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
               </p>
               <Link 
                 href="/contact" 

@@ -759,7 +759,7 @@ export default function StudyAbroadConsultantRefundPage() {
                     </span>
                     <div className="space-y-1">
                       <h3 className="text-base font-bold text-slate-900">
-                        Serve a Comprehensive Fact-Verified Statutory Demand Notice
+                        Serve a Comprehensive Advocate-Drafted Statutory Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                         Serve an unassailable legal notice. The notice must cite Section 2(11) (deficiency in service), Section 2(46) (unfair contracts), and Section 47 of the Consumer Protection Act, 2019, alongside landmark NCDRC precedents like <em>Pioneer Institute</em>. Demand the unconditional release of your funds within 15 calendar days and serve copies via Registered Speed Post and digitally under Section 63 BSA 2023.

@@ -211,7 +211,7 @@ const FAQS = [
   {
     question: "Tenant rent nahi de raha aur ghar khali nahi kar raha, legal notice kaise bheje?",
     answer:
-      "Agar tenant rent default kare aur vacate na kare, toh Transfer of Property Act Section 106 ke tehat Registered Speed Post aur digital channels (Email/WhatsApp) ke zariye ek formal fact-verified legal notice bhejkar 15 din ka time diya jata hai. LegalRecovery.in par hamari team fact-verified legal notice tayyar karti hai jismein rent arrears, interest, aur eviction demand clearly framed hoti hai.",
+      "Agar tenant rent default kare aur vacate na kare, toh Transfer of Property Act Section 106 ke tehat Registered Speed Post aur digital channels (Email/WhatsApp) ke zariye ek formal advocate-drafted legal notice bhejkar 15 din ka time diya jata hai. LegalRecovery.in par hamari team advocate-drafted legal notice tayyar karti hai jismein rent arrears, interest, aur eviction demand clearly framed hoti hai.",
   },
 ];
 
@@ -718,7 +718,7 @@ export default function TenantUnpaidRentEvictionPage() {
                         2
                       </span>
                       <h3 className="text-base sm:text-lg font-bold text-slate-900">
-                        Draft &amp; Issue a Statutory 15-Day Fact-Verified Notice Under Section 106 TPA
+                        Draft &amp; Issue a Statutory 15-Day Advocate-Drafted Notice Under Section 106 TPA
                       </h3>
                     </div>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed pl-10">

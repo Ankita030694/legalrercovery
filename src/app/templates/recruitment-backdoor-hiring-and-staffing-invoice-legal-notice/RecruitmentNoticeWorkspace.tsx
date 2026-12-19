@@ -492,7 +492,7 @@ export default function RecruitmentNoticeWorkspace() {
               Recruitment Backdoor-Hire &amp; Staffing Arrears Notice Generator
             </h3>
             <p className="text-xs sm:text-sm text-slate-400 mt-1">
-              Select notice variant, customize candidate / invoice schedules, and generate a fact-verified statutory demand notice.
+              Select notice variant, customize candidate / invoice schedules, and generate an advocate-drafted statutory demand notice.
             </p>
           </div>
 
@@ -922,7 +922,7 @@ export default function RecruitmentNoticeWorkspace() {
             href="/user/new-recovery"
             className="text-xs font-bold text-red-400 hover:text-red-300 transition-colors"
           >
-            Initiate Fact-Verified Legal Notice (&rupee;999) &rarr;
+            Initiate Advocate-Drafted Legal Notice (&rupee;999) &rarr;
           </a>
         </div>
       </div>

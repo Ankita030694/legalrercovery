@@ -11,7 +11,7 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "SpiceJet Refund Not Received? Legal Notice & Consumer Case",
   description:
-    "SpiceJet refund overdue or flight cancelled without refund? DGCA rules, consumer-court precedents and a fact-verified notice.",
+    "SpiceJet refund overdue or flight cancelled without refund? DGCA rules, consumer-court precedents and an advocate-drafted notice.",
   alternates: {
     canonical: `${SITE_URL}/legal-notice-to/spicejet`,
   },
@@ -181,7 +181,7 @@ const ARTICLE_SCHEMA = {
   "@type": "Article",
   headline: "SpiceJet Refund Overdue: Escalation From AirSewa to Consumer Court",
   description:
-    "SpiceJet refund overdue or flight cancelled without refund? DGCA rules, consumer-court precedents and a fact-verified notice.",
+    "SpiceJet refund overdue or flight cancelled without refund? DGCA rules, consumer-court precedents and an advocate-drafted notice.",
   datePublished: "2026-11-03T13:30:00+05:30",
   dateModified: "2026-11-03T13:30:00+05:30",
   mainEntityOfPage: `${SITE_URL}/legal-notice-to/spicejet`,
@@ -688,7 +688,7 @@ export default function SpicejetLegalNoticePage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         When 7 working days lapse without payment and administrative escalation stalls, engage an advocate to dispatch a formal legal notice to SpiceJet Limited at its registered office (Terminal 1D, IGI Airport, New Delhi) and corporate headquarters (Udyog Vihar, Gurugram). The notice demands the principal fare, 18% penal interest, and compensation for deficiency in service within a 15-day compliance window.
@@ -852,7 +852,7 @@ export default function SpicejetLegalNoticePage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 11 following delivery of the fact-verified legal notice, SpiceJet&apos;s legal nodal team contacted Rituja with an official bank UTR reference number. The full sum of ₹26,400 was credited directly to her ICICI bank account without requiring court litigation.
+                      On Day 11 following delivery of the advocate-drafted legal notice, SpiceJet&apos;s legal nodal team contacted Rituja with an official bank UTR reference number. The full sum of ₹26,400 was credited directly to her ICICI bank account without requiring court litigation.
                     </div>
                   </div>
                 </div>

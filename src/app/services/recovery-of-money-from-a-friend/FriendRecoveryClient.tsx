@@ -139,7 +139,7 @@ export default function FriendRecoveryClient() {
     {
       id: "faq-10",
       question: "What should I do if a friend has blocked me, moved, or is completely ignoring my calls?",
-      answer: "If the borrower has cut off communication, you should: 1) Extract all bank statements showing the transfers and take backups of all chats and emails, 2) Send our fact-verified 3-stage legal notices served to their last known physical residential address, their current workplace/office address, and all active email IDs, and 3) If they remain unresponsive, file a police complaint for cheating (Section 420 IPC) or initiate a summary civil suit. Serving legal notices to their workplace often yields immediate responses as companies do not want police or court summons served at their offices."
+      answer: "If the borrower has cut off communication, you should: 1) Extract all bank statements showing the transfers and take backups of all chats and emails, 2) Send our advocate-drafted 3-stage legal notices served to their last known physical residential address, their current workplace/office address, and all active email IDs, and 3) If they remain unresponsive, file a police complaint for cheating (Section 420 IPC) or initiate a summary civil suit. Serving legal notices to their workplace often yields immediate responses as companies do not want police or court summons served at their offices."
     }
   ], []);
 
@@ -167,7 +167,7 @@ export default function FriendRecoveryClient() {
       id: "rev-4",
       name: "Priyesh Shah (HR Consultant, Pune)",
       rating: 5,
-      review: "I had a post-dated cheque for ₹95,000 from a relative for a personal loan, which bounced due to 'insufficient funds'. He kept making excuses. LegalRecovery launched their NI Act Section 138 notice pipeline with precise timelines. The moment the formal fact-verified notice warning of criminal prosecution was served, his lawyer reached out and settled the entire amount. Exceptional speed!"
+      review: "I had a post-dated cheque for ₹95,000 from a relative for a personal loan, which bounced due to 'insufficient funds'. He kept making excuses. LegalRecovery launched their NI Act Section 138 notice pipeline with precise timelines. The moment the formal advocate-drafted notice warning of criminal prosecution was served, his lawyer reached out and settled the entire amount. Exceptional speed!"
     }
   ], []);
 
@@ -260,25 +260,7 @@ export default function FriendRecoveryClient() {
           "price": "999",
           "availability": "https://schema.org/InStock",
           "priceValidUntil": "2027-12-31"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "48"
-        },
-        "review": reviews.map(rev => ({
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": rev.name
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": String(rev.rating),
-            "bestRating": "5"
-          },
-          "reviewBody": rev.review
-        }))
+        }
       }
     ]
   };
@@ -449,7 +431,7 @@ export default function FriendRecoveryClient() {
                   At LegalRecovery, we believe that <strong className="font-extrabold text-[#111827]">personal relationships should not be used as shields for financial defaults</strong>. Friendly loans, cash advances, Splitwise balances, and stamped promissory notes are fully enforceable legal debts under Indian statutory frameworks. Debtors frequently rely on the assumption that you will quietly let the money go because hiring a traditional lawyer, attending court proceedings, and dealing with legal complexities are too expensive and time-consuming.
                 </p>
                 <p>
-                  Our <strong className="font-extrabold text-[#111827]">Friend and Personal Money Recovery Service</strong> is a professional, technology-driven legal campaign designed to break this deadlock. We have restructured the entire recovery lifecycle into an aggressive, systematic, and fact-verified pre-litigation notice pipeline. We do not demand court visits, and we take <strong className="font-extrabold text-[#111827]">absolutely zero commissions</strong> on your recovered money. By combining formal fact-verified demand notices with progressive digital tracking and a highly structured criminal complaint draft, we force the borrower to take your claim seriously and enter conciliation immediately.
+                  Our <strong className="font-extrabold text-[#111827]">Friend and Personal Money Recovery Service</strong> is a professional, technology-driven legal campaign designed to break this deadlock. We have restructured the entire recovery lifecycle into an aggressive, systematic, and advocate-drafted pre-litigation notice pipeline. We do not demand court visits, and we take <strong className="font-extrabold text-[#111827]">absolutely zero commissions</strong> on your recovered money. By combining formal advocate-drafted demand notices with progressive digital tracking and a highly structured criminal complaint draft, we force the borrower to take your claim seriously and enter conciliation immediately.
                 </p>
                 <blockquote>
                   <strong>Our Service Promise:</strong> We provide a complete, progressive legal notices campaign and a customized police complaint draft prepared by our team, for a single flat fee of <strong>₹999</strong>. No hidden charges, no commissions, and complete confidentiality.
@@ -606,7 +588,7 @@ export default function FriendRecoveryClient() {
                   Traditional advocates charge thousands of rupees per consultation and demand additional percentages (commissions) on the recovered amount. We believe this is highly exploitative. 
                 </p>
                 <p>
-                  LegalRecovery provides professional, fact-verified personal money recovery campaigns for a single, flat fee of <strong className="font-extrabold text-[#111827]">₹999</strong>. We charge absolutely zero hidden fees and take zero commission on your recovered money.
+                  LegalRecovery provides professional, advocate-drafted personal money recovery campaigns for a single, flat fee of <strong className="font-extrabold text-[#111827]">₹999</strong>. We charge absolutely zero hidden fees and take zero commission on your recovered money.
                 </p>
 
                 {/* Pixel-perfect reproduction of the home page unified pricing container */}
@@ -872,7 +854,7 @@ export default function FriendRecoveryClient() {
               <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
               <h3 className="text-base font-extrabold mb-3 tracking-tight">Need Urgent Debt Recovery?</h3>
               <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                Get a fact-verified 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
+                Get an advocate-drafted 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
               </p>
               <Link 
                 href="/contact" 

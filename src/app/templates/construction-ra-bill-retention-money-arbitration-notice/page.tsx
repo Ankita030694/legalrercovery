@@ -120,7 +120,7 @@ const CASE_CITATIONS = [
       "The Supreme Court formulated authoritative guidelines on discharge vouchers: when a party signs an unqualified discharge voucher under financial distress, coercion, or undue influence, the discharge is voidable under Section 19 of the Contract Act. The Chief Justice or arbitral tribunal must examine whether accord and satisfaction was genuine or coerced.",
     amount: "Standard 3-Illustration Test for Duress & Economic Coercion Formulated",
     takeaway:
-      "Never accept final bill payments in silence. A prompt fact-verified letter of protest removes the barrier of accord and satisfaction under Section 11 of the Arbitration Act.",
+      "Never accept final bill payments in silence. A prompt advocate-drafted letter of protest removes the barrier of accord and satisfaction under Section 11 of the Arbitration Act.",
   },
   {
     title: "Section 21 Notice is the Exclusive Statutory Trigger Freezing Limitation for Arbitration",
@@ -467,7 +467,7 @@ export default function ConstructionNoticePage() {
                   >
                     works contract exclusion from MSME Samadhaan
                   </Link>
-                  , composite EPC and civil contracts are regularly dismissed by councils. Serving a fact-verified Section 21 notice or filing a Commercial Suit under Section 2(1)(c)(vi) is the proven legal rail.
+                  , composite EPC and civil contracts are regularly dismissed by councils. Serving an advocate-drafted Section 21 notice or filing a Commercial Suit under Section 2(1)(c)(vi) is the proven legal rail.
                 </div>
               </section>
 

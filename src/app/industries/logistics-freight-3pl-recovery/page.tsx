@@ -370,7 +370,7 @@ const FAQS = [
   {
     question: "Can a transport company or courier aggregator test LegalRecovery with one overdue Bilty before bulk CSV upload?",
     answer:
-      "Yes. Track 1 lets any fleet owner, CHA, or 3PL finance lead pilot a single live overdue invoice, detention claim, or Carrier Lien notice for ₹999 via Email, WhatsApp, and Speed Post RPAD. Once you verify the notice drafting and BSA s.63 delivery trail, Track 2 lets you onboard 10 to 10,000+ overdue seller wallets or Bilty ledgers via CSV in the Representees workspace.",
+      "Yes. Track 1 lets any fleet owner, CHA, or 3PL finance lead pilot a single live overdue invoice, detention claim, or Carrier Lien notice for ₹999 via Email and WhatsApp, with Speed Post as an optional add-on. Once you verify the notice drafting and BSA s.63 delivery trail, Track 2 lets you onboard 10 to 10,000+ overdue seller wallets or Bilty ledgers via CSV in the Representees workspace.",
   },
 ];
 

@@ -301,7 +301,7 @@ export default function LegalNoticeReplyPage() {
                 Statutory Summary (Admissions, Denials &amp; Time Limits)
               </p>
               <p>
-                A reply to a legal notice must be issued within the stipulated 15 to 30 days (strictly 15 days under Section 138 NI Act). Under Order VIII Rule 5 CPC, every allegation must be specifically denied to prevent deemed admission. A fact-verified reply establishes your defence, preserves counter-claims, and prevents adverse inferences before litigation begins.
+                A reply to a legal notice must be issued within the stipulated 15 to 30 days (strictly 15 days under Section 138 NI Act). Under Order VIII Rule 5 CPC, every allegation must be specifically denied to prevent deemed admission. An advocate-drafted reply establishes your defence, preserves counter-claims, and prevents adverse inferences before litigation begins.
               </p>
             </div>
 
@@ -833,13 +833,13 @@ export default function LegalNoticeReplyPage() {
 
                   <div className="space-y-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
                     <p>
-                      <strong>The Situation:</strong> Vivek Enterprises, a tech accessories distributor in Bengaluru, received a high-pressure fact-verified legal demand notice from an overseas component vendor claiming an alleged unpaid invoice of ₹7,50,000 with 24% annual penal interest, giving a 15-day ultimatum before instituting commercial recovery and criminal proceedings.
+                      <strong>The Situation:</strong> Vivek Enterprises, a tech accessories distributor in Bengaluru, received a high-pressure advocate-drafted legal demand notice from an overseas component vendor claiming an alleged unpaid invoice of ₹7,50,000 with 24% annual penal interest, giving a 15-day ultimatum before instituting commercial recovery and criminal proceedings.
                     </p>
                     <p>
                       <strong>The Actual Facts:</strong> The component consignment delivered 5 months earlier was substantially defective, having failed quality testing. Vivek Enterprises had formally repudiated the consignment within 72 hours via email and returned 80% of the defective units via V-Trans logistics with signed receiving receipts. The vendor had suppressed these return receipts and attempted to enforce the original gross invoice.
                     </p>
                     <p>
-                      <strong>The Statutory Action:</strong> Within 10 days of receiving the notice, Vivek Enterprises used LegalRecovery.in. A fact-verified comprehensive Reply was issued under Order VIII Rule 5 CPC and Section 63 BSA. The reply: (1) specifically admitted the initial purchase order while specifically denying the debt; (2) placed on record the rejection emails and signed logistics proof; (3) invoked the &apos;Without Prejudice&apos; doctrine; and (4) called upon the vendor to withdraw the notice within 7 days and compensate ₹25,000 in drafting expenses.
+                      <strong>The Statutory Action:</strong> Within 10 days of receiving the notice, Vivek Enterprises used LegalRecovery.in. An advocate-drafted comprehensive Reply was issued under Order VIII Rule 5 CPC and Section 63 BSA. The reply: (1) specifically admitted the initial purchase order while specifically denying the debt; (2) placed on record the rejection emails and signed logistics proof; (3) invoked the &apos;Without Prejudice&apos; doctrine; and (4) called upon the vendor to withdraw the notice within 7 days and compensate ₹25,000 in drafting expenses.
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
@@ -976,7 +976,7 @@ export default function LegalNoticeReplyPage() {
               {/* Primary CTA */}
               <section id="heading-cta-block" aria-labelledby="heading-cta-block-title" className="w-full">
                 <h2 id="heading-cta-block-title" className="sr-only">
-                  Get Your Fact-Verified Legal Notice Reply Prepared
+                  Get Your Advocate-Drafted Legal Notice Reply Prepared
                 </h2>
                 <LegalNoticeReplyCTA variant="primary" />
               </section>

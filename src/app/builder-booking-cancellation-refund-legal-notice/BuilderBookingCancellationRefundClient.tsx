@@ -55,7 +55,7 @@ const reviews = [
   {
     author: "Priya Sharma (Mumbai)",
     rating: "5",
-    text: "Priya Sharma paid a booking amount of 1.5 Lakhs to reserve a flat in Thane. The builder delayed providing the draft Builder-Buyer Agreement for four months. When the draft BBA was finally shared, it contained clauses that allowed the builder to delay possession indefinitely without penalties. Priya refused to sign the BBA and demanded a refund. The builder refused, claiming unilateral forfeiture. Priya served a fact-verified notice and subsequently filed a complaint with MahaRERA. The authority ordered the builder to refund the entire booking amount with interest, ruling that a builder cannot force a buyer to sign a one-sided agreement."
+    text: "Priya Sharma paid a booking amount of 1.5 Lakhs to reserve a flat in Thane. The builder delayed providing the draft Builder-Buyer Agreement for four months. When the draft BBA was finally shared, it contained clauses that allowed the builder to delay possession indefinitely without penalties. Priya refused to sign the BBA and demanded a refund. The builder refused, claiming unilateral forfeiture. Priya served an advocate-drafted notice and subsequently filed a complaint with MahaRERA. The authority ordered the builder to refund the entire booking amount with interest, ruling that a builder cannot force a buyer to sign a one-sided agreement."
   },
   {
     author: "Vikram Mehta (Bengaluru)",
@@ -147,24 +147,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function BuilderBookingCancellationRefundClient() {

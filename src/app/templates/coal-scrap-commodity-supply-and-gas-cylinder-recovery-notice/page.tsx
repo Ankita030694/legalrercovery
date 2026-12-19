@@ -167,7 +167,7 @@ const FAQS = [
   {
     question: "Can LegalRecovery.in dispatch notices for 20+ defaulting mills or cylinder customers at once?",
     answer:
-      "Yes. You can test a single fact-verified notice for ₹999 via Email, WhatsApp, and optional Speed Post RPAD, or upload a CSV of 10 to 10,000+ defaulting plants and cylinder accounts through our Bulk Institutional Recovery Desk.",
+      "Yes. You can test a single advocate-drafted notice for ₹999 via Email, WhatsApp, and optional Speed Post RPAD, or upload a CSV of 10 to 10,000+ defaulting plants and cylinder accounts through our Bulk Institutional Recovery Desk.",
   },
 ];
 
@@ -397,7 +397,7 @@ export default function CoalScrapAndGasCylinderNoticePage() {
                   Order XXXVII CPC Summary Suit
                 </Link>{" "}
                 and stalls NCLT proceedings under Section 8 of the IBC. By contrast, an
-                fact-verified notice structured around{" "}
+                advocate-drafted notice structured around{" "}
                 <strong>Section 42 of the Sale of Goods Act, 1930</strong>,{" "}
                 <strong>Load-Port SGS/NABL COA finality</strong>,{" "}
                 <strong>BSA 2023 Section 63</strong> Dharamkanta/E-Way logs, and{" "}

@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Third-Party Legal Recovery for Financial Institutions",
   description:
-    "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, fact-verified statutory notices with zero brand reputation risk.",
+    "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, advocate-drafted statutory notices with zero brand reputation risk.",
   alternates: {
     canonical: `${SITE_URL}/third-party-legal-recovery-services-financial-institutions`,
   },
   openGraph: {
     title: "Third-Party Legal Recovery for Financial Institutions",
     description:
-      "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, fact-verified statutory notices with zero brand reputation risk.",
+      "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, advocate-drafted statutory notices with zero brand reputation risk.",
     url: `${SITE_URL}/third-party-legal-recovery-services-financial-institutions`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Third-Party Legal Recovery for Financial Institutions",
     description:
-      "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, fact-verified statutory notices with zero brand reputation risk.",
+      "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, advocate-drafted statutory notices with zero brand reputation risk.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -138,7 +138,7 @@ const FAQS = [
   {
     question: "What are third-party legal recovery services for financial institutions?",
     answer:
-      "Third-party legal recovery services involve outsourcing loan and credit default portfolios from banks, NBFCs, and FinTechs to a compliant statutory-notice service rather than an unregulated debt collection agency. Instead of coercive tele-calling and field intimidation, we prepare and send fact-verified statutory demand notices under Section 138 NI Act, Section 25 PSSA, and SARFAESI Act, with onward pre-litigation Lok Adalat conciliation, summary suits, and arbitration enforcement handled through advocates engaged separately.",
+      "Third-party legal recovery services involve outsourcing loan and credit default portfolios from banks, NBFCs, and FinTechs to a compliant statutory-notice service rather than an unregulated debt collection agency. Instead of coercive tele-calling and field intimidation, we prepare and send advocate-drafted statutory demand notices under Section 138 NI Act, Section 25 PSSA, and SARFAESI Act, with onward pre-litigation Lok Adalat conciliation, summary suits, and arbitration enforcement handled through advocates engaged separately.",
   },
   {
     question: "How does law-firm third-party recovery protect institutional brand reputation?",
@@ -177,7 +177,7 @@ const ARTICLE_SCHEMA = {
   "@type": "Article",
   headline: "Third-Party Legal Recovery Services for Financial Institutions",
   description:
-    "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, fact-verified statutory notices with zero brand reputation risk.",
+    "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, advocate-drafted statutory notices with zero brand reputation risk.",
   datePublished: "2026-11-13T12:00:00+05:30",
   dateModified: "2026-11-13T12:00:00+05:30",
   mainEntityOfPage: `${SITE_URL}/third-party-legal-recovery-services-financial-institutions`,
@@ -294,7 +294,7 @@ export default function ThirdPartyLegalRecoveryPage() {
                 Institutional Executive Summary (Compliance, Risk &amp; Recovery Mandate)
               </p>
               <p>
-                Third-party legal recovery replaces high-risk collection agencies with fact-verified statutory notices to execute debt resolution for banks, NBFCs, and FinTechs. Operating under Section 138 NI Act, Section 25 PSSA, and SARFAESI, certified legal recovery eliminates borrower harassment liabilities, protects institutional brand equity, and guarantees 100% adherence to Reserve Bank of India and DPDP Act compliance standards.
+                Third-party legal recovery replaces high-risk collection agencies with advocate-drafted statutory notices to execute debt resolution for banks, NBFCs, and FinTechs. Operating under Section 138 NI Act, Section 25 PSSA, and SARFAESI, certified legal recovery eliminates borrower harassment liabilities, protects institutional brand equity, and guarantees 100% adherence to Reserve Bank of India and DPDP Act compliance standards.
               </p>
             </div>
 
@@ -348,7 +348,7 @@ export default function ThirdPartyLegalRecoveryPage() {
                   Today, that traditional model represents an existential risk to financial institutions. Intense regulatory scrutiny from the Reserve Bank of India (RBI), the enactment of the Digital Personal Data Protection (DPDP) Act 2023, and stringent Supreme Court rulings have created severe vicarious liabilities for institutional leadership. When an unregulated agent uses abusive language, calls a borrower outside permissible business hours, or contacts friends and relatives, it is the financial institution&apos;s Board of Directors and Chief Executive Officer who face public humiliation, police complaints, and regulatory penalties.
                 </p>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Third-party legal recovery solves this fundamental vulnerability by transitioning institutional collections into an ethical, technology-enabled, fact-verified notice process. By deploying formal statutory demand notices, structured pre-litigation Lok Adalat conciliation, and accelerated judicial enforcement through separately engaged advocates, financial institutions recover overdue capital at significantly lower unit costs while completely safeguarding corporate goodwill.
+                  Third-party legal recovery solves this fundamental vulnerability by transitioning institutional collections into an ethical, technology-enabled, advocate-drafted notice process. By deploying formal statutory demand notices, structured pre-litigation Lok Adalat conciliation, and accelerated judicial enforcement through separately engaged advocates, financial institutions recover overdue capital at significantly lower unit costs while completely safeguarding corporate goodwill.
                 </p>
               </section>
 
@@ -450,7 +450,7 @@ export default function ThirdPartyLegalRecoveryPage() {
                     <div>
                       <strong className="text-sm sm:text-base text-slate-900 font-bold">Statutory Authority &amp; Bar Council Code of Ethics:</strong>
                       <p className="text-xs sm:text-sm mt-0.5 leading-relaxed">
-                        Every communication is a formal, fact-verified statutory notice prepared by our team from structured templates, which keeps all communications professional, non-coercive, and compliant with statutory decorum.
+                        Every communication is a formal, advocate-drafted statutory notice prepared by our team from structured templates, which keeps all communications professional, non-coercive, and compliant with statutory decorum.
                       </p>
                     </div>
                   </li>
@@ -520,7 +520,7 @@ export default function ThirdPartyLegalRecoveryPage() {
                   <div className="bg-slate-100 text-slate-900 p-4 rounded-xl border border-slate-300">
                     <span className="text-[10px] font-bold text-slate-600 uppercase tracking-wider block mb-1">Step 3</span>
                     <h3 className="font-bold text-sm">Pre-Litigation Conciliation</h3>
-                    <p className="text-xs text-slate-700 mt-1">Structured fact-verified OTS settlement desk or National Lok Adalat resolution.</p>
+                    <p className="text-xs text-slate-700 mt-1">Structured advocate-drafted OTS settlement desk or National Lok Adalat resolution.</p>
                   </div>
                   <div className="bg-red-50 text-red-950 p-4 rounded-xl border border-red-200">
                     <span className="text-[10px] font-bold text-red-700 uppercase tracking-wider block mb-1">Step 4</span>
@@ -651,7 +651,7 @@ export default function ThirdPartyLegalRecoveryPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Fact-Verified Statutory Notice Preparation
+                        Advocate-Drafted Statutory Notice Preparation
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         Within 24 to 48 hours of ingestion, our team verifies the facts and prepares jurisdictionally tailored statutory notices. For bounced cheques, notices are served under Section 138 of the NI Act; for failed NACH e-mandates, under Section 25 PSSA; and for secured NPA accounts, under Section 13(2) of the SARFAESI Act.
@@ -821,7 +821,7 @@ export default function ThirdPartyLegalRecoveryPage() {
                       <strong>The Institutional Challenge:</strong> A prominent digital lending NBFC holding ₹18.4 Crores in 90+ DPD unsecured personal loans faced intense pressure from its Risk Management Committee. Traditional tele-calling agencies had extracted only 8.2% recovery over 120 days while generating 47 consumer complaints to the Reserve Bank of India Ombudsman concerning aggressive calling and unauthorized WhatsApp contacts.
                     </p>
                     <p>
-                      <strong>The Legal Ops Intervention:</strong> The NBFC terminated all external collection agencies and onboarded LegalRecovery.in. Within 72 hours, the entire 2,400-account master database was ingested. Our team issued fact-verified statutory demand notices under Section 25 of the Payment and Settlement Systems Act, 2007 (PSSA) for bounced e-mandates, dispatched simultaneously via Speed Post and Section 63 BSA electronic channels.
+                      <strong>The Legal Ops Intervention:</strong> The NBFC terminated all external collection agencies and onboarded LegalRecovery.in. Within 72 hours, the entire 2,400-account master database was ingested. Our team issued advocate-drafted statutory demand notices under Section 25 of the Payment and Settlement Systems Act, 2007 (PSSA) for bounced e-mandates, dispatched simultaneously via Speed Post and Section 63 BSA electronic channels.
                     </p>
                     <p>
                       <strong>The Conciliation Rail:</strong> Responding borrowers were connected to an institutional settlement desk. Transparent One-Time Settlement (OTS) options were presented with clear waivers of non-statutory charges. Cases failing settlement were enrolled directly into upcoming National Lok Adalat schedules across Delhi, Maharashtra, and Karnataka.

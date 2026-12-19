@@ -158,7 +158,7 @@ const FAQS = [
   {
     question: "EaseMyTrip se flight refund na mile ya status under process dikhaye toh legal notice kaise bheje?",
     answer:
-      "Agar EaseMyTrip cancellation ke baad aapka refund 14–30 din mein bank account mein na bheje ya airline par ilzaam daalkar taal-matol kare, toh aap Easy Trip Planners Limited ke registered office (Patparganj Industrial Area, New Delhi) par statutory fact-verified legal notice bhej sakte hain. LegalRecovery.in par hamari team DGCA rules aur Consumer Protection Act ke tehat Speed Post aur official email se 15 din ka fact-verified payment demand notice dispatch karti hai.",
+      "Agar EaseMyTrip cancellation ke baad aapka refund 14–30 din mein bank account mein na bheje ya airline par ilzaam daalkar taal-matol kare, toh aap Easy Trip Planners Limited ke registered office (Patparganj Industrial Area, New Delhi) par statutory advocate-drafted legal notice bhej sakte hain. LegalRecovery.in par hamari team DGCA rules aur Consumer Protection Act ke tehat Speed Post aur official email se 15 din ka advocate-drafted payment demand notice dispatch karti hai.",
   },
 ];
 
@@ -888,7 +888,7 @@ export default function EaseMyTripLegalNoticePage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Statutory Fact-Verified Legal Notice to Easy Trip Planners Limited
+                        Serve a Statutory Advocate-Drafted Legal Notice to Easy Trip Planners Limited
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         If 14–30 days lapse without bank receipt, dispatch a formal legal notice to Easy Trip Planners Limited at its Registered Office in New Delhi and Corporate Office in Noida, impleading the operating carrier. The notice demands the principal sum, 18% penal interest, and legal costs within a strict 15-day compliance window.
@@ -1053,7 +1053,7 @@ export default function EaseMyTripLegalNoticePage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 11 following delivery of the fact-verified legal notice, EaseMyTrip&apos;s Senior Legal Escalations Desk acknowledged the dispute via email, issuing a valid bank UTR number. The full sum of ₹28,600 was transferred directly into Rahul&apos;s ICICI bank account without requiring court litigation.
+                      On Day 11 following delivery of the advocate-drafted legal notice, EaseMyTrip&apos;s Senior Legal Escalations Desk acknowledged the dispute via email, issuing a valid bank UTR number. The full sum of ₹28,600 was transferred directly into Rahul&apos;s ICICI bank account without requiring court litigation.
                     </div>
                   </div>
                 </div>

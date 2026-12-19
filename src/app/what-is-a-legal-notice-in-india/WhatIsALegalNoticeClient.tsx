@@ -213,50 +213,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Mehta (V.M. Enterprises)"
-      },
-      "reviewBody": "We had pending business dues of 12 Lakhs from a vendor who stopped responding to our calls. We consulted LegalRecovery and served a formal legal notice. The vendor's legal team contacted us within 10 days of receiving the notice, and we settled the entire outstanding amount in two installments. Serving a structured notice saved us from a lengthy civil trial."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Sharma (Creative Solutions)"
-      },
-      "reviewBody": "As a freelance designer, my contract was terminated abruptly, and the client withheld 3.5 Lakhs of my final settlement. I used this platform to send a formal legal notice citing the Indian Contract Act. The client replied immediately, and we reached an amicable settlement within a week. The detailed guides here helped me collect the right evidence."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Harish Chawla (Retail Logistics)"
-      },
-      "reviewBody": "A former business associate defaulted on a friendly loan of 5 Lakhs. Because we did not have a detailed agreement, I was unsure of my options. Following the advice card and guides, we served a legal notice under Section 70 of the Contract Act. Faced with formal legal demand, they agreed to repay. The service is highly professional and efficient."
-    }
-  ]
+  }
 };
 
 export default function WhatIsALegalNoticeClient() {

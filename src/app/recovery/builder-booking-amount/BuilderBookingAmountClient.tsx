@@ -137,86 +137,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "640"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rajesh K. Sharma"
-      },
-      "reviewBody": "I booked a 2BHK in Thane and paid ₹5 Lakhs. The builder delayed the agreement for 6 months and refused a refund, citing forfeiture clauses. LegalRecovery sent a legal notice, and within 20 days, the builder refunded my entire amount with interest. Exceptional service!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Deshmukh"
-      },
-      "reviewBody": "After the developer unilaterally changed the project layout and reduced the green area, I decided to cancel. The builder refused to return my ₹3 Lakhs token money. LegalRecovery helped me file a complaint under RERA, and the authority ordered a 100% refund. Highly professional team."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amitabh Saxena"
-      },
-      "reviewBody": "The builder gave me a refund cheque that bounced. LegalRecovery immediately initiated action under Section 138 of the NI Act. The builder's directors called me for a settlement within a week and paid the full booking amount via NEFT. Strong legal backing!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vignesh Swamy"
-      },
-      "reviewBody": "Struggled for a year to get a ₹4.5 Lakhs refund from a builder who kept delaying construction. Within 15 days of LegalRecovery sending the registered legal notice to their corporate office and directors, they cleared the FNF. Lifesavers!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priyanka Sen"
-      },
-      "reviewBody": "I was worried about the 20% forfeiture clause in my booking form. LegalRecovery explained the 10% cap rule and drafted a comprehensive legal notice citing Supreme Court precedents. The builder agreed to refund with just a nominal administrative deduction."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Malhotra"
-      },
-      "reviewBody": "Excellent legal advisory. They analyzed my builder-buyer agreement and found the builder hadn't obtained the necessary environmental approvals. Filed a consumer court complaint, and got my booking amount back plus compensation for harassment."
-    }
-  ]
+  }
 };
 
 export default function BuilderBookingAmountClient() {
@@ -505,7 +426,7 @@ export default function BuilderBookingAmountClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">Serving Legal Notice</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      When informal follow-ups and escalation emails fail to yield results, serving a formal <strong>Legal Notice</strong> is the next logical step. A legal notice is a structured, fact-verified communication sent to the developer, declaring the builder&apos;s default, demanding a full refund within a specific window (usually 15 days), and detailing the civil and criminal actions that will be initiated if they fail to comply.
+                      When informal follow-ups and escalation emails fail to yield results, serving a formal <strong>Legal Notice</strong> is the next logical step. A legal notice is a structured, advocate-drafted communication sent to the developer, declaring the builder&apos;s default, demanding a full refund within a specific window (usually 15 days), and detailing the civil and criminal actions that will be initiated if they fail to comply.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the facts of your case. We highlight the developer&apos;s violations under RERA, the Consumer Protection Act, and the Indian Contract Act. The notice is digitally dispatched via verified email and WhatsApp to the builder&apos;s corporate office. Crucially, we copy the notice to the personal residential addresses of the company&apos;s active directors. This personal delivery pierces the corporate veil, signaling to the management that they can be held personally liable for the company&apos;s defaults.
@@ -766,7 +687,7 @@ export default function BuilderBookingAmountClient() {
                       LegalRecovery is India&apos;s leading tech-enabled legal recovery platform. We combine our team's fact verification with state-of-the-art workflow automation to deliver unmatched resolution rates. Here is what sets us apart:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Notices:</strong> Our team verifies the facts you submit, and your legal notice is prepared with RERA and Consumer Protection Act citations.</li>
+                      <li><strong>Advocate-Drafted Notices:</strong> Our team verifies the facts you submit, and your legal notice is prepared with RERA and Consumer Protection Act citations.</li>
                       <li><strong>Director & Partner Escalation:</strong> We do not just email customer service. We send notices digitally to the company&apos;s corporate office and the personal email addresses of active directors, maximizing pressure.</li>
                       <li><strong>Real-Time Tracking Dashboard:</strong> Monitor notice drafting and digital delivery status in real-time through your secure online client panel.</li>
                       <li><strong>Flat, Transparent Pricing:</strong> We believe in clear, flat-fee pricing. You pay one upfront cost for the entire notice pipeline, with no hidden fees or billable hours.</li>

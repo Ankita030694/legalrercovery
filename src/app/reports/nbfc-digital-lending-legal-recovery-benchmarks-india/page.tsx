@@ -57,7 +57,7 @@ const FAQS = [
     question:
       "Why do Indian NBFCs and fintechs lack granular pre-litigation legal-notice cure benchmarks?",
     answer:
-      "Public RBI Financial Stability Reports and Trend & Progress disclosures aggregate macro Gross NPA (GNPA) and Net NPA ratios at the sector level. They do not break down how many SMA-0, SMA-1, or SMA-2 accounts cure within 15 days of a fact-verified notice across Email, WhatsApp, and Speed Post RPAD. LegalRecovery's post-May 2026 telemetry schema is structured to close this visibility gap for CROs and VP Collections.",
+      "Public RBI Financial Stability Reports and Trend & Progress disclosures aggregate macro Gross NPA (GNPA) and Net NPA ratios at the sector level. They do not break down how many SMA-0, SMA-1, or SMA-2 accounts cure within 15 days of an advocate-drafted notice across Email, WhatsApp, and Speed Post RPAD. LegalRecovery's post-May 2026 telemetry schema is structured to close this visibility gap for CROs and VP Collections.",
   },
   {
     question:
@@ -75,7 +75,7 @@ const FAQS = [
     question:
       "What is the cost-per-rupee advantage of pre-litigation tri-channel waves over traditional court litigation?",
     answer:
-      "A single fact-verified notice on LegalRecovery.in costs ₹999 flat for Email + WhatsApp (or ₹1,449 with Speed Post RPAD), compared to ₹25,000–₹75,000+ in initial court retainers, court fees, and counsel appearances. For small-ticket digital personal loans and BNPL (₹10,000–₹1,00,000), pre-litigation tri-channel waves are the only economically viable legal escalation tier.",
+      "A single advocate-drafted notice on LegalRecovery.in costs ₹999 flat for Email + WhatsApp (Speed Post RPAD is an optional ₹450 add-on), compared to ₹25,000–₹75,000+ in initial court retainers, court fees, and counsel appearances. For small-ticket digital personal loans and BNPL (₹10,000–₹1,00,000), pre-litigation tri-channel waves are the only economically viable legal escalation tier.",
   },
   {
     question:
@@ -87,7 +87,7 @@ const FAQS = [
     question:
       "How do RBI Fair Practices Code and Digital Lending Directions restrict recovery escalation?",
     answer:
-      "RBI guidelines prohibit coercive recovery calls, third-party shaming, and unauthorized contact with borrower phonebook references. Routing delinquent accounts from in-house tele-calling into formal fact-verified statutory notices (Email, WhatsApp, and RPAD) shifts the communication onto a strictly documented, RBI-compliant legal rail while preserving CIBIL/CIC pre-reporting notice timelines.",
+      "RBI guidelines prohibit coercive recovery calls, third-party shaming, and unauthorized contact with borrower phonebook references. Routing delinquent accounts from in-house tele-calling into formal advocate-drafted statutory notices (Email, WhatsApp, and RPAD) shifts the communication onto a strictly documented, RBI-compliant legal rail while preserving CIBIL/CIC pre-reporting notice timelines.",
   },
   {
     question:
@@ -163,7 +163,7 @@ export default function NbfcBenchmarksReportPage() {
     variableMeasured: [
       "DPD bucket escalation window (SMA-0, SMA-1, SMA-2, NPA 90+)",
       "Channel evidentiary validity (BSA 2023 s.63 vs General Clauses Act s.27)",
-      "Pre-litigation notice unit cost (INR 999 digital vs INR 1,449 tri-channel)",
+      "Pre-litigation notice unit cost (INR 999, with an optional INR 450 Speed Post add-on)",
       "Statutory cure period (15-day PSS s.25 / NI s.138 vs 60-day SARFAESI s.13(2))",
     ],
     distribution: [
@@ -299,7 +299,7 @@ export default function NbfcBenchmarksReportPage() {
                 >
                   NBFC &amp; Fintech Loan Recovery Hub
                 </Link>
-                , this study maps DPD-bucket cure windows, tri-channel service validity (BSA s.63 + RPAD s.27), and flat ₹999–₹1,449 unit economics.
+                , this study maps DPD-bucket cure windows, tri-channel service validity (BSA s.63 + RPAD s.27), and flat ₹999 unit economics.
               </p>
             </div>
 
@@ -371,7 +371,7 @@ export default function NbfcBenchmarksReportPage() {
                   In high-velocity retail, BNPL, and unsecured SME lending, collections teams face a sharp economic cliff: in-house tele-calling loses marginal effectiveness after 30 DPD, yet filing a civil recovery suit, Section 25 Payment and Settlement Systems (PSS) Act complaint, or arbitration claim costs ₹25,000 to ₹75,000+ in upfront legal retainers and court fees. Without granular visibility into <strong className="text-slate-900">channel-level service validity (Email vs. WhatsApp vs. Speed Post RPAD)</strong> and <strong className="text-slate-900">DPD-bucket statutory deadlines</strong>, NBFCs either over-spend on premature litigation or allow limitation windows—such as the strict 30-day notice window under Section 25(1)(b) PSS Act—to expire silently.
                 </p>
                 <div className="p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-900 leading-relaxed">
-                  <strong className="font-bold">Transparency &amp; Telemetry Status (Post-May 25, 2026 Cohort):</strong> Live anonymized platform cure-rate percentages across NBFC batch portfolios are currently in active ingestion. Rather than publishing fabricated or pre-launch survey estimates, this 2026–2027 benchmark report documents the exact statutory cure windows, verifiable ₹999/₹1,449 unit-cost equations, and the open telemetry schema used by institutional collections desks.
+                  <strong className="font-bold">Transparency &amp; Telemetry Status (Post-May 25, 2026 Cohort):</strong> Live anonymized platform cure-rate percentages across NBFC batch portfolios are currently in active ingestion. Rather than publishing fabricated or pre-launch survey estimates, this 2026–2027 benchmark report documents the exact statutory cure windows, verifiable ₹999 unit-cost equations, and the open telemetry schema used by institutional collections desks.
                 </div>
               </section>
 
@@ -626,7 +626,7 @@ export default function NbfcBenchmarksReportPage() {
                     </span>
                     <p className="text-lg font-black">₹35,000 Ticket</p>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Tri-channel fact-verified notice (₹1,449) equals <strong className="text-emerald-400">4.14%</strong> of principal. Traditional ₹25,000 litigation retainer equals <strong className="text-red-400">71.4%</strong> (economically unviable).
+                      Advocate-drafted notice with the Speed Post add-on (₹999 + ₹450) equals <strong className="text-emerald-400">4.14%</strong> of principal. Traditional ₹25,000 litigation retainer equals <strong className="text-red-400">71.4%</strong> (economically unviable).
                     </p>
                   </div>
                   <div className="p-5 rounded-xl bg-slate-900 text-white border border-slate-800 space-y-2">
@@ -635,7 +635,7 @@ export default function NbfcBenchmarksReportPage() {
                     </span>
                     <p className="text-lg font-black">₹5,00,000 Ticket</p>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Tri-channel s.25 PSS + s.21 ODR notice (₹1,449) equals <strong className="text-emerald-400">0.29%</strong> of principal, preserving margin before{" "}
+                      s.25 PSS + s.21 ODR notice with the Speed Post add-on (₹999 + ₹450) equals <strong className="text-emerald-400">0.29%</strong> of principal, preserving margin before{" "}
                       <Link href="/unsecured-business-loan-sme-working-capital-default-nbfc" className="underline text-amber-300">
                         Order 37/38 attachment
                       </Link>
@@ -648,7 +648,7 @@ export default function NbfcBenchmarksReportPage() {
                     </span>
                     <p className="text-lg font-black">₹25,00,000 Ticket</p>
                     <p className="text-xs text-slate-300 leading-relaxed">
-                      Pre-SARFAESI s.13(2) / loan recall notice (₹1,449) equals <strong className="text-emerald-400">0.058%</strong> of principal, creating a clean 60-day statutory record for notified NBFCs.
+                      Pre-SARFAESI s.13(2) / loan recall notice with the Speed Post add-on (₹999 + ₹450) equals <strong className="text-emerald-400">0.058%</strong> of principal, creating a clean 60-day statutory record for notified NBFCs.
                     </p>
                   </div>
                 </div>
@@ -668,7 +668,7 @@ export default function NbfcBenchmarksReportPage() {
                   </h2>
                 </div>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                  Regulatory scrutiny on digital lending recovery has intensified under the RBI Digital Lending Directions and Fair Practices Code. Replacing aggressive field or tele-calling scripts with fact-verified statutory notices protects the lender from RBI Ombudsman penalties while strengthening enforceability:
+                  Regulatory scrutiny on digital lending recovery has intensified under the RBI Digital Lending Directions and Fair Practices Code. Replacing aggressive field or tele-calling scripts with advocate-drafted statutory notices protects the lender from RBI Ombudsman penalties while strengthening enforceability:
                 </p>
                 <ul className="space-y-3 text-xs sm:text-sm text-slate-700">
                   <li className="p-3.5 rounded-xl bg-slate-50 border border-slate-200">

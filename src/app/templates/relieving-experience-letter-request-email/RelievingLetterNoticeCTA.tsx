@@ -11,7 +11,7 @@ interface RelievingLetterNoticeCTAProps {
 }
 
 export default function RelievingLetterNoticeCTA({
-  buttonText = "Send a Fact-Verified Legal Notice to Employer",
+  buttonText = "Send an Advocate-Drafted Legal Notice to Employer",
   className = "",
   variant = "primary",
 }: RelievingLetterNoticeCTAProps) {
@@ -25,7 +25,7 @@ export default function RelievingLetterNoticeCTA({
           <div className="bg-gradient-to-br from-[#111827] via-[#1F2937] to-[#111827] text-white rounded-2xl p-5 sm:p-8 md:p-10 border border-slate-800 shadow-2xl w-full">
             <div className="max-w-3xl">
               <span className="inline-block px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold tracking-wide uppercase bg-slate-800 text-red-400 border border-slate-700 mb-3 sm:mb-4">
-                Article 21 &bull; Model Standing Orders &bull; Fact-Verified Demand Notice
+                Article 21 &bull; Model Standing Orders &bull; Advocate-Drafted Demand Notice
               </span>
               <h3 className="text-xl sm:text-2xl md:text-3xl font-bold tracking-tight text-white mb-3">
                 Is HR Withholding Your Relieving Letter or Experience Certificate?

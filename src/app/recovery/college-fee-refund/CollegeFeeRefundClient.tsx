@@ -107,46 +107,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "375" },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Rohan Verma" },
-      "reviewBody": "My engineering college in Pune refused to refund ₹1.4 lakh and held my Class 12 mark sheets for 8 months. LegalRecovery served a notice, filed on the AICTE portal, and recovered both my documents and the full refund in 22 days."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Meera Pillai" },
-      "reviewBody": "A deemed university in Coimbatore collected ₹3.5 lakh as management quota fee and then offered only ₹50,000 back when I withdrew. LegalRecovery filed through UGC e-Samadhan and a consumer complaint. Full ₹3.5 lakh plus interest recovered."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Ajay Bhardwaj" },
-      "reviewBody": "My MBA college insisted disputes go to their internal arbitration panel and flatly refused a consumer forum. LegalRecovery proved the arbitration clause was invalid under consumer law. Got ₹2.1 lakh back within 30 days."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Preethi Subramaniam" },
-      "reviewBody": "My daughter changed her course after the first year. The college refused any refund citing their 'no refund after one year' policy. LegalRecovery cited the UGC slab applicable to our withdrawal date and recovered ₹68,000 within 3 weeks."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-      "author": { "@type": "Person", "name": "Neeraj Tiwari" },
-      "reviewBody": "The college demanded I sign a waiver to get my 10th and 12th originals back. LegalRecovery immediately intervened with a AICTE complaint and the documents were returned the next day without any waiver. Exceptional response time."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "4" },
-      "author": { "@type": "Person", "name": "Shreya Kulkarni" },
-      "reviewBody": "I withdrew before classes began but the college offered only a 'fee adjustment' for next year. LegalRecovery insisted on a cash refund citing UGC norms. Got ₹85,000 in cash credited to my account within 20 days."
-    }
-  ]
+  }
 };
 
 export default function CollegeFeeRefundClient() {

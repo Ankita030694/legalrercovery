@@ -18,7 +18,7 @@ const PAGE_DESCRIPTION =
   "Downloadable bank loan recall & explicit guarantee invocation template compliant with RBI Penal Charges Directions (no compounding of penal interest).";
 // PDF Exact H1 (116ch) — kept strictly identical to ARTICLE_SCHEMA.headline
 const H1_TEXT =
-  "Fact-Verified Loan Recall cum Personal/Corporate Guarantee Invocation Notice Template (RBI Penal-Charge Compliant)";
+  "Advocate-Drafted Loan Recall cum Personal/Corporate Guarantee Invocation Notice Template (RBI Penal-Charge Compliant)";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository — wire named Bar Council-enrolled banking panel advocate reviewer once created.
 

@@ -82,7 +82,7 @@ const FAQ_ITEMS = [
   },
   {
     q: "Can a scrap importer or yard recover multiple unpaid truckloads across 20+ mills at once?",
-    a: "Yes. Importers and regional yards can onboard as an institutional Representee on LegalRecovery.in, upload a single CSV of defaulting mills with E-Way Bill and weighbridge references, and dispatch synchronized Fact-Verified Legal Notices via Email, WhatsApp, and Speed Post RPAD in one batch.",
+    a: "Yes. Importers and regional yards can onboard as an institutional Representee on LegalRecovery.in, upload a single CSV of defaulting mills with E-Way Bill and weighbridge references, and dispatch synchronized Advocate-Drafted Legal Notices via Email, WhatsApp, and Speed Post RPAD in one batch.",
   },
 ];
 
@@ -652,7 +652,7 @@ export default function MetalScrapRollingMillRecoveryPage() {
               </div>
 
               <p className="text-sm text-slate-600 mb-6">
-                Act within the critical pre-SARFAESI window: test our Fact-verified notice on one overdue rolling mill today, or upload your entire yard&apos;s overdue ledger via Representee CSV.
+                Act within the critical pre-SARFAESI window: test our Advocate-drafted notice on one overdue rolling mill today, or upload your entire yard&apos;s overdue ledger via Representee CSV.
               </p>
 
               <MetalScrapCTA />

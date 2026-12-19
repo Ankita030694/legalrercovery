@@ -380,27 +380,6 @@ export default async function BlogDetailPage(
       "@type": "PostalAddress",
       "addressCountry": "IN",
     },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": avgRating,
-      "reviewCount": reviews.length,
-      "bestRating": "5",
-      "worstRating": "1",
-    },
-    "review": reviews.map((r) => ({
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": r.rating,
-        "bestRating": "5",
-        "worstRating": "1",
-      },
-      "author": {
-        "@type": "Person",
-        "name": r.name,
-      },
-      "reviewBody": r.review,
-    })),
   } : null;
 
   return (

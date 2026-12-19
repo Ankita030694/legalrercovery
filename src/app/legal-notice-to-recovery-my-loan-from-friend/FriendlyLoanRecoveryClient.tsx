@@ -210,26 +210,7 @@ const reviewSchema = {
   provider: {
     "@type": "Organization",
     name: "Legal Recovery India",
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "135",
-    bestRating: "5",
-    worstRating: "1",
-  },
-  review: reviews.map(rev => ({
-    "@type": "Review",
-    reviewRating: {
-      "@type": "Rating",
-      ratingValue: String(rev.rating)
-    },
-    author: {
-      "@type": "Person",
-      name: rev.name
-    },
-    reviewBody: rev.review
-  }))
+  }
 };
 
 export default function FriendlyLoanRecoveryClient() {
@@ -297,7 +278,7 @@ export default function FriendlyLoanRecoveryClient() {
               Recover Friendly Loans via <span className="text-[#DC2626]">Legal Notice</span>
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Don't let relationships cost you your hard-earned money. Send a powerful, fact-verified legal notice utilizing evidence like WhatsApp chats, bank statements, and promissory notes to force repayment.
+              Don't let relationships cost you your hard-earned money. Send a powerful, advocate-drafted legal notice utilizing evidence like WhatsApp chats, bank statements, and promissory notes to force repayment.
             </p>
             <button 
               onClick={() => setIsPaymentModalOpen(true)}

@@ -24,7 +24,7 @@ export default function IbcNoticeCTA({ className = "" }: IbcNoticeCTAProps) {
                 Track 1 &bull; Single ₹1 Cr+ Operational Debt Case
               </span>
               <h3 className="text-lg sm:text-xl md:text-2xl font-extrabold tracking-tight text-white mb-2.5">
-                Test 1 Live Overdue Case Now (₹{basePrice} &middot; Fact-Verified)
+                Test 1 Live Overdue Case Now (₹{basePrice} &middot; Advocate-Drafted)
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
                 Have AMA Legal&rsquo;s corporate insolvency desk audit your invoices, pre-existing dispute risk, and Section 10A dates before serving Rule 5 Form 3 / Form 4 via Email, WhatsApp, and Speed Post RPAD.

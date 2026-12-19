@@ -63,8 +63,8 @@ export default function AboutPage() {
           <circle cx="12" cy="7" r="4" /><path d="M5.5 21a6.5 6.5 0 0 1 13 0" />
         </svg>
       ),
-      value: "12,000+",
-      label: "Happy Clients"
+      value: "₹999",
+      label: "Flat Fee Per Party"
     },
     {
       icon: (
@@ -81,8 +81,8 @@ export default function AboutPage() {
           <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" />
         </svg>
       ),
-      value: "91%",
-      label: "Successful Resolutions"
+      value: "3",
+      label: "Escalating Notices"
     }
   ];
 
@@ -456,7 +456,7 @@ export default function AboutPage() {
                 <ul className="space-y-4">
                   {[
                     { title: "Affordable Legal Solutions", desc: "We offer transparent pricing without unexpected fees through our secure recovery platform." },
-                    { title: "Fast Legal Recovery Services", desc: "Our platform generates fact-verified legal notices within twenty-four hours of submission." },
+                    { title: "Fast Legal Recovery Services", desc: "Our platform generates advocate-drafted legal notices within twenty-four hours of submission." },
                     { title: "Live Case Dashboard", desc: "Track notice delivery, recipient replies, and case milestones directly on your screen." },
                     { title: "Debt Resolution Services", desc: "Initiate claims in five minutes while we manage dispatch, follow-ups, and negotiations." }
                   ].map((item, idx) => (
@@ -509,7 +509,7 @@ export default function AboutPage() {
             <div className="lg:flex-1 grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
               {[
                 { icon: <Clock       className="w-4 h-4 text-[#DC2626]" />, title: "Recovery Support Team", desc: "Our dedicated legal recovery support team keeps you updated at every stage." },
-                { icon: <IndianRupee className="w-4 h-4 text-[#DC2626]" />, title: "Fact-Verified Notices",  desc: "Our team verifies the facts of every case before the notice is generated and sent." },
+                { icon: <IndianRupee className="w-4 h-4 text-[#DC2626]" />, title: "Advocate-Drafted Notices",  desc: "Our team verifies the facts of every case before the notice is generated and sent." },
                 { icon: <Shield      className="w-4 h-4 text-[#DC2626]" />, title: "Reliable Platform",     desc: "Our reliable legal recovery platform safeguards client records with bank-grade encryption protocols." },
                 { icon: <Users       className="w-4 h-4 text-[#DC2626]" />, title: "Experienced Professionals", desc: "A dedicated recovery team that verifies case facts and tracks every notice across India." },
                 { icon: <TrendingUp  className="w-4 h-4 text-[#DC2626]" />, title: "Legal Consultation Online", desc: "Access legal consultation online and track case milestones through your secure dashboard." },

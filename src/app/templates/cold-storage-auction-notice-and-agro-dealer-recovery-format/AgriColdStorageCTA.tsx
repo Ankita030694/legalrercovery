@@ -24,7 +24,7 @@ export default function AgriColdStorageCTA({ className = "" }: AgriColdStorageCT
                 Track 1 &middot; Self-Serve Single Case Test
               </span>
               <h3 className="text-lg sm:text-xl font-bold text-white mb-2">
-                Test 1 Live Overdue Case Now (&#8377;{basePrice} &middot; Advocate Drafted &middot; Email + WhatsApp + Speed Post RPAD)
+                Test 1 Live Overdue Case Now (&#8377;{basePrice} &middot; Advocate Drafted &middot; Email + WhatsApp, Speed Post optional)
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
                 Stop paying &#8377;10,000+ locally for defective drafts. Upload your Lot/Bond Receipt or Dealer Ledger + Security Cheque copy. Our advocates dispatch a court-ready{" "}

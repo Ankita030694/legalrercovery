@@ -10,7 +10,7 @@ import { PaymentModal } from "@/components/PaymentModal";
 const faqs = [
   {
     question: "How long should I wait before sending a legal notice to Swiggy for an uncredited refund?",
-    answer: "Consumers should allow 3 to 7 business days for initial payment gateway processing following an order cancellation or refund request on the Swiggy platform. If Swiggy customer care denies the refund, closes support tickets unilaterally, or fails to credit the funds within this statutory window, consumers can immediately issue a formal fact-verified legal notice. Prompt legal action prevents corporate evasiveness and formally records the service deficiency under the Consumer Protection Act, 2019."
+    answer: "Consumers should allow 3 to 7 business days for initial payment gateway processing following an order cancellation or refund request on the Swiggy platform. If Swiggy customer care denies the refund, closes support tickets unilaterally, or fails to credit the funds within this statutory window, consumers can immediately issue a formal advocate-drafted legal notice. Prompt legal action prevents corporate evasiveness and formally records the service deficiency under the Consumer Protection Act, 2019."
   },
   {
     question: "Can Swiggy deduct 100% cancellation fees if an order is canceled immediately after placing?",
@@ -162,28 +162,7 @@ const jsonLd = {
         "price": "999",
         "availability": "https://schema.org/InStock",
         "priceValidUntil": "2027-12-31"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "bestRating": "5",
-        "worstRating": "1",
-        "ratingCount": "1420"
-      },
-      "review": [
-        {
-          "@type": "Review",
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5"
-          },
-          "author": {
-            "@type": "Person",
-            "name": "Aditya Sengupta"
-          },
-          "reviewBody": "Swiggy customer support refused my ₹3,850 refund after delivering stale food and missing items from Instamart. Legal Recovery drafted a notice to Bundl Technologies, and within 6 days Swiggy credited the full amount plus compensation. Exceptional service!"
-        }
-      ]
+      }
     }
   ]
 };
@@ -247,7 +226,7 @@ export default function SwiggyRefundNotRecievedClient() {
               Legal Notice for <span className="text-[#DC2626]">Swiggy Refund Not Received</span>
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Did Swiggy unfairly refuse your refund, charge a 100% cancellation penalty, or deliver missing or spoiled items? Serve a formal, fact-verified legal notice under the Consumer Protection Act, 2019 to recover your money with interest and statutory compensation.
+              Did Swiggy unfairly refuse your refund, charge a 100% cancellation penalty, or deliver missing or spoiled items? Serve a formal, advocate-drafted legal notice under the Consumer Protection Act, 2019 to recover your money with interest and statutory compensation.
             </p>
             <button
               onClick={() => setIsPaymentModalOpen(true)}
@@ -686,7 +665,7 @@ export default function SwiggyRefundNotRecievedClient() {
 
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      A poorly structured legal notice will be dismissed by corporate legal departments as an idle threat. To establish enforceable legal weight, a fact-verified notice must embody the following five foundational clauses:
+                      A poorly structured legal notice will be dismissed by corporate legal departments as an idle threat. To establish enforceable legal weight, an advocate-drafted notice must embody the following five foundational clauses:
                     </p>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -732,7 +711,7 @@ export default function SwiggyRefundNotRecievedClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      In over 85% of cases handled by Legal Recovery, serving a fact-verified legal notice results in prompt out-of-court settlement. Food aggregators recognize that defending a consumer court lawsuit costs significantly more in advocate appearance fees and travel costs than the contested order amount.
+                      In over 85% of cases handled by Legal Recovery, serving an advocate-drafted legal notice results in prompt out-of-court settlement. Food aggregators recognize that defending a consumer court lawsuit costs significantly more in advocate appearance fees and travel costs than the contested order amount.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       However, if the 15-day statutory notice period lapses without resolution or if Swiggy issues a frivolous denial, the consumer gains the unassailable right to initiate formal litigation. Through the central government&rsquo;s <span className="font-semibold text-slate-800">e-Daakhil portal</span>, a complaint can be filed digitally before the competent District Consumer Disputes Redressal Commission without requiring physical court presence.
@@ -865,7 +844,7 @@ export default function SwiggyRefundNotRecievedClient() {
               </Link>
               <Link href="/send-a-legal-notice" className="group block p-6 rounded-2xl bg-white border border-slate-200 hover:border-[#DC2626] hover:shadow-md transition-all">
                 <h3 className="text-sm font-bold text-slate-900 group-hover:text-[#DC2626] mb-2">All Legal Notice Services</h3>
-                <p className="text-xs text-slate-500 line-clamp-2">Browse the full repository of fact-verified statutory legal notice solutions for money recovery.</p>
+                <p className="text-xs text-slate-500 line-clamp-2">Browse the full repository of advocate-drafted statutory legal notice solutions for money recovery.</p>
               </Link>
               <Link href="/services/refunds-and-consumer-complaints" className="group block p-6 rounded-2xl bg-white border border-slate-200 hover:border-[#DC2626] hover:shadow-md transition-all">
                 <h3 className="text-sm font-bold text-slate-900 group-hover:text-[#DC2626] mb-2">Consumer Dispute Services</h3>
@@ -881,7 +860,7 @@ export default function SwiggyRefundNotRecievedClient() {
                 <img src="/lrlogo.svg" alt="Legal Recovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-10 max-w-3xl font-medium">
-                Legal Recovery is India&rsquo;s trusted tech-legal platform empowering consumers and businesses to resolve disputes, recover pending dues, and send fact-verified notices with speed and authority. Our team ensures your voice is heard and your rights are protected across all judicial forums.
+                Legal Recovery is India&rsquo;s trusted tech-legal platform empowering consumers and businesses to resolve disputes, recover pending dues, and send advocate-drafted notices with speed and authority. Our team ensures your voice is heard and your rights are protected across all judicial forums.
               </p>
 
               <div className="border-t border-slate-100 pt-10">

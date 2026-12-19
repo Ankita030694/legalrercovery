@@ -52,7 +52,7 @@ export default function KapdaVyapariRecoveryCTA({
                       1 फंसे हुए बीजक/उधार पर टेस्ट लीगल नोटिस भेजें
                     </h4>
                     <p className="text-xs text-slate-300 mb-4 leading-relaxed">
-                      ₹{basePrice} में एडवोकेट-ड्राफ्टेड लीगल नोटिस (Email + WhatsApp + Speed Post RPAD और सेक्शन 43B(h) व MSME ब्याज चेतावनी सहित)।
+                      ₹{basePrice} में एडवोकेट-ड्राफ्टेड लीगल नोटिस (Email + WhatsApp, Speed Post optional और सेक्शन 43B(h) व MSME ब्याज चेतावनी सहित)।
                     </p>
                   </div>
                   <div className="space-y-2">

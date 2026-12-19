@@ -168,24 +168,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "710"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": String(rev.rating)
-    },
-    "author": {
-      "@type": "Person",
-      "name": rev.name
-    },
-    "reviewBody": rev.review
-  }))
+  }
 };
 
 export default function FreelancerPaymentClient() {
@@ -410,7 +393,7 @@ export default function FreelancerPaymentClient() {
                       <li><strong>Electronic Evidence Certificate (Section 63 BSA):</strong> When presenting digital screenshots or printed emails in court, you must attach a certificate under Section 63 of the BSA. This certificate is a signed declaration confirming that the device used was under your control, functioning properly, and that the data has not been tampered with.</li>
                     </ul>
                     <p className="text-sm md:text-base leading-relaxed">
-                      At LegalRecovery, our technology platform helps you compile this digital evidence file. We assist in preparing the necessary Section 63 BSA declarations, ensuring that your digital trail is legally sound and ready for fact-verified notice integration or court presentation.
+                      At LegalRecovery, our technology platform helps you compile this digital evidence file. We assist in preparing the necessary Section 63 BSA declarations, ensuring that your digital trail is legally sound and ready for advocate-drafted notice integration or court presentation.
                     </p>
                   </div>
                 </section>

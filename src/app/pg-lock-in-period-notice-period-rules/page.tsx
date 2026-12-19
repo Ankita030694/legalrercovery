@@ -206,7 +206,7 @@ const FAQS = [
   {
     question: "PG owner deposit wapas nahi de raha ya lock-in period ka bahana bana raha hai toh legal notice kaise bheje?",
     answer:
-      "Agar PG malik, warden, ya co-living company (jaise Stanza Living ya Zolo) notice period dene ke baad bhi aapka security deposit rok le, ya kharab khana/paani hone par bhi lock-in period ke naam par pura paisa kaat le, toh aap Indian Contract Act ki Dhara 74 aur Consumer Protection Act 2019 ke tehat formal Fact-Verified Legal Notice bhej sakte hain. LegalRecovery.in ki team Speed Post, Email aur WhatsApp (Section 63 BSA) se 15-din ka legal demand notice bhejti hai, jisse 80% se zyada PG disputes bina court gaye settle ho jate hain.",
+      "Agar PG malik, warden, ya co-living company (jaise Stanza Living ya Zolo) notice period dene ke baad bhi aapka security deposit rok le, ya kharab khana/paani hone par bhi lock-in period ke naam par pura paisa kaat le, toh aap Indian Contract Act ki Dhara 74 aur Consumer Protection Act 2019 ke tehat formal Advocate-Drafted Legal Notice bhej sakte hain. LegalRecovery.in ki team Speed Post, Email aur WhatsApp (Section 63 BSA) se 15-din ka legal demand notice bhejti hai, jisse 80% se zyada PG disputes bina court gaye settle ho jate hain.",
   },
 ];
 
@@ -896,7 +896,7 @@ export default function PgLockInNoticePeriodRulesPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal 15-Day Fact-Verified Legal Notice (Speed Post + Email + WhatsApp)
+                        Serve a Formal 15-Day Advocate-Drafted Legal Notice (Speed Post + Email + WhatsApp)
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         When a PG owner sees a formal statutory notice on an advocate&apos;s letterhead citing <strong>Section 74 of the Indian Contract Act</strong>, <strong>Section 2(11) &amp; 2(46) of the Consumer Protection Act, 2019</strong>, and municipal trade-licence/tax-reporting scrutiny for unregistered commercial PG operations, the calculus flips immediately. Fighting a consumer case costs the PG owner far more than returning a ₹15,000–₹40,000 deposit. Check our transparent{" "}
@@ -1056,7 +1056,7 @@ export default function PgLockInNoticePeriodRulesPage() {
                       <span className="text-emerald-600">✓</span> What We Can Enforce for You
                     </h3>
                     <ul className="space-y-1.5 text-xs sm:text-sm text-emerald-900 leading-relaxed list-disc list-inside">
-                      <li>Draft and serve a formal 15-day statutory Fact-Verified Legal Notice to the PG owner, hostel trust, or co-living company (Stanza Living, Zolo, Colive, Your-Space).</li>
+                      <li>Draft and serve a formal 15-day statutory Advocate-Drafted Legal Notice to the PG owner, hostel trust, or co-living company (Stanza Living, Zolo, Colive, Your-Space).</li>
                       <li>Challenge automatic lock-in deposit forfeitures under Section 74 &amp; Section 39 of the Indian Contract Act and Section 2(46) CPA 2019.</li>
                       <li>Contest arbitrary painting charges, move-out fees, &quot;1st-to-1st&quot; notice period traps, and unbilled electricity deductions.</li>
                       <li>Provide you with a court-ready Section 63 BSA-compliant notice dossier for zero-fee e-Jagriti consumer filing if the owner still refuses to pay.</li>

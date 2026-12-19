@@ -139,11 +139,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1240"
-  },
   "review": [
     {
       "@type": "Review",
@@ -268,7 +263,7 @@ export default function LegalNoticeRecoveryClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -288,7 +283,7 @@ export default function LegalNoticeRecoveryClient() {
               Draft &amp; Send a <span className="text-[#DC2626]">Legal Notice for Recovery of Money</span>
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Recover outstanding business dues, friendly loans, unpaid invoices, and advance payments. Get fact-verified notices served via Speed Post and digital channels to secure your money fast.
+              Recover outstanding business dues, friendly loans, unpaid invoices, and advance payments. Get advocate-drafted notices served via Speed Post and digital channels to secure your money fast.
             </p>
             <button 
               onClick={() => setIsPaymentModalOpen(true)}

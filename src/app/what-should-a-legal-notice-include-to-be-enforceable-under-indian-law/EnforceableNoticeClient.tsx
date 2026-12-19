@@ -111,7 +111,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Legal Notice Drafting and Review Services",
   "image": "https://www.legalrecovery.in/og-enforceable-notice.png",
-  "description": "Fact-verified legal notices fully compliant with CPC, NI Act, and BSA 2023 for money recovery, contract breaches, and tenant disputes in India.",
+  "description": "Advocate-drafted legal notices fully compliant with CPC, NI Act, and BSA 2023 for money recovery, contract breaches, and tenant disputes in India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -123,86 +123,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1250"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Sen"
-      },
-      "reviewBody": "Excellent service. I needed to send a legal notice to recover my commercial security deposit. The team drafted a highly detailed notice citing state-specific Shops Act and contract clauses. The landlord paid within 10 days of delivery."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Meera Nair"
-      },
-      "reviewBody": "As a freelance developer, getting clients to clear invoices is a nightmare. LegalRecovery drafted a professional notice citing Quantum Meruit and digital service laws. Got my outstanding dues cleared without hiring a court lawyer!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Sharma"
-      },
-      "reviewBody": "My builder delayed the possession and refused to refund the booking amount. The legal notice drafted by this platform pierced their corporate structure and targeted the active directors. They processed the refund immediately."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priya Patel"
-      },
-      "reviewBody": "Highly professional drafting. They included precise dates, email communication logs, and statutory citations. The recipient company could not find any loopholes to delay. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikramaditya Rao"
-      },
-      "reviewBody": "My employer withheld my three months of FNF salary after resignation. The legal notice was drafted beautifully with all basic, variables, and statutory dues listed. The company paid up to avoid a labor court suit."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sneha Reddy"
-      },
-      "reviewBody": "Fast and digital. The notice was sent via speed post and verified email. The legal team provided me with SMTP logs and a certificate ready for court. The corporate resolved the issue immediately."
-    }
-  ]
+  }
 };
 
 export default function EnforceableNoticeClient() {

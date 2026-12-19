@@ -648,7 +648,7 @@ Phone: [INSERT CONTACT NUMBER]`;
                 <div className="bg-slate-50 rounded-xl p-5 border border-slate-200">
                   <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
                     <h3 className="text-base sm:text-lg font-bold text-slate-900">
-                      Day 15: Serve Fact-Verified Legal Demand Notice via Speed Post
+                      Day 15: Serve Advocate-Drafted Legal Demand Notice via Speed Post
                     </h3>
                     <time className="text-xs font-mono font-semibold text-red-600 bg-red-50 px-2 py-0.5 rounded border border-red-200">
                       15-Day Cure Window

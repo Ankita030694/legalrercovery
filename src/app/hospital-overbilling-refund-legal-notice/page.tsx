@@ -1037,7 +1037,7 @@ export default function HospitalOverbillingRefundPage() {
                   </div>
 
                   <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-xs sm:text-sm text-emerald-900 leading-relaxed">
-                    <strong>Result: </strong>Upon receipt of the fact-verified legal demand notice detailing the specific absence of DAR entries and referencing Rule 18(2) of the Legal Metrology Rules, the hospital billing committee reversed the ₹1,42,000 overcharge and refunded the sum to the patient&apos;s bank account within 10 days.
+                    <strong>Result: </strong>Upon receipt of the advocate-drafted legal demand notice detailing the specific absence of DAR entries and referencing Rule 18(2) of the Legal Metrology Rules, the hospital billing committee reversed the ₹1,42,000 overcharge and refunded the sum to the patient&apos;s bank account within 10 days.
                   </div>
                 </div>
               </section>
@@ -1209,7 +1209,7 @@ export default function HospitalOverbillingRefundPage() {
                     href="/send-a-legal-notice"
                     className="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-slate-800 hover:text-red-600 hover:border-red-300 font-medium transition-colors"
                   >
-                    Send a Fact-Verified Legal Notice Online
+                    Send an Advocate-Drafted Legal Notice Online
                   </Link>
                 </div>
               </div>

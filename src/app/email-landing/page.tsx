@@ -114,7 +114,7 @@ export default function EmailLandingPage() {
 
   const whatYouGet = [
     {
-      title: "Fact-Verified Formal Legal Notice",
+      title: "Advocate-Drafted Formal Legal Notice",
       description: "Prepared from your fact-verified details, citing exact legal sections (BNS, Contract Act, Section 138 NI Act, Labour laws).",
       icon: <FileText className="w-6 h-6 text-[#DC2626]" />,
       points: [
@@ -322,8 +322,8 @@ export default function EmailLandingPage() {
       icon: <IndianRupee className="w-7 h-7 text-[#111827] stroke-[2]" />
     },
     {
-      title: "Trusted Nationwide",
-      description: "Over ₹4.2Cr+ in claims processed with a 91%+ pre-litigation resolution rate.",
+      title: "Built For Recovery",
+      description: "Three escalating notices and a police complaint draft, with no commission on what you recover.",
       icon: <Users className="w-7 h-7 text-[#111827] stroke-[2]" />
     }
   ];
@@ -569,16 +569,16 @@ export default function EmailLandingPage() {
             <div className="grid grid-cols-3 gap-2 p-3 sm:p-3.5 rounded-xl bg-slate-900 text-white shadow-lg relative overflow-hidden mb-4">
               <div className="absolute top-0 right-0 w-28 h-28 bg-red-600/20 rounded-full blur-2xl pointer-events-none" />
               <div className="border-r border-slate-800 pr-2">
-                <div className="text-base sm:text-xl font-black text-white tracking-tight">₹4.2Cr+</div>
-                <div className="text-[9px] sm:text-[10px] text-slate-400 font-medium mt-0.5">Dues Recovered</div>
+                <div className="text-base sm:text-xl font-black text-white tracking-tight">₹999</div>
+                <div className="text-[9px] sm:text-[10px] text-slate-400 font-medium mt-0.5">Flat Fee Per Party</div>
               </div>
               <div className="border-r border-slate-800 px-2">
-                <div className="text-base sm:text-xl font-black text-red-400 tracking-tight">91.4%</div>
-                <div className="text-[9px] sm:text-[10px] text-slate-400 font-medium mt-0.5">Pre-Litigation Rate</div>
+                <div className="text-base sm:text-xl font-black text-red-400 tracking-tight">3 Notices</div>
+                <div className="text-[9px] sm:text-[10px] text-slate-400 font-medium mt-0.5">Sent A Week Apart</div>
               </div>
               <div className="pl-2">
-                <div className="text-base sm:text-xl font-black text-white tracking-tight">12,000+</div>
-                <div className="text-[9px] sm:text-[10px] text-slate-400 font-medium mt-0.5">Users Assisted</div>
+                <div className="text-base sm:text-xl font-black text-white tracking-tight">0%</div>
+                <div className="text-[9px] sm:text-[10px] text-slate-400 font-medium mt-0.5">Commission</div>
               </div>
             </div>
 
@@ -613,8 +613,8 @@ export default function EmailLandingPage() {
                 <TrendingDown className="w-4 h-4 sm:w-5 sm:h-5 stroke-[2.2]" />
               </div>
               <div>
-                <span className="text-sm sm:text-xl md:text-2xl font-black text-[#111827] leading-none block">₹4.2Cr+</span>
-                <span className="text-[9px] sm:text-[11px] text-[#6B7280] font-bold mt-1 leading-none block">Recoveries Processed</span>
+                <span className="text-sm sm:text-xl md:text-2xl font-black text-[#111827] leading-none block">₹999</span>
+                <span className="text-[9px] sm:text-[11px] text-[#6B7280] font-bold mt-1 leading-none block">Flat Fee Per Party</span>
               </div>
             </div>
 
@@ -623,8 +623,8 @@ export default function EmailLandingPage() {
                 <Users className="w-4 h-4 sm:w-5 sm:h-5 stroke-[2.2]" />
               </div>
               <div>
-                <span className="text-sm sm:text-xl md:text-2xl font-black text-[#111827] leading-none block">12,000+</span>
-                <span className="text-[9px] sm:text-[11px] text-[#6B7280] font-bold mt-1 leading-none block">Users Assisted</span>
+                <span className="text-sm sm:text-xl md:text-2xl font-black text-[#111827] leading-none block">3 Notices</span>
+                <span className="text-[9px] sm:text-[11px] text-[#6B7280] font-bold mt-1 leading-none block">Sent A Week Apart</span>
               </div>
             </div>
 
@@ -633,8 +633,8 @@ export default function EmailLandingPage() {
                 <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 stroke-[2.2]" />
               </div>
               <div>
-                <span className="text-sm sm:text-xl md:text-2xl font-black text-[#111827] leading-none block">91%</span>
-                <span className="text-[9px] sm:text-[11px] text-[#6B7280] font-bold mt-1 leading-none block">Resolution Rate</span>
+                <span className="text-sm sm:text-xl md:text-2xl font-black text-[#111827] leading-none block">0%</span>
+                <span className="text-[9px] sm:text-[11px] text-[#6B7280] font-bold mt-1 leading-none block">Commission On Recovery</span>
               </div>
             </div>
 
@@ -924,7 +924,7 @@ export default function EmailLandingPage() {
                   <Shield className="w-4 h-4" />
                 </div>
                 <div>
-                  <p className="text-xs font-bold text-[#111827]">Fact-Verified Notices</p>
+                  <p className="text-xs font-bold text-[#111827]">Advocate-Drafted Notices</p>
                   <p className="text-[11px] text-[#6B7280] leading-tight mt-0.5">Facts verified by our team.</p>
                 </div>
               </div>
@@ -1268,7 +1268,7 @@ export default function EmailLandingPage() {
               "priceCurrency": "INR",
               "availability": "https://schema.org/InStock"
             },
-            "description": "Professional fact-verified legal notices sent at 7-day intervals (3 legal notices + 1 police complaint draft) to recover unpaid dues."
+            "description": "Professional advocate-drafted legal notices sent at 7-day intervals (3 legal notices + 1 police complaint draft) to recover unpaid dues."
           })
         }}
       />

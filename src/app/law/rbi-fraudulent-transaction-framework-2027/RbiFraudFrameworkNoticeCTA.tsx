@@ -11,7 +11,7 @@ interface RbiFraudFrameworkNoticeCTAProps {
 }
 
 export default function RbiFraudFrameworkNoticeCTA({
-  buttonText = "Send Fact-Verified Legal Notice to Your Bank",
+  buttonText = "Send Advocate-Drafted Legal Notice to Your Bank",
   className = "",
   variant = "primary",
 }: RbiFraudFrameworkNoticeCTAProps) {

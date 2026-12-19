@@ -11,7 +11,7 @@ import { PaymentModal } from "@/components/PaymentModal";
 const faqs = [
   {
     question: "What should I do if an international client refuses to pay my invoices?",
-    answer: "Review your contract for governing law and jurisdiction clauses. Send a formal demand letter by email. If ignored, escalate with a fact-verified international legal notice. You can then pursue international arbitration, commercial mediation, or court litigation."
+    answer: "Review your contract for governing law and jurisdiction clauses. Send a formal demand letter by email. If ignored, escalate with an advocate-drafted international legal notice. You can then pursue international arbitration, commercial mediation, or court litigation."
   },
   {
     question: "Does Indian law apply to contracts signed with foreign companies?",
@@ -125,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "International Client Payment Recovery Services",
   "image": "https://www.legalrecovery.in/og-international-client-payment.png",
-  "description": "Fact-verified legal assistance for recovering outstanding international client payments, foreign B2B invoices, and cross-border commercial disputes in India.",
+  "description": "Advocate-drafted legal assistance for recovering outstanding international client payments, foreign B2B invoices, and cross-border commercial disputes in India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -137,11 +137,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "480"
   },
   "review": [
     {
@@ -166,7 +161,7 @@ const reviewSchema = {
         "@type": "Person",
         "name": "Aishwarya Sen"
       },
-      "reviewBody": "A UK client stopped paying our monthly digital marketing retainer, delaying over £8,500. We faced RBI warning letters on our EDPMS tracker. LegalRecovery helped us draft a structured response to our AD bank showing our recovery efforts and served a fact-verified notice to the UK firm. The UK directors cleared all our outstanding dues immediately."
+      "reviewBody": "A UK client stopped paying our monthly digital marketing retainer, delaying over £8,500. We faced RBI warning letters on our EDPMS tracker. LegalRecovery helped us draft a structured response to our AD bank showing our recovery efforts and served an advocate-drafted notice to the UK firm. The UK directors cleared all our outstanding dues immediately."
     },
     {
       "@type": "Review",
@@ -202,7 +197,7 @@ const reviewSchema = {
         "@type": "Person",
         "name": "Karthik Gopal"
       },
-      "reviewBody": "A US client bounced their payment transfers and stopped responding to our emails. LegalRecovery helped us locate their registered Delaware corporate address and served a fact-verified notice. Their legal team responded immediately, setting up a structured payout plan. Highly effective!"
+      "reviewBody": "A US client bounced their payment transfers and stopped responding to our emails. LegalRecovery helped us locate their registered Delaware corporate address and served an advocate-drafted notice. Their legal team responded immediately, setting up a structured payout plan. Highly effective!"
     },
     {
       "@type": "Review",
@@ -263,7 +258,7 @@ export default function InternationalClientPaymentClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -418,7 +413,7 @@ export default function InternationalClientPaymentClient() {
                       Cross-border payment recovery begins with structured pre-litigation escalation. Collect your service contracts, statements of work, timesheets, invoices, and delivery receipts. Send a formal final demand email with full account statements requesting prompt settlement.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If informal notices are ignored, serve an <strong>Fact-Verified International Legal Notice</strong>. The notice states contractual facts, details invoice defaults, and calculates interest under the Interest Act 1978. It formally warns of impending international arbitration and civil litigation. Serving this notice also provides necessary evidence for your AD bank.
+                      If informal notices are ignored, serve an <strong>Advocate-Drafted International Legal Notice</strong>. The notice states contractual facts, details invoice defaults, and calculates interest under the Interest Act 1978. It formally warns of impending international arbitration and civil litigation. Serving this notice also provides necessary evidence for your AD bank.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       LegalRecovery drafts customized cross-border notices citing applicable governing laws and international treaties. We serve notices digitally to registered corporate emails and send copies directly to company directors.

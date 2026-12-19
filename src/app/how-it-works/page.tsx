@@ -64,7 +64,7 @@ export default function HowItWorksPage() {
       step: 3,
       label: "STEP 3",
       title: "Legal Notice Issued",
-      description: "A fact-verified legal notice is generated and sent to the respondent by Email and WhatsApp (and Speed Post, if chosen).",
+      description: "An advocate-drafted legal notice is generated and sent to the respondent by Email and WhatsApp (and Speed Post, if chosen).",
       icon: <MailOpen className="w-8 h-8 sm:w-12 sm:h-12 lg:w-14 lg:h-14 text-[#111827] group-hover:text-[#DC2626] transition-colors stroke-[1.8]" />
     },
     {
@@ -105,7 +105,7 @@ export default function HowItWorksPage() {
       )
     },
     {
-      title: "Fact-Verified Notices",
+      title: "Advocate-Drafted Notices",
       description: "Every case's facts are verified by our team",
       icon: (
         <div className="relative w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center shrink-0 bg-[#F9FAFB] rounded-xl border border-[#E5E7EB]">
@@ -148,7 +148,7 @@ export default function HowItWorksPage() {
       initials: "SR",
       role: "Startup Founder",
       location: "Gurgaon",
-      quote: "An enterprise client was dragging our software development milestone payout of ₹8.5 Lakhs for months with arbitrary excuses. The fact-verified notice sent from here was extremely professional and resolved the dispute in days.",
+      quote: "An enterprise client was dragging our software development milestone payout of ₹8.5 Lakhs for months with arbitrary excuses. The advocate-drafted notice sent from here was extremely professional and resolved the dispute in days.",
       stars: 5
     },
     {
@@ -217,7 +217,7 @@ export default function HowItWorksPage() {
             To <span className="text-[#DC2626]">Recover</span> What's Yours
           </h1>
           <p className="text-sm sm:text-base md:text-lg text-[#6B7280] font-semibold leading-relaxed max-w-2xl select-text">
-            Reclaim your stuck funds systematically with our streamlined, fact-verified legal recovery engine.
+            Reclaim your stuck funds systematically with our streamlined, advocate-drafted legal recovery engine.
           </p>
         </div>
 

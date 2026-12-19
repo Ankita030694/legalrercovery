@@ -15,7 +15,7 @@ const PAGE_TITLE = "B2B & Institutional Debt Recovery India | 25+ Industries";
 const PAGE_DESCRIPTION =
   "Pre-litigation & B2B recovery engine for Banks, NBFCs, Hospitals & 25+ industries. Email, WhatsApp & Speed Post RPAD notices via AMA Legal panel.";
 const H1_TEXT =
-  "India's Institutional & B2B Legal Recovery Infrastructure: From ₹999 Single Fact-Verified Notices to 50,000-Case Enterprise Batch Dispatch";
+  "India's Institutional & B2B Legal Recovery Infrastructure: From ₹999 Single Advocate-Drafted Notices to 50,000-Case Enterprise Batch Dispatch";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -352,7 +352,7 @@ const FAQS = [
   {
     question: "Can we test LegalRecovery.in on 1 live overdue case before committing to an enterprise batch?",
     answer:
-      "Yes. Track 1 lets any CFO, legal head, or MSME promoter submit a single overdue invoice or bounced cheque/EMI for ₹999. An empaneled advocate reviews your ledger, drafts the sector-specific statutory notice, and dispatches it simultaneously via Email, WhatsApp, and Speed Post RPAD before you scale to bulk CSV batches.",
+      "Yes. Track 1 lets any CFO, legal head, or MSME promoter submit a single overdue invoice or bounced cheque/EMI for ₹999. An empaneled advocate reviews your ledger, drafts the sector-specific statutory notice, and dispatches it simultaneously via Email and WhatsApp (Speed Post RPAD optional) before you scale to bulk CSV batches.",
   },
 ];
 
@@ -376,7 +376,7 @@ const SERVICE_SCHEMA = {
     "@type": "Offer",
     price: "999",
     priceCurrency: "INR",
-    description: "Single Fact-Verified Tri-Channel Statutory Notice Pilot",
+    description: "Single Advocate-Drafted Tri-Channel Statutory Notice Pilot",
   },
 };
 
@@ -497,7 +497,7 @@ export default function B2BDebtRecoveryIndiaPage() {
               <span className="block text-[10px] sm:text-xs uppercase tracking-widest text-red-400 font-bold mb-1.5">
                 Executive Institutional Summary
               </span>
-              LegalRecovery.in is India&apos;s fact-verified B2B receivables and loan recovery
+              LegalRecovery.in is India&apos;s advocate-drafted B2B receivables and loan recovery
               infrastructure connecting 25+ vertical industry hubs to live bulk dispatch. Whether
               testing one ₹999 notice or onboarding 50,000 CSV accounts across segregated GSTIN
               Representees, every claim routes through SARFAESI, PSS s.25, NI s.138, MSMED
@@ -687,7 +687,7 @@ export default function B2BDebtRecoveryIndiaPage() {
                       Email + Business WhatsApp + Speed Post RPAD
                     </h3>
                     <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-3">
-                      Every fact-verified notice is served simultaneously across verified email,
+                      Every advocate-drafted notice is served simultaneously across verified email,
                       WATI Business WhatsApp, and physical Speed Post RPAD (see{" "}
                       <Link
                         href="/bulk-recovery-notice-send-through-email-whatsapp-speedpost-solution"
@@ -1195,7 +1195,7 @@ export default function B2BDebtRecoveryIndiaPage() {
                 </div>
 
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-5">
-                  Access LegalRecovery&apos;s live statutory calculators, fact-verified notice
+                  Access LegalRecovery&apos;s live statutory calculators, advocate-drafted notice
                   workspaces, and empirical settlement benchmarks:
                 </p>
 

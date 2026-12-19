@@ -263,7 +263,7 @@ const FAQS = [
   {
     question: "Can equipment rental companies send bulk legal notices across 50+ defaulting sites or DaaS accounts?",
     answer:
-      "Yes. Through LegalRecovery.in's Bulk CSV Desk and Representees Workspace, lessors can test 1 live notice at ₹999 first and then upload 10 to 10,000+ defaulting lessee ledgers mapped to Delivery Challan numbers, Chassis/Serial IDs, site addresses, and jurisdictional Police Station details for simultaneous Email, WhatsApp, and Speed Post RPAD dispatch.",
+      "Yes. Through LegalRecovery.in's Bulk CSV Desk and Representees Workspace, lessors can test 1 live notice at ₹999 first and then upload 10 to 10,000+ defaulting lessee ledgers mapped to Delivery Challan numbers, Chassis/Serial IDs, site addresses, and jurisdictional Police Station details for simultaneous Email and WhatsApp (Speed Post RPAD optional) dispatch.",
   },
 ];
 
@@ -707,7 +707,7 @@ export default function EquipmentRentalMachineryLeasingHubPage() {
                 >
                   Representees Workspace
                 </Link>
-                , lessors can test 1 live notice at &#8377;999 first and then upload 10 to 10,000+ defaulting contracts mapped to Delivery Challans, Chassis/Serial numbers, Project-Owner contacts, and jurisdictional Police Station emails for simultaneous Email, WhatsApp, and Speed Post RPAD dispatch.
+                , lessors can test 1 live notice at &#8377;999 first and then upload 10 to 10,000+ defaulting contracts mapped to Delivery Challans, Chassis/Serial numbers, Project-Owner contacts, and jurisdictional Police Station emails for simultaneous Email and WhatsApp (Speed Post RPAD optional) dispatch.
               </p>
 
               <EquipmentRentalHubCTA />

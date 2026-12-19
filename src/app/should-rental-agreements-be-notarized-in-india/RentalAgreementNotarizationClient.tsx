@@ -59,7 +59,7 @@ const reviews = [
   {
     author: "Priya Nair (Marketing Specialist, Mumbai)",
     rating: "5",
-    text: "When I moved out of my rental apartment in Andheri, the landlord refused to return my security deposit of 80,000 Rupees, citing arbitrary maintenance costs. The rent agreement was notarized but not registered. I followed the process map outlined here, gathered my bank transfer records, and sent a fact-verified notice. The legal notice worked wonders because the landlord wanted to avoid going to the rent tribunal. He settled the dispute and returned my money within ten days."
+    text: "When I moved out of my rental apartment in Andheri, the landlord refused to return my security deposit of 80,000 Rupees, citing arbitrary maintenance costs. The rent agreement was notarized but not registered. I followed the process map outlined here, gathered my bank transfer records, and sent an advocate-drafted notice. The legal notice worked wonders because the landlord wanted to avoid going to the rent tribunal. He settled the dispute and returned my money within ten days."
   },
   {
     author: "Vikram Malhotra (Business Owner, Delhi)",
@@ -151,24 +151,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function RentalAgreementNotarizationClient() {

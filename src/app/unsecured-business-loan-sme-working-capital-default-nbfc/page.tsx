@@ -173,7 +173,7 @@ const FAQS = [
   {
     question: "Can LegalRecovery.in handle bulk Section 25 and Loan Recall notices for SME loan portfolios?",
     answer:
-      "Yes. NBFCs and fintech lenders can test a single live ₹5L–₹75L SME or EDI account via our ₹999 self-serve legal notice desk, or upload 10 to 10,000+ delinquent accounts via CSV on our institutional bulk desk for tri-channel dispatch (Email + WhatsApp + Speed Post RPAD) with BSA 2023 s.63 electronic service logs.",
+      "Yes. NBFCs and fintech lenders can test a single live ₹5L–₹75L SME or EDI account via our ₹999 self-serve legal notice desk, or upload 10 to 10,000+ delinquent accounts via CSV on our institutional bulk desk for tri-channel dispatch (Email + WhatsApp (Speed Post RPAD optional)) with BSA 2023 s.63 electronic service logs.",
   },
 ];
 
@@ -251,7 +251,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       position: 2,
       name: "Serve Simultaneous PSS Act s.25 + Loan Recall & PG Invocation Notice",
-      text: "Dispatch tri-channel fact-verified notices (Email + WhatsApp + Speed Post RPAD) within 30 days of mandate return, impleading directors under s.141/s.25(5) and invoking personal guarantees under s.128 Contract Act.",
+      text: "Dispatch tri-channel advocate-drafted notices (Email + WhatsApp + Speed Post RPAD) within 30 days of mandate return, impleading directors under s.141/s.25(5) and invoking personal guarantees under s.128 Contract Act.",
     },
     {
       "@type": "HowToStep",

@@ -162,7 +162,7 @@ export default function CommercialLeaseTerminationPage() {
           "@id": `${SITE_URL}/templates/commercial-lease-lock-in-breach-section-106-termination-notice`,
         },
         headline:
-          "Fact-Verified Commercial Lease Termination (Section 106 TPA), Lock-In Rent, CAM & Unpaid 194-I TDS Recovery Notice Format",
+          "Advocate-Drafted Commercial Lease Termination (Section 106 TPA), Lock-In Rent, CAM & Unpaid 194-I TDS Recovery Notice Format",
         description:
           "Downloadable commercial landlord legal notice template covering rent arrears, CAM/DG bills, missing Form 26AS TDS, lock-in CapEx clawback & penal holdover mesne profits.",
         url: `${SITE_URL}/templates/commercial-lease-lock-in-breach-section-106-termination-notice`,
@@ -262,7 +262,7 @@ export default function CommercialLeaseTerminationPage() {
 
           {/* Exact Verbatim H1 (Matches ARTICLE_SCHEMA.headline verbatim) */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Fact-Verified Commercial Lease Termination (Section 106 TPA), Lock-In Rent, CAM &amp; Unpaid 194-I TDS Recovery Notice Format
+            Advocate-Drafted Commercial Lease Termination (Section 106 TPA), Lock-In Rent, CAM &amp; Unpaid 194-I TDS Recovery Notice Format
           </h1>
 
           {/* Executive Statutory Summary Box (Includes parent Hub link in first 250 words) */}

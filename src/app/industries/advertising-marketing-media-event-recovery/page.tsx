@@ -255,7 +255,7 @@ const FAQS = [
     question:
       "Can an agency take down live Meta ads, YouTube videos, or website creatives if a client defaults on invoices?",
     answer:
-      "Yes, provided your contract or SOW has not unconditionally assigned copyright prior to full payment. Under Section 19 of the Copyright Act, 1957, copyright assignment requires a signed written instrument. Serving a fact-verified notice revoking provisional usage licenses and giving a 7-day cure window before filing Meta/Google/YouTube/Shopify IP takedowns routinely resolves brand defaults within days.",
+      "Yes, provided your contract or SOW has not unconditionally assigned copyright prior to full payment. Under Section 19 of the Copyright Act, 1957, copyright assignment requires a signed written instrument. Serving an advocate-drafted notice revoking provisional usage licenses and giving a 7-day cure window before filing Meta/Google/YouTube/Shopify IP takedowns routinely resolves brand defaults within days.",
   },
   {
     question:
@@ -279,7 +279,7 @@ const FAQS = [
     question:
       "Can our agency or media network test LegalRecovery.in on one unpaid client before uploading multiple overdue accounts?",
     answer:
-      "Yes. Agencies can launch one live overdue retainer, RO, event balance, or sponsorship default for ₹999 (fact-verified and served via Email, Business WhatsApp, and Speed Post RPAD) and later scale to 10–10,000+ overdue accounts via our bulk CSV and multi-entity Representees workspace.",
+      "Yes. Agencies can launch one live overdue retainer, RO, event balance, or sponsorship default for ₹999 (advocate-drafted and served via Email and Business WhatsApp, with Speed Post as an optional add-on) and later scale to 10–10,000+ overdue accounts via our bulk CSV and multi-entity Representees workspace.",
   },
 ];
 
@@ -1201,7 +1201,7 @@ export default function AdvertisingMediaEventRecoveryHubPage() {
                       title: "Send Legal Notice for Business to Recover Unpaid Dues",
                       href: "/send-a-legal-notice/for-business-to-recover-their-unpaid-dues",
                       tag: "B2B Notice Portal",
-                      desc: "Fact-verified corporate recovery notice covering retainers, SOW milestones, and interest.",
+                      desc: "Advocate-drafted corporate recovery notice covering retainers, SOW milestones, and interest.",
                     },
                     {
                       title: "Pending Project Payment Recovery Guide",

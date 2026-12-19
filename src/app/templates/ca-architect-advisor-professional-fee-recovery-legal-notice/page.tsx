@@ -537,7 +537,7 @@ export default function ProfessionalFeeRecoveryNoticePage() {
                         Obsolete Generic Online Drafts
                       </th>
                       <th className="p-3.5 sm:p-4 font-bold text-emerald-300 w-3/8">
-                        Fact-Verified Professional Pack
+                        Advocate-Drafted Professional Pack
                       </th>
                     </tr>
                   </thead>

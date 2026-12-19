@@ -181,24 +181,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1540"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": String(rev.rating)
-    },
-    "author": {
-      "@type": "Person",
-      "name": rev.name
-    },
-    "reviewBody": rev.review
-  }))
+  }
 };
 
 export default function SalaryRecoveryStepsClient() {
@@ -364,7 +347,7 @@ export default function SalaryRecoveryStepsClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Once your evidence is compiled, the first formal step in the recovery roadmap is serving a <strong>Legal Notice</strong>. A legal notice is a formal, fact-verified demand letter sent to the employer, detailing the employee's claims, specifying the exact outstanding dues, and providing a strict timeline (typically 15 days) to clear the payment, failing which legal action will be initiated. The notice is not just a procedural requirement; it is a critical tactical tool. It establishes your cause of action, puts the company's management on notice, and creates an official record that can be presented in any future court proceedings.
+                      Once your evidence is compiled, the first formal step in the recovery roadmap is serving a <strong>Legal Notice</strong>. A legal notice is a formal, advocate-drafted demand letter sent to the employer, detailing the employee's claims, specifying the exact outstanding dues, and providing a strict timeline (typically 15 days) to clear the payment, failing which legal action will be initiated. The notice is not just a procedural requirement; it is a critical tactical tool. It establishes your cause of action, puts the company's management on notice, and creates an official record that can be presented in any future court proceedings.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our legal notice strategy involves piercing the corporate veil by naming company directors personally. Under corporate law, a Private Limited company is a separate legal entity, and its directors generally enjoy limited liability. Defaulting employers often use this corporate shield to ignore letters addressed solely to the company. However, under Indian labor laws—including state-specific Shops and Commercial Establishments Acts—the definition of 'employer' is broad. It includes any person who has ultimate control over the affairs of the establishment, specifically naming directors, managing directors, and partners.

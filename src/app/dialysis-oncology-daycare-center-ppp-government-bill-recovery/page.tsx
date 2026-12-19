@@ -715,7 +715,7 @@ export default function PPPDialysisDaycareRecoveryPage() {
                   4 Healthcare PPP Default Scenarios &amp; Tailored Recovery SOPs
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 mb-6">
-                  Select a commercial failure mode below to review the specific legal vulnerability in the government&apos;s defense and the precise fact-verified counter-measure.
+                  Select a commercial failure mode below to review the specific legal vulnerability in the government&apos;s defense and the precise advocate-drafted counter-measure.
                 </p>
 
                 <PPPDialysisScenarioTabs />

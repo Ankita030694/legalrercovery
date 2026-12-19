@@ -1070,7 +1070,7 @@ export default function MsmeDelayedPaymentDemandNoticePage() {
                     </span>
                     <ul className="space-y-2 text-xs sm:text-sm text-emerald-950 leading-relaxed list-disc list-inside">
                       <li>
-                        Fact-verified 15-day Statutory Demand Notice citing MSMED Sections 15, 16, 22, 23 &amp; Income-tax Section 43B(h).
+                        Advocate-drafted 15-day Statutory Demand Notice citing MSMED Sections 15, 16, 22, 23 &amp; Income-tax Section 43B(h).
                       </li>
                       <li>
                         Verified month-by-month Section 16 compound interest calculation sheet annexed to the notice.

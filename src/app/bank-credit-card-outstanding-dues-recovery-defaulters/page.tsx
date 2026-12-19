@@ -163,7 +163,7 @@ const FAQS = [
   {
     question: "What restrictions do the RBI Master Directions 2022 impose on bank recovery agents for credit card collections?",
     answer:
-      "The RBI Master Directions on Credit Card Operations (April 2022) strictly prohibit recovery agents from resorting to verbal harassment, intimidation, public humilation, or contacting cardholders before 8:00 AM or after 7:00 PM. Banks are held vicariously liable for any agent misconduct. Therefore, institutional lenders must transition recovery operations toward formal fact-verified statutory notices, digital audit trails, and judicial conciliation platforms.",
+      "The RBI Master Directions on Credit Card Operations (April 2022) strictly prohibit recovery agents from resorting to verbal harassment, intimidation, public humilation, or contacting cardholders before 8:00 AM or after 7:00 PM. Banks are held vicariously liable for any agent misconduct. Therefore, institutional lenders must transition recovery operations toward formal advocate-drafted statutory notices, digital audit trails, and judicial conciliation platforms.",
   },
   {
     question: "Agar credit card bill pay nahi kiya toh bank kya legal notice bhej sakti hai aur court case kar sakti hai?",
@@ -655,7 +655,7 @@ export default function BankCreditCardOutstandingRecoveryPage() {
                     {
                       stage: "Stage 2",
                       title: "Formal Advocate Statutory Demand Notice (90 DPD NPA Threshold)",
-                      desc: "Immediately upon account classification as a Non-Performing Asset, issue a formal statutory legal demand notice prepared from fact-verified account details. Dispatched via India Post Registered Speed Post and tracked email, giving a strict 15-day cure window.",
+                      desc: "Immediately upon account classification as a Non-Performing Asset, issue a formal statutory legal demand notice prepared from advocate-drafted account details. Dispatched via India Post Registered Speed Post and tracked email, giving a strict 15-day cure window.",
                     },
                     {
                       stage: "Stage 3",

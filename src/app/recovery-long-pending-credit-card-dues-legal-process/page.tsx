@@ -680,10 +680,10 @@ export default function RecoveryLongPendingCreditCardDuesPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Issue Formal Fact-Verified Demand Notice with Pre-Litigation Summons
+                        Issue Formal Advocate-Drafted Demand Notice with Pre-Litigation Summons
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
-                        Serve a fact-verified statutory demand notice via Registered Speed Post and Section 63 BSA compliant electronic mail. The notice itemizes the principal outstanding, accrued interest, and penal charges, providing a 15-day pre-litigation cure period with an option to appear before the upcoming National Lok Adalat for an amicable consent decree.
+                        Serve an advocate-drafted statutory demand notice via Registered Speed Post and Section 63 BSA compliant electronic mail. The notice itemizes the principal outstanding, accrued interest, and penal charges, providing a 15-day pre-litigation cure period with an option to appear before the upcoming National Lok Adalat for an amicable consent decree.
                       </p>
                       <p className="text-xs text-slate-500 font-medium">
                         Explore our fixed-rate institutional pricing on the <Link href="/legal-notice-charges" className="text-blue-700 underline">legal notice charges</Link> schedule.

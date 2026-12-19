@@ -704,7 +704,7 @@ export default function LimitationExtendedPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         Have a comprehensive legal demand notice prepared and sent through LegalRecovery.in. The notice must set out the loan particulars, explicitly cite the borrower&apos;s WhatsApp/email admissions under Section 18 and bank credits under Section 19, and demand full settlement within 15 days. For complete transparency on notice costs, review our <Link href="/legal-notice-charges" className="text-blue-700 underline font-semibold">legal notice charges</Link> schedule.

@@ -129,38 +129,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "940"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Verma"
-      },
-      "reviewBody": "My employer withheld ₹50,000 which they deducted from my salary as a security deposit for a bond. LegalRecovery served a formal notice and I got my refund within 10 days without going to court."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Simran Kaur"
-      },
-      "reviewBody": "They refused to return my original B.Tech degree certificates because I resigned before the 2-year bond. LegalRecovery drafted a notice highlighting BNS criminal sections, and HR returned my documents the next day!"
-    }
-  ]
+  }
 };
 
 export default function SecurityDepositClient() {
@@ -754,10 +723,10 @@ export default function SecurityDepositClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">Why LegalRecovery?</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      LegalRecovery is India&apos;s leading legal tech recovery platform. We combine fact-verified notices with digital automation for fast, transparent results. Here is why professionals trust our platform:
+                      LegalRecovery is India&apos;s leading legal tech recovery platform. We combine advocate-drafted notices with digital automation for fast, transparent results. Here is why professionals trust our platform:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Notices:</strong> Our team verifies your facts and prepares every notice with precise statutory citations.</li>
+                      <li><strong>Advocate-Drafted Notices:</strong> Our team verifies your facts and prepares every notice with precise statutory citations.</li>
                       <li><strong>Multi-Channel Dispatch:</strong> We send notices by email and WhatsApp to company headquarters and directors, with optional Speed Post (₹450 per party) to their office and residential addresses.</li>
                       <li><strong>Live Tracking:</strong> Monitor drafting progress and post office tracking directly on your client dashboard.</li>
                       <li><strong>Transparent Flat Fees:</strong> Clear flat fees with no hidden costs or surprising hourly bills.</li>

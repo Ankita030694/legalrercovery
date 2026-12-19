@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Bulk Legal Notice Services for Credit Card Recovery | LegalRecovery.in",
     description:
-      "Dispatch 10,000+ fact-verified credit card demand notices per month with instant delivery tracking, Speed Post API integration, and Section 63 BSA certificates.",
+      "Dispatch 10,000+ advocate-drafted credit card demand notices per month with instant delivery tracking, Speed Post API integration, and Section 63 BSA certificates.",
     url: `${SITE_URL}/bulk-legal-notice-services-credit-card-recovery`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -99,7 +99,7 @@ const FAQS = [
   {
     question: "Are the notices prepared on verified facts, and is Bar Council compliance strictly maintained?",
     answer:
-      "Yes. Every single legal notice is individually fact-verified and issued on the letterhead of an independent, Bar Council-enrolled advocate licensed to practice in the borrower's jurisdiction. We do not use generic collection agency letterheads or deceptive recovery agency templates. All processes strictly adhere to the Bar Council of India Rules and the RBI Fair Practices Code for Lenders.",
+      "Yes. Every single legal notice is individually advocate-drafted and issued on the letterhead of an independent, Bar Council-enrolled advocate licensed to practice in the borrower's jurisdiction. We do not use generic collection agency letterheads or deceptive recovery agency templates. All processes strictly adhere to the Bar Council of India Rules and the RBI Fair Practices Code for Lenders.",
   },
   {
     question: "What happens if a cardholder deliberately avoids receiving the physical Speed Post notice?",
@@ -109,7 +109,7 @@ const FAQS = [
   {
     question: "What is the cost structure for bulk credit card notice dispatch compared to traditional law firms?",
     answer:
-      "Traditional law firms charge between ₹1,500 and ₹5,000 per notice, rendering high-volume retail portfolio dispatch cost-prohibitive. Our industrial-scale automated platform delivers fact-verified, multi-channel notices starting from transparent baseline rates under enterprise master service agreements (MSAs), delivering up to 75% operational cost savings while drastically accelerating execution speed.",
+      "Traditional law firms charge between ₹1,500 and ₹5,000 per notice, rendering high-volume retail portfolio dispatch cost-prohibitive. Our industrial-scale automated platform delivers advocate-drafted, multi-channel notices starting from transparent baseline rates under enterprise master service agreements (MSAs), delivering up to 75% operational cost savings while drastically accelerating execution speed.",
   },
 ];
 
@@ -282,7 +282,7 @@ export default function BulkLegalNoticeCreditCardRecoveryPage() {
                     LegalRecovery.in bridges this institutional operational gap by providing an end-to-end, enterprise-grade <strong>Bulk Legal Notice Infrastructure</strong>. Designed specifically for Credit Card Portfolio Managers, Head of Retail Collections, and Chief Risk Officers, our system transforms raw delinquent account books into thousands of customized, Bar Council-compliant statutory demand notices dispatched within 24 to 48 hours.
                   </p>
                   <p>
-                    By coupling fact-verified issuance with multi-channel delivery across India Post Speed Post, WhatsApp Business API, and registered email, banks establish undeniable proof of service. This creates immediate behavioral urgency for settlement while building an ironclad digital evidence dossier under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 for downstream Lok Adalat, DRT, or Section 138 / Section 25 PSS proceedings.
+                    By coupling advocate-drafted issuance with multi-channel delivery across India Post Speed Post, WhatsApp Business API, and registered email, banks establish undeniable proof of service. This creates immediate behavioral urgency for settlement while building an ironclad digital evidence dossier under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023 for downstream Lok Adalat, DRT, or Section 138 / Section 25 PSS proceedings.
                   </p>
                 </div>
 
@@ -794,7 +794,7 @@ export default function BulkLegalNoticeCreditCardRecoveryPage() {
                   <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-xs">
                     <p className="text-xs text-slate-500">Batch Dispatch SLA</p>
                     <p className="text-2xl font-black text-slate-900 mt-1">36 Hours</p>
-                    <p className="text-[11px] text-slate-600 mt-1">450 notices fact-verified &amp; dispatched tri-channel</p>
+                    <p className="text-[11px] text-slate-600 mt-1">450 notices advocate-drafted &amp; dispatched tri-channel</p>
                   </div>
                   <div className="bg-white p-4 rounded-xl border border-slate-200 shadow-xs">
                     <p className="text-xs text-slate-500">30-Day Settlement Rate</p>

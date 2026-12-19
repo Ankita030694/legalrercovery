@@ -115,7 +115,7 @@ const faqData = [
   {
     question: "What should I do if Tata CLiQ rejects a refund claiming seller quality check (QC) failure?",
     answer:
-      "When Tata CLiQ or a vendor alleges that a returned luxury or electronic item was duplicate or altered, demand certified intake footage and inspection sheets. In Praveen Kumar v. Tata Unistore Limited (CC No. 347/2022), the District Commission rejected unsubstantiated seller QC claims and held the platform liable. Serve a formal fact-verified demand notice under Section 86 of the Consumer Protection Act, 2019 before moving to e-Jagriti.",
+      "When Tata CLiQ or a vendor alleges that a returned luxury or electronic item was duplicate or altered, demand certified intake footage and inspection sheets. In Praveen Kumar v. Tata Unistore Limited (CC No. 347/2022), the District Commission rejected unsubstantiated seller QC claims and held the platform liable. Serve a formal advocate-drafted demand notice under Section 86 of the Consumer Protection Act, 2019 before moving to e-Jagriti.",
   },
   {
     question: "How can I file an official complaint with the Tata CLiQ Grievance Officer?",
@@ -135,7 +135,7 @@ const faqData = [
   {
     question: "How do I send an advocate legal notice to Tata CLiQ and how much does it cost?",
     answer:
-      "A fact-verified legal notice is drafted on an enrolled advocate's letterhead and served by email and WhatsApp (with optional Speed Post) to Tata UniStore Limited's Mumbai corporate office. It sets out the order history, CPA violations, and gives a mandatory 15-day cure window. LegalRecovery handles drafting and email and WhatsApp dispatch for a transparent flat fee of ₹999 with zero percentage cuts. Speed Post is optional at ₹450 per party.",
+      "An advocate-drafted legal notice is drafted on an enrolled advocate's letterhead and served by email and WhatsApp (with optional Speed Post) to Tata UniStore Limited's Mumbai corporate office. It sets out the order history, CPA violations, and gives a mandatory 15-day cure window. LegalRecovery handles drafting and email and WhatsApp dispatch for a transparent flat fee of ₹999 with zero percentage cuts. Speed Post is optional at ₹450 per party.",
   },
 ];
 
@@ -365,7 +365,7 @@ export default function TataCliqRefundNoticePage() {
                         <td className="p-3.5 sm:p-4">Tata UniStore & Merchant (Joint & Several)</td>
                         <td className="p-3.5 sm:p-4">Fallback Liability Rule 5(3); CPA Sec 86</td>
                         <td className="p-3.5 sm:p-4">15 Days Cure Notice</td>
-                        <td className="p-3.5 sm:p-4">Serve formal fact-verified demand notice citing Casio case precedent</td>
+                        <td className="p-3.5 sm:p-4">Serve formal advocate-drafted demand notice citing Casio case precedent</td>
                       </tr>
                       <tr className="hover:bg-slate-50/80">
                         <td className="p-3.5 sm:p-4 font-semibold text-slate-900">

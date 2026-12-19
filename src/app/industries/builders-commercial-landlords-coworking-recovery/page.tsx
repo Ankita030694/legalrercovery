@@ -209,7 +209,7 @@ const SPOKE_TRACKS = [
   },
   {
     key: "templates",
-    heading: "Track D: Fact-Verified Commercial Lease & Lock-In Notice Template",
+    heading: "Track D: Advocate-Drafted Commercial Lease & Lock-In Notice Template",
     badgeClass: "bg-slate-100 border-slate-200 text-slate-800",
     items: IND_08_SPOKES.filter((s) => s.track === "templates"),
   },

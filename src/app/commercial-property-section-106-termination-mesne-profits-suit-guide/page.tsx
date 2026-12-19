@@ -666,7 +666,7 @@ export default function CommercialPropertySection106GuidePage() {
                     <span className="text-[10px] font-bold text-red-400 uppercase tracking-wider block">Stage 2</span>
                     <strong className="text-sm block">15-Day Section 106 Statutory Notice</strong>
                     <p className="text-xs text-slate-300">
-                      Serve Fact-Verified Demand Notice incorporating 15-day termination, forfeiture under s.111(g), and double market rent penal mesne profits warning.
+                      Serve Advocate-Drafted Demand Notice incorporating 15-day termination, forfeiture under s.111(g), and double market rent penal mesne profits warning.
                     </p>
                   </div>
                   <div className="p-4 rounded-xl bg-slate-900 text-white space-y-1">
@@ -1081,7 +1081,7 @@ export default function CommercialPropertySection106GuidePage() {
                     Fast-Track Commercial Eviction &amp; Institutional Recovery Desk
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
-                    Deploy Fact-Verified Section 106 Notices Today or Onboard Enterprise Default Portfolios
+                    Deploy Advocate-Drafted Section 106 Notices Today or Onboard Enterprise Default Portfolios
                   </p>
                 </div>
 

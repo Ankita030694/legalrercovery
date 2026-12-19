@@ -129,86 +129,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1040"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Johar"
-      },
-      "reviewBody": "Our real estate sales team was denied ₹18 Lakhs in accrued incentives after resigning. The developer claimed targets weren't met in CRM. LegalRecovery helped us draft a formal demand, compile CRM logs, and secure a settlement within 30 days."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Shreya Ghoshal"
-      },
-      "reviewBody": "I was denied my sales commission during my notice period under an 'on the rolls' clause. LegalRecovery's legal notice challenged the clause as an unfair labor practice. The company paid the full commission in my FNF."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Trivedi"
-      },
-      "reviewBody": "The employer unilaterally increased targets retroactively to deny my quarterly incentive. LegalRecovery served a formal notice under the Contract Act. The company settled the claim to avoid commercial litigation."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Sunidhi Chauhan"
-      },
-      "reviewBody": "Recovered ₹8.5 Lakhs in performance bonus withheld under an arbitrary clawback clause. The legal team served a quick notice and the corporate management settled it immediately."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Diljit Dosanjh"
-      },
-      "reviewBody": "Unbelievable legal tech support. Serviced a highly professional legal notice to my former fintech employer who withheld my commissions. Received my credit within 2 weeks."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Neeraj Chopra"
-      },
-      "reviewBody": "Professional, transparent, and direct. No hourly consult fees. They served the notice to the directors' personal addresses, which instantly resolved our team's unpaid commissions."
-    }
-  ]
+  }
 };
 
 export default function UnpaidIncentivesClient() {
@@ -774,7 +695,7 @@ export default function UnpaidIncentivesClient() {
                       LegalRecovery is India&apos;s leading platform for resolving employment-related disputes. We combine the statutory framework with advanced workflow automation to deliver speed, transparency, and resolution rates that traditional law firms cannot match. Here is what sets us apart:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Notices:</strong> Our team verifies the facts you submit, and your notice is prepared with precise statutory citations.</li>
+                      <li><strong>Advocate-Drafted Notices:</strong> Our team verifies the facts you submit, and your notice is prepared with precise statutory citations.</li>
                       <li><strong>Multi-Channel Escalations:</strong> We do not just email employers. We dispatch physical registered letters to their registered address and local residences to maximize pressure.</li>
                       <li><strong>Real-Time Tracking:</strong> Track the drafting progress, post office dispatch status, and delivery of your legal notices in real-time from your secure client dashboard.</li>
                       <li><strong>Transparent Flat Pricing:</strong> No hourly bills, no hidden surprises. You pay a single transparent flat fee for the entire notice pipeline.</li>

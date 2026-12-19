@@ -134,24 +134,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function InternationalClientNoticeClient() {
@@ -241,7 +224,7 @@ export default function InternationalClientNoticeClient() {
                 </p>
 
                 <p className="text-sm md:text-base leading-relaxed">
-                  A fact-verified notice shatters the illusion of safety across borders. It forces foreign corporate officers to address an official commercial dispute immediately. Corporate boards hate unresolved liabilities and audit disclosures in their balance sheets. Our guide on a <Link href="/legal-notice-for-recovery-of-money" className="text-[#DC2626] hover:underline font-medium">legal notice for recovery of money</Link> explains these key principles.
+                  An advocate-drafted notice shatters the illusion of safety across borders. It forces foreign corporate officers to address an official commercial dispute immediately. Corporate boards hate unresolved liabilities and audit disclosures in their balance sheets. Our guide on a <Link href="/legal-notice-for-recovery-of-money" className="text-[#DC2626] hover:underline font-medium">legal notice for recovery of money</Link> explains these key principles.
                 </p>
               </div>
 

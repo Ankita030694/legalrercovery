@@ -31,7 +31,7 @@ export default function LimitationNoticeCTA({
                 Serve a Formal Legal Demand Notice Before Your Claim Becomes Time-Barred
               </h3>
               <p className="text-slate-300 text-xs sm:text-sm md:text-base leading-relaxed mb-6">
-                Under Section 3 of the Limitation Act, 1963, courts are mandated to dismiss time-barred claims even if the debtor never raises the objection. Serving a fact-verified legal notice puts the borrower or vendor on formal statutory notice, often triggers a written reply acknowledging debt under Section 18, and creates an official paper trail for court or Lok Adalat. Served by email and WhatsApp under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023. Speed Post is optional at ₹450 per party.
+                Under Section 3 of the Limitation Act, 1963, courts are mandated to dismiss time-barred claims even if the debtor never raises the objection. Serving an advocate-drafted legal notice puts the borrower or vendor on formal statutory notice, often triggers a written reply acknowledging debt under Section 18, and creates an official paper trail for court or Lok Adalat. Served by email and WhatsApp under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023. Speed Post is optional at ₹450 per party.
               </p>
               <div className="flex flex-col sm:flex-row sm:items-center gap-4">
                 <button

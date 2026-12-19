@@ -163,7 +163,7 @@ const FAQS = [
   {
     question: "Cleartrip se flight ya hotel cancel hone par refund na mile toh advocate legal notice kaise bheje?",
     answer:
-      "Agar Cleartrip cancellation ke baad aapka refund 7 se 14 din ke andar bank account mein credit na kare ya airline par ilzaam daalkar refund roke, toh aap LegalRecovery.in ke through fact-verified legal notice bhej sakte hain. Hamari team Cleartrip Private Limited ke Bengaluru registered office aur airline ke nodal legal address par Registered Speed Post aur email se statutory demand notice dispatch karti hai, jismein 15 din ka strict compliance ultimatum diya jata hai.",
+      "Agar Cleartrip cancellation ke baad aapka refund 7 se 14 din ke andar bank account mein credit na kare ya airline par ilzaam daalkar refund roke, toh aap LegalRecovery.in ke through advocate-drafted legal notice bhej sakte hain. Hamari team Cleartrip Private Limited ke Bengaluru registered office aur airline ke nodal legal address par Registered Speed Post aur email se statutory demand notice dispatch karti hai, jismein 15 din ka strict compliance ultimatum diya jata hai.",
   },
 ];
 
@@ -862,7 +862,7 @@ export default function CleartripLegalNoticePage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Resolution:</strong>
-                      On Day 11 following delivery of the fact-verified legal demand notice by Speed Post, Cleartrip&apos;s escalation desk contacted Rohan. The ₹12,000 Clearcash credits were revoked and the complete sum of ₹42,600 was transferred directly to his ICICI credit card account with a valid 12-digit ARN tracking number.
+                      On Day 11 following delivery of the advocate-drafted legal demand notice by Speed Post, Cleartrip&apos;s escalation desk contacted Rohan. The ₹12,000 Clearcash credits were revoked and the complete sum of ₹42,600 was transferred directly to his ICICI credit card account with a valid 12-digit ARN tracking number.
                     </div>
                   </div>
                 </div>

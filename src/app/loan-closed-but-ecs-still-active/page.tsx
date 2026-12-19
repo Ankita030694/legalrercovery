@@ -359,7 +359,7 @@ export default function LoanClosedEcsStillActivePage() {
                         </tr>
                         <tr className="hover:bg-slate-50">
                           <th scope="row" className="px-5 py-3.5 font-bold text-slate-900 bg-slate-50/50">Advocate Notice Notice Fee</th>
-                          <td className="px-5 py-3.5 font-bold text-red-600">Flat ₹1,499 (Standard Notice Drafting, Speed Post &amp; Digital Tracking)</td>
+                          <td className="px-5 py-3.5 font-bold text-red-600">Flat ₹999 per party (3 notices by Email &amp; WhatsApp with tracking; Speed Post optional at ₹450)</td>
                         </tr>
                       </tbody>
                     </table>
@@ -601,7 +601,7 @@ export default function LoanClosedEcsStillActivePage() {
                     <span className="shrink-0 w-8 h-8 rounded-full bg-slate-900 text-white font-bold flex items-center justify-center text-sm">3</span>
                     <div>
                       <h3 className="text-base sm:text-lg font-bold text-slate-900 mb-1">
-                        Serve a Statutory Fact-Verified Legal Notice to the Creditor
+                        Serve a Statutory Advocate-Drafted Legal Notice to the Creditor
                       </h3>
                       <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                         Dispatch a formal demand notice under Registered Speed Post and digitally under Section 63 of the Bharatiya Sakshya Adhiniyam, 2023. The notice establishes the date of loan clearance, proves lack of consideration under Section 72 Contract Act, and demands immediate NEFT refund of the debited amounts within 7 days, alongside reimbursement of all bounce penalties and ₹50,000 compensation.

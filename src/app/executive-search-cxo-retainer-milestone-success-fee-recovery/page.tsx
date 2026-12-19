@@ -235,7 +235,7 @@ export default function ExecutiveSearchRecoveryPage() {
         "@type": "HowToStep",
         position: 3,
         name: "Serve 15-Day Statutory Legal Demand Notice",
-        text: "Issue a fact-verified statutory demand notice under Order XXXVII CPC, Section 53/70/73 of the Indian Contract Act, and Section 15 of the MSMED Act, detailing Section 43B(h) corporate tax disallowance liabilities.",
+        text: "Issue an advocate-drafted statutory demand notice under Order XXXVII CPC, Section 53/70/73 of the Indian Contract Act, and Section 15 of the MSMED Act, detailing Section 43B(h) corporate tax disallowance liabilities.",
       },
       {
         "@type": "HowToStep",
@@ -744,7 +744,7 @@ export default function ExecutiveSearchRecoveryPage() {
                     Stage 3 &bull; Days 16–30
                   </span>
                   <h3 className="text-sm font-bold text-white mb-1">
-                    Fact-Verified Legal Demand Notice
+                    Advocate-Drafted Legal Demand Notice
                   </h3>
                   <p className="text-xs text-slate-300">
                     Dispatch an Order XXXVII / MSMED Act demand notice via Email + WhatsApp + Speed Post RPAD, highlighting Section 43B(h) corporate tax disallowance liabilities.

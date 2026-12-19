@@ -11,7 +11,7 @@ interface VerifyNoticeCTAProps {
 }
 
 export default function VerifyNoticeCTA({
-  buttonText = "Send a Fact-Verified Legal Notice Reply",
+  buttonText = "Send an Advocate-Drafted Legal Notice Reply",
   className = "",
   variant = "primary",
 }: VerifyNoticeCTAProps) {

@@ -694,10 +694,10 @@ export default function PackersMoversDamageClaimPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
-                        When customer support stalls or offers a derisory compensation token (like ₹1,000 for a ₹70,000 television), send a fact-verified statutory legal notice. Served on the registered corporate office and directors via Registered Speed Post and electronic mail under Section 63 BSA, the notice establishes strict carrier liability under Sections 12 &amp; 13 Carriage by Road Act, invalidates printed liability caps, and demands full replacement value with 18% interest within 15 days.
+                        When customer support stalls or offers a derisory compensation token (like ₹1,000 for a ₹70,000 television), send an advocate-drafted statutory legal notice. Served on the registered corporate office and directors via Registered Speed Post and electronic mail under Section 63 BSA, the notice establishes strict carrier liability under Sections 12 &amp; 13 Carriage by Road Act, invalidates printed liability caps, and demands full replacement value with 18% interest within 15 days.
                       </p>
                       <p className="text-xs text-slate-500 font-medium">
                         For disputes involving uncompleted home services, compare our guide on <Link href="/legal-notice-to-interior-designer-contractor-refund" className="text-blue-700 underline">legal notices to interior contractors</Link> or understand the overall <Link href="/how-to-send-a-legal-notice-for-recovery-of-money-in-india" className="text-blue-700 underline">money recovery notice process</Link>.

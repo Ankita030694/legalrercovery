@@ -624,7 +624,7 @@ For and on behalf of ${form.bankName}`;
           <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-200">
             <div>
               <p className="text-xs font-extrabold uppercase tracking-wider text-slate-900">
-                Live Fact-Verified Notice Preview
+                Live Advocate-Drafted Notice Preview
               </p>
               <p className="text-[11px] text-slate-500">
                 Ready for Word (.doc) export, clipboard copy, or Bar Council advocate dispatch

@@ -163,7 +163,7 @@ const FAQS = [
   {
     question: "How does a statutory legal notice help recover money stuck in a gaming wallet?",
     answer:
-      "Most gaming apps rely on automated bot replies to dismiss individual player complaints. A formal fact-verified legal notice served on the company's registered corporate headquarters via Registered Speed Post alerts the corporate legal team and board of directors to impending litigation under Section 35 CPA 2019 and Section 316 BNS (Criminal Breach of Trust). Over 75% of legitimate wallet disputes are resolved amicably during the 15-day notice window.",
+      "Most gaming apps rely on automated bot replies to dismiss individual player complaints. A formal advocate-drafted legal notice served on the company's registered corporate headquarters via Registered Speed Post alerts the corporate legal team and board of directors to impending litigation under Section 35 CPA 2019 and Section 316 BNS (Criminal Breach of Trust). Over 75% of legitimate wallet disputes are resolved amicably during the 15-day notice window.",
   },
   {
     question: "What is the difference between unutilised cash deposit and promotional bonus cash?",

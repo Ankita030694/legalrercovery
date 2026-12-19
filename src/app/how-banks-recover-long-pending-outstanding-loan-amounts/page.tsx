@@ -678,7 +678,7 @@ export default function HowBanksRecoverLongPendingOutstandingLoanAmountsPage() {
                         Dispatch Senior Statutory Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
-                        Issue a fact-verified statutory demand notice to borrowers and personal guarantors via Registered Speed Post and tracked electronic mail. The notice accelerates the entire debt, documents the unbroken chain of Section 18/19 acknowledgments, and provides a strict 15-day settlement window before coercive action.
+                        Issue an advocate-drafted statutory demand notice to borrowers and personal guarantors via Registered Speed Post and tracked electronic mail. The notice accelerates the entire debt, documents the unbroken chain of Section 18/19 acknowledgments, and provides a strict 15-day settlement window before coercive action.
                       </p>
                       <p className="text-xs text-slate-500 font-medium">
                         Review standardized institutional drafting terms on our <Link href="/legal-notice-charges" className="text-blue-700 underline">legal notice charges</Link> schedule.

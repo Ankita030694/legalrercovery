@@ -31,7 +31,7 @@ export default function JioMartNoticeCTA({
                 Recover Your Withheld JioMart Refund or Enforce Replacement for Wrong Delivery
               </h3>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
-                Serve a fact-verified statutory demand notice directly to Reliance Retail Limited (JioMart Division) and registered third-party vendors. Served by email and WhatsApp under Section 63 of Bharatiya Sakshya Adhiniyam, 2023. Speed Post is optional at ₹450 per party.
+                Serve an advocate-drafted statutory demand notice directly to Reliance Retail Limited (JioMart Division) and registered third-party vendors. Served by email and WhatsApp under Section 63 of Bharatiya Sakshya Adhiniyam, 2023. Speed Post is optional at ₹450 per party.
               </p>
               <div className="flex flex-col sm:flex-row sm:items-center gap-4">
                 <button

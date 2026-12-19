@@ -37,7 +37,7 @@ const PROBLEMS: ProblemTab[] = [
           "Submit an online grievance at samadhan.ugc.ac.in under 'Refund of Fees' category against the specific university and college, providing the payment receipt and withdrawal proof.",
       },
       {
-        step: "Serve Fact-Verified Statutory Demand Notice",
+        step: "Serve Advocate-Drafted Statutory Demand Notice",
         description:
           "If the college fails to remit the full refund within 15 days, issue a formal 15-day statutory notice citing UGC Guidelines and NCDRC precedents.",
       },
@@ -113,9 +113,9 @@ const PROBLEMS: ProblemTab[] = [
           "Send an email to the Accounts Officer, Principal, and Vice-Chancellor attaching previous correspondence, bank details, and demanding immediate electronic transfer.",
       },
       {
-        step: "Serve Fact-Verified Legal Notice Demanding 18% Commercial Interest",
+        step: "Serve Advocate-Drafted Legal Notice Demanding 18% Commercial Interest",
         description:
-          "Issue a formal fact-verified notice demanding the principal refund alongside 18% penal interest and legal expenses for wrongful detention of student funds.",
+          "Issue a formal advocate-drafted notice demanding the principal refund alongside 18% penal interest and legal expenses for wrongful detention of student funds.",
       },
       {
         step: "Approach District Consumer Disputes Redressal Commission",

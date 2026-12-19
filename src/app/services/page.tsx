@@ -56,7 +56,7 @@ export default function ServicesPage() {
     },
     {
       question: "Is LegalRecovery the best legal recovery company in India?",
-      answer: "Yes, LegalRecovery is widely recognized as the best legal recovery company and legal recovery company India. We offer a 100% online legal notice drafting service where you can send legal notice online, draft legal notice online, and receive fact-verified legal notice assistance from our team."
+      answer: "Yes, LegalRecovery is widely recognized as the best legal recovery company and legal recovery company India. We offer a 100% online legal notice drafting service where you can send legal notice online, draft legal notice online, and receive advocate-drafted legal notice assistance from our team."
     },
     {
       question: "Can I send a legal notice for salary recovery and employment disputes?",
@@ -595,9 +595,9 @@ export default function ServicesPage() {
                 <div className="h-14 w-14 sm:h-16 sm:w-16 mb-4 sm:mb-5 flex items-center justify-center rounded-2xl bg-red-50/40 border border-[#FEE2E2]/50 transform transition-transform duration-300 hover:scale-110">
                   <Users className="w-8 h-8 text-[#111827] stroke-[2]" />
                 </div>
-                <h3 className="text-[13px] sm:text-[15px] font-extrabold text-[#111827] mb-2 leading-none">Trusted by Thousands</h3>
+                <h3 className="text-[13px] sm:text-[15px] font-extrabold text-[#111827] mb-2 leading-none">One Flat Fee</h3>
                 <p className="text-[11px] sm:text-[13px] text-[#4B5563] font-medium leading-[1.6] max-w-[210px] mx-auto">
-                  12,000+ happy clients have successfully processed and recovered their money.
+                  ₹999 per opposing party covers all three notices, with no commission on the money you recover.
                 </p>
               </div>
 

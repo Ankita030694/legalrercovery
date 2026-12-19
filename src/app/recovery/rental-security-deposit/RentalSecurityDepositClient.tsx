@@ -129,38 +129,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "890"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Vikram Adve"
-      },
-      "reviewBody": "My landlord in Bangalore refused to return my ₹1.2 Lakh security deposit, demanding arbitrary painting fees. LegalRecovery served a formal notice and I received my full refund within 12 days."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Shruti Iyer"
-      },
-      "reviewBody": "A co-living platform kept delaying my deposit refund for three months. LegalRecovery sent a strong notice warning of consumer court action, and they credited my account within a week."
-    }
-  ]
+  }
 };
 
 export default function RentalSecurityDepositClient() {
@@ -764,7 +733,7 @@ export default function RentalSecurityDepositClient() {
                       LegalRecovery is India&apos;s leading tech-enabled recovery platform. We combine the statutory framework with advanced workflow automation to deliver speed, transparency, and resolution rates that traditional law firms cannot match. Here is what sets us apart:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Notices:</strong> Our team verifies the facts you submit, and your notice is prepared with precise statutory citations.</li>
+                      <li><strong>Advocate-Drafted Notices:</strong> Our team verifies the facts you submit, and your notice is prepared with precise statutory citations.</li>
                       <li><strong>Multi-Channel Escalations:</strong> We do not just email landlords. We dispatch physical registered letters to their registered address and local residences to maximize pressure.</li>
                       <li><strong>Real-Time Tracking:</strong> Track the drafting progress, post office dispatch status, and delivery of your legal notices in real-time from your secure client dashboard.</li>
                       <li><strong>Transparent Flat Pricing:</strong> No hourly bills, no hidden surprises. You pay a single transparent flat fee for the entire notice pipeline.</li>

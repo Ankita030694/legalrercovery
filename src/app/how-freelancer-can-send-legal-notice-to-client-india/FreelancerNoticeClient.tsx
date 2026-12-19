@@ -111,7 +111,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Freelancer Legal Notice Services",
   "image": "https://www.legalrecovery.in/og-send-notice-freelancer.png",
-  "description": "Professional fact-verified legal notice services for freelancers, developers, designers, and consultants facing payment delays in India.",
+  "description": "Professional advocate-drafted legal notice services for freelancers, developers, designers, and consultants facing payment delays in India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -123,86 +123,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1640"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Johar"
-      },
-      "reviewBody": "Using this online platform to recover my unpaid salary was incredibly smooth. The flat-fee pricing of ₹999 was transparent, and the draft was ready in 24 hours. The employer paid within a week of getting the notice."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rashmi Sen"
-      },
-      "reviewBody": "Highly professional. I was struggling to recover my rental security deposit from my previous landlord in Bangalore. The online portal drafted the notice citing the local Rent Act, and the tracking ID kept me updated. Landlord refunded my money immediately."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aditya Verma"
-      },
-      "reviewBody": "As a freelance designer, I was tired of chasing clients for unpaid invoices. This service allowed me to submit details online and connect with an advocate instantly. Digital copy sent via WhatsApp worked wonders!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Divya Nair"
-      },
-      "reviewBody": "Drafted a notice for a builder booking refund. The platform targeted active directors by extracting details from ROC. The builder settled the booking amount within 12 days. Highly effective."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Nitin Goel"
-      },
-      "reviewBody": "Great interface and tracking support. They provided the post office speed post receipt on the client dashboard. Excellent service for small businesses seeking invoice recoveries."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Pooja Reddy"
-      },
-      "reviewBody": "Extremely satisfied. The legal notice was drafted with precision, citing variables and statutory dues. The company accepted the notice and cleared my FNF. Zero office visits required!"
-    }
-  ]
+  }
 };
 
 export default function FreelancerNoticeClient() {
@@ -613,7 +534,7 @@ export default function FreelancerNoticeClient() {
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-xs sm:text-sm text-slate-650">
                       <li>
-                        <strong>Fact-Verified Quality:</strong> Your notice is individually prepared on verified facts specializing in commercial contracts and labor laws, ensuring precise statutory citations (including Section 70 Contract Act and BNS cheating warnings) tailored to your case.
+                        <strong>Advocate-Drafted Quality:</strong> Your notice is individually prepared on verified facts specializing in commercial contracts and labor laws, ensuring precise statutory citations (including Section 70 Contract Act and BNS cheating warnings) tailored to your case.
                       </li>
                       <li>
                         <strong>Corporate Due Diligence:</strong> For corporate clients, we search the ROC database to locate the active registered office and identify active directors. We dispatch separate physical notices to the registered office and the directors&apos; personal residences to prevent them from hiding behind the corporate entity.

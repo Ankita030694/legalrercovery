@@ -41,7 +41,7 @@ const reviews = [
   {
     author: "Rohit Mehra",
     rating: "5",
-    text: "A corporate client held back our ₹12-lakh payment for six months. We skipped court and sent a fact-verified notice citing our arbitration clause. The client's legal team stepped in and paid us in full within three weeks."
+    text: "A corporate client held back our ₹12-lakh payment for six months. We skipped court and sent an advocate-drafted notice citing our arbitration clause. The client's legal team stepped in and paid us in full within three weeks."
   },
   {
     author: "Sunita Agarwal",
@@ -133,24 +133,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "2"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function HowToRecoverMoneyWithoutGoingToCourtIndiaClient() {

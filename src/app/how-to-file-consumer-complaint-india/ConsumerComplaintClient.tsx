@@ -147,24 +147,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function ConsumerComplaintClient() {
@@ -356,14 +339,14 @@ export default function ConsumerComplaintClient() {
                     A deficiency in service is defined as any fault, imperfection, shortcoming, or inadequacy in the quality, nature, or manner of performance that is required to be maintained by or under any law. When a seller delivers a defective product or fails to provide a service, you must notify them of the defect and request a resolution. If you file a case directly without giving the seller an opportunity to correct the issue, the seller can claim they were unaware of the problem and would have resolved it voluntarily, potentially weakening your claim.
                   </p>
                   <p className="text-sm md:text-base leading-relaxed">
-                    By sending a formal, fact-verified legal notice, you:
+                    By sending a formal, advocate-drafted legal notice, you:
                   </p>
                   <ol className="list-decimal pl-6 space-y-2 text-sm md:text-base leading-relaxed">
                     <li>
                       <strong>Establish the Deficiency:</strong> The notice acts as clear evidence that you notified the opposite party of the issue and gave them a specific timeframe (usually 15 days) to resolve it. If they fail to reply or resolve the issue, it proves their deficiency in service.
                     </li>
                     <li>
-                      <strong>Provide a Resolution Window:</strong> Many companies, especially e-commerce portals and manufacturers, prefer to avoid formal litigation. A fact-verified notice bypasses automated support systems and reaches the corporate legal team, which often leads to a voluntary settlement.
+                      <strong>Provide a Resolution Window:</strong> Many companies, especially e-commerce portals and manufacturers, prefer to avoid formal litigation. An advocate-drafted notice bypasses automated support systems and reaches the corporate legal team, which often leads to a voluntary settlement.
                     </li>
                     <li>
                       <strong>Create a Written Record:</strong> The notice documents the facts of the transaction, the payments made, the defects identified, and the communications exchanged. This provides a clear framework for your subsequent consumer petition.

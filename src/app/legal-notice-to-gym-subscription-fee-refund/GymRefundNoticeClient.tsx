@@ -134,24 +134,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function GymRefundNoticeClient() {
@@ -365,7 +348,7 @@ export default function GymRefundNoticeClient() {
                 <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                   
                   <p className="text-sm md:text-base leading-relaxed">
-                    When customer support ignores your emails, a fact-verified notice bypasses the front desk and lands directly on the desks of the corporate legal and compliance teams. These teams understand consumer law and know when a fight is too expensive.
+                    When customer support ignores your emails, an advocate-drafted notice bypasses the front desk and lands directly on the desks of the corporate legal and compliance teams. These teams understand consumer law and know when a fight is too expensive.
                   </p>
                   
                   <p className="text-sm md:text-base leading-relaxed">

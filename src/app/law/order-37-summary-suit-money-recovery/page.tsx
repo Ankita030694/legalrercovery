@@ -644,7 +644,7 @@ export default function Order37SummarySuitPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Issue Formal Statutory Pre-Suit Fact-Verified Demand Notice (15-Day Window)
+                        Issue Formal Statutory Pre-Suit Advocate-Drafted Demand Notice (15-Day Window)
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         Engage an advocate to serve a statutory legal notice demanding payment of the principal sum plus contracted interest within 15 days. Dispatched via Registered Speed Post with postal tracking and email under Section 63 BSA 2023, the notice cites the promissory note, cheque return memo, or agreement. Failure to reply establishes unrebutted debtor default.

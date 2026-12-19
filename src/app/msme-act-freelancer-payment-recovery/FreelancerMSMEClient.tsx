@@ -123,86 +123,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1580"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Johar"
-      },
-      "reviewBody": "Using this online platform to recover my unpaid salary was incredibly smooth. The flat-fee pricing of ₹999 was transparent, and the draft was ready in 24 hours. The employer paid within a week of getting the digital notice."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rashmi Sen"
-      },
-      "reviewBody": "Highly professional. I was struggling to recover my rental security deposit from my previous landlord in Bangalore. The online portal drafted the notice citing the local Rent Act, and the tracking ID kept me updated. Landlord refunded my money immediately."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aditya Verma"
-      },
-      "reviewBody": "As a freelance designer, I was tired of chasing clients for unpaid invoices. This service allowed me to submit details online and connect with an advocate instantly. Digital copy sent via WhatsApp worked wonders!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Divya Nair"
-      },
-      "reviewBody": "Drafted a notice for a builder booking refund. The platform targeted active directors by extracting details from ROC. The builder settled the booking amount within 12 days. Highly effective."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Nitin Goel"
-      },
-      "reviewBody": "Great interface and tracking support. They provided the verified digital delivery receipt on the client dashboard. Excellent service for small businesses seeking invoice recoveries."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Pooja Reddy"
-      },
-      "reviewBody": "Extremely satisfied. The legal notice was drafted with precision, citing variables and statutory dues. The company accepted the notice and cleared my FNF. Zero office visits required!"
-    }
-  ]
+  }
 };
 
 export default function FreelancerMSMEClient() {
@@ -546,7 +467,7 @@ export default function FreelancerMSMEClient() {
                         <strong>Document Audit:</strong> We review your Udyam certificate, contract trails, and invoices to verify that your case meets the statutory requirements of the MSMED Act, identifying any technical issues before filing.
                       </li>
                       <li>
-                        <strong>Pre-Suit Notice Dispatch:</strong> We draft and dispatch a formal fact-verified pre-suit legal notice citing Section 15 and 16 of the MSMED Act, served digitally via verified email and WhatsApp with real-time tracking. In most cases, this notice is sufficient to secure a prompt settlement.
+                        <strong>Pre-Suit Notice Dispatch:</strong> We draft and dispatch a formal advocate-drafted pre-suit legal notice citing Section 15 and 16 of the MSMED Act, served digitally via verified email and WhatsApp with real-time tracking. In most cases, this notice is sufficient to secure a prompt settlement.
                       </li>
                       <li>
                         <strong>Interest Calculations:</strong> We calculate the compound interest under Section 16 based on the official RBI bank rates, ensuring that your claim includes every rupee of interest you are legally entitled to.

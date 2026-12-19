@@ -750,7 +750,7 @@ export default function Section43bhStrategyPage() {
                       Stage 4: Multi-Recipient Service (CFO, Audit Committee &amp; Statutory Auditor)
                     </p>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      Serve the fact-verified demand notice simultaneously to four key institutional recipients: (1) The Managing Director, (2) The Chief Financial Officer, (3) The Chairman of the Audit Committee, and (4) The Statutory Audit Partner (identified via MCA Ministry of Corporate Affairs portal filings).
+                      Serve the advocate-drafted demand notice simultaneously to four key institutional recipients: (1) The Managing Director, (2) The Chief Financial Officer, (3) The Chairman of the Audit Committee, and (4) The Statutory Audit Partner (identified via MCA Ministry of Corporate Affairs portal filings).
                     </p>
                   </div>
                 </div>

@@ -168,7 +168,7 @@ export default function VendorInvoiceClient() {
       id: "rev-4",
       name: "Ramanathan Iyer (COO, Zenith Logistics Services)",
       rating: 5,
-      review: "Recovering commercial supply chain invoices can be a nightmare. LegalRecovery managed our B2B recovery campaign against an e-commerce client that owed us ₹12.8 Lakhs in freight credits. Their fact-verified demand package left the debtor with no defense. We received our settlement through a structured payment plan. Highly professional legal tech service!"
+      review: "Recovering commercial supply chain invoices can be a nightmare. LegalRecovery managed our B2B recovery campaign against an e-commerce client that owed us ₹12.8 Lakhs in freight credits. Their advocate-drafted demand package left the debtor with no defense. We received our settlement through a structured payment plan. Highly professional legal tech service!"
     }
   ], []);
 
@@ -261,25 +261,7 @@ export default function VendorInvoiceClient() {
           "price": "999",
           "availability": "https://schema.org/InStock",
           "priceValidUntil": "2027-12-31"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "56"
-        },
-        "review": reviews.map(rev => ({
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": rev.name
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": String(rev.rating),
-            "bestRating": "5"
-          },
-          "reviewBody": rev.review
-        }))
+        }
       }
     ]
   };
@@ -447,7 +429,7 @@ export default function VendorInvoiceClient() {
                   Healthy cash flow is vital for any business. When a corporate client defaults on tax invoices or delays payments, your business suffers. In India, some buyers delay payments on purpose. They assume small suppliers and agencies cannot afford the cost or delays of court litigation.
                 </p>
                 <p>
-                  LegalRecovery changes this dynamic. Our <strong className="font-extrabold text-[#111827]">B2B Invoice Recovery Service</strong> gives you strong legal leverage. We replace slow court trials with a structured, fact-verified escalation notice process. We use effective statutory tools like the <strong className="font-extrabold text-[#111827]">MSMED Act, 2006 (MSME Samadhaan)</strong>, <strong className="font-extrabold text-[#111827]">Order 37 CPC Summary Suits</strong>, the <strong className="font-extrabold text-[#111827]">Commercial Courts Act</strong>, and <strong className="font-extrabold text-[#111827]">Section 138 of the NI Act</strong> to help you recover your money quickly.
+                  LegalRecovery changes this dynamic. Our <strong className="font-extrabold text-[#111827]">B2B Invoice Recovery Service</strong> gives you strong legal leverage. We replace slow court trials with a structured, advocate-drafted escalation notice process. We use effective statutory tools like the <strong className="font-extrabold text-[#111827]">MSMED Act, 2006 (MSME Samadhaan)</strong>, <strong className="font-extrabold text-[#111827]">Order 37 CPC Summary Suits</strong>, the <strong className="font-extrabold text-[#111827]">Commercial Courts Act</strong>, and <strong className="font-extrabold text-[#111827]">Section 138 of the NI Act</strong> to help you recover your money quickly.
                 </p>
                 <blockquote>
                   <strong>Our Service Promise:</strong> We handle your entire B2B recovery campaign for a single, flat fee. We take <strong>zero commission</strong> on your recovered money. Our legal notices go directly to the company directors, CFOs, and decision-makers.
@@ -556,7 +538,7 @@ export default function VendorInvoiceClient() {
                   <li><strong>No Follow-Through:</strong> A single generic letter is easy to ignore. Without digital read receipts and direct board escalations, corporate debtors simply shelve your claim.</li>
                 </ul>
                 <p>
-                  LegalRecovery provides fact-verified, custom B2B notices. We track digital delivery in real time, leaving debtors no excuse to deny receipt.
+                  LegalRecovery provides advocate-drafted, custom B2B notices. We track digital delivery in real time, leaving debtors no excuse to deny receipt.
                 </p>
 
                 {/* 6. Transparent Flat Pricing */}
@@ -831,7 +813,7 @@ export default function VendorInvoiceClient() {
               <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
               <h3 className="text-base font-extrabold mb-3 tracking-tight">Stuck B2B Invoices?</h3>
               <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                Get a fact-verified 3-stage notice pipeline and a corporate cheating police draft for a flat fee of ₹999.
+                Get an advocate-drafted 3-stage notice pipeline and a corporate cheating police draft for a flat fee of ₹999.
               </p>
               <Link 
                 href="/contact" 

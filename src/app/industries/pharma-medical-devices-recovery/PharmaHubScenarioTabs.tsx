@@ -39,7 +39,7 @@ const PHARMA_SCENARIOS: PharmaScenario[] = [
       {
         step: "2. Serve Dual Demand & Stock Audit Notice",
         detail:
-          "Dispatch a fact-verified notice invoking Sale of Goods Act s.24 for consumed kits (demanding payment within 15 days) and mandatory physical verification or return of unconsumed shelf inventory.",
+          "Dispatch an advocate-drafted notice invoking Sale of Goods Act s.24 for consumed kits (demanding payment within 15 days) and mandatory physical verification or return of unconsumed shelf inventory.",
       },
       {
         step: "3. Escalate via Order 37 CPC, 43B(h) or BNS s.316",

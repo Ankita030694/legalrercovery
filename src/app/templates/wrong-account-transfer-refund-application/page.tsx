@@ -677,7 +677,7 @@ export default function WrongAccountTransferRefundApplicationPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         If the unintended recipient refuses consent or stops answering calls, engage an advocate to issue a 15-day statutory demand notice under Section 72 Contract Act and Section 314/316 Bharatiya Nyaya Sanhita, 2023. Dispatched via Registered Speed Post and WhatsApp, the notice warns of immediate summary suit attachment and criminal prosecution.

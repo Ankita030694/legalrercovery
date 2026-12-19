@@ -11,7 +11,7 @@ interface ModelTenancyNoticeCTAProps {
 }
 
 export default function ModelTenancyNoticeCTA({
-  buttonText = "Send Fact-Verified Legal Notice to Landlord for Deposit Refund",
+  buttonText = "Send Advocate-Drafted Legal Notice to Landlord for Deposit Refund",
   className = "",
   variant = "primary",
 }: ModelTenancyNoticeCTAProps) {

@@ -15,7 +15,7 @@ const faqs = [
   },
   {
     question: "What legal actions can I take if my employer refuses to release my retained salary?",
-    answer: "You can: (1) serve a formal fact-verified legal notice; (2) file a complaint with the Labour Commissioner or local Labour Inspector; (3) file a Summary Suit under Order 37 of the CPC for fast-track recovery; or (4) file a criminal complaint for Criminal Breach of Trust under Section 316 BNS if there is fraudulent withholding."
+    answer: "You can: (1) serve a formal advocate-drafted legal notice; (2) file a complaint with the Labour Commissioner or local Labour Inspector; (3) file a Summary Suit under Order 37 of the CPC for fast-track recovery; or (4) file a criminal complaint for Criminal Breach of Trust under Section 316 BNS if there is fraudulent withholding."
   },
   {
     question: "How long can an employer withhold my retained salary after I resign?",
@@ -125,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Retained Salary Recovery Services",
   "image": "https://www.legalrecovery.in/og-retained-salary.png",
-  "description": "Fact-verified legal assistance for recovering outstanding retained salaries, withheld retention bonuses, and deferred compensation in India.",
+  "description": "Advocate-drafted legal assistance for recovering outstanding retained salaries, withheld retention bonuses, and deferred compensation in India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -137,11 +137,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "410"
   },
   "review": [
     {
@@ -190,7 +185,7 @@ const reviewSchema = {
         "@type": "Person",
         "name": "Sneha Reddy"
       },
-      "reviewBody": "Recovered my retained salary of ₹2,80,000. LegalRecovery helped me audit my payslips showing the cuts, and served a fact-verified notice directly to the directors. The company cleared my dues immediately."
+      "reviewBody": "Recovered my retained salary of ₹2,80,000. LegalRecovery helped me audit my payslips showing the cuts, and served an advocate-drafted notice directly to the directors. The company cleared my dues immediately."
     },
     {
       "@type": "Review",
@@ -266,7 +261,7 @@ export default function RetainedSalaryClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -286,7 +281,7 @@ export default function RetainedSalaryClient() {
               Recover Withheld <span className="text-[#DC2626]">Retained Salary</span> &amp; Deferred Pay
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Struggling with employers withholding your retained wages, deferred compensation, or retention bonuses? Serve fact-verified legal notices and initiate fast-track recovery.
+              Struggling with employers withholding your retained wages, deferred compensation, or retention bonuses? Serve advocate-drafted legal notices and initiate fast-track recovery.
             </p>
             <button 
               onClick={() => setIsPaymentModalOpen(true)}
@@ -464,7 +459,7 @@ export default function RetainedSalaryClient() {
                       Before initiating formal litigation, it is essential to follow a structured pre-litigation escalation process. This shows courts that you acted in good faith and exhausted all informal remedies. The escalation should begin with a formal email to the employer&apos;s finance team, attaching a reconciliation sheet showing all earned salaries, deductions, retention amounts, and the outstanding balance. If this is ignored, escalate the communication to the employer&apos;s Chief Financial Officer (CFO) and Chief Executive Officer (CEO), demanding a formal response within a specific timeframe.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If executive escalation fails, the next step is to serve a formal <strong>Legal Notice</strong>. A legal notice is a structured, fact-verified document sent to the debtor, setting out the facts of the transaction, detailing the default, demanding payment of the outstanding dues within a strict window (typically 15 days), and warning of the legal actions that will be taken if they fail to comply. A legal notice is not just a warning; it establishes your cause of action and forms part of the court record.
+                      If executive escalation fails, the next step is to serve a formal <strong>Legal Notice</strong>. A legal notice is a structured, advocate-drafted document sent to the debtor, setting out the facts of the transaction, detailing the default, demanding payment of the outstanding dues within a strict window (typically 15 days), and warning of the legal actions that will be taken if they fail to comply. A legal notice is not just a warning; it establishes your cause of action and forms part of the court record.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       Our team drafts custom notices tailored to the specific facts of your case. We do not use generic templates. Instead, we highlight the employer&apos;s violations of the contract, the statutory interest liabilities under the contract or Interest Act, and the criminal consequences of bounced cheques or cheating. The notice is digitally dispatched via verified email and WhatsApp to the debtor&apos;s corporate office. Crucially, we also send copies of the notice to the personal residential addresses of the company&apos;s directors, piercing the corporate veil and encouraging immediate settlement.

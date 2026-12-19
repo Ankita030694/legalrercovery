@@ -53,7 +53,7 @@ export default function DealerChargesNoticeCTA({
         </h2>
 
         <p className="text-slate-300 text-xs sm:text-sm md:text-base leading-relaxed max-w-3xl mb-6">
-          Dealerships rarely push back once a formal advocate notice citing Consumer Protection Act, 2019 Sections 2(41), 2(46), and 2(47) plus IRDAI free-choice norms is copied directly to the manufacturer&apos;s regional grievance head. Dispatch a verified legal notice for ₹{basePrice} with full Speed Post RPAD and digital delivery proof.
+          Dealerships rarely push back once a formal advocate notice citing Consumer Protection Act, 2019 Sections 2(41), 2(46), and 2(47) plus IRDAI free-choice norms is copied directly to the manufacturer&apos;s regional grievance head. Dispatch a verified legal notice for ₹{basePrice} with digital delivery proof by Email and WhatsApp (Speed Post is an optional add-on).
         </p>
 
         <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">

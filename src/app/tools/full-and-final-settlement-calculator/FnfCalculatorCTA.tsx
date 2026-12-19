@@ -11,7 +11,7 @@ interface FnfCalculatorCTAProps {
 }
 
 export default function FnfCalculatorCTA({
-  buttonText = "Draft Fact-Verified Legal Notice for FnF Dues",
+  buttonText = "Draft Advocate-Drafted Legal Notice for FnF Dues",
   className = "",
   variant = "primary",
 }: FnfCalculatorCTAProps) {

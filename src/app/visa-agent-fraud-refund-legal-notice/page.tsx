@@ -744,7 +744,7 @@ export default function VisaAgentFraudRefundPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Dispatch a Statutory Fact-Verified Legal Demand Notice (15-Day Window)
+                        Dispatch a Statutory Advocate-Drafted Legal Demand Notice (15-Day Window)
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         Engage a verified advocate to issue a formal statutory notice dispatched to the consultant&apos;s registered corporate address, branch office, and home addresses of the proprietors via Registered Speed Post with tracking and electronic delivery under Section 63 BSA. The notice demands 100% refund, 18% penal interest, and ₹1,00,000 in damages for mental agony within 15 days, warning of simultaneous e-Jagriti consumer litigation and Section 318 BNS criminal prosecution.
@@ -899,7 +899,7 @@ export default function VisaAgentFraudRefundPage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 9 following receipt of the fact-verified legal demand notice, the consultancy&apos;s legal counsel contacted Harpreet. Acknowledging their criminal exposure under Section 318 BNS and Section 24 of the Emigration Act, the agency signed a formal settlement undertaking. The entire sum of ₹3,85,000 was refunded directly into Harpreet&apos;s HDFC Bank account via RTGS, along with a full waiver of all cancellation charges.
+                      On Day 9 following receipt of the advocate-drafted legal demand notice, the consultancy&apos;s legal counsel contacted Harpreet. Acknowledging their criminal exposure under Section 318 BNS and Section 24 of the Emigration Act, the agency signed a formal settlement undertaking. The entire sum of ₹3,85,000 was refunded directly into Harpreet&apos;s HDFC Bank account via RTGS, along with a full waiver of all cancellation charges.
                     </div>
                   </div>
                 </div>

@@ -177,7 +177,7 @@ const BOARD_FAQS = [
   {
     question: "How can a bank's Chief Risk Officer or Legal Head pilot a dedicated legal partner before full onboarding?",
     answer:
-      "Banks do not need multi-year SaaS lock-ins to test execution quality. CROs and Legal Heads can launch a live ₹999 single-case pilot via LegalRecovery.in to audit drafting rigor, RBI penal-charge compliance, and Speed Post RPAD + BSA s.63 delivery proof—then scale to 10–10,000+ monthly accounts via a dedicated Representee CSV desk.",
+      "Banks do not need multi-year SaaS lock-ins to test execution quality. CROs and Legal Heads can launch a live ₹999 single-case pilot via LegalRecovery.in to audit drafting rigor, RBI penal-charge compliance, and BSA s.63 delivery proof (Speed Post RPAD is an optional add-on)—then scale to 10–10,000+ monthly accounts via a dedicated Representee CSV desk.",
   },
 ];
 

@@ -101,7 +101,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "395" },
   "review": [
     {
       "@type": "Review",
@@ -171,7 +170,7 @@ export default function HotelRefundClient() {
       <script id="breadcrumb-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script id="article-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
       <script id="faq-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <script id="review-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }} />
+      <script id="review-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }} />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
         
@@ -322,7 +321,7 @@ export default function HotelRefundClient() {
                       Our team of consumer advocates, travel experts, and financial analysts manages the entire recovery process. We track the transaction path, draft and serve the statutory notices, escalate the matter on the NCH portal, and represent you before the Consumer Commissions. We work on a transparent model to ensure you get your hard-earned money back without the stress of managing the dispute yourself.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      With a success rate of over 91% in resolving withheld lodging refunds, we ensure that consumer rights are respected. If a hotel or travel portal is holding your refund, contact LegalRecovery today to start your recovery campaign.
+                      We press for withheld lodging refunds through three escalating legal notices so that consumer rights are respected. If a hotel or travel portal is holding your refund, contact LegalRecovery today to start your recovery campaign.
                     </p>
                   </div>
                 </section>

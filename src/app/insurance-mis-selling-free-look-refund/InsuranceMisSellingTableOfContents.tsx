@@ -174,7 +174,7 @@ export default function InsuranceMisSellingTableOfContents({
         <div className="mt-4 pt-3 border-t border-slate-100 text-[11px] text-slate-500 leading-snug">
           Need urgent help? <br />
           <a href="#heading-cta-block" className="text-red-600 font-bold hover:underline">
-            Serve Notice — ₹1,499 →
+            Serve Notice — ₹999 →
           </a>
         </div>
       </aside>

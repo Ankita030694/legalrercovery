@@ -162,8 +162,8 @@ const HOWTO_SCHEMA = {
     {
       "@type": "HowToStep",
       position: 4,
-      name: "Serve Senior Fact-Verified Statutory Demand Notice",
-      text: "Serve a fact-verified demand notice via Speed Post RPAD, email, and WhatsApp detailing principal debt, 3x RBI compound interest under MSMED Act Section 16, and Section 43B(h) tax disallowance notice.",
+      name: "Serve Senior Advocate-Drafted Statutory Demand Notice",
+      text: "Serve an advocate-drafted demand notice via Speed Post RPAD, email, and WhatsApp detailing principal debt, 3x RBI compound interest under MSMED Act Section 16, and Section 43B(h) tax disallowance notice.",
     },
     {
       "@type": "HowToStep",
@@ -1063,7 +1063,7 @@ export default function RecruitmentAgencyReplacementAbusePage() {
                 >
                   MSME Delayed Payment Interest Calculator
                 </Link>
-                , and review our fact-verified{" "}
+                , and review our advocate-drafted{" "}
                 <Link
                   href="/templates/legal-notice-reply-format"
                   className="text-[#DC2626] font-bold underline hover:text-[#B91C1C]"

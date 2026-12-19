@@ -173,7 +173,7 @@ const IND_10_SPOKES: IndustrySpoke[] = [
     url: "/templates/security-cheque-presentation-intimation-cum-ledger-notice",
     statute: "NI Act s.20 & s.138 Pre-Bounce Protocol",
     summary:
-      "Fact-verified pre-deposit notice quantifying exact dealer arrears before filling and banking undated security cheques.",
+      "Advocate-drafted pre-deposit notice quantifying exact dealer arrears before filling and banking undated security cheques.",
   },
 ];
 
@@ -264,7 +264,7 @@ const FAQS = [
   {
     question: "Can an FMCG credit controller test one overdue dealer ledger before bulk CSV onboarding?",
     answer:
-      "Yes. Regional credit teams can submit 1 live overdue account at ₹999 (fact-verified multi-invoice demand or 7-day s.20 pre-deposit notice) via Email, WhatsApp, and Speed Post RPAD before scaling to 10–10,000+ monthly CSV dispatches.",
+      "Yes. Regional credit teams can submit 1 live overdue account at ₹999 (advocate-drafted multi-invoice demand or 7-day s.20 pre-deposit notice) via Email and WhatsApp (Speed Post RPAD optional) before scaling to 10–10,000+ monthly CSV dispatches.",
   },
 ];
 

@@ -679,7 +679,7 @@ export default function IndigoLegalNoticePage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         When 7 working days pass without bank receipt and administrative escalation fails, instruct an advocate to serve a formal legal notice to InterGlobe Aviation Limited at its registered corporate office (Janpath, New Delhi) and corporate headquarters (Gurugram). The notice must demand the principal ticket refund, 18% penal interest, and compensation for deficiency in service, giving a strict 15-day compliance window.
@@ -840,7 +840,7 @@ export default function IndigoLegalNoticePage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 9 after service of the fact-verified legal notice, IndiGo&apos;s corporate legal grievance cell sent an official acknowledgment with an Acquirer Reference Number (ARN). The full amount of ₹34,800 was credited directly to Vikramaditya&apos;s HDFC credit card statement without filing in court.
+                      On Day 9 after service of the advocate-drafted legal notice, IndiGo&apos;s corporate legal grievance cell sent an official acknowledgment with an Acquirer Reference Number (ARN). The full amount of ₹34,800 was credited directly to Vikramaditya&apos;s HDFC credit card statement without filing in court.
                     </div>
                   </div>
                 </div>

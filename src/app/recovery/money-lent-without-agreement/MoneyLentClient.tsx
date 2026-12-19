@@ -130,11 +130,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "1240"
-  },
   "review": [
     {
       "@type": "Review",
@@ -260,7 +255,7 @@ export default function MoneyLentClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -402,7 +397,7 @@ export default function MoneyLentClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Many lenders jump straight to filing a lawsuit, which can be expensive and time-consuming. At LegalRecovery, we believe in a phased, strategic approach. The single most cost-effective and powerful step you can take is serving a formal <strong>Fact-Verified Legal Notice</strong>. 
+                      Many lenders jump straight to filing a lawsuit, which can be expensive and time-consuming. At LegalRecovery, we believe in a phased, strategic approach. The single most cost-effective and powerful step you can take is serving a formal <strong>Advocate-Drafted Legal Notice</strong>. 
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       A legal notice is not just a letter; it is a formal, statutory warning that creates a permanent legal record. It notifies the borrower that their failure to repay the loan constitutes a civil breach and potentially a criminal offense, and gives them a strict deadline (typically 15 days) to clear the outstanding amount.

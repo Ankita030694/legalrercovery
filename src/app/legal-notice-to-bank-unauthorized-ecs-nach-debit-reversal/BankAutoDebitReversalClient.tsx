@@ -34,7 +34,7 @@ const faqs = [
   },
   {
     question: "Can I file a complaint with the Banking Ombudsman immediately?",
-    answer: "You can approach the RBI Banking Ombudsman after 30 days have passed since you filed a written complaint with the bank, or immediately if the bank rejects your complaint or provides an unsatisfactory resolution. Serving a fact-verified legal notice during this window forces the bank's Nodal Officer to resolve the dispute before Ombudsman penalties apply."
+    answer: "You can approach the RBI Banking Ombudsman after 30 days have passed since you filed a written complaint with the bank, or immediately if the bank rejects your complaint or provides an unsatisfactory resolution. Serving an advocate-drafted legal notice during this window forces the bank's Nodal Officer to resolve the dispute before Ombudsman penalties apply."
   },
   {
     question: "How can I recover wrongful bounce charges debited by the bank?",
@@ -155,24 +155,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function BankAutoDebitReversalClient() {

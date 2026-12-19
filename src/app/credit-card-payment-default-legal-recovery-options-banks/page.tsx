@@ -665,7 +665,7 @@ export default function CreditCardDefaultLegalRecoveryBanksPage() {
                         Dispatch Formal Legal Demand Notices via Speed Post &amp; Electronic Mail
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
-                        Issue a fact-verified statutory legal notice detailing the cardholder agreement, total balance breakdown (principal, finance charges, GST), transaction ledger extracts, and a strict 15-day cure window. Dispatched via Indian Post Speed Post with barcode tracking and email certified under Section 63 BSA, demonstrating formal legal demand before court proceedings.
+                        Issue an advocate-drafted statutory legal notice detailing the cardholder agreement, total balance breakdown (principal, finance charges, GST), transaction ledger extracts, and a strict 15-day cure window. Dispatched via Indian Post Speed Post with barcode tracking and email certified under Section 63 BSA, demonstrating formal legal demand before court proceedings.
                       </p>
                       <p className="text-xs text-slate-500 font-medium">
                         Review our transparent enterprise pricing on our <Link href="/legal-notice-charges" className="text-blue-700 underline">legal notice charges</Link> schedule.

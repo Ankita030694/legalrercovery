@@ -188,7 +188,7 @@ export default function SalaryRecoveryClient() {
           "@id": "https://www.legalrecovery.in/services/recovery-of-salary-and-employment-dues"
         },
         "headline": "Professional Salary and Employment Dues Recovery Service in India",
-        "description": "Reclaim unpaid wages, delayed salaries, Full & Final (F&F) settlements, gratuity, and wrongful termination dues legally in India. 3 progressive notices, 1 police complaint draft, fact-verified.",
+        "description": "Reclaim unpaid wages, delayed salaries, Full & Final (F&F) settlements, gratuity, and wrongful termination dues legally in India. 3 progressive notices, 1 police complaint draft, advocate-drafted.",
         "image": "https://www.legalrecovery.in/blog_money_recovery.png",
         "datePublished": "2026-05-27T00:00:00Z",
         "dateModified": "2026-05-27T00:00:00Z",
@@ -261,25 +261,7 @@ export default function SalaryRecoveryClient() {
           "price": "999",
           "availability": "https://schema.org/InStock",
           "priceValidUntil": "2027-12-31"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "48"
-        },
-        "review": reviews.map(rev => ({
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": rev.name
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": String(rev.rating),
-            "bestRating": "5"
-          },
-          "reviewBody": rev.review
-        }))
+        }
       }
     ]
   };
@@ -447,7 +429,7 @@ export default function SalaryRecoveryClient() {
                   Employment is a legally binding contract. When an employer delays salary or withholds your Full and Final settlement, they breach the contract. This also violates statutory Indian labour laws.
                 </p>
                 <p>
-                  Our <strong className="font-extrabold text-[#111827]">Salary and Employment Dues Recovery Service</strong> protects your workplace rights. Many companies rely on employees walking away due to the cost of regular litigation. We solve this through a swift, structured, fact-verified recovery process.
+                  Our <strong className="font-extrabold text-[#111827]">Salary and Employment Dues Recovery Service</strong> protects your workplace rights. Many companies rely on employees walking away due to the cost of regular litigation. We solve this through a swift, structured, advocate-drafted recovery process.
                 </p>
                 <blockquote>
                   <strong>Our Service Promise:</strong> We provide complete recovery support for a flat fee. We take <strong>zero commission</strong> on your recovered money. We draft, verify, and deliver firm legal notices directly to company leadership.
@@ -570,7 +552,7 @@ export default function SalaryRecoveryClient() {
                   Many lawyers charge hefty consultation fees and take percentages of your recovered money. We do not do that.
                 </p>
                 <p>
-                  We offer a complete, fact-verified salary recovery package for a flat fee of <strong className="font-extrabold text-[#111827]">₹999</strong>. You pay no commissions and face zero hidden charges.
+                  We offer a complete, advocate-drafted salary recovery package for a flat fee of <strong className="font-extrabold text-[#111827]">₹999</strong>. You pay no commissions and face zero hidden charges.
                 </p>
 
                 {/* Pixel-perfect reproduction of the home page unified pricing container */}
@@ -836,7 +818,7 @@ export default function SalaryRecoveryClient() {
               <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
               <h3 className="text-base font-extrabold mb-3 tracking-tight">Need Urgent Salary Recovery?</h3>
               <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                Get a fact-verified 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
+                Get an advocate-drafted 3-stage notice pipeline and a customized police complaint draft for a flat fee of ₹999.
               </p>
               <Link 
                 href="/contact" 

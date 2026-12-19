@@ -24,7 +24,7 @@ export default function MsoLcoCTA({ className = "" }: MsoLcoCTAProps) {
                 Track 1 · Single LCO / LFP Pilot Test
               </span>
               <h3 className="text-lg sm:text-xl font-bold text-white mb-2">
-                Test 1 Live Overdue Case Now (&#8377;{basePrice} &middot; Fact-Verified &middot; Email + WhatsApp + Speed Post RPAD)
+                Test 1 Live Overdue Case Now (&#8377;{basePrice} &middot; Advocate-Drafted &middot; Email + WhatsApp, Speed Post optional)
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
                 Enter your defaulting LCO or LFP details, Model Interconnection Agreement (MIA) reference, CAS/SMS STB serial counts, and unpaid subscription arrears in our online form. Our team verifies the facts and prepares a TRAI-compliant 21-day statutory demand and BNS s.316 hardware return notice ready for TDSAT or Commercial Court escalation.

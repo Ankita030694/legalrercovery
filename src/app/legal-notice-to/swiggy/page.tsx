@@ -1161,7 +1161,7 @@ export default function SwiggyRefundNoticePage() {
                   Regulatory Compliance
                 </span>
                 <p className="leading-relaxed">
-                  Notice drafted under Section 35 of the Consumer Protection Act, 2019 and fact-verified and served by our team. Valid for e-Jagriti filing.
+                  Notice drafted under Section 35 of the Consumer Protection Act, 2019 and advocate-drafted and served by our team. Valid for e-Jagriti filing.
                 </p>
                 <div className="pt-2 border-t border-slate-200 text-[11px] font-semibold text-slate-700">
                   <p>Related Consumer Hubs:</p>

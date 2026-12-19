@@ -218,7 +218,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       position: 2,
       name: "Serve Statutory Demand Notice under Contract Act s.73/74",
-      text: "Issue a comprehensive 15-day Fact-Verified Notice setting out actual vacancy projections, unamortized fit-out CapEx ledger, rent-free clawbacks, and brokerage loss.",
+      text: "Issue a comprehensive 15-day Advocate-Drafted Notice setting out actual vacancy projections, unamortized fit-out CapEx ledger, rent-free clawbacks, and brokerage loss.",
     },
     {
       "@type": "HowToStep",
@@ -882,7 +882,7 @@ export default function CommercialLeaseLockInBreachPage() {
                     </span>
                     <div className="space-y-1">
                       <p className="text-xs sm:text-sm font-bold text-slate-900">
-                        Issue a Tri-Channel Fact-Verified Demand Notice
+                        Issue a Tri-Channel Advocate-Drafted Demand Notice
                       </p>
                       <p className="text-xs text-slate-600 leading-relaxed">
                         Dispatch a 15-day formal Legal Notice settled by a commercial advocate on Advocates Act letterhead. The notice must specify: (1) accrued rent arrears and unpaid CAM, (2) unamortized CapEx schedule, (3) rent-free period clawback, (4) projected vacancy loss, and (5) interest at 18% p.a. Simultaneously deliver via registered Speed Post RPAD, email, and WhatsApp.

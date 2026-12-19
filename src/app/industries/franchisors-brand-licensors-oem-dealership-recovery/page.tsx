@@ -168,7 +168,7 @@ const IND_24_SPOKES: IndustrySpoke[] = [
     url: "/templates/franchisor-royalty-default-termination-signboard-takedown-notice",
     statute: "Commercial Courts Act s.2(1)(c)(ix) + Trade Marks Act s.135 + NI Act s.138",
     summary:
-      "Interactive fact-verified notice builder generating: (1) 15-Day Royalty Arrears & POS Audit Cure Notice, and (2) Formal Franchise Termination & 48-Hour Signboard De-Branding Notice.",
+      "Interactive advocate-drafted notice builder generating: (1) 15-Day Royalty Arrears & POS Audit Cure Notice, and (2) Formal Franchise Termination & 48-Hour Signboard De-Branding Notice.",
   },
 ];
 
@@ -258,7 +258,7 @@ const FAQS = [
   {
     question: "Can a franchisor send bulk legal notices across 20+ defaulting stores simultaneously?",
     answer:
-      "Yes. Through our Institutional Batch Recovery Desk, franchisors and OEMs can upload store ledger CSVs mapping store codes, unpaid royalties, commissary invoices, and bounced PDC details. Fact-verified statutory demand notices are dispatched simultaneously via Email, WhatsApp, and physical Speed Post RPAD across all target cities with centralized tracking.",
+      "Yes. Through our Institutional Batch Recovery Desk, franchisors and OEMs can upload store ledger CSVs mapping store codes, unpaid royalties, commissary invoices, and bounced PDC details. Advocate-drafted statutory demand notices are dispatched simultaneously via Email, WhatsApp, and physical Speed Post RPAD across all target cities with centralized tracking.",
   },
 ];
 

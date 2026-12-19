@@ -392,7 +392,7 @@ For and on behalf of ${state.hospitalName}
             Ready-to-Use RCM Interactive Workspace (P1 Archetype)
           </span>
           <p className="text-base sm:text-lg font-black tracking-tight text-white">
-            2-in-1 Healthcare Desk: Discharge Undertaking + 15-Day Fact-Verified Notice
+            2-in-1 Healthcare Desk: Discharge Undertaking + 15-Day Advocate-Drafted Notice
           </p>
         </div>
 

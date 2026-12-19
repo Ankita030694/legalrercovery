@@ -113,7 +113,7 @@ const PROBLEMS: ProblemTab[] = [
           "Verify the exact policy inception and renewal dates. If 3 years have elapsed, invoke Section 45(1) statutory bar which extinguishes all insurer repudiation rights.",
       },
       {
-        step: "Issue Fact-Verified Notice Demanding Full Sum Assured + Interest",
+        step: "Issue Advocate-Drafted Notice Demanding Full Sum Assured + Interest",
         description:
           "Serve legal notice to the insurer's corporate board demanding immediate disbursement of Sum Assured plus 9% to 12% statutory delayed interest.",
       },

@@ -11,7 +11,7 @@ interface SecurityDepositLetterNoticeCTAProps {
 }
 
 export default function SecurityDepositLetterNoticeCTA({
-  buttonText = "Serve Fact-Verified Legal Notice to Landlord",
+  buttonText = "Serve Advocate-Drafted Legal Notice to Landlord",
   className = "",
   variant = "primary",
 }: SecurityDepositLetterNoticeCTAProps) {

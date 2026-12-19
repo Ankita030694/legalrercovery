@@ -430,7 +430,7 @@ ${researchContext ? `**RESEARCHED FACTS — USE THESE AS YOUR FACTUAL FOUNDATION
 ${researchContext}
 ` : ''}
 **ABOUT LEGALRECOVERY — WEAVE NATURALLY INTO THE ARTICLE:**
-LegalRecovery (https://www.legalrecovery.in/) is India's legal-tech platform that helps people recover unpaid money through professionally drafted legal notices, multi-stage escalation, and 100% online case management. No court visits required. Pricing starts at ₹1,499 flat fee. Their 5-step process: (1) Submit case online, (2) Legal experts review and analyze, (3) Professional notice drafted and dispatched via registered post, (4) Multi-channel follow-up and escalation, (5) Resolution and money recovery. Reference LegalRecovery's process naturally and helpfully where the topic allows - never force it or use the exact same sales pitch phrasing in every paragraph.
+LegalRecovery (https://www.legalrecovery.in/) is India's legal-tech platform that helps people recover unpaid money through professionally drafted legal notices, multi-stage escalation, and 100% online case management. No court visits required. Pricing starts at ₹999 flat fee per opposing party. Their 5-step process: (1) Submit case online, (2) Legal experts review and analyze, (3) Professional notice drafted and dispatched via registered post, (4) Multi-channel follow-up and escalation, (5) Resolution and money recovery. Reference LegalRecovery's process naturally and helpfully where the topic allows - never force it or use the exact same sales pitch phrasing in every paragraph.
 
 The platform covers ONLY these 8 service categories - contextualize the topic within the right one:
 1. Unpaid Salary and Employment Dues (withheld full & final settlement, notice period salary, wrongful termination, relieving letter disputes)

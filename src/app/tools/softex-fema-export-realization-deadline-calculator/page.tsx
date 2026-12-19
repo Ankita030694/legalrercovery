@@ -67,7 +67,7 @@ const FAQS = [
   {
     question: "Why do AD Banks insist on an Advocate Legal Demand Notice before approving a write-off?",
     answer:
-      "Para C.22 and Para C.23 of the RBI Master Direction strictly require that an exporter must satisfy the AD Bank that all reasonable recovery efforts have been exhausted without success. AD Banks are audited by RBI and cannot accept self-declarations alone. Serving a Fact-verified cross-border legal demand notice—corroborated by Section 63 BSA electronic evidence certificates or international courier tracking dossiers—proves bona fide recovery attempts and provides the mandatory paper trail for EDPMS closure.",
+      "Para C.22 and Para C.23 of the RBI Master Direction strictly require that an exporter must satisfy the AD Bank that all reasonable recovery efforts have been exhausted without success. AD Banks are audited by RBI and cannot accept self-declarations alone. Serving an Advocate-drafted cross-border legal demand notice—corroborated by Section 63 BSA electronic evidence certificates or international courier tracking dossiers—proves bona fide recovery attempts and provides the mandatory paper trail for EDPMS closure.",
   },
   {
     question: "What happens when an unrealized export bill remains open in EDPMS past 9 months?",
@@ -606,7 +606,7 @@ export default function SoftexFemaExportRealizationDeadlineCalculatorPage() {
                         Statutory Verdict: 100% Eligible for AD-Bank Self Write-Off!
                       </p>
                       <p className="text-[11px] text-slate-600 mt-1">
-                        Because &rupee;43.80 Lakh is under the &rupee;1.20 Crore cap, the AD Bank can write off the entire bill and close EDPMS upon submission of fact-verified legal notice proof and CA compliance certificate.
+                        Because &rupee;43.80 Lakh is under the &rupee;1.20 Crore cap, the AD Bank can write off the entire bill and close EDPMS upon submission of advocate-drafted legal notice proof and CA compliance certificate.
                       </p>
                     </div>
                   </div>
@@ -746,7 +746,7 @@ export default function SoftexFemaExportRealizationDeadlineCalculatorPage() {
                       Legal Notice to International Client for Unpaid Invoices
                     </p>
                     <p className="text-[11px] text-slate-600 leading-relaxed">
-                      Fact-verified international legal notices citing cross-border contract law, arbitration clauses, and reciprocal enforcement.
+                      Advocate-drafted international legal notices citing cross-border contract law, arbitration clauses, and reciprocal enforcement.
                     </p>
                   </Link>
 

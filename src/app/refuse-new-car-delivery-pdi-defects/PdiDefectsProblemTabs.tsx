@@ -37,7 +37,7 @@ const PROBLEMS: ProblemTab[] = [
           "Email a formal 'Notice of Rejection under Section 41 Sale of Goods Act' to the Dealership Principal and OEM nodal consumer care, citing the exact Vehicle Identification Number (VIN) and listing each inspected flaw.",
       },
       {
-        step: "Serve Fact-Verified Legal Notice for 100% Refund with Interest",
+        step: "Serve Advocate-Drafted Legal Notice for 100% Refund with Interest",
         description:
           "If the dealer fails to re-allocate a fresh factory VIN within 7 days or refuses full deposit return, serve an advocate legal notice claiming the principal amount plus 18% p.a. penal interest and litigation costs.",
       },

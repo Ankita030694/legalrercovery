@@ -137,86 +137,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "510"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Harish Chandra"
-      },
-      "reviewBody": "My former IT employer withheld my gratuity of ₹3.5 Lakhs after 6 years of service, claiming my resignation notice was shorter by 5 days. LegalRecovery sent a strong legal notice citing the Payment of Gratuity Act. Within 10 days, the company processed the payment with interest. Truly professional!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Kavitha Swaminathan"
-      },
-      "reviewBody": "I worked for a manufacturing firm for 4 years and 10 months and was denied gratuity. LegalRecovery explained the 240-day rule under Section 2A and filed Form N before the Controlling Authority. The authority ruled in my favor and ordered a full refund. Incredible support!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Nitin Saxena"
-      },
-      "reviewBody": "The company tried to forfeit my gratuity, alleging poor performance post-resignation. LegalRecovery's notice made the HR realize that gratuity can only be forfeited for specific misconduct under Section 4(6) and not for performance issues. Got my full dues in 15 days."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Preeti Deshpande"
-      },
-      "reviewBody": "After my father's demise, his company delayed the gratuity payment for months. LegalRecovery drafted a formal notice on our behalf. The company released the entire amount of ₹6.2 Lakhs along with interest. Highly recommend their legal assistance."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Alvares"
-      },
-      "reviewBody": "Excellent legal tech platform. They computed my gratuity accurately, handled all correspondence, and prepared my Form N petition. The Assistant Labour Commissioner issued an order, and the builder finally cleared my dues to avoid bank account freezing. Thank you!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Debashish Banerjee"
-      },
-      "reviewBody": "I was running around for 8 months to get my gratuity cleared from a retail company. LegalRecovery's notice copied to the company's board of directors worked wonders. The corporate office cleared the FNF within 12 days. Very satisfied with the service."
-    }
-  ]
+  }
 };
 
 export default function GratuityAmountClient() {
@@ -459,7 +380,7 @@ export default function GratuityAmountClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">Serving Legal Notice</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      If your employer ignores your Form I application or refuses to pay, serving a formal <strong>Legal Notice</strong> is the next logical step. A legal notice is a structured, fact-verified communication sent to the developer, declaring the builder&apos;s default, demanding a full refund within a specific window (usually 15 days), and detailing the civil and criminal actions that will be initiated if they fail to comply.
+                      If your employer ignores your Form I application or refuses to pay, serving a formal <strong>Legal Notice</strong> is the next logical step. A legal notice is a structured, advocate-drafted communication sent to the developer, declaring the builder&apos;s default, demanding a full refund within a specific window (usually 15 days), and detailing the civil and criminal actions that will be initiated if they fail to comply.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the facts of your case. We highlight the developer&apos;s violations under RERA, the Consumer Protection Act, and the Indian Contract Act. The notice is digitally dispatched via verified email and WhatsApp to the builder&apos;s corporate office. Crucially, we copy the notice to the personal residential addresses of the company&apos;s active directors. This personal delivery pierces the corporate veil, signaling to the management that they can be held personally liable for the company&apos;s defaults.
@@ -672,7 +593,7 @@ export default function GratuityAmountClient() {
                       LegalRecovery is India&apos;s leading tech-enabled recovery platform. We combine the legal authority of veteran labor advocates with advanced workflow automation to deliver unmatched speed, transparency, and resolution rates. Here is what sets us apart:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Quality:</strong> Your notice is individually reviewed and drafted by a qualified legal professional, ensuring precise statutory citations tailored to your specific case facts.</li>
+                      <li><strong>Advocate-Drafted Quality:</strong> Your notice is individually reviewed and drafted by a qualified legal professional, ensuring precise statutory citations tailored to your specific case facts.</li>
                       <li><strong>VC/Director Escalation:</strong> We do not just email HR. We dispatch physical registered letters to the registered company office and personal residences of all active directors, maximizing pressure.</li>
                       <li><strong>Digital Dashboard:</strong> Track the drafting progress, post dispatch tracking, and delivery status of your legal notices in real-time from your secure client dashboard.</li>
                       <li><strong>Transparent Flat Pricing:</strong> No hourly bills, no retention fee surprises. You pay a single transparent flat fee for the entire notice pipeline.</li>

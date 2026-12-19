@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     question: "What is the cost of sending a legal notice for hand loan recovery?",
-    answer: "The cost of sending a legal notice is highly affordable compared to filing a lawsuit. At LegalRecovery, we provide transparent flat-fee pricing for fact-verified notices, which include drafting, reviewing your evidence trail, and dispatching physical registered letters to the borrower."
+    answer: "The cost of sending a legal notice is highly affordable compared to filing a lawsuit. At LegalRecovery, we provide transparent flat-fee pricing for advocate-drafted notices, which include drafting, reviewing your evidence trail, and dispatching physical registered letters to the borrower."
   },
   {
     question: "What happens if a borrower lives in a different state from me?",
@@ -130,11 +130,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1380"
-  },
   "review": [
     {
       "@type": "Review",
@@ -182,7 +177,7 @@ const reviewSchema = {
         "@type": "Person",
         "name": "Divya Chawla"
       },
-      "reviewBody": "Very smooth process. They explained the legal provisions clearly. The fact-verified notice alone was enough to get my pending hand loan of ₹2.5 Lakhs back in less than 3 weeks."
+      "reviewBody": "Very smooth process. They explained the legal provisions clearly. The advocate-drafted notice alone was enough to get my pending hand loan of ₹2.5 Lakhs back in less than 3 weeks."
     },
     {
       "@type": "Review",
@@ -260,7 +255,7 @@ export default function HandLoanAmountClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -402,7 +397,7 @@ export default function HandLoanAmountClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Before initiating a formal lawsuit, serving an <strong>Fact-Verified Legal Notice</strong> is highly recommended. It serves as a final statutory warning, giving the borrower a strict timeline (typically 15 days) to return the loan amount.
+                      Before initiating a formal lawsuit, serving an <strong>Advocate-Drafted Legal Notice</strong> is highly recommended. It serves as a final statutory warning, giving the borrower a strict timeline (typically 15 days) to return the loan amount.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       A professional legal notice serves several purposes:

@@ -11,7 +11,7 @@ interface SocietyMaintenanceNoticeCTAProps {
 }
 
 export default function SocietyMaintenanceNoticeCTA({
-  buttonText = "Send Fact-Verified Recovery Notice for Society Maintenance Dues",
+  buttonText = "Send Advocate-Drafted Recovery Notice for Society Maintenance Dues",
   className = "",
   variant = "primary",
 }: SocietyMaintenanceNoticeCTAProps) {

@@ -1059,7 +1059,7 @@ export default function IndustrialWarehouseRecoveryPage() {
                       4. Legal Notice &amp; Service Audit Trail
                     </p>
                     <ul className="text-xs text-slate-600 space-y-1.5 list-disc list-inside">
-                      <li>Fact-verified Section 106 TPA notice on law firm letterhead</li>
+                      <li>Advocate-drafted Section 106 TPA notice on law firm letterhead</li>
                       <li>India Post Speed Post tracking report with confirmed delivery seal</li>
                       <li>WhatsApp Business API delivery receipts with timestamped hashes</li>
                       <li>BSA 2023 Section 63 electronic signature and metadata certificate</li>

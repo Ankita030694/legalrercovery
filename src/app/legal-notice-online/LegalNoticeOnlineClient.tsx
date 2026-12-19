@@ -138,11 +138,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1040"
-  },
   "review": [
     {
       "@type": "Review",
@@ -202,7 +197,7 @@ const reviewSchema = {
         "@type": "Person",
         "name": "Tanmay Ghosh"
       },
-      "reviewBody": "As a freelancer, recovering unpaid retainer fees is stressful. The online notice system let me enter all my work and agreement details in the form. The team fact-verified everything, sent the notice, and the client settled."
+      "reviewBody": "As a freelancer, recovering unpaid retainer fees is stressful. The online notice system let me enter all my work and agreement details in the form. The team advocate-drafted everything, sent the notice, and the client settled."
     },
     {
       "@type": "Review",
@@ -264,7 +259,7 @@ export default function LegalNoticeOnlineClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">

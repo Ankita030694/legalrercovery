@@ -93,7 +93,7 @@ const PROBLEMS: AssuredProblemTab[] = [
       {
         step: "Serve Order 37 Summary Demand & Tax Default Notice",
         description:
-          "Serve a fact-verified legal notice demanding immediate disbursement of the admitted net arrears plus 18% interest, warning of an Order XXXVII CPC Summary Suit and Income Tax TDS prosecution reporting.",
+          "Serve an advocate-drafted legal notice demanding immediate disbursement of the admitted net arrears plus 18% interest, warning of an Order XXXVII CPC Summary Suit and Income Tax TDS prosecution reporting.",
       },
     ],
     statutoryRule: "Order XXXVII CPC + Section 18 Limitation Act + Sec 194A IT Act",
@@ -140,7 +140,7 @@ const PROBLEMS: AssuredProblemTab[] = [
           "Check whether the building and your specific commercial floor/unit exist in approved town-planning layouts and state RERA disclosures.",
       },
       {
-        step: "Serve Multi-Statutory Fact-Verified Demand Notice",
+        step: "Serve Multi-Statutory Advocate-Drafted Demand Notice",
         description:
           "Issue a notice invoking Contract Act Section 73/65, BUDS Act 2019 deposit-default provisions, and BNS Section 318/316 (where unlicensed/unapproved virtual spaces were sold dishonestly).",
       },

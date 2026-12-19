@@ -892,7 +892,7 @@ export default function UpiTransferProofOfLoanPage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      Upon receiving the fact-verified legal notice enclosing the Section 63 BSA certificate and realizing that a Summary Suit under Order 37 CPC would lead to an expedited decree and possible bank attachment, Vikrant consulted an advocate who advised him that his &quot;gift&quot; defense would fail under Section 25 of the Contract Act. On Day 9 following delivery of the legal notice, Vikrant contacted Ananya&apos;s counsel and executed a formal settlement agreement, transferring ₹1,50,000 immediately via IMPS and settling the balance ₹1,30,000 within 30 days.
+                      Upon receiving the advocate-drafted legal notice enclosing the Section 63 BSA certificate and realizing that a Summary Suit under Order 37 CPC would lead to an expedited decree and possible bank attachment, Vikrant consulted an advocate who advised him that his &quot;gift&quot; defense would fail under Section 25 of the Contract Act. On Day 9 following delivery of the legal notice, Vikrant contacted Ananya&apos;s counsel and executed a formal settlement agreement, transferring ₹1,50,000 immediately via IMPS and settling the balance ₹1,30,000 within 30 days.
                     </div>
                   </div>
                 </div>

@@ -168,7 +168,7 @@ const FAQS = [
   {
     question: "Cheque bounce hone par account closed ya signature mismatch aaye toh notice kaise bheje?",
     answer:
-      "Agar cheque 'Account Closed' ya 'Signature Differs' ki wajah se bounce ho gaya hai, toh turant 30 din ke andar ek statutory Section 138 fact-verified legal notice bhejna zaroori hai. Supreme Court ke Laxmi Dyechem aur NEPC Micon faislon ke mutabiq, drawer aisi chalaki se bachta nahi hai. LegalRecovery.in par hamari team facts verify karke Speed Post aur WhatsApp/Email se notice bhejti hai, jismein 15 din ka payment time diya jata hai.",
+      "Agar cheque 'Account Closed' ya 'Signature Differs' ki wajah se bounce ho gaya hai, toh turant 30 din ke andar ek statutory Section 138 advocate-drafted legal notice bhejna zaroori hai. Supreme Court ke Laxmi Dyechem aur NEPC Micon faislon ke mutabiq, drawer aisi chalaki se bachta nahi hai. LegalRecovery.in par hamari team facts verify karke Speed Post aur WhatsApp/Email se notice bhejti hai, jismein 15 din ka payment time diya jata hai.",
   },
 ];
 
@@ -936,7 +936,7 @@ export default function ChequeBounceReturnReasonsPage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome &amp; Recovery:</strong>
-                      Upon receiving the fact-verified legal notice detailing the 3-Judge Bench ruling in <em>Laxmi Dyechem</em> and facing imminent criminal prosecution under Section 138 with up to 2 years imprisonment and double cheque fine, the debtor&apos;s counsel initiated settlement discussions. On Day 14 of the statutory cure window, the debtor remitted the full principal amount of ₹4,50,000 via RTGS plus ₹25,000 toward drafting expenses and statutory interest, successfully avoiding a criminal complaint.
+                      Upon receiving the advocate-drafted legal notice detailing the 3-Judge Bench ruling in <em>Laxmi Dyechem</em> and facing imminent criminal prosecution under Section 138 with up to 2 years imprisonment and double cheque fine, the debtor&apos;s counsel initiated settlement discussions. On Day 14 of the statutory cure window, the debtor remitted the full principal amount of ₹4,50,000 via RTGS plus ₹25,000 toward drafting expenses and statutory interest, successfully avoiding a criminal complaint.
                     </div>
                   </div>
                 </div>

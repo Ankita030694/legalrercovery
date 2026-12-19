@@ -233,7 +233,7 @@ const FAQS = [
   {
     question: "How do agrochemical and seed companies defeat false 'crop failure' payment excuses?",
     answer:
-      "Serve a fact-verified statutory demand notice enclosing your batch-wise Certificate of Analysis, signed bilty/e-Way Bill, and dealer ledger. Put the dealer on formal notice that under the Seeds Act, 1966 and Insecticides Act, 1968, oral post-harvest complaints without a contemporaneous Government Agriculture Officer panchnama and notified lab report are legally inadmissible, while initiating NI Act s.138 action on bounced seasonal PDCs.",
+      "Serve an advocate-drafted statutory demand notice enclosing your batch-wise Certificate of Analysis, signed bilty/e-Way Bill, and dealer ledger. Put the dealer on formal notice that under the Seeds Act, 1966 and Insecticides Act, 1968, oral post-harvest complaints without a contemporaneous Government Agriculture Officer panchnama and notified lab report are legally inadmissible, while initiating NI Act s.138 action on bounced seasonal PDCs.",
   },
   {
     question: "Can a cold storage sell abandoned potato or chilli bags if the trader stops paying rent?",
@@ -263,7 +263,7 @@ const FAQS = [
   {
     question: "Can agro-input companies and cold storages send bulk seasonal notices via CSV upload?",
     answer:
-      "Yes. You can test 1 overdue dealer or cold-storage lot for ₹999, or upload 10 to 10,000+ seasonal ledgers via CSV in our Bulk Institutional Desk with bilingual English/Hindi notices dispatched simultaneously via Email, WhatsApp, and Speed Post RPAD.",
+      "Yes. You can test 1 overdue dealer or cold-storage lot for ₹999, or upload 10 to 10,000+ seasonal ledgers via CSV in our Bulk Institutional Desk with bilingual English/Hindi notices dispatched simultaneously via Email and WhatsApp (Speed Post RPAD optional).",
   },
 ];
 
@@ -481,7 +481,7 @@ export default function AgriColdStorageFoodProcessingHubPage() {
                   Downstream in the cold-chain and milling belts—Agra, Farrukhabad, Hooghly, Guntur, Deesa, Karnal, Akola, Latur, and Naya Bazar—the credit risk is equally acute. Cold-storage owners face empty-pocket defaults when potato or red chilli prices crash below accrued chamber rent, leaving chambers choked with rotting stock that cannot be sold informally without risking Consumer Court damages. Meanwhile, rice, dal, flour, and edible-oil millers operating on razor-thin 1% net margins lose truckloads to outstation mandi &ldquo;bust-out&rdquo; buyers, while poultry/aqua-feed makers battle viral mortality blame and HoReCa suppliers face overnight restaurant shutdowns.
                 </p>
                 <p>
-                  Urban SaaS debt-collection tools and generic consumer portals fail this sector completely because they ignore rural Speed Post RPAD service, Hindi/vernacular mandi documentation, statutory Seed/Insecticide laboratory sampling rules, and State Cold Storage auction procedures. LegalRecovery.in bridges this exact institutional gap—combining fact-verified statutory notices with bilingual batch CSV execution.
+                  Urban SaaS debt-collection tools and generic consumer portals fail this sector completely because they ignore rural Speed Post RPAD service, Hindi/vernacular mandi documentation, statutory Seed/Insecticide laboratory sampling rules, and State Cold Storage auction procedures. LegalRecovery.in bridges this exact institutional gap—combining advocate-drafted statutory notices with bilingual batch CSV execution.
                 </p>
               </div>
             </section>

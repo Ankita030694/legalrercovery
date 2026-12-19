@@ -24,7 +24,7 @@ export default function TataCliqNoticeCTA({
         <div className={`mt-5 pt-5 border-t border-slate-700/80 ${className}`}>
           <div className="flex items-baseline justify-between mb-3">
             <span className="text-xs uppercase tracking-wider text-slate-400 font-semibold">
-              Fact-Verified Notice Fee
+              Advocate-Drafted Notice Fee
             </span>
             <span className="text-2xl font-black text-white">
               ₹{basePrice}
@@ -41,7 +41,7 @@ export default function TataCliqNoticeCTA({
             {buttonText || `Draft Notice to Tata CLiQ — ₹${basePrice}`}
           </button>
           <div className="mt-3 flex items-center justify-center gap-2 text-[10px] text-slate-400">
-            <span>✓ Fact-Verified Notice</span>
+            <span>✓ Advocate-Drafted Notice</span>
             <span>•</span>
             <span>✓ 15-Day Cure Window</span>
           </div>

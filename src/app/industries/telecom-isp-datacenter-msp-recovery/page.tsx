@@ -263,7 +263,7 @@ const FAQS = [
   {
     question: "Can regional ISPs and MSOs send bulk legal notices to 100+ defaulting enterprise subscribers or LCOs?",
     answer:
-      "Yes. Using LegalRecovery.in's Bulk CSV Desk and Representees workspace, ISPs, data centers, CPaaS platforms, and MSOs can test 1 live notice at ₹999 first and then upload 10 to 10,000+ accounts mapped to Circuit IDs, Rack IDs, CPE MAC/serial numbers, and overdue ledgers for simultaneous Email, Business WhatsApp, and Speed Post RPAD dispatch.",
+      "Yes. Using LegalRecovery.in's Bulk CSV Desk and Representees workspace, ISPs, data centers, CPaaS platforms, and MSOs can test 1 live notice at ₹999 first and then upload 10 to 10,000+ accounts mapped to Circuit IDs, Rack IDs, CPE MAC/serial numbers, and overdue ledgers for simultaneous Email and Business WhatsApp (Speed Post RPAD optional) dispatch.",
   },
 ];
 
@@ -477,7 +477,7 @@ export default function TelecomIspDatacenterMspHubPage() {
                   Yet when an enterprise customer defaults on ₹5 Lakh to ₹3 Crore+ in recurring bills, technology creditors face a legal tightrope that generic recovery agencies fail to navigate. Abruptly wiping a tenant&rsquo;s hosted database or locking an MSP client&rsquo;s M365/DNS root admin credentials invites multi-crore counterclaims under <strong>Section 43 of the Information Technology Act, 2000</strong> and the <strong>DPDP Act, 2023</strong>. Conversely, filing an enterprise subscriber debt suit in <strong>TDSAT</strong>—or filing an MSO-vs-LCO set-top-box suit in a District Court—triggers automatic jurisdictional dismissal under <strong>Sections 14 and 15 of the TRAI Act, 1997</strong>.
                 </p>
                 <p>
-                  LegalRecovery.in replaces this operational paralysis with a specialized, statutory recovery engine. Our fact-verified notices separate physical hardware lien from hosted customer data, frame ILL/MPLS lock-in claims around documented unamortized CapEx under <strong>Contract Act Section 74</strong>, certify CDR/webhook delivery logs under <strong>BSA 2023 Section 63</strong>, and prosecute unreturned Cisco, Fortinet, Juniper, and MUX equipment under <strong>BNS Section 316</strong>.
+                  LegalRecovery.in replaces this operational paralysis with a specialized, statutory recovery engine. Our advocate-drafted notices separate physical hardware lien from hosted customer data, frame ILL/MPLS lock-in claims around documented unamortized CapEx under <strong>Contract Act Section 74</strong>, certify CDR/webhook delivery logs under <strong>BSA 2023 Section 63</strong>, and prosecute unreturned Cisco, Fortinet, Juniper, and MUX equipment under <strong>BNS Section 316</strong>.
                 </p>
               </div>
             </section>
@@ -707,7 +707,7 @@ export default function TelecomIspDatacenterMspHubPage() {
                 >
                   Representees Workspace
                 </Link>
-                , telecom CFOs and collections heads can test 1 live notice at ₹999 first and then onboard 10 to 10,000+ accounts mapped to Circuit IDs, Rack IDs, and CPE serial numbers with simultaneous Email, Business WhatsApp, and Speed Post RPAD tracking.
+                , telecom CFOs and collections heads can test 1 live notice at ₹999 first and then onboard 10 to 10,000+ accounts mapped to Circuit IDs, Rack IDs, and CPE serial numbers with simultaneous Email and Business WhatsApp (Speed Post RPAD optional) tracking.
               </p>
 
               <TelecomIspHubCTA />

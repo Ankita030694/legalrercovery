@@ -110,7 +110,7 @@ const FAQS = [
     question:
       "Can a courier company send 500 to 1,000+ legal notices in a single monthly batch via CSV?",
     answer:
-      "Yes. Enterprise courier aggregators and hyperlocal platforms routinely onboard 500 to 1,000+ negative-wallet accounts per month using a standardized CSV ledger feed (Seller Legal Name, GSTIN/PAN, Registered Address, Email, WhatsApp Number, Negative Wallet Principal, and AWB/Weight Audit Count). Each account receives an individualized, fact-verified statutory notice dispatched across Email, WhatsApp, and Speed Post RPAD.",
+      "Yes. Enterprise courier aggregators and hyperlocal platforms routinely onboard 500 to 1,000+ negative-wallet accounts per month using a standardized CSV ledger feed (Seller Legal Name, GSTIN/PAN, Registered Address, Email, WhatsApp Number, Negative Wallet Principal, and AWB/Weight Audit Count). Each account receives an individualized, advocate-drafted statutory notice dispatched across Email, WhatsApp, and Speed Post RPAD.",
   },
   {
     question:
@@ -185,7 +185,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       "position": 3,
       "name": "Dispatch Synchronized Batch Legal Notices (Email, WhatsApp & RPAD)",
-      "text": "Serve individualized fact-verified 15-day statutory demand notices in batches of 500 to 1,000+ accounts per month with direct wallet top-up payment links.",
+      "text": "Serve individualized advocate-drafted 15-day statutory demand notices in batches of 500 to 1,000+ accounts per month with direct wallet top-up payment links.",
     },
     {
       "@type": "HowToStep",
@@ -393,7 +393,7 @@ export default function CourierAggregatorNegativeWalletRecoveryPage() {
               </div>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
-                Automated email dunning and WhatsApp bot reminders recover barely 6%–8% of abandoned balances because merchants assume aggregators will not litigate sub-₹2 Lakh clickwrap balances. Replacing passive reminders with <strong>fact-verified statutory legal notices</strong>—backed by{" "}
+                Automated email dunning and WhatsApp bot reminders recover barely 6%–8% of abandoned balances because merchants assume aggregators will not litigate sub-₹2 Lakh clickwrap balances. Replacing passive reminders with <strong>advocate-drafted statutory legal notices</strong>—backed by{" "}
                 <Link
                   href="/recovery/unpaid-invoices"
                   className="text-[#DC2626] font-semibold underline hover:text-[#B91C1C]"
@@ -720,7 +720,7 @@ export default function CourierAggregatorNegativeWalletRecoveryPage() {
                 </div>
                 <div className="border border-slate-200 rounded-xl p-4 bg-slate-50">
                   <h3 className="text-sm font-extrabold text-slate-900 mb-1.5">
-                    Stage B: Fact-Verified Notice Generation
+                    Stage B: Advocate-Drafted Notice Generation
                   </h3>
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     Generate bespoke statutory notices citing IT Act s.10A clickwrap acceptance, exact AWB/RTO/volumetric ledger arrears, a 15-day cure window, and embedded UPI/NEFT wallet-recharge links.

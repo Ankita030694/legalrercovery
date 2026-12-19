@@ -67,7 +67,7 @@ const ROUTE_COMPARISON = [
     route: "Legal Demand Notice (Include GST Component)",
     routeTag: "Fastest First Strike",
     tagClass: "bg-red-50 text-[#DC2626] border-red-200",
-    cost: "₹999 – ₹3,500 (Advocate drafted + Email, WhatsApp & Speed Post RPAD)",
+    cost: "₹999 – ₹3,500 (Advocate drafted + Email & WhatsApp, Speed Post optional)",
     time: "7 – 21 days (15-day statutory cure window)",
     gstRecoverable:
       "Yes — 100% of Principal + deposited GST + accrued interest demanded directly from buyer",

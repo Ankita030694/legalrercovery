@@ -130,11 +130,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1745"
-  },
   "review": [
     {
       "@type": "Review",
@@ -259,7 +254,7 @@ export default function MediclaimReimbursementClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -482,7 +477,7 @@ export default function MediclaimReimbursementClient() {
                       <div className="p-6 bg-slate-50 rounded-2xl border border-slate-200">
                         <h3 className="text-lg font-bold text-slate-900 mb-2">1. The Statutory Legal Notice</h3>
                         <p className="text-sm text-slate-650 leading-relaxed mb-3">
-                          A fact-verified formal notice prepared by our team is served to the insurer's corporate office and GRO. The notice details the bank's/insurer's violation of IRDAI regulations, challenges the repudiation grounds with medical or billing evidence, and demands settlement of the claim with the statutory 2% interest penalty on the delay. The notice sets a 15-day deadline for resolution before escalating to court.
+                          An advocate-drafted formal notice prepared by our team is served to the insurer's corporate office and GRO. The notice details the bank's/insurer's violation of IRDAI regulations, challenges the repudiation grounds with medical or billing evidence, and demands settlement of the claim with the statutory 2% interest penalty on the delay. The notice sets a 15-day deadline for resolution before escalating to court.
                         </p>
                       </div>
                       
@@ -539,7 +534,7 @@ export default function MediclaimReimbursementClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Navigating the recovery process for mediclaim claims requires a combination of medical knowledge, understanding of policy terms, and regulatory expertise. Individual complaints are often delayed by insurer customer service, which may rely on standard template rejections. LegalRecovery provides structured legal support through our fact-verified notice process and dispute resolution support.
+                      Navigating the recovery process for mediclaim claims requires a combination of medical knowledge, understanding of policy terms, and regulatory expertise. Individual complaints are often delayed by insurer customer service, which may rely on standard template rejections. LegalRecovery provides structured legal support through our advocate-drafted notice process and dispute resolution support.
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
                       <div className="p-6 bg-slate-50 rounded-2xl border border-slate-200">

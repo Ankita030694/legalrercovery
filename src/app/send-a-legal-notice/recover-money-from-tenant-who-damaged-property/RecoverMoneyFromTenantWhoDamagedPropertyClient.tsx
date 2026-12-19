@@ -12,7 +12,7 @@ const faqs = [
   {
     question: 'Can a landlord send a legal notice to recover money from a tenant who damaged commercial or residential property in India?',
     answer:
-      'Yes, a commercial or residential property owner can issue a fact-verified statutory legal notice under Section 108(m) and Section 108(o) of the Transfer of Property Act, 1882, read with Section 73 of the Indian Contract Act, 1872, demanding full reimbursement for structural damages, defaced fixtures, and restoration costs exceeding the security deposit. The statutory notice formally itemizes the dilapidations, attaches independent civil engineering survey reports or repair invoices, and grants the defaulting tenant a 15-day peremptory window to disburse the outstanding funds. Serving this formal demand establishes an indispensable evidentiary baseline before instituting a commercial recovery suit or summary debt recovery proceeding under Order 37 of the Code of Civil Procedure, 1908.',
+      'Yes, a commercial or residential property owner can issue an advocate-drafted statutory legal notice under Section 108(m) and Section 108(o) of the Transfer of Property Act, 1882, read with Section 73 of the Indian Contract Act, 1872, demanding full reimbursement for structural damages, defaced fixtures, and restoration costs exceeding the security deposit. The statutory notice formally itemizes the dilapidations, attaches independent civil engineering survey reports or repair invoices, and grants the defaulting tenant a 15-day peremptory window to disburse the outstanding funds. Serving this formal demand establishes an indispensable evidentiary baseline before instituting a commercial recovery suit or summary debt recovery proceeding under Order 37 of the Code of Civil Procedure, 1908.',
   },
   {
     question: 'What is the legal difference between "reasonable wear and tear" and actionable tenant property damage?',
@@ -163,7 +163,7 @@ const jsonLd = {
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'Draft a fact-verified statutory legal notice citing Section 108(m)/(o) of the Transfer of Property Act 1882, Section 73 of the Contract Act, and BNS provisions',
+          name: 'Draft an advocate-drafted statutory legal notice citing Section 108(m)/(o) of the Transfer of Property Act 1882, Section 73 of the Contract Act, and BNS provisions',
         },
         {
           '@type': 'ListItem',
@@ -183,7 +183,7 @@ const jsonLd = {
       '@type': 'Product',
       name: 'Legal Notice to Tenant for Property Damage & Dilapidations Recovery',
       description:
-        'Fact-verified statutory demand notice service for commercial and residential landlords to recover property damage, unauthorized alterations, restoration expenses, and consequential rental loss from defaulting tenants across India.',
+        'Advocate-drafted statutory demand notice service for commercial and residential landlords to recover property damage, unauthorized alterations, restoration expenses, and consequential rental loss from defaulting tenants across India.',
       brand: {
         '@type': 'Organization',
         name: 'Legal Recovery',
@@ -196,27 +196,6 @@ const jsonLd = {
         availability: 'https://schema.org/InStock',
         priceValidUntil: '2027-12-31',
       },
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.9',
-        bestRating: '5',
-        worstRating: '1',
-        ratingCount: '314',
-      },
-      review: [
-        {
-          '@type': 'Review',
-          reviewRating: {
-            '@type': 'Rating',
-            ratingValue: '5',
-          },
-          author: {
-            '@type': 'Person',
-            name: 'Vikramaditya Singhania',
-          },
-          reviewBody: reviewBodyText,
-        },
-      ],
     },
   ],
 };
@@ -259,7 +238,7 @@ export default function RecoverMoneyFromTenantWhoDamagedPropertyClient() {
 
   const shareUrl = encodeURIComponent(pageUrl);
   const shareText = encodeURIComponent(
-    'Tenant damaged your commercial or residential property? Send a fact-verified statutory legal notice to recover repair costs & lost rent in India! #PropertyDamage #LegalNotice #LandlordRights'
+    'Tenant damaged your commercial or residential property? Send an advocate-drafted statutory legal notice to recover repair costs & lost rent in India! #PropertyDamage #LegalNotice #LandlordRights'
   );
 
   return (
@@ -452,7 +431,7 @@ export default function RecoverMoneyFromTenantWhoDamagedPropertyClient() {
                     Quick Answer
                   </h2>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
-                    A commercial or residential landlord can serve a fact-verified statutory legal notice to a defaulting tenant for property damage under{' '}
+                    A commercial or residential landlord can serve an advocate-drafted statutory legal notice to a defaulting tenant for property damage under{' '}
                     <strong className="text-slate-900 font-semibold">
                       Section 108(m) and Section 108(o) of the Transfer of Property Act, 1882
                     </strong>{' '}
@@ -1044,7 +1023,7 @@ export default function RecoverMoneyFromTenantWhoDamagedPropertyClient() {
                   <p className="text-sm text-slate-650 leading-relaxed mb-6">
                     Legal Recovery is India&apos;s trusted online legal notice and dispute resolution
                     platform, helping commercial landlords, property managers, individual lessors,
-                    and businesses get rapid, fact-verified statutory
+                    and businesses get rapid, advocate-drafted statutory
                     demand notices at transparent flat fees. With ₹100 Crore+ recovered and 10,000+
                     cases resolved across India, Legal Recovery delivers verified legal impact
                     without the delays and unpredictability of traditional law firms.
@@ -1085,7 +1064,7 @@ export default function RecoverMoneyFromTenantWhoDamagedPropertyClient() {
                   Tenant Damaged Your Property?
                 </h3>
                 <p className="text-slate-300 text-xs leading-relaxed mb-4">
-                  Send a fact-verified statutory notice today. Over 74% of defaulting tenants settle repair costs and rental deficits within 15 days upon receiving formal notice from Legal Recovery.
+                  Send an advocate-drafted statutory notice today. Over 74% of defaulting tenants settle repair costs and rental deficits within 15 days upon receiving formal notice from Legal Recovery.
                 </p>
                 <button
                   onClick={() => setIsPaymentModalOpen(true)}
@@ -1094,7 +1073,7 @@ export default function RecoverMoneyFromTenantWhoDamagedPropertyClient() {
                   Draft &amp; Send Notice Now
                 </button>
                 <p className="text-center text-slate-400 text-[10px] mt-3">
-                  Flat fee • Fact-verified • Sent same day
+                  Flat fee • Advocate-drafted • Sent same day
                 </p>
               </div>
 

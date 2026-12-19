@@ -131,7 +131,7 @@ export default function CloudResellerRecoveryPage() {
         "@type": "HowToStep",
         position: 4,
         name: "Advocate Statutory Demand Notice & Section 63 BSA Dossier",
-        text: "Serve a formal fact-verified legal demand notice demanding full principal, 3x RBI compound penal interest under MSMED Act Section 16, and warning of Order XXXVII summary litigation.",
+        text: "Serve a formal advocate-drafted legal demand notice demanding full principal, 3x RBI compound penal interest under MSMED Act Section 16, and warning of Order XXXVII summary litigation.",
       },
       {
         "@type": "HowToStep",
@@ -929,7 +929,7 @@ export default function CloudResellerRecoveryPage() {
                     CFO Recovery Outcome via Advocate Demand
                   </p>
                   <p className="text-xs text-emerald-800 leading-relaxed">
-                    By issuing an immediate Fact-Verified Notice asserting Order 37 summary debt and invoking the founder&apos;s personal guarantee, the reseller recovered ₹42,00,000 via upfront RTGS wire within 14 days, with the balance structured under a registered escrow charge against the startup&apos;s receivables.
+                    By issuing an immediate Advocate-Drafted Notice asserting Order 37 summary debt and invoking the founder&apos;s personal guarantee, the reseller recovered ₹42,00,000 via upfront RTGS wire within 14 days, with the balance structured under a registered escrow charge against the startup&apos;s receivables.
                   </p>
                 </div>
                 <div className="bg-red-50 border border-red-200 rounded-xl p-4">

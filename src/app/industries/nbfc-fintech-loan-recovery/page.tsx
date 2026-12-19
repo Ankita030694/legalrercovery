@@ -453,7 +453,7 @@ const FAQS = [
   },
   {
     question:
-      "How does a fact-verified bulk notice desk reduce RBI Ombudsman & SRO compliance risk compared to telecalling agencies?",
+      "How does an advocate-drafted bulk notice desk reduce RBI Ombudsman & SRO compliance risk compared to telecalling agencies?",
     answer:
       "Telecalling and field recovery agencies face strict RBI Outsourcing Directions, 8 AM–7 PM calling caps, privacy prohibitions, and reputational vicarious liability for unlicensed harassment. Dispatching statutory notices prepared on verified facts via logged Email, verified WhatsApp Business templates, and India Post Speed Post RPAD shifts communication strictly onto lawful statutory channels backed by Bharatiya Sakshya Adhiniyam, 2023 Section 63 digital hash certificates.",
   },
@@ -473,7 +473,7 @@ const FAQS = [
     question:
       "How can an NBFC validate LegalRecovery.in before uploading 5,000 CSV borrower rows?",
     answer:
-      "Our dual-track onboarding lets risk and legal teams pilot a single defaulted account for ₹999 using the live loan-recovery intake engine (capturing Disbursed Amount, Disbursement Date, As-On Date, UMRN, and bounce schedule). Once your team inspects the notice draft, BSA s.63 server certificate, and tri-channel Speed Post RPAD delivery receipt, you can onboard full multi-entity CSV buckets via the Representee Vault with zero mandatory SaaS lock-in.",
+      "Our dual-track onboarding lets risk and legal teams pilot a single defaulted account for ₹999 using the live loan-recovery intake engine (capturing Disbursed Amount, Disbursement Date, As-On Date, UMRN, and bounce schedule). Once your team inspects the notice draft, BSA s.63 server certificate, and delivery proof (Speed Post RPAD receipt if you add it), you can onboard full multi-entity CSV buckets via the Representee Vault with zero mandatory SaaS lock-in.",
   },
 ];
 

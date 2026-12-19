@@ -137,7 +137,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "MSME Dues Recovery Services",
   "image": "https://www.legalrecovery.in/og-msme-dues.png",
-  "description": "Fact-verified legal assistance for recovering outstanding B2B MSME dues, delayed payments, and MSEFC filing support.",
+  "description": "Advocate-drafted legal assistance for recovering outstanding B2B MSME dues, delayed payments, and MSEFC filing support.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -149,11 +149,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "620"
   },
   "review": [
     {
@@ -275,7 +270,7 @@ export default function MSMEDuesClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -438,7 +433,7 @@ export default function MSMEDuesClient() {
                       The recovery of unpaid MSME dues begins with a structured pre-litigation escalation strategy. This involves building a clear documentary record of the debt. Suppliers should compile all relevant records, including the contract, commercial invoices, packing lists, delivery challans, Udyam certificates, and buyer correspondence. A final demand email should be sent to the buyer's finance team and senior management, attaching a detailed statement of accounts and requesting a resolution within a specific timeframe.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If internal escalation is ignored, the next step is to serve a formal <strong>Fact-Verified Legal Notice</strong> citing the MSMED Act. A legal notice is a structured legal document sent to the buyer, setting out the facts of the transaction, detailing the payment default, calculating the compound interest due under Section 16, and warning of the civil, regulatory, and arbitration actions that will follow if they fail to comply. Serving a legal notice is a critical step, as it establishes your cause of action and forms part of the regulatory record for the MSEFC or courts.
+                      If internal escalation is ignored, the next step is to serve a formal <strong>Advocate-Drafted Legal Notice</strong> citing the MSMED Act. A legal notice is a structured legal document sent to the buyer, setting out the facts of the transaction, detailing the payment default, calculating the compound interest due under Section 16, and warning of the civil, regulatory, and arbitration actions that will follow if they fail to comply. Serving a legal notice is a critical step, as it establishes your cause of action and forms part of the regulatory record for the MSEFC or courts.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       At LegalRecovery, our team drafts custom notices tailored to the specific details of your MSME dispute. We do not use generic templates. Instead, we highlight the contract terms, the provisions of the MSMED Act, the 45-day payment limit, and the personal liability of the company's directors. We digitally dispatch the notice via verified email and WhatsApp to the company's registered corporate office, and send copies to the personal residential addresses of the directors. Piercing the corporate veil in this manner ensures that the directors are personally aware of the dispute, which often prompts the company's legal team to propose a settlement to protect their management from litigation.

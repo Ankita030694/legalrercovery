@@ -141,7 +141,7 @@ const reviewSchema = {
     "@type": "Brand",
     "name": "LegalRecovery"
   },
-  "description": "Fact-verified legal assistance for filing, tracking, and representing cases on the MSME Samadhan Portal (samadhaan.msme.gov.in) in India.",
+  "description": "Advocate-drafted legal assistance for filing, tracking, and representing cases on the MSME Samadhan Portal (samadhaan.msme.gov.in) in India.",
   "offers": {
     "@type": "Offer",
     "url": "https://www.legalrecovery.in/recovery/msme-samadhan",
@@ -149,11 +149,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "580"
   },
   "review": [
     {
@@ -275,7 +270,7 @@ export default function MSMESamadhaanClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -337,7 +332,7 @@ export default function MSMESamadhaanClient() {
                       The MSME Samadhan Portal, accessible at the official government website <strong>samadhaan.msme.gov.in</strong>, is a specialized digital platform launched by the Ministry of Micro, Small and Medium Enterprises (MSME) to facilitate B2B dispute resolution in India. Before the introduction of this portal, small business owners, manufacturers, and service vendors had to rely on traditional civil courts to recover outstanding debts. This was a process that could take years, draining the working capital and resources of the enterprise. The Samadhan portal was created to bridge this gap, acting as a digital gateway that allows micro and small enterprises (MSEs) to file claims online and seek relief under the delayed payment provisions of Chapter V of the MSMED Act, 2006.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      It is critical to distinguish the MSME Samadhan portal from other statutory dispute resolution platforms in India, such as the Real Estate Regulatory Authority (RERA) portal, the state Labour Commissioner's conciliation portals (like SAMADHAN for industrial disputes), or the Debt Recovery Tribunal (DRT) e-filing systems. RERA is designed to protect homebuyers from builder defaults, labor portals conciliate employment disputes, and DRT handles recovery suits by banks. The MSME Samadhan portal, by contrast, is a B2B commercial debt recovery system. It is designed specifically for registered micro and small suppliers to claim unpaid invoices from commercial buyers, including private limited companies, MNCs, and public sector undertakings (PSUs). It is a specialized, fact-verified digital system that tracks transactions, flags defaulting buyers, and coordinates with state-level facilitation councils.
+                      It is critical to distinguish the MSME Samadhan portal from other statutory dispute resolution platforms in India, such as the Real Estate Regulatory Authority (RERA) portal, the state Labour Commissioner's conciliation portals (like SAMADHAN for industrial disputes), or the Debt Recovery Tribunal (DRT) e-filing systems. RERA is designed to protect homebuyers from builder defaults, labor portals conciliate employment disputes, and DRT handles recovery suits by banks. The MSME Samadhan portal, by contrast, is a B2B commercial debt recovery system. It is designed specifically for registered micro and small suppliers to claim unpaid invoices from commercial buyers, including private limited companies, MNCs, and public sector undertakings (PSUs). It is a specialized, advocate-drafted digital system that tracks transactions, flags defaulting buyers, and coordinates with state-level facilitation councils.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       The digital system operates as a transparent monitoring database. Every application filed on the portal is visible on a public dashboard, displaying the names of defaulting buyers, the outstanding amounts, and the progress of the cases. This transparency acts as a powerful reputational check. Large corporate houses and listed companies are highly sensitive to having their names listed on a government portal for payment defaults, as it affects their ESG scores, credit ratings, and corporate standing. The portal links the supplier, the buyer, the regional Micro and Small Enterprise Facilitation Council (MSEFC), and the Ministry of MSME, ensuring administrative oversight. This integrated network helps speed up the process, allowing for faster tracking and resolution of cases.
@@ -433,7 +428,7 @@ export default function MSMESamadhaanClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">5. Advocate Notices &amp; Samadhan Strategy</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      A successful recovery strategy using the MSME Samadhan portal begins before the online application is filed, utilizing pre-litigation advocate notices to pressure the buyer. Many corporate buyers ignore standard email reminders or demand letters from small suppliers. However, receiving a formal <strong>Fact-Verified Legal Notice</strong> on a law firm's letterhead, outlining the details of a planned Samadhan portal filing, is far more effective. The notice cites Section 15 and 16 of the MSMED Act, warns of the 3x RBI compound interest penalty, and highlights the reputational impact of having the company's name listed on a public government database.
+                      A successful recovery strategy using the MSME Samadhan portal begins before the online application is filed, utilizing pre-litigation advocate notices to pressure the buyer. Many corporate buyers ignore standard email reminders or demand letters from small suppliers. However, receiving a formal <strong>Advocate-Drafted Legal Notice</strong> on a law firm's letterhead, outlining the details of a planned Samadhan portal filing, is far more effective. The notice cites Section 15 and 16 of the MSMED Act, warns of the 3x RBI compound interest penalty, and highlights the reputational impact of having the company's name listed on a public government database.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       The notice also emphasizes the tax consequences under Section 23 of the Act. Because interest paid on delayed MSME payments is <strong>not tax-deductible</strong>, buyers face a substantial financial penalty. Corporate legal departments are highly sensitive to this rule, and when they receive a notice outlining the tax implications, they often advise their management to settle the outstanding amount immediately during the notice period. The notice also warns of parallel legal actions, such as summary suits under Order 37 CPC, insolvency petitions under the IBC, or cheque bounce cases under Section 138 NI Act, raising the stakes for the buyer.

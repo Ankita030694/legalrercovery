@@ -3,7 +3,7 @@ import OnlineLegalNoticeClient from "./OnlineLegalNoticeClient";
 
 export const metadata: Metadata = {
   title: "Online Legal Notice Services in India: Process & Law",
-  description: "Online legal notice service in India: send a fact-verified notice by WhatsApp and email under Section 63 BSA, with optional Speed Post. Flat ₹999 fee.",
+  description: "Online legal notice service in India: send an advocate-drafted notice by WhatsApp and email under Section 63 BSA, with optional Speed Post. Flat ₹999 fee.",
   keywords: [
     "online legal notice",
     "send legal notice online",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Online Legal Notice Services in India: Process & Law",
-    description: "Online legal notice service in India: send a fact-verified notice by WhatsApp and email under Section 63 BSA, with optional Speed Post. Flat ₹999 fee.",
+    description: "Online legal notice service in India: send an advocate-drafted notice by WhatsApp and email under Section 63 BSA, with optional Speed Post. Flat ₹999 fee.",
     url: "https://www.legalrecovery.in/online-legal-notice",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Online Legal Notice Services in India: Process & Law",
-    description: "Online legal notice service in India: send a fact-verified notice by WhatsApp and email under Section 63 BSA, with optional Speed Post. Flat ₹999 fee.",
+    description: "Online legal notice service in India: send an advocate-drafted notice by WhatsApp and email under Section 63 BSA, with optional Speed Post. Flat ₹999 fee.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

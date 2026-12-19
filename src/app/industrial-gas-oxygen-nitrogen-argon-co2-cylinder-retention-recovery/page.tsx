@@ -221,7 +221,7 @@ const HOWTO_SCHEMA = {
       "@type": "HowToStep",
       position: 2,
       name: "Serve Dual PESO + BNS s.316 Recall Notice",
-      text: "Dispatch a tri-channel Fact-Verified Notice (RPAD, Email, WhatsApp) demanding 7-day cylinder return, daily rent, and unpaid gas bills—copying any suspected rogue refiller.",
+      text: "Dispatch a tri-channel Advocate-Drafted Notice (RPAD, Email, WhatsApp) demanding 7-day cylinder return, daily rent, and unpaid gas bills—copying any suspected rogue refiller.",
     },
     {
       "@type": "HowToStep",

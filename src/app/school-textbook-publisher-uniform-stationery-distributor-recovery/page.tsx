@@ -205,7 +205,7 @@ export default function SchoolPublisherRecoveryPage() {
         "@type": "HowToStep",
         position: 3,
         name: "Launch December–January Pre-Session Bulk Legal Notice Wave",
-        text: "Dispatch Fact-verified statutory notices to School Trustees, Principals, and Bookshops before February–March new-session booklists are finalized.",
+        text: "Dispatch Advocate-drafted statutory notices to School Trustees, Principals, and Bookshops before February–March new-session booklists are finalized.",
       },
       {
         "@type": "HowToStep",
@@ -910,7 +910,7 @@ export default function SchoolPublisherRecoveryPage() {
                   {
                     title: "Legal Notice Reply & Commercial Notice Format",
                     href: "/templates/legal-notice-reply-format",
-                    desc: "Inspect fact-verified statutory notice drafting structures and commercial rebuttal templates.",
+                    desc: "Inspect advocate-drafted statutory notice drafting structures and commercial rebuttal templates.",
                   },
                   {
                     title: "Section 80 CPC Notice to Government Bodies",

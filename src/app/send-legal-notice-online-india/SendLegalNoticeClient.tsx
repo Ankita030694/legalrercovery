@@ -172,24 +172,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "890"
-  },
-  "review": reviews.map(rev => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": String(rev.rating)
-    },
-    "author": {
-      "@type": "Person",
-      "name": rev.name
-    },
-    "reviewBody": rev.review
-  }))
+  }
 };
 
 export default function SendLegalNoticeClient() {
@@ -440,7 +423,7 @@ export default function SendLegalNoticeClient() {
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">6. Online vs. Offline Lawyer: Fees &amp; Proof of Delivery</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Sending your legal notice online gives you the same fact-verified notice as a visit to a lawyer&apos;s chamber. The difference is in how you pay, how long it takes and what proof of delivery you end up with:
+                      Sending your legal notice online gives you the same advocate-drafted notice as a visit to a lawyer&apos;s chamber. The difference is in how you pay, how long it takes and what proof of delivery you end up with:
                     </p>
                     <div className="overflow-x-auto">
                       <table className="w-full text-left border-collapse text-xs md:text-sm">

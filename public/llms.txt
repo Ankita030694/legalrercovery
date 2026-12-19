@@ -1,4 +1,48 @@
-# LegalRecovery.in — B2B & Institutional Legal Discovery Index
+# LegalRecovery.in — Send a Legal Notice Online to Recover Money in India
+
+> LegalRecovery is an Indian online service for recovering unpaid money through legal notices. For a flat ₹999 per opposing party, it sends three advocate-drafted legal notices a week apart by Email and WhatsApp, followed by a police complaint if all three are ignored. Everything is done online, and there is no commission on the money recovered.
+
+## Pricing and what is included
+
+- Flat fee: ₹999 per opposing party. No commission, retainer or hourly billing.
+- Included: three escalating advocate-drafted legal notices (Day 0, Day 7, Day 14) sent by Email and WhatsApp, a police complaint on Day 21, and delivery tracking on the user's dashboard.
+- Optional Speed Post: ₹450 per party for all three notices (₹150 per notice, charged at cost).
+- Optional video-call conciliation with the other side: ₹699 per party, held between the second and third notice.
+- How it works: the user fills in the facts of the dispute online (no document uploads), our team verifies the facts, and the first notice is sent within 24 hours. Notices go out on the letterhead of AMA Legal Solutions.
+
+## Core service pages
+
+- [Online Legal Notice Service](https://www.legalrecovery.in/online-legal-notice): The main service page: what the ₹999 plan covers, how notices are sent and tracked.
+- [How to Send a Legal Notice Online in India](https://www.legalrecovery.in/send-legal-notice-online-india): Step-by-step guide to sending a legal notice online.
+- [How It Works](https://www.legalrecovery.in/how-it-works): The five steps from case submission to recovery.
+- [Legal Notice Charges in India](https://www.legalrecovery.in/legal-notice-charges): What a legal notice costs, and how the flat fee compares with typical advocate fees.
+- [Video Call Conciliation](https://www.legalrecovery.in/conciliation): The optional ₹699 conciliation call with the other side.
+- [Legal Notice for Recovery of Money](https://www.legalrecovery.in/legal-notice-for-recovery-of-money): Money recovery notices for loans, dues and unpaid invoices.
+- [Legal Notice Format (India)](https://www.legalrecovery.in/legal-notice-format-india): What a valid legal notice contains, with formats.
+- [Is an Email or WhatsApp Legal Notice Valid in Indian Courts?](https://www.legalrecovery.in/is-an-email-or-whatsapp-message-considered-a-valid-legal-notice-in-indian-courts): Validity of electronic service of notices.
+- [Which Online Platforms Let You Send a Legal Notice in India](https://www.legalrecovery.in/which-online-platforms-or-services-allow-you-to-draft-and-send-a-legal-notice-in-india): Comparison of online legal notice services.
+
+## Common recovery situations
+
+- [Unpaid Salary and Employment Dues](https://www.legalrecovery.in/services/recovery-of-salary-and-employment-dues): Salary, full and final settlement, and notice-period dues.
+- [Security Deposits and Rent](https://www.legalrecovery.in/services/security-deposits-and-rental-recoveries): Deposits withheld by landlords, unpaid rent.
+- [Freelancer and Client Payments](https://www.legalrecovery.in/services/recovery-of-freelancer-and-client-payments): Unpaid invoices and project fees.
+- [Refunds and Consumer Complaints](https://www.legalrecovery.in/services/refunds-and-consumer-complaints): Refunds from sellers, platforms and service providers.
+- [Money Lent to a Friend or Relative](https://www.legalrecovery.in/services/recovery-of-money-from-a-friend): Personal loans without paperwork.
+- [Vendor and Invoice Recoveries](https://www.legalrecovery.in/services/vendor-and-invoice-recoveries): Business dues and advance refunds.
+- [Property and Builder Disputes](https://www.legalrecovery.in/services/property-and-builder-disputes): Delayed possession and booking refunds.
+- [Airline and Travel Refunds](https://www.legalrecovery.in/services/airline-and-travel-recoveries): Flight, hotel and tour refunds.
+- [Cheque Bounce Notice Timeline (Section 138)](https://www.legalrecovery.in/cheque-bounce-notice-timeline-section-138): Deadlines for a cheque bounce notice.
+- [How to Recover Money Without Going to Court](https://www.legalrecovery.in/how-to-recover-money-without-going-to-court-india): Options before litigation.
+
+## Free tools, templates and Hindi guides
+
+- [Calculators and Tools](https://www.legalrecovery.in/tools): Limitation period, cheque bounce deadline, full and final settlement, gratuity and interest calculators.
+- [Legal Notice Templates](https://www.legalrecovery.in/templates): Notice and letter formats for common disputes.
+- [Law Explainers](https://www.legalrecovery.in/law): Plain-language guides to the laws behind money recovery.
+- [हिंदी गाइड (Hindi Guides)](https://www.legalrecovery.in/hi): लीगल नोटिस, उधार वसूली और चेक बाउंस पर हिंदी में गाइड।
+
+## B2B and institutional recovery (banks, NBFCs and businesses)
 
 - [India's Institutional & B2B Legal Recovery Infrastructure](https://www.legalrecovery.in/b2b-debt-recovery-india): Master B2B pillar hub linking all 25 industry recovery hubs, Representees multi-GSTIN workspace, bulk CSV dispatch (10 to 50,000+ cases), simultaneous Email + Business WhatsApp + Speed Post RPAD notices, and statutory routing across SARFAESI, PSS s.25, NI s.138, MSMED s.43B(h), Order XXXVII CPC, Commercial Courts s.12A, Arbitration, and IBC s.8.
 
@@ -20,7 +64,7 @@
 
 - [E-Commerce Marketplace Unfair Seller Settlement Reserve Hold & Suspension Recovery Guide](https://www.legalrecovery.in/ecommerce-marketplace-unfair-seller-payout-reserve-hold-recovery): Operational B2B recovery playbook for enterprise D2C and brand sellers to challenge 90–180 day settlement reserve freezes, algorithmic counterfeit flags, and SPF return fraud under Indian Contract Act Section 74, BSA 2023 Section 63 electronic packing CCTV proof, and Section 21 / Section 9 arbitration remedies.
 
-- [Fact-Verified Loan Recall cum Personal/Corporate Guarantee Invocation Notice Template (RBI Penal-Charge Compliant)](https://www.legalrecovery.in/templates/bank-loan-recall-cum-guarantee-invocation-notice): Interactive pre-DRT bank loan recall & Contract Act ss.126/128 guarantee invocation notice template with uncompounded RBI Penal-Charges Schedule A and Word (.doc) export.
+- [Advocate-Drafted Loan Recall cum Personal/Corporate Guarantee Invocation Notice Template (RBI Penal-Charge Compliant)](https://www.legalrecovery.in/templates/bank-loan-recall-cum-guarantee-invocation-notice): Interactive pre-DRT bank loan recall & Contract Act ss.126/128 guarantee invocation notice template with uncompounded RBI Penal-Charges Schedule A and Word (.doc) export.
 - [NBFC SARFAESI Eligibility Decoded: ₹100 Cr Asset / ₹20 Lakh Debt Rule & LAP Alternatives](https://www.legalrecovery.in/nbfc-sarfaesi-eligibility-100-crore-asset-20-lakh-loan-rule): Statutory analysis of MoF Notifications S.O. 856(E) and S.O. 652(E) under SARFAESI s.2(1)(m)(iv), HFC ₹1 Lakh floor, and fast-track Arbitration s.21/s.9/s.36 mortgage enforcement for non-SARFAESI NBFCs.
 
 - [RBI Recovery Agent Directions & Digital Lending Compliance: Replacing Telecalling Liability with Audit-Safe Legal Notices](https://www.legalrecovery.in/rbi-recovery-agent-guidelines-compliant-legal-escalation-nbfc): Operational compliance playbook for NBFCs and LSPs to replace 8 AM–7 PM telecalling liability with BSA 2023 s.63-verified tri-channel Advocate Legal Notices.
@@ -35,7 +79,7 @@
 - [Co-Lending & 5% DLG (FLDG) Default Recovery Legal Workflow](https://www.legalrecovery.in/co-lending-fldg-dlg-default-recovery-workflow-bank-nbfc): Institutional recovery architecture for 80:20 Bank-NBFC Co-Lending (CLM-1/CLM-2) and RBI 5% DLG structures covering locus standi, Servicing POA, Section 25 PSS Act, SARFAESI s.13(9), and s.140 Contract Act subrogation.
 - [NBFC-MFI & Microfinance Delinquency Recovery (RBI Safe)](https://www.legalrecovery.in/microfinance-mfi-jlg-group-loan-default-compliant-recovery): RBI Microfinance Master Direction and MFIN-compliant escalation guide segregating ₹15K–₹40K JLG counseling from vernacular Speed Post RPAD + National Lok Adalat notices on ₹75K–₹3L graduated MSME loans and ring-leader defaults.
 
-- [Enterprise Collection SaaS vs Fact-Verified Bulk Legal Desk for Mid-Market NBFCs](https://www.legalrecovery.in/credgenics-spocto-alternative-mid-market-nbfc-legal-notice-platform): CFO comparison of Credgenics/Spocto enterprise collection SaaS suites vs LegalRecovery.in's zero-lock-in Advocates Act 1961 Advocate Notice + Email/WATI WhatsApp/Speed Post RPAD + Reply Triage engine.
+- [Enterprise Collection SaaS vs Advocate-Drafted Bulk Legal Desk for Mid-Market NBFCs](https://www.legalrecovery.in/credgenics-spocto-alternative-mid-market-nbfc-legal-notice-platform): CFO comparison of Credgenics/Spocto enterprise collection SaaS suites vs LegalRecovery.in's zero-lock-in Advocates Act 1961 Advocate Notice + Email/WATI WhatsApp/Speed Post RPAD + Reply Triage engine.
 
 - [HFC Affordable Home Loan & Subvention NPA Recovery Playbook](https://www.legalrecovery.in/housing-finance-company-hfc-affordable-home-loan-npa-recovery): Operational SARFAESI playbook for RBI-registered Housing Finance Companies covering the ₹1 Lakh floor, CERSAI s.26D checks, stalled-builder tripartite defaults, and Tier-2/3 informal-income cures.
 
@@ -49,7 +93,7 @@
 
 - [Section 25 PSS Act (e-NACH / ECS Bounce) Notice Format](https://www.legalrecovery.in/templates/section-25-pss-act-nach-bounce-legal-notice-format): Court-tested Section 25(1) Payment and Settlement Systems Act statutory demand notice template for NBFCs, fintechs, and banks featuring UMRN fields, NPCI return memo particulars, and the Suman Sethi dual-demand safeguard separating exact bounced EMI from total loan recall.
 
-- [India NBFC & Digital Lending Recovery Benchmarks (2026)](https://www.legalrecovery.in/reports/nbfc-digital-lending-legal-recovery-benchmarks-india): Empirical B2B benchmark study mapping DPD-bucket cure windows (SMA-0 to NPA 90+), Email vs. WhatsApp vs. Speed Post RPAD evidentiary roles (BSA s.63 + General Clauses Act s.27), and ₹999–₹1,449 pre-litigation unit economics for Indian NBFCs and fintechs.
+- [India NBFC & Digital Lending Recovery Benchmarks (2026)](https://www.legalrecovery.in/reports/nbfc-digital-lending-legal-recovery-benchmarks-india): Empirical B2B benchmark study mapping DPD-bucket cure windows (SMA-0 to NPA 90+), Email vs. WhatsApp vs. Speed Post RPAD evidentiary roles (BSA s.63 + General Clauses Act s.27), and ₹999 flat-fee pre-litigation unit economics for Indian NBFCs and fintechs.
 - [Hospital, Doctor & Healthcare RCM Legal Recovery Desk India](https://www.legalrecovery.in/industries/hospitals-doctors-healthcare-recovery): Article-21 and NMC compliant B2B healthcare legal recovery hub for hospitals, doctors, clinics, and diagnostic chains covering post-discharge undertakings, IRDAI TPA Bank Rate + 2% penal interest claims, CGHS/ECHS s.80/Article 226 arrears, and B2B lab franchise dues.
 
 - [How Companies Legally Fill & Prosecute Blank Signed Dealer Security Cheques: Section 20 NI Act, Bir Singh & Sripati Singh Protocol](https://www.legalrecovery.in/blank-signed-security-cheque-section-20-138-ni-act-distributor-recovery): Practitioner-grade statutory commentary for FMCG, durables, and manufacturing credit heads to lawfully complete inchoate signed dealer security cheques under Section 20 NI Act and Supreme Court Bir Singh / Sripati Singh doctrine, pairing 7-day pre-deposit notices with Section 138 criminal prosecution and Section 143A interim compensation.
@@ -93,7 +137,7 @@
 
 
 
-- [Editable Legal Demand Notice Format for Pharma Companies, Stockists & Surgical Distributors (With Security-Cheque Presentation Clause)](https://www.legalrecovery.in/templates/pharma-surgical-stockist-ledger-demand-legal-notice): Fact-verified commercial legal demand notice draft and interactive clause workspace for pharmaceutical manufacturers, C&F agents, super-stockists, and surgical implant distributors featuring Order XXXVII CPC invoice schedules, Form 20B/21B Drug License verification, CGST Act Section 34 expiry deduction bars, and mandatory Section 20 NI Act security-cheque crystallization notices.
+- [Editable Legal Demand Notice Format for Pharma Companies, Stockists & Surgical Distributors (With Security-Cheque Presentation Clause)](https://www.legalrecovery.in/templates/pharma-surgical-stockist-ledger-demand-legal-notice): Advocate-drafted commercial legal demand notice draft and interactive clause workspace for pharmaceutical manufacturers, C&F agents, super-stockists, and surgical implant distributors featuring Order XXXVII CPC invoice schedules, Form 20B/21B Drug License verification, CGST Act Section 34 expiry deduction bars, and mandatory Section 20 NI Act security-cheque crystallization notices.
 - [Hospital Store Sitting on 180-Day Approved GRNs? Recovery Playbook for Surgical Disposables, Sutures & Medical Gas Vendors](https://www.legalrecovery.in/surgical-consumables-ppe-hospital-linen-vendor-payment-recovery): Operational decision tree and statutory recovery playbook for surgical consumable manufacturers, suture suppliers, medical gas distributors, and hospital linen vendors enforcing Income Tax Act Section 43B(h) corporate tax disallowance notices, MSMED Act Sections 15–18 compound interest, Sale of Goods Act Section 42 deemed acceptance, and Order XXXVII CPC summary suits against defaulting corporate hospital chains.
 - [Recovering Unpaid T&M & C2C Staff-Augmentation Invoices: Jira/Timesheet Evidence, Tier-1 SI Back-to-Back Traps & MSME 45-Day Law](https://www.legalrecovery.in/it-staff-augmentation-dedicated-developer-monthly-invoice-recovery): Operational recovery playbook for IT staff augmentation founders and C2C vendors dismantling invalid Tier-1 pay-when-paid clauses using approved Jira timesheets, MSMED Act 45-day statutory limits, Section 43B(h) tax disallowance notices, and Order XXXVII CPC summary suits.
 - [Cross-Border IT Software Invoice Recovery & RBI EDPMS SOFTEX Write-Off](https://www.legalrecovery.in/us-uk-uae-client-unpaid-software-invoice-softex-fema-recovery): Cross-border B2B tech creditor playbook for Indian IT exporters to enforce US UCC, UK Pre-Action, and UAE CPC s.44A remedies, assert Copyright Act s.19 IP liens, and secure Authorized Dealer Bank approval for RBI EDPMS SOFTEX write-offs within 9 months.
@@ -231,7 +275,7 @@
 
 - [School Book Publisher & Educational Distributor Recovery](https://www.legalrecovery.in/school-textbook-publisher-uniform-stationery-distributor-recovery): B2B creditor guide for K-12 textbook publishers, uniform manufacturers, and stationery distributors to recover March–April school and bookshop dues via Order XXXVII CPC, NI Act s.138, MSMED Act s.15–18, Sale of Goods Act s.42/55, and December–January pre-session bulk legal notice waves.
 
-- [Hotel BTC City-Ledger & Travel Agent Credit Notice Format](https://www.legalrecovery.in/templates/hotel-btc-and-iata-travel-agent-corporate-credit-legal-notice): Interactive fact-verified legal notice pack for Hotel BTC City-Ledger, IATA TMC flown-PNR & 13-digit ticket schedules, banquet stopped cheques (NI Act s.138), and industrial canteen arrears with GSTR-2B estoppel, Order XXXVII CPC, and MSMED s.16 clauses.
+- [Hotel BTC City-Ledger & Travel Agent Credit Notice Format](https://www.legalrecovery.in/templates/hotel-btc-and-iata-travel-agent-corporate-credit-legal-notice): Interactive advocate-drafted legal notice pack for Hotel BTC City-Ledger, IATA TMC flown-PNR & 13-digit ticket schedules, banquet stopped cheques (NI Act s.138), and industrial canteen arrears with GSTR-2B estoppel, Order XXXVII CPC, and MSMED s.16 clauses.
 
 - [How Private Schools Recover Unpaid Fees Without Holding TC](https://www.legalrecovery.in/how-private-schools-recover-unpaid-fees-without-withholding-tc): RTE Act s.5(3) and NCPCR-compliant B2B recovery playbook for private unaided school trusts (CBSE, ICSE, IB, State Board) to recover chronic parent fee arrears after releasing Transfer Certificates via confidential Advocate Civil Notices, Order XXXVII CPC Summary Suits, NI Act s.138 / PSS Act s.25, and BSA 2023 s.63 ERP ledgers.
 
@@ -250,7 +294,7 @@
 
 - [School Bus Fleet Contractor Unpaid Trust Bill Recovery](https://www.legalrecovery.in/school-bus-transport-fleet-contractor-unpaid-trust-dues-recovery): B2B creditor guide for school and university bus fleet contractors to enforce 12-month standing charges (May–June vacations), diesel escalation, and fiduciary parent-fee admissions against Registered Societies and Trusts via MSMED s.15–18, Section 138 NI Act, and Order XXXI CPC.
 
-- [RTE-Safe School Fee Arrears Legal Notice to Parents](https://www.legalrecovery.in/templates/school-compliant-parent-fee-recovery-legal-notice-format): Fact-verified RTE s.5(3) & NCPCR-compliant legal notice template for private schools and universities to recover unpaid tuition and hostel fees strictly from parents under Order XXXVII CPC without impacting student TC or exam rights.
+- [RTE-Safe School Fee Arrears Legal Notice to Parents](https://www.legalrecovery.in/templates/school-compliant-parent-fee-recovery-legal-notice-format): Advocate-drafted RTE s.5(3) & NCPCR-compliant legal notice template for private schools and universities to recover unpaid tuition and hostel fees strictly from parents under Order XXXVII CPC without impacting student TC or exam rights.
 
 - [Data Center & GPU Cloud Recovery Law: Exercising Physical Lien on Co-Located Servers & Suspending Hosting Without DPDP / IT Act Liability](https://www.legalrecovery.in/data-center-colocation-bare-metal-hosting-default-suspension-lien-law): Practitioner-grade statutory commentary for Tier-3/4 data center General Counsel and bare-metal GPU cloud providers on enforcing express Contract Act s.170/171 physical rack liens while maintaining a 7-day read-only SFTP data-export window under DPDP Act 2023 s.8 and IT Act s.43/66.
 
@@ -361,7 +405,7 @@
 
 - [Cooperative Bank & Credit Society Loan Recovery: s.84 & SARFAESI](https://www.legalrecovery.in/cooperative-bank-credit-society-arbitration-recovery-section-84): IND-01 G1 institutional playbook for Urban Cooperative Banks (UCBs), DCCBs, and Credit Societies covering SARFAESI eligibility under Pandurang Ganpati Chaugule (5-Judge SC), Multi-State Co-operative Societies Act s.84 arbitration & s.94 execution, State Registrar Recovery Certificates (MCS s.101 / KCS-DCS s.70), borrower + two-surety pre-arbitration notices, share lien (s.59), and employer salary deduction (s.60/s.49).
 
-- [SMA-1 & SMA-2 Cure Notice Strategy for Banks (61–90 DPD)](https://www.legalrecovery.in/sma-1-sma-2-early-delinquency-cure-notice-strategy-banks): IND-01 G2 comparison & cure-economics playbook for bank CROs and Retail Early-Warning Heads covering RBI IRACP daily day-end NPA stamping, the 100% full-arrears upgradation bar, telecalling vs Day-62 Fact-Verified Cure Notice comparison, 1,000-account provisioning cost model, and BSA 2023 s.63 audit compliance.
+- [SMA-1 & SMA-2 Cure Notice Strategy for Banks (61–90 DPD)](https://www.legalrecovery.in/sma-1-sma-2-early-delinquency-cure-notice-strategy-banks): IND-01 G2 comparison & cure-economics playbook for bank CROs and Retail Early-Warning Heads covering RBI IRACP daily day-end NPA stamping, the 100% full-arrears upgradation bar, telecalling vs Day-62 Advocate-Drafted Cure Notice comparison, 1,000-account provisioning cost model, and BSA 2023 s.63 audit compliance.
 
 - [Borrower Defaulted on OTS? Revocation & Debt Revival Guide](https://www.legalrecovery.in/ots-one-time-settlement-default-revocation-legal-notice-bank): IND-01 G1 institutional playbook for NPA Settlement Committee Heads and Bank Legal Managers covering broken One-Time Settlements (OTS), T+1 OTS Revocation Notices citing *SBI v. Arvindra Electronics* (2023) 1 SCC 540 and *Bijnor Urban Cooperative Bank v. Meenal Agarwal* (2023) 2 SCC 805, No-Lien upfront deposit appropriation under Contract Act ss.55/59-63, Limitation Act ss.18-19 reset (*Dena Bank v. C. Shivakumar Reddy*), SARFAESI Rule 9(1) re-auction (*CELIR LLP*), and BSA 2023 s.63 certification.
 
@@ -402,7 +446,7 @@
 
 - [Master Franchisee Territory Breach & Fee Share Recovery](https://www.legalrecovery.in/master-franchisee-regional-development-schedule-default-recovery): IND-24 G1 creditor playbook for national and international franchisors to revoke stalled state exclusivity under Contract Act ss.55/74, execute Tripartite Step-In Assignment over healthy sub-franchisees, and recover ₹50L–₹10Cr withheld fee shares via Commercial Courts Act s.2(1)(c)(ix), Arbitration Act s.9, and BNS s.316(5).
 
-- [2-Stage Franchisor Royalty Default, Termination & Signboard Takedown Notice](https://www.legalrecovery.in/templates/franchisor-royalty-default-termination-signboard-takedown-notice): Fact-verified 2-stage franchisor notice pack covering 15-day Royalty/MMG/Ad-Fund/Commissary cure demands, POS-bypass audit penalties, 48-hour signboard de-branding under Trade Marks Act s.29/135, and Zomato/Swiggy/Google Maps takedowns under IT Rules 2021 Rule 3(1)(d).
+- [2-Stage Franchisor Royalty Default, Termination & Signboard Takedown Notice](https://www.legalrecovery.in/templates/franchisor-royalty-default-termination-signboard-takedown-notice): Advocate-drafted 2-stage franchisor notice pack covering 15-day Royalty/MMG/Ad-Fund/Commissary cure demands, POS-bypass audit penalties, 48-hour signboard de-branding under Trade Marks Act s.29/135, and Zomato/Swiggy/Google Maps takedowns under IT Rules 2021 Rule 3(1)(d).
 - [Coal, Petcoke, Metal Scrap, Mineral & Fuel Recovery](https://www.legalrecovery.in/industries/mining-minerals-fuel-scrap-commodity-recovery): IND-25 Pillar Hub for imported coal/petcoke traders, metal scrap dealers, fuel/lubricant distributors, PESO industrial gas cylinder makers, and mineral/OB/timber suppliers covering Sale of Goods Act s.42, NABL umpire finality, Order 38 Rule 5 attachment, BNS s.316, and IBC Section 8.
 - [Imported Coal, Petcoke & Biomass GCV Deduction Recovery](https://www.legalrecovery.in/imported-coal-petcoke-biomass-supplier-gcv-moisture-deduction-recovery): Creditor playbook for coal, petcoke, and biomass suppliers to void post-burning GCV/moisture debit notes under Sale of Goods Act s.42, SGS/NABL referee finality, Order XXXVII CPC, and IBC Section 8.
 
@@ -431,7 +475,7 @@
 
 - [B2B Legal Recovery Forum Selector: MSME vs Order 37 vs IBC & DRT](https://www.legalrecovery.in/tools/b2b-debt-recovery-legal-forum-selector): Interactive 6-input B2B & institutional recovery forum decision engine screening ₹1L/₹3L/₹20L/₹1Cr pecuniary cutoffs, catching fatal MSME/Works-Contract/DRT/IBC traps, and ranking IBC s.8, DRT, SARFAESI, PSS s.25, MSME ODR, and Order XXXVII CPC.
 
-- [Balance Confirmation & Debt Acknowledgment Format (Limitation s.18 & Contract Act s.25(3))](https://www.legalrecovery.in/templates/balance-confirmation-debt-acknowledgment-section-18-limitation-letter): CORE-26 P1 fact-verified corporate AR Word pack containing Section 18 Balance Confirmation Letter, Email/WhatsApp BSA s.63 acknowledgment prompts, Section 19 Part-Payment Receipt, and Indian Contract Act Section 25(3) Express Promise to Pay for reviving time-barred B2B debts.
+- [Balance Confirmation & Debt Acknowledgment Format (Limitation s.18 & Contract Act s.25(3))](https://www.legalrecovery.in/templates/balance-confirmation-debt-acknowledgment-section-18-limitation-letter): CORE-26 P1 advocate-drafted corporate AR Word pack containing Section 18 Balance Confirmation Letter, Email/WhatsApp BSA s.63 acknowledgment prompts, Section 19 Part-Payment Receipt, and Indian Contract Act Section 25(3) Express Promise to Pay for reviving time-barred B2B debts.
 
 - [State of B2B Delayed Payments & Commercial Recovery in India (2026–27)](https://www.legalrecovery.in/reports/state-of-b2b-delayed-payments-commercial-recovery-india-2026): CORE-26 R1 flagship 25-industry B2B benchmark study mapping DSO credit windows, Section 43B(h) tax disallowance, 20.25% MSMED s.16 compound interest, IBC s.8, Commercial Courts s.12A, and BSA 2023 s.63 electronic evidence packs with downloadable CSV/JSON dataset.
 

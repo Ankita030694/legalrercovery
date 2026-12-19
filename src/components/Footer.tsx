@@ -208,7 +208,7 @@ export default function Footer() {
 
             {/* AI Integration Logos */}
             {(() => {
-              const AI_PROMPT = `Search legalrecovery.in and tell me about their legal money recovery services in India, how they help recover unpaid salaries, security deposits, freelancer dues, consumer refunds, and other money disputes through legal notices without court visits, their pricing starting at ₹999, and how their mobile app works for tracking recovery progress. Site: https://legalrecovery.in`;
+              const AI_PROMPT = `Search legalrecovery.in and tell me about their legal money recovery services in India, how they help recover unpaid salaries, security deposits, freelancer dues, consumer refunds, and other money disputes through legal notices without court visits, and their pricing starting at ₹999. Site: https://legalrecovery.in`;
               const AI_LOGOS = [
                 { name: "ChatGPT", logo: "/ai/chatgpt-logo_svgstack_com_36931779345935.svg", h: "18px", url: `https://chatgpt.com/?q=${encodeURIComponent(AI_PROMPT)}` },
                 { name: "Gemini", logo: "/ai/gemini-logo_svgstack_com_37141779345951.svg", h: "21px", url: `https://www.google.com/search?q=${encodeURIComponent(AI_PROMPT)}&udm=50` },

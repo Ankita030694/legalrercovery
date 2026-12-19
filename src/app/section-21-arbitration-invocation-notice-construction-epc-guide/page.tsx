@@ -968,7 +968,7 @@ export default function Section21ArbitrationNoticeGuidePage() {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-slate-900 tracking-tight mb-4">
-                  The 8-Part Anatomy of a Fact-Verified Section 21 Notice
+                  The 8-Part Anatomy of an Advocate-Drafted Section 21 Notice
                 </h2>
                 <p className="text-slate-700 text-sm sm:text-base leading-relaxed mb-6">
                   To ensure complete immunity against Section 11 preliminary challenges, an institutional Section 21 notice must adhere to an 8-part architectural structure:
@@ -1073,7 +1073,7 @@ export default function Section21ArbitrationNoticeGuidePage() {
                 </div>
 
                 <p className="text-slate-700 text-sm sm:text-base leading-relaxed mt-6">
-                  If you have received an adverse legal notice from an employer threatening termination or liquidated damages, adapt our fact-verified{" "}
+                  If you have received an adverse legal notice from an employer threatening termination or liquidated damages, adapt our advocate-drafted{" "}
                   <Link
                     href="/templates/legal-notice-reply-format"
                     className="text-[#DC2626] font-semibold hover:underline"

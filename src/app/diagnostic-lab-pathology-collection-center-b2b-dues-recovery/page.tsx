@@ -966,7 +966,7 @@ export default function DiagnosticLabRecoveryPage() {
                 Deploy B2B Diagnostic Lab Recovery: ₹999 Test or Multi-Center CSV
               </h2>
               <p className="text-slate-600 text-xs sm:text-sm mb-6 leading-relaxed">
-                Whether you need to enforce a legal notice on a single defaulting collection center or onboard 50+ aged nursing home outsource accounts, LegalRecovery provides fact-verified, tri-channel legal enforcement:
+                Whether you need to enforce a legal notice on a single defaulting collection center or onboard 50+ aged nursing home outsource accounts, LegalRecovery provides advocate-drafted, tri-channel legal enforcement:
               </p>
 
               <DiagnosticLabRecoveryCTA />

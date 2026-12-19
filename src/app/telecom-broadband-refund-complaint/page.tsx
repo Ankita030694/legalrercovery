@@ -534,7 +534,7 @@ export default function TelecomBroadbandRefundPage() {
               {/* Mid-Page Notice CTA */}
               <TelecomNoticeCTA
                 variant="primary"
-                buttonText="Draft Fact-Verified Notice to Telecom Provider"
+                buttonText="Draft Advocate-Drafted Notice to Telecom Provider"
               />
 
               {/* Deep-Dive H2 per Route: Route 3 */}

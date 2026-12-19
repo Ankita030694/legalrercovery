@@ -119,7 +119,7 @@ const SME_SCENARIOS: SmeScenario[] = [
       {
         step: "Wave-1: Batch CSV Ingestion & Tri-Channel Dispatch",
         detail:
-          "Upload defaulted SME loan master data (sanction date, disbursedAmount, e-NACH bounce date, guarantor details) to dispatch fact-verified Section 25 + Loan Recall notices via Email, WhatsApp, and Speed Post RPAD.",
+          "Upload defaulted SME loan master data (sanction date, disbursedAmount, e-NACH bounce date, guarantor details) to dispatch advocate-drafted Section 25 + Loan Recall notices via Email, WhatsApp, and Speed Post RPAD.",
       },
       {
         step: "Wave-2: Triage Active GSTIN & High-Propensity Accounts",

@@ -670,7 +670,7 @@ export default function HospitalTpaDelayedClaimInterestCalculatorPage() {
                       </span>
                     </div>
                     <p className="text-xs text-slate-600 leading-relaxed">
-                      A formal fact-verified demand notice issued simultaneously to the TPA Managing Director and the Health Insurer&apos;s CCO. It details claim IDs, submission dates, TAT calculations, and statutory interest claims, giving a 15-day cure window to release funds before court institution.
+                      A formal advocate-drafted demand notice issued simultaneously to the TPA Managing Director and the Health Insurer&apos;s CCO. It details claim IDs, submission dates, TAT calculations, and statutory interest claims, giving a 15-day cure window to release funds before court institution.
                     </p>
                   </div>
 

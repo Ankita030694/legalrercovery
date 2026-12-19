@@ -1108,7 +1108,7 @@ export default function InsuranceOmbudsmanBimaBharosaGuidePage() {
                       <strong>Day 25:</strong> Insurer issues formal repudiation letter alleging fraudulent concealment of pre-existing hypertension under policy clause 4.1.
                     </p>
                     <p>
-                      <strong>Day 30:</strong> Fact-verified statutory legal notice prepared citing the Supreme Court judgment in <em>Manmohan Nanda v. United India Assurance (2022)</em> and IRDAI Master Circular 2024. Notice is dispatched to Insurer&apos;s Corporate GRO via Speed Post and registered on Bima Bharosa.
+                      <strong>Day 30:</strong> Advocate-drafted statutory legal notice prepared citing the Supreme Court judgment in <em>Manmohan Nanda v. United India Assurance (2022)</em> and IRDAI Master Circular 2024. Notice is dispatched to Insurer&apos;s Corporate GRO via Speed Post and registered on Bima Bharosa.
                     </p>
                     <p>
                       <strong>Day 62:</strong> 30 calendar days elapse with only generic auto-replies from the insurer GRO. Statutory default is formally established.
@@ -1301,7 +1301,7 @@ export default function InsuranceOmbudsmanBimaBharosaGuidePage() {
               {/* Second CTA placement */}
               <div className="pt-2">
                 <InsuranceOmbudsmanNoticeCTA
-                  buttonText="Get Your Fact-Verified GRO Notice Prepared"
+                  buttonText="Get Your Advocate-Drafted GRO Notice Prepared"
                   variant="primary"
                 />
               </div>

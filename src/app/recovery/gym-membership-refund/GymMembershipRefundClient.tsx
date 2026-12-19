@@ -165,38 +165,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "340"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Megha Kapoor"
-      },
-      "reviewBody": "My gym in Noida shut down overnight without any notice. LegalRecovery sent a consumer legal notice and I got my ₹35,000 annual membership refund within 3 weeks. Exceptional service!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rahul Deshmukh"
-      },
-      "reviewBody": "The gym kept auto-debiting my account even after I cancelled. LegalRecovery helped me get a full reversal and additional compensation. Professional and efficient team."
-    }
-  ]
+  }
 };
 
 export default function GymMembershipRefundClient() {

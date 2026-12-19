@@ -11,7 +11,7 @@ interface PgLockInNoticeCTAProps {
 }
 
 export default function PgLockInNoticeCTA({
-  buttonText = "Send Fact-Verified Legal Notice to PG / Co-Living Operator",
+  buttonText = "Send Advocate-Drafted Legal Notice to PG / Co-Living Operator",
   className = "",
   variant = "primary",
 }: PgLockInNoticeCTAProps) {

@@ -129,38 +129,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "910"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Deshmukh"
-      },
-      "reviewBody": "My previous company refused to process my vested ESOP exercise worth 15 Lakhs post-resignation. LegalRecovery's structured legal notice to the board of directors resolved the issue in 20 days. Highly professional service!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Priyanjana Sen"
-      },
-      "reviewBody": "They withheld my statutory maternity benefit after I resigned. Team LegalRecovery helped me file a complaint with the Controlling Authority, and the company settled the dues with interest within a month."
-    }
-  ]
+  }
 };
 
 export default function OutstandingDuesClient() {
@@ -774,7 +743,7 @@ export default function OutstandingDuesClient() {
                       LegalRecovery is India&apos;s leading legal tech recovery platform. We combine fact verification with digital workflows for rapid, transparent recoveries. Here is why clients rely on our platform:
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Fact-Verified Notices:</strong> Our team verifies your facts and prepares notices with precise statutory citations.</li>
+                      <li><strong>Advocate-Drafted Notices:</strong> Our team verifies your facts and prepares notices with precise statutory citations.</li>
                       <li><strong>Multi-Channel Escalations:</strong> We deliver notices by email and WhatsApp to company officers and directors, with optional Speed Post (₹450 per party) to offices and homes for maximum impact.</li>
                       <li><strong>Live Tracking:</strong> Monitor notice drafting progress and delivery status directly on your client dashboard.</li>
                       <li><strong>Transparent Pricing:</strong> Transparent flat fees with zero hidden charges or unexpected hourly bills.</li>

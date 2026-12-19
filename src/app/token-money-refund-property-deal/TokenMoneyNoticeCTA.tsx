@@ -11,7 +11,7 @@ interface TokenMoneyNoticeCTAProps {
 }
 
 export default function TokenMoneyNoticeCTA({
-  buttonText = "Send Fact-Verified Notice for Token / Bayana Refund",
+  buttonText = "Send Advocate-Drafted Notice for Token / Bayana Refund",
   className = "",
   variant = "primary",
 }: TokenMoneyNoticeCTAProps) {

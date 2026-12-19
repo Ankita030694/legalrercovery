@@ -188,7 +188,7 @@ export default function PropertyDisputesClient() {
           "@id": "https://www.legalrecovery.in/services/property-and-builder-disputes"
         },
         "headline": "Professional Property & Builder Disputes Money Recovery in India",
-        "description": "Reclaim stuck property booking tokens, claim refunds for delayed possession, challenge illegal super area charges, and initiate RERA or Consumer Forum action legally in India. Flat-fee, fact-verified.",
+        "description": "Reclaim stuck property booking tokens, claim refunds for delayed possession, challenge illegal super area charges, and initiate RERA or Consumer Forum action legally in India. Flat-fee, advocate-drafted.",
         "image": "https://www.legalrecovery.in/blog_money_recovery.png",
         "datePublished": "2026-05-27T00:00:00Z",
         "dateModified": "2026-05-27T00:00:00Z",
@@ -261,25 +261,7 @@ export default function PropertyDisputesClient() {
           "price": "999",
           "availability": "https://schema.org/InStock",
           "priceValidUntil": "2027-12-31"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "64"
-        },
-        "review": reviews.map(rev => ({
-          "@type": "Review",
-          "author": {
-            "@type": "Person",
-            "name": rev.name
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": String(rev.rating),
-            "bestRating": "5"
-          },
-          "reviewBody": rev.review
-        }))
+        }
       }
     ]
   };
@@ -447,7 +429,7 @@ export default function PropertyDisputesClient() {
                   Buying a home is one of life's largest financial investments. When a developer delays possession, forfeits booking tokens, or raises prices unfairly, they breach contractual commitments and statutory regulations.
                 </p>
                 <p>
-                  Our <strong className="font-extrabold text-[#111827]">Property and Builder Disputes Service</strong> balances this power dynamic. Builders often count on buyers remaining silent due to high litigation costs. We offer a structured, fact-verified pre-litigation process to compel developers to settle quickly.
+                  Our <strong className="font-extrabold text-[#111827]">Property and Builder Disputes Service</strong> balances this power dynamic. Builders often count on buyers remaining silent due to high litigation costs. We offer a structured, advocate-drafted pre-litigation process to compel developers to settle quickly.
                 </p>
                 <blockquote>
                   <strong>Our Service Promise:</strong> We provide flat-fee recovery support for <strong>₹999</strong> with <strong>zero commission</strong> on recovered money. We draft, verify, and deliver firm legal notices directly to company directors and project lenders.
@@ -571,7 +553,7 @@ export default function PropertyDisputesClient() {
                   Traditional property lawyers charge steep fees and demand percentage commissions on recovered amounts. We do not do that.
                 </p>
                 <p>
-                  We offer a complete, fact-verified property recovery package for a flat fee of <strong className="font-extrabold text-[#111827]">₹999</strong>. You pay no commissions and face zero hidden charges.
+                  We offer a complete, advocate-drafted property recovery package for a flat fee of <strong className="font-extrabold text-[#111827]">₹999</strong>. You pay no commissions and face zero hidden charges.
                 </p>
 
                 {/* Pixel-perfect reproduction of the home page unified pricing container */}
@@ -587,7 +569,7 @@ export default function PropertyDisputesClient() {
                           </span>
                           <h3 className="text-2xl font-black text-[#111827] mb-4">Complete Legal Recovery</h3>
                           <p className="text-[14px] text-[#4B5563] font-medium leading-[1.6] mb-8">
-                            Get full-suite support from our fact-verified notice service. Standardized flat pricing with absolutely zero commission on your recovered amount.
+                            Get full-suite support from our advocate-drafted notice service. Standardized flat pricing with absolutely zero commission on your recovered amount.
                           </p>
                         </div>
                         
@@ -837,7 +819,7 @@ export default function PropertyDisputesClient() {
               <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
               <h3 className="text-base font-extrabold mb-3 tracking-tight">Need Urgent Property Recovery?</h3>
               <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                Get a fact-verified 3-stage notice pipeline and a customized criminal complaint draft for a flat fee of ₹999.
+                Get an advocate-drafted 3-stage notice pipeline and a customized criminal complaint draft for a flat fee of ₹999.
               </p>
               <Link 
                 href="/contact" 

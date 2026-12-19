@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     question: "Is a legal notice effective for recovering advance payments?",
-    answer: "Yes, a fact-verified legal notice is highly effective because it warns the vendor that they face formal civil litigation, consumer complaints, or police claims for cheating under Section 415 and 420 of the Indian Penal Code. The prospect of facing legal proceedings, bank account freezes, and losing business reputation prompts most defaulting vendors to refund the advance and settle the dispute out of court."
+    answer: "Yes, an advocate-drafted legal notice is highly effective because it warns the vendor that they face formal civil litigation, consumer complaints, or police claims for cheating under Section 415 and 420 of the Indian Penal Code. The prospect of facing legal proceedings, bank account freezes, and losing business reputation prompts most defaulting vendors to refund the advance and settle the dispute out of court."
   },
   {
     question: "Can I file a consumer complaint against a defaulting vendor or contractor?",
@@ -147,24 +147,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function VendorAdvanceRefundNoticeClient() {

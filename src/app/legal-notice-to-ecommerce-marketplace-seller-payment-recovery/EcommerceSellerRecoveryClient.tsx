@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     question: "How does a legal notice help in recovering suspended seller funds?",
-    answer: "Serving a formal legal notice is highly effective because it bypasses the automated support bots and seller support desks. It escalates the dispute directly to the marketplace's in-house legal and compliance teams. Marketplaces want to avoid formal litigation and arbitration due to the administrative costs involved. In many cases, receiving a fact-verified notice prompts the legal team to review the account and release the frozen payouts to resolve the dispute before it escalates to an expensive tribunal."
+    answer: "Serving a formal legal notice is highly effective because it bypasses the automated support bots and seller support desks. It escalates the dispute directly to the marketplace's in-house legal and compliance teams. Marketplaces want to avoid formal litigation and arbitration due to the administrative costs involved. In many cases, receiving an advocate-drafted notice prompts the legal team to review the account and release the frozen payouts to resolve the dispute before it escalates to an expensive tribunal."
   },
   {
     question: "Can I invoke arbitration against an e-commerce platform?",
@@ -147,24 +147,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "3"
-  },
-  "review": reviews.map(review => ({
-    "@type": "Review",
-    "reviewRating": {
-      "@type": "Rating",
-      "ratingValue": review.rating
-    },
-    "author": {
-      "@type": "Person",
-      "name": review.author
-    },
-    "reviewBody": review.text
-  }))
+  }
 };
 
 export default function EcommerceSellerRecoveryClient() {

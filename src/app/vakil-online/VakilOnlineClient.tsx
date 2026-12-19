@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     question: "How does the portal verify the credentials of advocates on its panel?",
-    answer: "Our team verifies the facts you submit before any notice is prepared and sent. Notices are not drafted, reviewed, or signed by an advocate; they are generated from structured templates on your fact-verified case details. If you need an advocate for court representation, you should hire one separately."
+    answer: "Our team verifies the facts you submit before any notice is prepared and sent. Every notice is prepared from an advocate-drafted format using the case details you submit; it is not individually customised by an advocate for your situation. If you need an advocate for court representation, you should hire one separately."
   },
   {
     question: "Can an online notice lead to out-of-court settlement through ODR?",
@@ -125,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "Online Advocate Consultation Portal",
   "image": "https://www.legalrecovery.in/og-vakil-online.png",
-  "description": "Fact-verified legal notice preparation and digital case management portal in India.",
+  "description": "Advocate-drafted legal notice preparation and digital case management portal in India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -137,11 +137,6 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1040"
   },
   "review": [
     {
@@ -264,7 +259,7 @@ export default function VakilOnlineClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -284,7 +279,7 @@ export default function VakilOnlineClient() {
               Vakil <span className="text-[#DC2626]">Online Portal</span>
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Send fact-verified legal notices online and manage pre-litigation workflows through our secure platform.
+              Send advocate-drafted legal notices online and manage pre-litigation workflows through our secure platform.
             </p>
             <button 
               onClick={() => setIsPaymentModalOpen(true)}
@@ -629,7 +624,7 @@ export default function VakilOnlineClient() {
                 <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
                 <h3 className="text-sm font-black mb-3">Consult Vakil Online</h3>
                 <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                  Submit your case facts online and send fact-verified recovery notices by email and WhatsApp.
+                  Submit your case facts online and send advocate-drafted recovery notices by email and WhatsApp.
                 </p>
                 <button 
                   onClick={() => setIsPaymentModalOpen(true)}

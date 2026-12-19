@@ -173,7 +173,7 @@ const IND_14_SPOKES: IndustrySpoke[] = [
     archetype: "P1",
     archetypeLabel: "P1 Notice Workspace",
     track: "Notice Templates",
-    title: "Fact-Verified Legal Demand Notice for RMC, Steel, Chemical & Polymer",
+    title: "Advocate-Drafted Legal Demand Notice for RMC, Steel, Chemical & Polymer",
     url: "/templates/rmc-steel-chemical-building-material-demand-legal-notice",
     statute: "s.42 Acceptance & Pre-IBC Warning",
     summary:

@@ -32,7 +32,7 @@ export default function VehicleRepossessionCTA({
                 Eliminate Theft FIRs &amp; Consumer Penalties Before Field Seizure
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-                Dispatch fact-verified Pre-Seizure Recall, SHO Police
+                Dispatch advocate-drafted Pre-Seizure Recall, SHO Police
                 Intimation CC, Pre-Sale Valuation &amp; Post-Auction Deficit
                 Notices via Email, WhatsApp, and Speed Post RPAD.
               </p>
@@ -115,7 +115,7 @@ export default function VehicleRepossessionCTA({
                   Test 1 Live Overdue Case Now
                 </h4>
                 <p className="text-xs text-slate-300 leading-relaxed">
-                  Fact-verified Pre-Seizure Loan Recall, Pre-Sale Valuation
+                  Advocate-drafted Pre-Seizure Loan Recall, Pre-Sale Valuation
                   Redemption Notice, or Post-Auction Deficit Recovery Notice
                   served simultaneously via Email, WhatsApp &amp; Speed Post
                   RPAD.

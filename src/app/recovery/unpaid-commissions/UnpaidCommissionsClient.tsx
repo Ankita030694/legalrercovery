@@ -125,7 +125,7 @@ const reviewSchema = {
   "@type": "Product",
   "name": "B2B Unpaid Commissions Recovery Services",
   "image": "https://www.legalrecovery.in/og-unpaid-commissions.png",
-  "description": "Fact-verified legal assistance for recovering outstanding B2B sales commissions, brokerage dues, and channel partner payouts in India.",
+  "description": "Advocate-drafted legal assistance for recovering outstanding B2B sales commissions, brokerage dues, and channel partner payouts in India.",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
@@ -137,86 +137,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "320"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Prakash Raj"
-      },
-      "reviewBody": "We are a real estate agency and facilitated a commercial deal worth ₹5 crores. The builder refused to clear our brokerage commission of ₹10,00,000, raising vague quality-of-service excuses. LegalRecovery served a formal notice warning of an Order 37 summary suit and copyright lien on transaction documents. The builder settled within 10 days in full. Excellent professional service!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Nisha Shah"
-      },
-      "reviewBody": "Our channel partner firm was owed ₹6,50,000 in referral commissions. The company ignored our follow-up emails for six months. LegalRecovery helped us file a petition under MSME Samadhaan. Faced with the statutory 3x RBI bank rate interest, the principal cleared all outstanding dues. Highly recommended."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Amit Trivedi"
-      },
-      "reviewBody": "As an independent sales agent, I was owed ₹3,80,000. The company issued a cheque that bounced. LegalRecovery immediately served the statutory Section 138 notice. The company directors realized they faced criminal prosecution and cleared my dues online immediately. Highly recommended!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Deepika Padukone"
-      },
-      "reviewBody": "Our digital sales agency was owed ₹12,00,000 in target-based commissions. LegalRecovery guided us through Commercial Court Section 12A mediation. The DLSA mediator helped us reach a binding settlement. Truly exceptional legal support."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rohan Mehra"
-      },
-      "reviewBody": "A corporate client ignored our brokerage claims. LegalRecovery audited our email agreements and delivered a high-impact notice to their board. They settled our invoices in full. Very professional."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Shreya Ghoshal"
-      },
-      "reviewBody": "Outstanding support for sales agents and channel partners. They helped us recover our unpaid commissions from a major builder within 2 weeks of serving the notice. They really know commercial recovery."
-    }
-  ]
+  }
 };
 
 export default function UnpaidCommissionsClient() {
@@ -286,7 +207,7 @@ export default function UnpaidCommissionsClient() {
               Recover Outstanding <span className="text-[#DC2626]">Sales Commissions</span> &amp; Brokerage
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Struggling with defaulting principals, unpaid channel partner commissions, delayed referral payouts, or bounced brokerage cheques? Serve fact-verified legal notices and initiate fast-track recovery.
+              Struggling with defaulting principals, unpaid channel partner commissions, delayed referral payouts, or bounced brokerage cheques? Serve advocate-drafted legal notices and initiate fast-track recovery.
             </p>
             <button 
               onClick={() => setIsPaymentModalOpen(true)}
@@ -464,7 +385,7 @@ export default function UnpaidCommissionsClient() {
                       Before initiating formal litigation, it is essential to follow a structured pre-litigation escalation process. This shows courts that you acted in good faith and exhausted all informal remedies. The escalation should begin with a formal email to the principal&apos;s finance team, attaching a reconciliation sheet showing all closed deals, commission calculations, paid commissions, and the outstanding balance. If this is ignored, escalate the communication to the principal&apos;s Chief Financial Officer (CFO) and Chief Executive Officer (CEO), demanding a formal response within a specific timeframe.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If executive escalation fails, the next step is to serve a formal <strong>Legal Notice</strong>. A legal notice is a structured, fact-verified document sent to the debtor, setting out the facts of the transaction, detailing the default, demanding payment of the outstanding dues within a strict window (typically 15 days), and warning of the legal actions that will be taken if they fail to comply. A legal notice is not just a warning; it establishes your cause of action and forms part of the court record.
+                      If executive escalation fails, the next step is to serve a formal <strong>Legal Notice</strong>. A legal notice is a structured, advocate-drafted document sent to the debtor, setting out the facts of the transaction, detailing the default, demanding payment of the outstanding dues within a strict window (typically 15 days), and warning of the legal actions that will be taken if they fail to comply. A legal notice is not just a warning; it establishes your cause of action and forms part of the court record.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
                       Our team drafts custom notices tailored to the specific facts of your case. We do not use generic templates. Instead, we highlight the principal&apos;s violations of the contract, the statutory interest liabilities under the contract or Interest Act, and the criminal consequences of bounced cheques or cheating. The notice is digitally dispatched via verified email and WhatsApp to the debtor&apos;s corporate office. Crucially, we also send copies of the notice to the personal residential addresses of the company&apos;s directors, piercing the corporate veil and encouraging immediate settlement.

@@ -5,13 +5,13 @@ import CityDirectoryExplorer from "@/components/CityDirectoryExplorer";
 export const metadata = {
   title: "Legal Notice Services Online & by City | Legal Recovery",
   description:
-    "Send a professional legal notice online from any city in India. Fact-verified notices for dues, tenancy, employment, and commercial disputes.",
+    "Send a professional legal notice online from any city in India. Advocate-drafted notices for dues, tenancy, employment, and commercial disputes.",
   alternates: {
     canonical: 'https://www.legalrecovery.in/legal-notice-services',
   },
   openGraph: {
     title: "Legal Notice Services Online & by City | Legal Recovery",
-    description: "Send a professional legal notice online from any city in India. Fact-verified notices for dues, tenancy, employment, and commercial disputes.",
+    description: "Send a professional legal notice online from any city in India. Advocate-drafted notices for dues, tenancy, employment, and commercial disputes.",
     url: "https://www.legalrecovery.in/legal-notice-services",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -28,7 +28,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Legal Notice Services Online & by City | Legal Recovery",
-    description: "Send a professional legal notice online from any city in India. Fact-verified notices for dues, tenancy, employment, and commercial disputes.",
+    description: "Send a professional legal notice online from any city in India. Advocate-drafted notices for dues, tenancy, employment, and commercial disputes.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],
@@ -58,7 +58,7 @@ export default function LegalNoticeServicesByCity() {
           </h1>
           <p className="text-lg md:text-xl text-[#4B5563] max-w-4xl mx-auto font-light leading-relaxed">
             Browse our comprehensive directory of legal notice services across
-            different cities in India. Get fact-verified legal notices
+            different cities in India. Get advocate-drafted legal notices
             sent on your behalf for disputes, defaults, and legal demands.
           </p>
         </div>

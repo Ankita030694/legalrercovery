@@ -151,7 +151,7 @@ const IND_04_SPOKES: IndustrySpoke[] = [
     url: "/templates/pharma-surgical-stockist-ledger-demand-legal-notice",
     statute: "Order XXXVII CPC & NI Act s.20 Notice",
     summary:
-      "Fact-verified demand notice featuring Form 20B/21B Drug License schedule, expiry-deduction bar, and s.20 security-cheque fill-up intimation.",
+      "Advocate-drafted demand notice featuring Form 20B/21B Drug License schedule, expiry-deduction bar, and s.20 security-cheque fill-up intimation.",
   },
   {
     id: "B2B-056",
@@ -1126,7 +1126,7 @@ export default function PharmaMedicalDevicesRecoveryHubPage() {
                     </p>
                     <ul className="text-xs text-slate-700 space-y-1.5 list-disc list-inside pt-1">
                       <li><strong>Note:</strong> Pure distributors cannot invoke s.43B(h) or MSEFC.</li>
-                      <li><strong>Action:</strong> Fact-verified notice under <strong>Sale of Goods Act s.24</strong> (attaching UDI peel-off stickers) + <strong>BNS s.316</strong> audit demand for ₹5.60L shelf kits.</li>
+                      <li><strong>Action:</strong> Advocate-drafted notice under <strong>Sale of Goods Act s.24</strong> (attaching UDI peel-off stickers) + <strong>BNS s.316</strong> audit demand for ₹5.60L shelf kits.</li>
                       <li><strong>Forum Lever:</strong> Commercial Court s.12A / Order XXXVII CPC + Order XXXVIII Rule 5 urgency plea.</li>
                     </ul>
                   </div>

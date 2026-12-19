@@ -927,7 +927,7 @@ export default function PfNotDepositedComplaintPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Fact-Verified Statutory Demand Notice
+                        Serve a Formal Advocate-Drafted Statutory Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         When administrative follow-ups fail, engage an advocate to issue a formal 15-day statutory demand notice directly to the company&apos;s registered office and individual directors via Registered Speed Post and BSA Section 63 compliant electronic mail. The notice demands full arrears deposit, 12% statutory interest under Section 7Q, and reserves rights to file a criminal FIR for Criminal Breach of Trust. Check our transparent <Link href="/legal-notice-charges" className="text-blue-700 underline">legal notice charges</Link> schedule.

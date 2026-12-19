@@ -123,86 +123,7 @@ const reviewSchema = {
     "price": "999",
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1420"
-  },
-  "review": [
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Karan Johar"
-      },
-      "reviewBody": "Using this online platform to recover my unpaid salary was incredibly smooth. The flat-fee pricing of ₹999 was transparent, and the draft was ready in 24 hours. The employer paid within a week of getting the digital notice."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Rashmi Sen"
-      },
-      "reviewBody": "Highly professional. I was struggling to recover my rental security deposit from my previous landlord in Bangalore. The online portal drafted the notice citing the local Rent Act, and the tracking ID kept me updated. Landlord refunded my money immediately."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Aditya Verma"
-      },
-      "reviewBody": "As a freelance designer, I was tired of chasing clients for unpaid invoices. This service allowed me to submit details online and get my notice sent quickly. Digital copy sent via WhatsApp worked wonders!"
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Divya Nair"
-      },
-      "reviewBody": "Drafted a notice for a builder booking refund. The platform targeted active directors by extracting details from ROC. The builder settled the booking amount within 12 days. Highly effective."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Nitin Goel"
-      },
-      "reviewBody": "Great interface and tracking support. They provided the verified digital delivery receipt on the client dashboard. Excellent service for small businesses seeking invoice recoveries."
-    },
-    {
-      "@type": "Review",
-      "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Pooja Reddy"
-      },
-      "reviewBody": "Extremely satisfied. The legal notice was drafted with precision, citing variables and statutory dues. The company accepted the notice and cleared my FNF. Zero office visits required!"
-    }
-  ]
+  }
 };
 
 export default function OnlinePlatformsClient() {
@@ -346,7 +267,7 @@ export default function OnlinePlatformsClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6 text-sm md:text-base leading-relaxed">
                     <p>
-                      <strong>LegalRecovery</strong> is a specialized platform built specifically for recovering unpaid money. Unlike general documentation portals, we focus exclusively on debt and money claims. We handle unpaid salaries, FNF settlements, security deposits, freelance invoices, builder refunds, and unpaid sales commissions.
+                      <strong>LegalRecovery</strong> is a specialized platform built specifically for recovering unpaid money (see our <Link href="/online-legal-notice" className="text-[#DC2626] hover:underline font-medium">online legal notice service</Link>). Unlike general documentation portals, we focus exclusively on debt and money claims. We handle unpaid salaries, FNF settlements, security deposits, freelance invoices, builder refunds, and unpaid sales commissions.
                     </p>
                     <p>
                       Our recovery system is fast, transparent, and legally sound. You start with a simple online form. Our system helps you organize your case details and calculate interest under the Interest Act, 1978. We prepare a custom notice from the facts you submit and send it via verified email and WhatsApp.
@@ -537,7 +458,7 @@ export default function OnlinePlatformsClient() {
                 {/* Section 8 */}
                 <section id="diy-drafting-vs-expert-drafting" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">
-                    8. The Risks of AI/DIY Tools vs. Fact-Verified Online Solutions
+                    8. The Risks of AI/DIY Tools vs. Advocate-Drafted Online Solutions
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6 text-sm md:text-base leading-relaxed">
                     <p>
@@ -648,7 +569,7 @@ export default function OnlinePlatformsClient() {
                 <div className="absolute top-0 right-0 w-24 h-24 bg-red-600/10 rounded-full blur-xl pointer-events-none" />
                 <h3 className="text-sm font-black mb-3">Draft Online Notice</h3>
                 <p className="text-gray-400 mb-5 text-[11px] leading-relaxed">
-                  Generate and send an enforceable legal notice online through our fact-verified process. 100% digital.
+                  Generate and send an enforceable legal notice online through our advocate-drafted process. 100% digital.
                 </p>
                 <button 
                   onClick={() => setIsPaymentModalOpen(true)}

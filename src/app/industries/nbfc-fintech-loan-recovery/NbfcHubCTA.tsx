@@ -28,7 +28,7 @@ export default function NbfcHubCTA() {
       </p>
       <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-6 max-w-3xl">
         Mid-market NBFCs, fintechs, HFCs, and MFIs do not need six-month IT procurements to switch
-        from call centers to enforceable fact-verified notices. Validate our{" "}
+        from call centers to enforceable advocate-drafted notices. Validate our{" "}
         <code className="px-1.5 py-0.5 rounded bg-slate-800 text-red-300 text-xs">
           loan-recovery
         </code>{" "}

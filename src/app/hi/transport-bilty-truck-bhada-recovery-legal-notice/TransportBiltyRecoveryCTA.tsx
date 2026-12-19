@@ -52,7 +52,7 @@ export default function TransportBiltyRecoveryCTA({
                       1 गाड़ी या पार्टी का टेस्ट लीगल नोटिस भेजें
                     </h4>
                     <p className="text-xs text-slate-300 mb-4 leading-relaxed">
-                      सिंगल डिफ़ॉल्टर के खिलाफ ₹{basePrice} में एडवोकेट-ड्राफ्टेड लीगल नोटिस (Speed Post RPAD + WhatsApp + Email + India Post Tracking Barcode)।
+                      सिंगल डिफ़ॉल्टर के खिलाफ ₹{basePrice} में एडवोकेट-ड्राफ्टेड लीगल नोटिस (WhatsApp + Email; Speed Post वैकल्पिक)।
                     </p>
                   </div>
                   <div className="space-y-2">

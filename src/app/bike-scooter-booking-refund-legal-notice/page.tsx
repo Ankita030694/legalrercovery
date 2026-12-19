@@ -164,7 +164,7 @@ const FAQS = [
   {
     question: "Bike booking cancel karne ke baad dealer refund na de toh legal notice kaise bheje?",
     answer:
-      "Agar do-pahiya showroom ya EV company booking cancel karne ke baad aapka advance wapas na kare ya bina wajah cancellation charges kaat le, toh aap ek fact-verified legal notice bhej sakte hain. LegalRecovery.in par fact-verified notice Sale of Goods Act 1930 aur Consumer Protection Act 2019 ke antargat dealership aur brand corporate office par Registered Speed Post aur digital channels se bheja jata hai, jismein 15 din ka strict payment demand diya jata hai.",
+      "Agar do-pahiya showroom ya EV company booking cancel karne ke baad aapka advance wapas na kare ya bina wajah cancellation charges kaat le, toh aap ek advocate-drafted legal notice bhej sakte hain. LegalRecovery.in par advocate-drafted notice Sale of Goods Act 1930 aur Consumer Protection Act 2019 ke antargat dealership aur brand corporate office par Registered Speed Post aur digital channels se bheja jata hai, jismein 15 din ka strict payment demand diya jata hai.",
   },
 ];
 
@@ -756,7 +756,7 @@ export default function BikeScooterBookingRefundPage() {
                     </span>
                     <div>
                       <h3 className="font-bold text-slate-900 text-sm sm:text-base mb-1">
-                        Dispatch a Statutory Fact-Verified Legal Notice (15-Day Demand)
+                        Dispatch a Statutory Advocate-Drafted Legal Notice (15-Day Demand)
                       </h3>
                       <p className="leading-relaxed">
                         If 14 days elapse without payment, issue a formal legal notice to both the showroom proprietor and the automotive manufacturer's registered headquarters. The notice sets out the full transaction timeline, invokes the Sale of Goods Act and Consumer Protection Act, 2019, and gives a peremptory 15-day window to remit the principal plus 12% annual interest and drafting costs.
@@ -773,7 +773,7 @@ export default function BikeScooterBookingRefundPage() {
                         File e-Jagriti Consumer Complaint for Restitution &amp; Damages
                       </h3>
                       <p className="leading-relaxed">
-                        If the 15-day notice window expires without settlement, file an online consumer complaint before the District Consumer Disputes Redressal Commission (DCDRC) via <strong>e-jagriti.gov.in</strong>. Attach the booking docket, payment proof, cancellation email, fact-verified notice, and postal tracking receipts. Consumer commissions routinely award the full refund, 9%–12% interest, and ₹10,000 to ₹25,000 in harassment damages.
+                        If the 15-day notice window expires without settlement, file an online consumer complaint before the District Consumer Disputes Redressal Commission (DCDRC) via <strong>e-jagriti.gov.in</strong>. Attach the booking docket, payment proof, cancellation email, advocate-drafted notice, and postal tracking receipts. Consumer commissions routinely award the full refund, 9%–12% interest, and ₹10,000 to ₹25,000 in harassment damages.
                       </p>
                     </div>
                   </li>

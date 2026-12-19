@@ -61,7 +61,7 @@ export default function NbfcVendorComparisonCTA({
                 Have 10 to 10,000+ Defaulters? Upload CSV
               </h3>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-5">
-                Activate a zero-lock-in NBFC Legal Desk with bundled Fact-Verified Notice drafting,
+                Activate a zero-lock-in NBFC Legal Desk with bundled Advocate-Drafted Notice drafting,
                 tri-channel batch dispatch, Reply Triage, and pre-litigation ODR escalation—pay per
                 notice or flexible retainer.
               </p>

@@ -130,11 +130,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1920"
-  },
   "review": [
     {
       "@type": "Review",
@@ -258,7 +253,7 @@ export default function FraudTransactionClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -503,7 +498,7 @@ export default function FraudTransactionClient() {
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
                       <li><strong>RBI Circular Enforcement:</strong> Our legal notices are built on specific paragraphs of the RBI July 2017 Master Circular, forcing bank compliance teams to act quickly.</li>
                       <li><strong>Digital Evidence Formatting:</strong> We draft your Section 63 BSA certificates to ensure your emails, IP logs, and WhatsApp screenshots are fully admissible in court.</li>
-                      <li><strong>Fact-Verified Notices:</strong> Our team verifies the facts you submit and prepares your notice. For hearings before the RBI Ombudsman and Consumer Courts, you can engage an advocate separately.</li>
+                      <li><strong>Advocate-Drafted Notices:</strong> Our team verifies the facts you submit and prepares your notice. For hearings before the RBI Ombudsman and Consumer Courts, you can engage an advocate separately.</li>
                       <li><strong>End-to-End Tracking:</strong> We manage the entire lifecycle of your dispute, from filing the 1930 Cyber complaint to managing bank correspondence and legal follow-ups.</li>
                     </ul>
                   </div>

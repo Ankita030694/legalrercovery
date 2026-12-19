@@ -1178,7 +1178,7 @@ export default function PlotBookingRefundLegalNoticePage() {
                       Day 15
                     </time>
                     <h3 className="text-base font-extrabold text-slate-900">
-                      Serve Statutory Fact-Verified Legal Notice (15-Day Ultimatum)
+                      Serve Statutory Advocate-Drafted Legal Notice (15-Day Ultimatum)
                     </h3>
                   </div>
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
@@ -1284,7 +1284,7 @@ export default function PlotBookingRefundLegalNoticePage() {
               </h2>
 
               <p className="text-slate-700 leading-relaxed mb-4">
-                Before serving a formal Fact-Verified Legal Notice, you should place a clear written cancellation and refund demand on record so the developer cannot claim you defaulted on future payment milestones. Copy or download our{" "}
+                Before serving a formal Advocate-Drafted Legal Notice, you should place a clear written cancellation and refund demand on record so the developer cannot claim you defaulted on future payment milestones. Copy or download our{" "}
                 <strong>plot booking cancellation letter format</strong> below (for apartment bookings, see our{" "}
                 <Link
                   href="/templates/flat-booking-cancellation-letter"
@@ -1442,7 +1442,7 @@ export default function PlotBookingRefundLegalNoticePage() {
             <section className="bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 text-white rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-xl">
               <div className="max-w-2xl">
                 <span className="inline-block px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold uppercase tracking-wider mb-3">
-                  Fact-Verified Statutory Demand
+                  Advocate-Drafted Statutory Demand
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-black text-white mb-3">
                   Stop the Developer From Forfeiting Your Plot Advance

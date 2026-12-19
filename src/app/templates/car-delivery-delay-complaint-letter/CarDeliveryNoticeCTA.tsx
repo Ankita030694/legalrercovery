@@ -57,14 +57,14 @@ export default function CarDeliveryNoticeCTA({
               Dealer Refused to Refund Your Booking Advance or Honor Committed Date?
             </h4>
             <p className="text-xs sm:text-sm text-slate-600 mb-4">
-              Do not let dealerships illegally hold your hard-earned funds or deduct ₹2,000–₹10,000 cancellation charges when the delivery delay is entirely their breach of contract. A formal fact-verified legal notice establishes breach of contract and deficiency in service under Section 2(11) of the Consumer Protection Act, 2019.
+              Do not let dealerships illegally hold your hard-earned funds or deduct ₹2,000–₹10,000 cancellation charges when the delivery delay is entirely their breach of contract. A formal advocate-drafted legal notice establishes breach of contract and deficiency in service under Section 2(11) of the Consumer Protection Act, 2019.
             </p>
             <button
               type="button"
               onClick={() => setIsModalOpen(true)}
               className="inline-flex items-center justify-center px-5 py-2.5 rounded-lg text-sm font-semibold text-white bg-[#DC2626] hover:bg-[#B91C1C] transition-colors cursor-pointer"
             >
-              Send Fact-Verified Notice — ₹{basePrice}
+              Send Advocate-Drafted Notice — ₹{basePrice}
             </button>
           </div>
         )}

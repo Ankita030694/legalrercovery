@@ -23,10 +23,10 @@ export default function EquipmentRentalNoticeCTA({
           <div className="bg-gradient-to-br from-[#111827] via-[#1F2937] to-[#111827] text-white rounded-2xl p-6 sm:p-7 border border-slate-800 shadow-xl flex flex-col justify-between">
             <div>
               <span className="inline-block px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-red-950/70 text-red-400 border border-red-800/60 mb-3">
-                Track 1 &middot; Fact-Verified Dispatch + Police SHO CC
+                Track 1 &middot; Advocate-Drafted Dispatch + Police SHO CC
               </span>
               <h3 className="text-lg sm:text-xl font-bold text-white mb-2">
-                Test 1 Live Overdue Case Now (&#8377;{basePrice} &middot; Fact-Verified &middot; Email + WhatsApp + Speed Post RPAD)
+                Test 1 Live Overdue Case Now (&#8377;{basePrice} &middot; Advocate-Drafted &middot; Email + WhatsApp, Speed Post optional)
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
                 Enter the details of your Delivery Challan, Serial/Chassis schedule, and Gate-Pass refusal. Our multi-recipient dispatch engine serves the defaulting lessee, the Project Owner / Site Principal, and CCs the jurisdictional{" "}

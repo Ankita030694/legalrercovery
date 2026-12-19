@@ -751,7 +751,7 @@ export default function CreditCardChargebackPage() {
                   </div>
 
                   <p>
-                    <strong className="text-slate-900">Action &amp; Outcome:</strong> Rahul immediately emailed HDFC Bank Card Dispute Cell attaching both charge slips, merchant invoice, and card statement, invoking Visa Reason Code 12.6 (Duplicate Processing). The bank failed to issue shadow credit, leading Rahul to serve a formal Fact-Verified Legal Notice. Within 7 days of notice service, the bank permanently reversed the duplicate debit of ₹14,500, credited statutory delay compensation of ₹2,700, and reimbursed legal notice drafting charges.
+                    <strong className="text-slate-900">Action &amp; Outcome:</strong> Rahul immediately emailed HDFC Bank Card Dispute Cell attaching both charge slips, merchant invoice, and card statement, invoking Visa Reason Code 12.6 (Duplicate Processing). The bank failed to issue shadow credit, leading Rahul to serve a formal Advocate-Drafted Legal Notice. Within 7 days of notice service, the bank permanently reversed the duplicate debit of ₹14,500, credited statutory delay compensation of ₹2,700, and reimbursed legal notice drafting charges.
                   </p>
                 </div>
               </section>

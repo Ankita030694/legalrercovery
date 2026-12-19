@@ -303,7 +303,7 @@ const FAQS = [
     question:
       "Can our staffing firm test the legal recovery portal on 1 client before uploading our complete unpaid roster?",
     answer:
-      "Yes. You can test LegalRecovery.in on a single overdue placement fee or monthly payroll invoice for ₹999. Our team drafts a fact-verified statutory notice served across Email, Business WhatsApp, and physical Speed Post RPAD with electronic tracking manifests. For staffing firms and FMS agencies managing 10 to 10,000+ overdue corporate accounts, our Enterprise CSV Desk enables bulk onboarding with multi-branch Representee entity isolation.",
+      "Yes. You can test LegalRecovery.in on a single overdue placement fee or monthly payroll invoice for ₹999. Our team drafts an advocate-drafted statutory notice served across Email and Business WhatsApp (Speed Post RPAD optional) with electronic tracking manifests. For staffing firms and FMS agencies managing 10 to 10,000+ overdue corporate accounts, our Enterprise CSV Desk enables bulk onboarding with multi-branch Representee entity isolation.",
   },
   {
     question:

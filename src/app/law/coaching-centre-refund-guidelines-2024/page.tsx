@@ -1139,7 +1139,7 @@ export default function CoachingRefundGuidelinesPage() {
                         href="/send-legal-notice-online-india"
                         className="font-bold text-red-600 hover:text-red-700 hover:underline flex items-center gap-1.5"
                       >
-                        <span>→</span> Send a Fact-Verified Legal Notice Online in India
+                        <span>→</span> Send an Advocate-Drafted Legal Notice Online in India
                       </Link>
                     </li>
                   </ul>

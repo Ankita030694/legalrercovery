@@ -61,7 +61,7 @@ export default function RbiZeroLiabilityNoticeCTA({
                 Reported Within 3–7 Working Days Still Waiting for Bank Refund?
               </p>
               <p className="text-xs text-slate-300 max-w-xl">
-                Force your bank to discharge its statutory burden of proof under Clause 12 and credit value-dated shadow reversal with a formal fact-verified legal notice.
+                Force your bank to discharge its statutory burden of proof under Clause 12 and credit value-dated shadow reversal with a formal advocate-drafted legal notice.
               </p>
             </div>
             <button

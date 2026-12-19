@@ -99,7 +99,7 @@ const CASE_CITATIONS = [
       "The Consumer Commission cited DGCA CAR Section 3, Series M, Part II, Clause 3.3.2, ruling that booking portals act as statutory agents of the carrying airline. An online travel aggregator cannot extinguish its duties after pocketing convenience fees and booking margins. The Commission held both the carrier and the booking conglomerate jointly and severally liable to refund the full airfare with compensatory damages.",
     amount: "₹24,600 Full Refund @ 9% p.a. Interest + ₹15,000 Harassment Compensation + ₹10,000 Legal Expenses",
     takeaway:
-      "If Goibibo claims 'we are waiting for airline approval' while the airline claims 'we already refunded the agent', a joint fact-verified legal notice holding both parties jointly liable terminates the deadlock and compels immediate banking remittance.",
+      "If Goibibo claims 'we are waiting for airline approval' while the airline claims 'we already refunded the agent', a joint advocate-drafted legal notice holding both parties jointly liable terminates the deadlock and compels immediate banking remittance.",
   },
   {
     title: "Unilateral Diversion of Refund into Expiring goCash / goCash+ Wallet Declared Unfair Trade Practice",
@@ -682,7 +682,7 @@ export default function GoibiboLegalNoticePage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice to Ibibo Group Private Limited
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice to Ibibo Group Private Limited
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         When administrative escalation yields no money after statutory turnaround limits, engage an advocate to serve a formal legal notice to Ibibo Group Private Limited at its registered corporate office (19th Floor, Epitome Building No. 5, DLF Cyber City, Gurugram, Haryana - 122002). The notice must demand the principal booking tariff, 18% penal interest, and compensation for deficiency in service and mental harassment, giving a strict 15-day compliance window.
@@ -843,7 +843,7 @@ export default function GoibiboLegalNoticePage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 11 following delivery of the fact-verified legal notice via Speed Post and registered email, Goibibo&apos;s senior escalations cell called Rohan to confirm that the entire ₹28,600 (both flight and hotel components) had been credited directly to his ICICI credit card, alongside a valid 12-digit Acquirer Reference Number (ARN). The dispute was fully resolved without filing in consumer court.
+                      On Day 11 following delivery of the advocate-drafted legal notice via Speed Post and registered email, Goibibo&apos;s senior escalations cell called Rohan to confirm that the entire ₹28,600 (both flight and hotel components) had been credited directly to his ICICI credit card, alongside a valid 12-digit Acquirer Reference Number (ARN). The dispute was fully resolved without filing in consumer court.
                     </div>
                   </div>
                 </div>

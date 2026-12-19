@@ -29,7 +29,7 @@ export default function PreInstitutionMediationCTA({
                 Send a Legal Notice Before Section 12A Mediation
               </h3>
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-5">
-                Test 1 live overdue commercial invoice now (&rupee;{basePrice} &middot; Advocate Drafted &middot; Email + WhatsApp + Speed Post RPAD). Most commercial clients clear dues within 7&ndash;15 days of receiving an advocate notice &mdash; saving you DLSA visits and court fees.
+                Test 1 live overdue commercial invoice now (&rupee;{basePrice} &middot; Advocate Drafted &middot; Email + WhatsApp, Speed Post optional). Most commercial clients clear dues within 7&ndash;15 days of receiving an advocate notice &mdash; saving you DLSA visits and court fees.
               </p>
               <ul className="space-y-1.5 text-xs text-slate-200 mb-6">
                 <li>&check; Itemizes principal + interest to confirm the &rupee;3 Lakh Specified Value</li>

@@ -838,7 +838,7 @@ export default function InsuranceMisSellingRefundPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         Engage a recovery advocate to issue a 15-day statutory demand notice addressed to the insurer&apos;s Principal Officer and the corporate bank partner. The notice cites Section 2(47) Consumer Protection Act, Section 19 Contract Act, and IRDAI circulars, demanding immediate reversal of all debited premiums plus penal interest under threat of joint prosecution and regulatory sanctions.
@@ -999,7 +999,7 @@ export default function InsuranceMisSellingRefundPage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Resolution &amp; Outcome:</strong>
-                      On Day 9 following delivery of the fact-verified legal notice, the insurer&apos;s Head of Legal contacted Prabhakar to tender an unconditional apology. The policy was cancelled ab initio under Regulation 10. The entire premium of ₹2,50,000 was credited back to his savings account along with 9% statutory interest (₹5,547) and an ex-gratia compensation of ₹20,000 for distress.
+                      On Day 9 following delivery of the advocate-drafted legal notice, the insurer&apos;s Head of Legal contacted Prabhakar to tender an unconditional apology. The policy was cancelled ab initio under Regulation 10. The entire premium of ₹2,50,000 was credited back to his savings account along with 9% statutory interest (₹5,547) and an ex-gratia compensation of ₹20,000 for distress.
                     </div>
                   </div>
                 </div>
@@ -1074,7 +1074,7 @@ Date: [CURRENT DATE]`}
                       href="#heading-cta-block"
                       className="text-red-400 hover:text-red-300 font-bold underline"
                     >
-                      Draft Fact-Verified Notice — ₹1,499 →
+                      Draft Advocate-Drafted Notice — ₹999 →
                     </a>
                   </div>
                 </div>

@@ -12,7 +12,7 @@ interface KhadBeejRecoveryCTAProps {
 }
 
 export default function KhadBeejRecoveryCTA({
-  buttonText = "₹999 में वकील नोटिस भेजें (Speed Post + WhatsApp)",
+  buttonText = "₹999 में वकील नोटिस भेजें (WhatsApp + Email; Speed Post वैकल्पिक)",
   className = "",
   variant = "primary",
 }: KhadBeejRecoveryCTAProps) {
@@ -52,7 +52,7 @@ export default function KhadBeejRecoveryCTA({
                       1 बकाएदार डीलर, मंडी पार्टी या स्टॉकिस्ट को एडवोकेट नोटिस
                     </h4>
                     <p className="text-xs text-slate-300 mb-4 leading-relaxed">
-                      मात्र ₹{basePrice} में वकील द्वारा तैयार लीगल नोटिस (Speed Post RPAD + WhatsApp + Email + India Post Tracking Slip) — 24 घंटे में डिस्पैच।
+                      मात्र ₹{basePrice} में वकील द्वारा तैयार लीगल नोटिस (WhatsApp + Email; Speed Post वैकल्पिक) — 24 घंटे में डिस्पैच।
                     </p>
                   </div>
                   <div className="space-y-2">

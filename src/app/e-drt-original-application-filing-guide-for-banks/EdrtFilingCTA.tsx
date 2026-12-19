@@ -30,7 +30,7 @@ export default function EdrtFilingCTA({ className = "" }: EdrtFilingCTAProps) {
                 Before filing a Section 19 OA on e-DRT, eliminate technical dismissal risks with an RBI Penal-Charge-compliant Loan Recall &amp; Explicit Guarantee Invocation Notice prepared on fact-verified details by LegalRecovery—dispatched simultaneously via Email, WhatsApp &amp; Speed Post RPAD.
               </p>
               <ul className="space-y-1.5 text-xs text-slate-200 mb-6">
-                <li>&#10003; Fact-Verified &bull; Email + WhatsApp + Speed Post RPAD</li>
+                <li>&#10003; Advocate-Drafted &bull; Email + WhatsApp + Speed Post RPAD</li>
                 <li>&#10003; Separate Principal, Contractual Interest &amp; Non-Capitalized Penal Charges</li>
                 <li>&#10003; BSA 2023 s.63 SHA-256 Delivery Proof Ready for e-DRT Annexures</li>
               </ul>

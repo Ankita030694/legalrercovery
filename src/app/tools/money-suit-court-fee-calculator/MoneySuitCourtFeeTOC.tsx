@@ -141,7 +141,7 @@ export default function MoneySuitCourtFeeTOC() {
           </p>
           <p className="text-[11px] text-slate-300 leading-relaxed mb-4">
             Before locking up thousands in ad-valorem stamp duty, serve an advocate-drafted demand
-            notice via Email, WhatsApp &amp; Speed Post RPAD for a flat ₹999.
+            notice via Email &amp; WhatsApp for a flat ₹999 (Speed Post RPAD optional).
           </p>
           <a
             href="#dual-track-cta"

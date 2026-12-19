@@ -135,7 +135,7 @@ const FAQS = [
   {
     question: "What should I do if Zomato, Swiggy, or Zepto blocked my delivery partner ID with pending earnings?",
     answer:
-      "Immediately take screenshots and screen recordings of your weekly passbook, pending payout balance, completed order logs, and the deactivation screen before logging out. Submit a formal dispute ticket via in-app partner support and email the platform Grievance Officer quoting your registered partner ID and phone number. If the platform does not release your earnings within 7 days, send a fact-verified 15-day statutory legal notice demanding immediate disbursement plus 18% interest under the Contract Act and Code on Social Security.",
+      "Immediately take screenshots and screen recordings of your weekly passbook, pending payout balance, completed order logs, and the deactivation screen before logging out. Submit a formal dispute ticket via in-app partner support and email the platform Grievance Officer quoting your registered partner ID and phone number. If the platform does not release your earnings within 7 days, send an advocate-drafted 15-day statutory legal notice demanding immediate disbursement plus 18% interest under the Contract Act and Code on Social Security.",
   },
   {
     question: "How can Uber or Ola drivers challenge bogus negative wallet balances and cancellation penalties?",
@@ -656,7 +656,7 @@ export default function GigWorkerPayoutWithheldPage() {
                     </span>
                     <div className="space-y-1 sm:space-y-1.5">
                       <h3 className="text-sm sm:text-base md:text-lg font-bold text-slate-900">
-                        Serve a Formal Statutory Fact-Verified Legal Demand Notice
+                        Serve a Formal Statutory Advocate-Drafted Legal Demand Notice
                       </h3>
                       <p className="text-xs sm:text-sm leading-relaxed">
                         When administrative escalation yields no reversal within 7 to 10 days, engage an advocate to issue a statutory demand notice to the aggregator&apos;s registered corporate headquarters. Dispatched via Registered Speed Post and Section 63 BSA electronic mail, the notice demands 100% payout release, 18% penal interest, and compensation within a strict 15-day window. Learn more about transparent pricing on our <Link href="/legal-notice-charges" className="text-blue-700 underline font-semibold">legal notice charges</Link> schedule.
@@ -836,7 +836,7 @@ export default function GigWorkerPayoutWithheldPage() {
                       ✕
                     </span>
                     <div>
-                      <strong className="text-sm sm:text-base text-slate-900 font-bold">Failing to Issue a Formal Pre-Litigation Fact-Verified Notice:</strong>
+                      <strong className="text-sm sm:text-base text-slate-900 font-bold">Failing to Issue a Formal Pre-Litigation Advocate-Drafted Notice:</strong>
                       <p className="text-xs sm:text-sm mt-0.5 leading-relaxed">
                         Corporate legal departments take claims seriously only when dispatched on advocate letterhead via Registered Speed Post. A formal notice creates immediate liability for corporate directors.
                       </p>
@@ -890,7 +890,7 @@ export default function GigWorkerPayoutWithheldPage() {
                     </p>
                     <div className="p-3.5 sm:p-4 bg-emerald-950/70 border border-emerald-700/60 rounded-xl text-emerald-200">
                       <strong className="block text-emerald-400 font-bold mb-1">The Outcome:</strong>
-                      On Day 9 following service of the fact-verified notice, the aggregator&apos;s legal and compliance team initiated a manual review of Ramesh&apos;s deliveries, confirmed that all order drop-offs were successfully verified by customer OTPs, and cleared the full ₹28,450 to Ramesh&apos;s bank account. Additionally, the company paid ₹15,000 as compensation for mental agony and fully reactivated Ramesh&apos;s partner account.
+                      On Day 9 following service of the advocate-drafted notice, the aggregator&apos;s legal and compliance team initiated a manual review of Ramesh&apos;s deliveries, confirmed that all order drop-offs were successfully verified by customer OTPs, and cleared the full ₹28,450 to Ramesh&apos;s bank account. Additionally, the company paid ₹15,000 as compensation for mental agony and fully reactivated Ramesh&apos;s partner account.
                     </div>
                   </div>
                 </div>

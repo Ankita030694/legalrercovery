@@ -171,7 +171,7 @@ const FAQS = [
   {
     question: "What are the costs to dispatch this notice?",
     answer:
-      "On LegalRecovery.in, tech creditors can have a specialized B2B technology recovery fact verification their MSA, SOW milestone logs, Git commits, and invoice ledger, customize an enforceable demand notice with Copyright Section 51 revocation, and dispatch it via Speed Post RPAD, email, and WhatsApp for a transparent flat fee of ₹999. For software agencies, cloud resellers, and SaaS platforms with 10 to 10,000+ delinquent accounts, batch CSV onboarding is available through the enterprise recovery desk.",
+      "On LegalRecovery.in, tech creditors can have a specialized B2B technology recovery fact verification their MSA, SOW milestone logs, Git commits, and invoice ledger, customize an enforceable demand notice with Copyright Section 51 revocation, and dispatch it via email and WhatsApp for a transparent flat fee of ₹999 (Speed Post RPAD is optional at ₹450). For software agencies, cloud resellers, and SaaS platforms with 10 to 10,000+ delinquent accounts, batch CSV onboarding is available through the enterprise recovery desk.",
   },
 ];
 
@@ -451,7 +451,7 @@ export default function ItSoftwareNoticePage() {
                 </div>
 
                 <p className="text-xs sm:text-sm text-slate-600 mb-6 leading-relaxed">
-                  Select a commercial scenario below to load verified statutory covenants. Customize your entity particulars, milestone parameters, and invoice details. The engine instantly drafts a fact-verified, enforceable notice complete with Git telemetry schedules, Copyright s.51 IP revocation, and DPDP-compliant server suspension protocols.
+                  Select a commercial scenario below to load verified statutory covenants. Customize your entity particulars, milestone parameters, and invoice details. The engine instantly drafts an advocate-drafted, enforceable notice complete with Git telemetry schedules, Copyright s.51 IP revocation, and DPDP-compliant server suspension protocols.
                 </p>
 
                 {/* React Client Workspace */}
@@ -811,7 +811,7 @@ export default function ItSoftwareNoticePage() {
                     9
                   </span>
                   <span className="text-lg sm:text-xl md:text-2xl font-extrabold text-slate-900 tracking-tight">
-                    Issue a Fact-Verified Legal Notice or Mobilize Batch Debt Recovery
+                    Issue an Advocate-Drafted Legal Notice or Mobilize Batch Debt Recovery
                   </span>
                 </div>
                 <ItSoftwareNoticeCTA />

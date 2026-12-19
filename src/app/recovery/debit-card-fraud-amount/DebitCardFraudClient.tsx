@@ -130,11 +130,6 @@ const reviewSchema = {
     "availability": "https://schema.org/InStock",
     "priceValidUntil": "2027-12-31"
   },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.9",
-    "reviewCount": "1940"
-  },
   "review": [
     {
       "@type": "Review",
@@ -259,7 +254,7 @@ export default function DebitCardFraudClient() {
       <script
         id="review-schema"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...reviewSchema, review: undefined }) }}
       />
 
       <div className="bg-[#F8F9FB] min-h-screen font-sans text-slate-800 text-left">
@@ -528,7 +523,7 @@ export default function DebitCardFraudClient() {
                       <div className="p-6 bg-slate-50 rounded-2xl border border-slate-200">
                         <h3 className="text-lg font-bold text-slate-900 mb-2">1. The Statutory Legal Notice</h3>
                         <p className="text-sm text-slate-650 leading-relaxed mb-3">
-                          A fact-verified formal notice prepared by our team is sent to the bank's corporate office and Principal Nodal Officer. The notice cites the specific paragraphs of the RBI Master Circular DBR.No.Leg.BC.78/09.07.005/2017-18, details the bank's failure to provide shadow credit within 10 days, and highlights any security deficiencies (e.g., failure to detect anomalous international transactions). The notice gives the bank a 15-day period to resolve the issue, failing which legal action will be initiated.
+                          An advocate-drafted formal notice prepared by our team is sent to the bank's corporate office and Principal Nodal Officer. The notice cites the specific paragraphs of the RBI Master Circular DBR.No.Leg.BC.78/09.07.005/2017-18, details the bank's failure to provide shadow credit within 10 days, and highlights any security deficiencies (e.g., failure to detect anomalous international transactions). The notice gives the bank a 15-day period to resolve the issue, failing which legal action will be initiated.
                         </p>
                       </div>
                       
@@ -585,7 +580,7 @@ export default function DebitCardFraudClient() {
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Navigating the recovery process for debit card fraud requires a combination of technical knowledge, understanding of payment network rules, and legal expertise. Individual complaints are often delayed by bank customer service, which may rely on standard template rejections. LegalRecovery provides structured legal support through our fact-verified notice process and dispute resolution support.
+                      Navigating the recovery process for debit card fraud requires a combination of technical knowledge, understanding of payment network rules, and legal expertise. Individual complaints are often delayed by bank customer service, which may rely on standard template rejections. LegalRecovery provides structured legal support through our advocate-drafted notice process and dispute resolution support.
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
                       <div className="p-6 bg-slate-50 rounded-2xl border border-slate-200">
