@@ -8,6 +8,41 @@ export interface SitemapItem {
 
 export const ALL_SITEMAP_PAGES: SitemapItem[] = [
   {
+    title: "LegalRecovery vs Vakilsearch for a Legal Notice",
+    href: "/legalrecovery-vs-vakilsearch-legal-notice",
+    category: "Guides",
+    date: "2026-12-19",
+    timestamp: 1797661800000,
+  },
+  {
+    title: "LegalRecovery vs LawRato for a Legal Notice",
+    href: "/legalrecovery-vs-lawrato-legal-notice",
+    category: "Guides",
+    date: "2026-12-19",
+    timestamp: 1797661740000,
+  },
+  {
+    title: "₹299 Legal Notice vs ₹999: What Do You Get?",
+    href: "/cheap-legal-notice-299-vs-999",
+    category: "Guides",
+    date: "2026-12-19",
+    timestamp: 1797661680000,
+  },
+  {
+    title: "Flat Fee vs Success Fee for Money Recovery",
+    href: "/flat-fee-vs-success-fee-money-recovery",
+    category: "Guides",
+    date: "2026-12-19",
+    timestamp: 1797661620000,
+  },
+  {
+    title: "Legal Notice vs Consumer Court Complaint: Which Comes First?",
+    href: "/legal-notice-vs-consumer-court-complaint",
+    category: "Guides",
+    date: "2026-12-19",
+    timestamp: 1797661560000,
+  },
+  {
     title: "Why Banks Need Dedicated Legal Recovery Partners for Unpaid Loans",
     href: "/why-banks-need-dedicated-legal-recovery-partners-unpaid-loans",
     category: "B2B & Institutional Recovery",

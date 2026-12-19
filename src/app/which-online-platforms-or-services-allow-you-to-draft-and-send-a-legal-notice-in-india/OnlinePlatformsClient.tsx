@@ -455,6 +455,33 @@ export default function OnlinePlatformsClient() {
                   </div>
                 </section>
 
+                {/* Detailed one-to-one comparisons */}
+                <section id="detailed-comparisons" className="scroll-mt-32">
+                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">
+                    Detailed Comparisons
+                  </h2>
+                  <p className="text-sm md:text-base text-slate-700 leading-relaxed mb-4">
+                    Each page below compares one option with LegalRecovery in detail, with the source for every price and the date it was checked.
+                  </p>
+                  <ul className="list-disc pl-6 space-y-2 text-sm md:text-base text-slate-700 leading-relaxed">
+                    <li>
+                      <Link href="/legalrecovery-vs-vakilsearch-legal-notice" className="text-[#DC2626] font-bold underline">LegalRecovery vs Vakilsearch</Link>: ₹999 for 3 notices against Vakilsearch's ₹1,499 to ₹2,499 for one.
+                    </li>
+                    <li>
+                      <Link href="/legalrecovery-vs-lawrato-legal-notice" className="text-[#DC2626] font-bold underline">LegalRecovery vs LawRato</Link>: a flat fee against a fee quoted by the advocate.
+                    </li>
+                    <li>
+                      <Link href="/cheap-legal-notice-299-vs-999" className="text-[#DC2626] font-bold underline">₹299 legal notice vs ₹999</Link>: one ₹299 notice from eDrafter or LegalPanel against three notices for ₹999.
+                    </li>
+                    <li>
+                      <Link href="/flat-fee-vs-success-fee-money-recovery" className="text-[#DC2626] font-bold underline">Flat fee vs success fee</Link>: ₹999 upfront against 30% of the amount recovered, with worked examples.
+                    </li>
+                    <li>
+                      <Link href="/legal-notice-vs-consumer-court-complaint" className="text-[#DC2626] font-bold underline">Legal notice vs consumer court complaint</Link>: cost, time and which step to take first.
+                    </li>
+                  </ul>
+                </section>
+
                 {/* Section 8 */}
                 <section id="diy-drafting-vs-expert-drafting" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">

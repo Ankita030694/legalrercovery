@@ -10,6 +10,36 @@ const STATIC_ROUTES: {
   lastModified?: Date | string;
 }[] = [
   {
+    path: "/legalrecovery-vs-vakilsearch-legal-notice",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-19"),
+  },
+  {
+    path: "/legalrecovery-vs-lawrato-legal-notice",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-19"),
+  },
+  {
+    path: "/cheap-legal-notice-299-vs-999",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-19"),
+  },
+  {
+    path: "/flat-fee-vs-success-fee-money-recovery",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-19"),
+  },
+  {
+    path: "/legal-notice-vs-consumer-court-complaint",
+    changeFrequency: "weekly",
+    priority: 0.85,
+    lastModified: new Date("2026-12-19"),
+  },
+  {
     path: "/why-banks-need-dedicated-legal-recovery-partners-unpaid-loans",
     changeFrequency: "weekly",
     priority: 0.85,
