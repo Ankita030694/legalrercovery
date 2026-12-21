@@ -58,7 +58,7 @@ interface DispatchBatchNoticeItem {
 interface DispatchBatchInfo {
   batchId: string;
   token: string;
-  source?: "auto" | "manual";
+  source?: "auto" | "auto-lot" | "manual";
   failedNotices?: { caseRef: string; defaulterName: string; noticeNumber: number; reason: string }[];
   downloadUrl: string;
   dispatcherEmail: string;
@@ -1059,7 +1059,7 @@ export default function ScopedRepresentationDispatchPage() {
                               <span>Email to {batch.dispatcherEmail} failed • Still pending</span>
                             </span>
                           )}
-                          {batch.source === "auto" && (
+                          {(batch.source === "auto" || batch.source === "auto-lot") && (
                             <span className="px-2.5 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-200 text-[11px] font-extrabold">
                               Automatic
                             </span>

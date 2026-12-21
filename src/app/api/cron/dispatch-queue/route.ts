@@ -13,6 +13,7 @@ import { sendAndLogClientNotification, logPoliceComplaintClientNotification } fr
 import { getServerSession } from "next-auth/next";
 import { authOptions } from "@/lib/auth";
 import { notifyDispatcherOfNotice } from "@/lib/dispatch-batch";
+import { sendAutoDispatchLots } from "@/lib/dispatch-auto-lots";
 import { NO_EMAIL_ON_FILE, validEmails } from "@/lib/recipient-emails";
 import { implantiumNoticeSubject, isImplantiumNotice } from "@/lib/implantium";
 import {
@@ -486,6 +487,12 @@ async function handleDispatch(req: NextRequest) {
 
   try {
     await alertDispatchFailures(await recoverInterruptedDispatches(db, now));
+
+    // Scheduled runs also email the dispatcher each finished lot of Actoloan / Implantium notices.
+    // It never throws, and runs before the sending limits below so a paused queue cannot hold it back.
+    if (!forceCaseId && forceCaseIds.length === 0 && !userIdFilter && !representeeIdFilter) {
+      await sendAutoDispatchLots(db, now);
+    }
 
     // ZeptoMail has no small hourly cap, so the hourly limit and send spacing apply only to the Zoho Mail API
     const usingZepto = isZeptoMailConfigured();

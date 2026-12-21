@@ -19,7 +19,7 @@ interface SpeedPostCase {
 
 interface SpeedPostBatch {
   batchId: string;
-  source?: "auto" | "manual";
+  source?: "auto" | "auto-lot" | "manual";
   failedNotices?: { caseRef: string; noticeNumber: number; reason: string }[];
   emailSent: boolean;
   downloadUrl: string;

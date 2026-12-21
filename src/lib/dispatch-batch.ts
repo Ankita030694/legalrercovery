@@ -22,7 +22,7 @@ export async function getDispatchPool(db: Db) {
   };
 }
 
-function getPublicBaseUrl(): string {
+export function getPublicBaseUrl(): string {
   for (const url of [process.env.NEXT_PUBLIC_APP_URL, process.env.NEXTAUTH_URL]) {
     if (url && !url.includes("localhost") && !url.includes("127.0.0.1")) return url.replace(/\/$/, "");
   }
@@ -72,10 +72,10 @@ function buildDispatcherEmailHtml(c: any, noticeNumber: number, caseRef: string,
 
 /**
  * Emails the dispatcher a download link for a notice that has just been sent to the accused.
- * Only for cases whose client paid for Speed Post (`physicalDispatch`). AMA cases, Implantium
- * included, are never mailed from here: those go to the dispatcher by hand from the dispatch
- * consoles. A failure here is recorded on the batch for the consoles to show, and never
- * interrupts delivery of the notice itself.
+ * Only for cases whose client paid for Speed Post (`physicalDispatch`). AMA cases are never
+ * mailed from here: Actoloan and Implantium lots go out from `sendAutoDispatchLots`, the rest
+ * by hand from the dispatch consoles. A failure here is recorded on the batch for the consoles
+ * to show, and never interrupts delivery of the notice itself.
  */
 export async function notifyDispatcherOfNotice(
   db: Db,
