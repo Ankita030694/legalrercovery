@@ -42,6 +42,33 @@ export function splitPasteIntoBatches(text: string, rowsPerBatch = ROWS_PER_BATC
   return batches.map((batch) => (header ? [header, ...batch] : batch).join("\n"));
 }
 
+/** A line such as "cc emails: a@b.com, c@d.com", "CC - a@b.com" or "CC Emails<tab>a@b.com". */
+const CC_LINE = /^\s*cc(?:\s*e-?mails?)?(?:\s*(?:ids?|address(?:es)?))?\s*[:\-–=\t]\s*(.+)$/i;
+const EMAIL_IN_TEXT = /[^\s@,;:<>()"'\[\]]+@[^\s@,;:<>()"'\[\]]+\.[^\s@,;:<>()"'\[\]]+/g;
+
+/**
+ * Takes the CC lines out of a paste so they can be applied to every case in code.
+ * A large paste is parsed in several batches, so a CC line left in the text only
+ * reaches the batch it falls in (and ChatGPT may copy the address wrongly).
+ * A line counts only if it holds at least one email address; anything else stays in the text.
+ */
+export function takeCcLines(text: string): { text: string; ccEmails: string[] } {
+  const ccEmails: string[] = [];
+  const kept: string[] = [];
+  for (const line of text.split(/\r?\n/)) {
+    const match = line.match(CC_LINE);
+    const found = match ? match[1].match(EMAIL_IN_TEXT) || [] : [];
+    if (found.length === 0) {
+      kept.push(line);
+      continue;
+    }
+    for (const email of found) {
+      if (!ccEmails.some((e) => e.toLowerCase() === email.toLowerCase())) ccEmails.push(email);
+    }
+  }
+  return { text: kept.join("\n"), ccEmails };
+}
+
 /** Reads the cases array from ChatGPT's JSON reply, whatever key it was put under. */
 export function readCasesFromReply(json: unknown): any[] | null {
   if (!json || typeof json !== "object") return null;

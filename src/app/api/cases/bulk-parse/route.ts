@@ -5,7 +5,8 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { ObjectId } from "mongodb";
 import OpenAI from "openai";
 import { completeAddress } from "@/lib/complete-address";
-import { readCasesFromReply, runWithLimit, splitPasteIntoBatches } from "@/lib/bulk-parse-batches";
+import { readCasesFromReply, runWithLimit, splitPasteIntoBatches, takeCcLines } from "@/lib/bulk-parse-batches";
+import { validEmails } from "@/lib/recipient-emails";
 
 export const dynamic = "force-dynamic";
 // Large pastes are parsed in several ChatGPT calls, which can take a few minutes in all.
@@ -190,8 +191,14 @@ export async function POST(req: NextRequest) {
     const systemPrompt = category === 'loan-recovery' ? loanRecoverySystemPrompt : generalSystemPrompt;
 
 
-    const batches = splitPasteIntoBatches(text);
-    console.log(`[Bulk AI Parse] Parsing text input of length ${text.length} in ${batches.length} batch(es)...`);
+    // CC lines ("cc emails: a@b.com") apply to every case, so they are read here, not by ChatGPT.
+    const { text: rowsText, ccEmails: pastedCcEmails } = takeCcLines(text);
+    if (!rowsText.trim()) {
+      return NextResponse.json({ error: "Only CC emails were found. Paste the case rows as well." }, { status: 400 });
+    }
+
+    const batches = splitPasteIntoBatches(rowsText);
+    console.log(`[Bulk AI Parse] Parsing text input of length ${rowsText.length} in ${batches.length} batch(es)...`);
 
     // Sends one batch to ChatGPT. Returns its cases, or the reason it produced none.
     const parseBatch = async (batchText: string, batchNumber: number): Promise<{ cases: any[] } | { problem: string }> => {
@@ -272,6 +279,8 @@ export async function POST(req: NextRequest) {
       }
       // Set the calculated sum as stuckAmount
       c.stuckAmount = parseFloat(total.toFixed(2));
+      // Every case gets the pasted CC emails, after any CC ChatGPT found for that row.
+      c.ccEmails = validEmails(c.ccEmails, pastedCcEmails.join(",")).join(", ");
     });
 
     console.log(`[Bulk AI Parse] Successfully parsed ${parsedCases.length} cases and calculated stuckAmounts.`);
@@ -310,6 +319,7 @@ export async function POST(req: NextRequest) {
       success: true,
       count: finalCases.length,
       cases: finalCases,
+      ccEmails: pastedCcEmails,
       // Parts of a large paste that produced nothing; the cases from the other parts are still returned.
       ...(problems.length ? { warning: `Some rows may be missing (${problems.join("; ")}). Check the count against your sheet.` } : {})
     });

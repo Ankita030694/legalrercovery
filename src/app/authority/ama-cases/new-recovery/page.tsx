@@ -84,6 +84,8 @@ export function NewRecoveryForm({ repId }: { repId?: string } = {}) {
   const [isParsing, setIsParsing] = useState(false);
   const [parseError, setParseError] = useState<string | null>(null);
   const [parseSuccessCount, setParseSuccessCount] = useState<number | null>(null);
+  // CC emails read from a "cc emails:" line in the last paste; added to every case from it.
+  const [pastedCcEmails, setPastedCcEmails] = useState<string[]>([]);
   const [isBulkSubmitting, setIsBulkSubmitting] = useState(false);
 
   // View / Edit Modal for Parsed Case
@@ -313,6 +315,7 @@ export function NewRecoveryForm({ repId }: { repId?: string } = {}) {
         });
         setParsedCases(prev => [...prev, ...withClientCc]);
         setParseSuccessCount(data.cases.length);
+        setPastedCcEmails(Array.isArray(data.ccEmails) ? data.ccEmails : []);
         setBulkText("");
         if (data.warning) setParseError(data.warning);
       } else {
@@ -655,6 +658,9 @@ export function NewRecoveryForm({ repId }: { repId?: string } = {}) {
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                   <span>
                     Successfully extracted <strong>{parseSuccessCount}</strong> claims below.
+                    {pastedCcEmails.length > 0 && (
+                      <> CC added to all {parseSuccessCount}: <strong className="break-all">{pastedCcEmails.join(", ")}</strong></>
+                    )}
                   </span>
                 </div>
                 <button
