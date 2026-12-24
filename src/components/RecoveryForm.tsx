@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { signIn } from "next-auth/react";
 import { User, Mail, Phone, MapPin, CheckCircle, AlertCircle, Loader2, Shield, ArrowLeft, ArrowRight, Lock, LogIn, CreditCard, Banknote } from "lucide-react";
 import { fetchWithRetry } from "@/lib/fetchWithRetry";
-import { RECOVERY_TYPES } from "@/lib/recoveryTypes";
+import { RECOVERY_TYPES, type RecoveryType } from "@/lib/recoveryTypes";
 import { trackMetaEvent } from "@/lib/metaPixel";
 import { setClarityTag, tagClarityLead, trackClarityEvent } from "@/lib/clarity";
 import { buildWhatsAppQuestionUrl } from "@/lib/whatsapp-chat";
@@ -14,8 +14,6 @@ import { getStoredAttribution } from "@/lib/attribution";
 import { getSignupEntry } from "@/lib/signupEntry";
 import { PhysicalDispatchChoice } from "@/components/PhysicalDispatchChoice";
 import { calculatePhysicalDispatchFee } from "@/lib/physical-dispatch";
-import { ConciliationChoice } from "@/components/ConciliationChoice";
-import { calculateConciliationFee } from "@/lib/conciliation-pricing";
 
 interface RecoveryFormProps {
   /**
@@ -23,9 +21,11 @@ interface RecoveryFormProps {
    * "quick" also assumes 1 party with no Speed Post and highlights the price (for ad landing pages).
    */
   variant?: "default" | "quick";
+  /** Preselects "What do you wish to recover?" on pages about one kind of claim. */
+  defaultRecoveryType?: RecoveryType;
 }
 
-export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
+export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: RecoveryFormProps) => {
   const isQuick = variant === "quick";
   const PRICE_PER_OPPOSITION = 999; // TO CHANGE TO PRODUCTION PRICE: Change 1 to 999
   const router = useRouter();
@@ -34,13 +34,16 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
   const [state, setState] = useState("");
-  const [recoveryType, setRecoveryType] = useState("");
+  const [recoveryType, setRecoveryType] = useState<string>(defaultRecoveryType ?? "");
   const [otp, setOtp] = useState("");
   const [pendingId, setPendingId] = useState("");
   const [resendCooldown, setResendCooldown] = useState(0);
   const [oppositionCount, setOppositionCount] = useState<number>(1);
   const [physicalDispatch, setPhysicalDispatch] = useState<boolean | null>(isQuick ? false : null);
-  const [conciliation, setConciliation] = useState<boolean>(false);
+  // Conciliation is not offered at sign-up: it made step 2 long and visitors left there.
+  // It is added from the dashboard case card (CaseConciliationPanel) until notice 2 goes out.
+  // Sent as false so an older choice saved on the lead cannot change the price shown here.
+  const conciliation = false;
   const [quickStep, setQuickStep] = useState<1 | 2>(1);
   const showBasicsStep = quickStep === 1;
   const showContactStep = quickStep === 2;
@@ -162,8 +165,7 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
 
   const totalDue =
     oppositionCount * PRICE_PER_OPPOSITION +
-    calculatePhysicalDispatchFee(oppositionCount, physicalDispatch === true) +
-    calculateConciliationFee(oppositionCount, conciliation === true);
+    calculatePhysicalDispatchFee(oppositionCount, physicalDispatch === true);
 
   // On the ad landing page the price is highlighted inside the red buttons.
   const renderButtonPrice = (amount: string | number) =>
@@ -709,19 +711,12 @@ export const RecoveryForm = ({ variant = "default" }: RecoveryFormProps) => {
           )}
 
           {showContactStep && (
-            <>
-              <PhysicalDispatchChoice
-                value={physicalDispatch}
-                onChange={setPhysicalDispatch}
-                oppositionCount={oppositionCount}
-                showError={formTouched && physicalDispatch === null}
-              />
-              <ConciliationChoice
-                value={conciliation}
-                onChange={setConciliation}
-                oppositionCount={oppositionCount}
-              />
-            </>
+            <PhysicalDispatchChoice
+              value={physicalDispatch}
+              onChange={setPhysicalDispatch}
+              oppositionCount={oppositionCount}
+              showError={formTouched && physicalDispatch === null}
+            />
           )}
 
           <div className="mt-2">
