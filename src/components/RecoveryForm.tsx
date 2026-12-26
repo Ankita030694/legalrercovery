@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo, useEffect, useRef } from "react";
+import React, { useState, useMemo, useEffect, useRef, useId } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { signIn } from "next-auth/react";
@@ -58,6 +58,9 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
   const quickStepAnimation = quickStepMotion ? `quick-step-${quickStepMotion}` : "";
   const quickTopRef = useRef<HTMLDivElement>(null);
   const quickEmailRef = useRef<HTMLInputElement>(null);
+  // Ties each label to its field so a tap on the label focuses it. useId keeps the ids
+  // unique when the popup form and an inline form are on the same page.
+  const fieldId = useId();
   
   const [formTouched, setFormTouched] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -175,7 +178,7 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
     calculatePhysicalDispatchFee(oppositionCount, physicalDispatch);
   const speedPostFee = calculatePhysicalDispatchFee(oppositionCount, true);
 
-  // Step 2's pay button. The browser's own "required" check can stop the submit before
+  // Step 2's "Get OTP" button. The browser's own "required" check can stop the submit before
   // handleSendOtp runs, so the tap and a blocked tap are recorded here.
   const trackPayTap = (form: HTMLFormElement | null) => {
     trackClarityEvent("signup_pay_tap");
@@ -583,11 +586,12 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
             <>
               {/* Name Field */}
               <div className="flex flex-col text-left">
-                <label className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
+                <label htmlFor={`${fieldId}-name`} className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
                   <User className="w-3.5 h-3.5 text-[#DC2626]" /> Full Name <span className="text-[#DC2626]">*</span>
                 </label>
                 <div className="relative">
                   <input
+                    id={`${fieldId}-name`}
                     type="text"
                     required
                     value={name}
@@ -600,11 +604,12 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
 
               {/* Phone Field */}
               <div className="flex flex-col text-left">
-                <label className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
+                <label htmlFor={`${fieldId}-phone`} className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
                   <Phone className="w-3.5 h-3.5 text-[#DC2626]" /> Phone Number <span className="text-[#DC2626]">*</span>
                 </label>
                 <div className="relative">
                   <input
+                    id={`${fieldId}-phone`}
                     type="tel"
                     required
                     value={phone}
@@ -623,11 +628,12 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
             <>
               {/* Email Field */}
               <div className="flex flex-col text-left">
-                <label className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
+                <label htmlFor={`${fieldId}-email`} className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
                   <Mail className="w-3.5 h-3.5 text-[#DC2626]" /> Email Address <span className="text-[#DC2626]">*</span>
                 </label>
                 <div className="relative">
                   <input
+                    id={`${fieldId}-email`}
                     ref={quickEmailRef}
                     type="email"
                     required
@@ -641,11 +647,12 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
 
               {/* State Dropdown */}
               <div className="flex flex-col text-left">
-                <label className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
+                <label htmlFor={`${fieldId}-state`} className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
                   <MapPin className="w-3.5 h-3.5 text-[#DC2626]" /> State / Union Territory <span className="text-[#DC2626]">*</span>
                 </label>
                 <div className="relative">
                   <select
+                    id={`${fieldId}-state`}
                     required
                     value={state}
                     onChange={(e) => setState(e.target.value)}
@@ -670,11 +677,12 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
             <>
               {/* Recovery Type Dropdown */}
               <div className="flex flex-col text-left">
-                <label className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
+                <label htmlFor={`${fieldId}-recovery-type`} className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
                   <Banknote className="w-3.5 h-3.5 text-[#DC2626]" /> What do you wish to recover? <span className="text-[#DC2626]">*</span>
                 </label>
                 <div className="relative">
                   <select
+                    id={`${fieldId}-recovery-type`}
                     required
                     value={recoveryType}
                     onChange={(e) => setRecoveryType(e.target.value)}
@@ -717,11 +725,12 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
             <>
               {/* Opposition Count Dropdown */}
               <div className="flex flex-col text-left">
-                <label className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
+                <label htmlFor={`${fieldId}-parties`} className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
                   <Shield className="w-3.5 h-3.5 text-[#DC2626]" /> Number of Opposing Parties <span className="text-[#DC2626]">*</span>
                 </label>
                 <div className="relative">
                   <select
+                    id={`${fieldId}-parties`}
                     required
                     value={oppositionCount}
                     onChange={(e) => {
@@ -775,9 +784,11 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
                   </span>
                 </span>
               </label>
-              <p className="text-[11px] text-slate-500 font-semibold mt-1.5 leading-relaxed">
-                {`₹${PHYSICAL_DISPATCH_FEE_PER_NOTICE} per notice × ${PHYSICAL_NOTICES_PER_PARTY} notices for each party, charged at cost. Discounts don't apply and it's non-refundable once paid. Police complaints are never posted.`}
-              </p>
+              {physicalDispatch && (
+                <p className="text-[11px] text-slate-500 font-semibold mt-1.5 leading-relaxed">
+                  {`₹${PHYSICAL_DISPATCH_FEE_PER_NOTICE} per notice × ${PHYSICAL_NOTICES_PER_PARTY} notices for each party, charged at cost. Discounts don't apply and it's non-refundable once paid. Police complaints are never posted.`}
+                </p>
+              )}
             </div>
           )}
 
@@ -803,10 +814,19 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
               ) : (
                 <>
                   <Shield className="w-4 h-4" />
-                  Verify Email & Pay {renderButtonPrice(totalDue)}
+                  Get OTP
                 </>
               )}
             </button>
+            {quickStep === 2 && (
+              <p className="text-[11px] sm:text-xs text-center text-slate-500 font-semibold mt-2">
+                Next: enter the OTP, then pay{" "}
+                <span className={isQuick ? "px-1.5 py-0.5 rounded bg-amber-300 text-[#111827] font-black" : "text-[#111827] font-black"}>
+                  ₹{totalDue}
+                </span>{" "}
+                on PayU.
+              </p>
+            )}
             {quickStep === 2 && (
               <button
                 type="button"
@@ -852,11 +872,12 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
           </p>
 
           <div className="flex flex-col text-left mt-2">
-            <label className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
+            <label htmlFor={`${fieldId}-otp`} className="text-xs font-black text-[#111827] mb-1.5 flex items-center gap-1.5">
               <Lock className="w-3.5 h-3.5 text-[#DC2626]" /> Enter 6-Digit OTP <span className="text-[#DC2626]">*</span>
             </label>
             <div className="relative">
               <input
+                id={`${fieldId}-otp`}
                 type="text"
                 inputMode="numeric"
                 autoComplete="one-time-code"
