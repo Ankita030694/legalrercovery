@@ -4,7 +4,7 @@ import React, { useState, useMemo, useEffect, useRef } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { signIn } from "next-auth/react";
-import { User, Mail, Phone, MapPin, CheckCircle, AlertCircle, Loader2, Shield, ArrowLeft, ArrowRight, Lock, LogIn, CreditCard, Banknote } from "lucide-react";
+import { User, Mail, Phone, MapPin, CheckCircle, AlertCircle, Loader2, Shield, ArrowLeft, ArrowRight, Lock, LogIn, CreditCard, Banknote, Truck } from "lucide-react";
 import { fetchWithRetry } from "@/lib/fetchWithRetry";
 import { RECOVERY_TYPES, type RecoveryType } from "@/lib/recoveryTypes";
 import { trackMetaEvent } from "@/lib/metaPixel";
@@ -12,13 +12,16 @@ import { setClarityTag, tagClarityLead, trackClarityEvent } from "@/lib/clarity"
 import { buildWhatsAppQuestionUrl } from "@/lib/whatsapp-chat";
 import { getStoredAttribution } from "@/lib/attribution";
 import { getSignupEntry } from "@/lib/signupEntry";
-import { PhysicalDispatchChoice } from "@/components/PhysicalDispatchChoice";
-import { calculatePhysicalDispatchFee } from "@/lib/physical-dispatch";
+import {
+  PHYSICAL_DISPATCH_FEE_PER_NOTICE,
+  PHYSICAL_NOTICES_PER_PARTY,
+  calculatePhysicalDispatchFee,
+} from "@/lib/physical-dispatch";
 
 interface RecoveryFormProps {
   /**
    * Every form asks for the details in two short steps (name, phone, what to recover; then the rest).
-   * "quick" also assumes 1 party with no Speed Post and highlights the price (for ad landing pages).
+   * "quick" also assumes 1 party and highlights the price (for ad landing pages).
    */
   variant?: "default" | "quick";
   /** Preselects "What do you wish to recover?" on pages about one kind of claim. */
@@ -39,7 +42,11 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
   const [pendingId, setPendingId] = useState("");
   const [resendCooldown, setResendCooldown] = useState(0);
   const [oppositionCount, setOppositionCount] = useState<number>(1);
-  const [physicalDispatch, setPhysicalDispatch] = useState<boolean | null>(isQuick ? false : null);
+  // Speed Post is an optional add-on, off until ticked, so step 2 opens at the plain notice price.
+  // As a required Yes/No it made visitors weigh two prices before paying, and many left there.
+  const [physicalDispatch, setPhysicalDispatch] = useState(false);
+  // Most notices go to one party, so the party count (which multiplies the price) stays behind a link.
+  const [showPartyCount, setShowPartyCount] = useState(false);
   // Conciliation is not offered at sign-up: it made step 2 long and visitors left there.
   // It is added from the dashboard case card (CaseConciliationPanel) until notice 2 goes out.
   // Sent as false so an older choice saved on the lead cannot change the price shown here.
@@ -160,12 +167,22 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
   }, [phone]);
 
   const isFormValid = useMemo(() => {
-    return name.trim().length > 0 && isEmailValid && isPhoneValid && state !== "" && recoveryType !== "" && physicalDispatch !== null;
-  }, [name, isEmailValid, isPhoneValid, state, recoveryType, physicalDispatch]);
+    return name.trim().length > 0 && isEmailValid && isPhoneValid && state !== "" && recoveryType !== "";
+  }, [name, isEmailValid, isPhoneValid, state, recoveryType]);
 
   const totalDue =
     oppositionCount * PRICE_PER_OPPOSITION +
-    calculatePhysicalDispatchFee(oppositionCount, physicalDispatch === true);
+    calculatePhysicalDispatchFee(oppositionCount, physicalDispatch);
+  const speedPostFee = calculatePhysicalDispatchFee(oppositionCount, true);
+
+  // Step 2's pay button. The browser's own "required" check can stop the submit before
+  // handleSendOtp runs, so the tap and a blocked tap are recorded here.
+  const trackPayTap = (form: HTMLFormElement | null) => {
+    trackClarityEvent("signup_pay_tap");
+    if (isFormValid && (form?.checkValidity() ?? true)) return;
+    trackClarityEvent("signup_pay_blocked");
+    setClarityTag("signup_blocked_field", !isEmailValid ? "email" : state === "" ? "state" : "other");
+  };
 
   // On the ad landing page the price is highlighted inside the red buttons.
   const renderButtonPrice = (amount: string | number) =>
@@ -219,6 +236,7 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
 
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
+        trackClarityEvent("signup_otp_send_failed");
         setSubmitError(data?.error || "Failed to process request. Please try again.");
         setIsSubmitting(false);
         return;
@@ -246,10 +264,12 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
           );
         }
       } else {
+        trackClarityEvent("signup_otp_send_failed");
         setSubmitError("Failed to initiate email verification.");
       }
       setIsSubmitting(false);
     } catch {
+      trackClarityEvent("signup_otp_send_failed");
       setIsSubmitting(false);
       setSubmitError("Network error. Please try again.");
     }
@@ -680,7 +700,20 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
             </>
           )}
 
-          {!isQuick && showContactStep && (
+          {!isQuick && showContactStep && !showPartyCount && (
+            <button
+              type="button"
+              onClick={() => {
+                setShowPartyCount(true);
+                trackClarityEvent("signup_parties_opened");
+              }}
+              className="self-start -mt-1 text-xs font-bold text-slate-500 underline underline-offset-2 hover:text-[#DC2626] transition-colors"
+            >
+              Sending notices to more than one party?
+            </button>
+          )}
+
+          {!isQuick && showContactStep && showPartyCount && (
             <>
               {/* Opposition Count Dropdown */}
               <div className="flex flex-col text-left">
@@ -691,7 +724,10 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
                   <select
                     required
                     value={oppositionCount}
-                    onChange={(e) => setOppositionCount(Number(e.target.value))}
+                    onChange={(e) => {
+                      setOppositionCount(Number(e.target.value));
+                      trackClarityEvent("signup_parties_changed");
+                    }}
                     className="w-full bg-[#F9FAFB] border border-[#E5E7EB] focus:ring-[#DC2626]/10 rounded-xl px-4 py-3 text-sm text-[#111827] focus:outline-none focus:ring-4 transition-all font-semibold appearance-none cursor-pointer"
                   >
                     <option value={1}>1 Party (₹{1 * PRICE_PER_OPPOSITION})</option>
@@ -711,18 +747,47 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
           )}
 
           {showContactStep && (
-            <PhysicalDispatchChoice
-              value={physicalDispatch}
-              onChange={setPhysicalDispatch}
-              oppositionCount={oppositionCount}
-              showError={formTouched && physicalDispatch === null}
-            />
+            <div className="flex flex-col text-left">
+              {/* Speed Post add-on */}
+              <label
+                className={`flex items-start gap-3 p-3 rounded-xl border-2 cursor-pointer transition-colors ${
+                  physicalDispatch ? "border-[#DC2626] bg-red-50/50" : "border-[#E5E7EB] bg-[#F9FAFB] hover:border-slate-300"
+                }`}
+              >
+                <input
+                  type="checkbox"
+                  checked={physicalDispatch}
+                  onChange={(e) => {
+                    setPhysicalDispatch(e.target.checked);
+                    trackClarityEvent(e.target.checked ? "signup_speedpost_added" : "signup_speedpost_removed");
+                  }}
+                  className="mt-0.5 w-4 h-4 shrink-0 accent-[#DC2626] cursor-pointer"
+                />
+                <span className="flex-1 min-w-0">
+                  <span className="flex items-center justify-between gap-2 text-sm font-black text-[#111827]">
+                    <span className="flex items-center gap-1.5">
+                      <Truck className="w-3.5 h-3.5 shrink-0 text-[#DC2626]" /> Add Speed Post
+                    </span>
+                    <span className="whitespace-nowrap">+₹{speedPostFee.toLocaleString("en-IN")}</span>
+                  </span>
+                  <span className="block text-[11px] font-semibold text-slate-500 mt-0.5">
+                    Optional paper copies. Your notices go by email and WhatsApp either way.
+                  </span>
+                </span>
+              </label>
+              <p className="text-[11px] text-slate-500 font-semibold mt-1.5 leading-relaxed">
+                {`₹${PHYSICAL_DISPATCH_FEE_PER_NOTICE} per notice × ${PHYSICAL_NOTICES_PER_PARTY} notices for each party, charged at cost. Discounts don't apply and it's non-refundable once paid. Police complaints are never posted.`}
+              </p>
+            </div>
           )}
 
           <div className="mt-2">
             <button
               type="submit"
               disabled={isSubmitting}
+              onClick={(e) => {
+                if (quickStep === 2) trackPayTap(e.currentTarget.form);
+              }}
               className="w-full py-3.5 text-sm font-black text-white bg-[#DC2626] hover:bg-[#B91C1C] disabled:bg-[#DC2626]/80 rounded-xl transition-all duration-200 shadow-md shadow-red-950/30 flex items-center justify-center gap-2 hover:-translate-y-0.5"
             >
               {isSubmitting ? (
@@ -746,6 +811,7 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
               <button
                 type="button"
                 onClick={() => {
+                  trackClarityEvent("signup_step2_back");
                   setFormTouched(false);
                   setQuickStepMotion("back");
                   setQuickStep(1);

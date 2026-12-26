@@ -10,6 +10,14 @@
  *   signup_otp_verified     OTP accepted (tag signup_user = new | existing)
  *   signup_payment_redirect sent to PayU
  *   payment_success         back on /payment-success with a verified payment
+ * Step 2 of the form (email, state, add-ons), to see where visitors stop before the OTP:
+ *   signup_speedpost_added / signup_speedpost_removed   Speed Post add-on ticked / unticked
+ *   signup_parties_opened / signup_parties_changed      party-count link opened / count changed
+ *   signup_pay_tap          the "Verify Email & Pay" button was tapped
+ *   signup_pay_blocked      that tap was stopped by a missing or invalid field
+ *                           (tag signup_blocked_field = email | state | other)
+ *   signup_otp_send_failed  the tap went through but the OTP request failed
+ *   signup_step2_back       "Back" to step 1
  * Other: whatsapp_button_click (floating "Chat on WhatsApp" button).
  */
 
