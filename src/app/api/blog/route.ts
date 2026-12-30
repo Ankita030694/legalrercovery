@@ -3,6 +3,7 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { getServerSession } from "next-auth/next";
 import { authOptions } from "@/lib/auth";
 import { revalidateBlogSurfaces } from "@/lib/revalidate-blog";
+import { draftFields } from "./draft-fields";
 
 // Ensure database indexes are created
 async function ensureIndexes(db: any) {
@@ -55,7 +56,6 @@ export async function POST(req: NextRequest) {
       metaDescription,
       author,
       faqs,
-      reviewSnippets,
       content,
       popularSearches,
       infographicImage,
@@ -114,12 +114,7 @@ export async function POST(req: NextRequest) {
         question: f.question || "",
         answer: f.answer || "",
       })) : [],
-      reviewSnippets: Array.isArray(reviewSnippets) ? reviewSnippets.map((r: any) => ({
-        reviewerName: r.reviewerName || "Anonymous",
-        rating: typeof r.rating === "number" ? Math.min(5, Math.max(1, r.rating)) : 5,
-        reviewText: r.reviewText || "",
-        reviewDate: r.reviewDate || new Date().toLocaleDateString(),
-      })) : [],
+      ...draftFields(body),
       content,
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString(),

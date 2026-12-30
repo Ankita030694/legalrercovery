@@ -4,6 +4,7 @@ import { ObjectId } from "mongodb";
 import { getServerSession } from "next-auth/next";
 import { authOptions } from "@/lib/auth";
 import { revalidateBlogSurfaces } from "@/lib/revalidate-blog";
+import { draftFields } from "../draft-fields";
 
 // 1. GET /api/blog/[slug] - Publicly fetch a single blog post
 export async function GET(
@@ -58,7 +59,6 @@ export async function PUT(
       metaDescription,
       author,
       faqs,
-      reviewSnippets,
       content,
       popularSearches,
       infographicImage,
@@ -88,7 +88,7 @@ export async function PUT(
     }
 
     // Prepare update payload
-    const updateDoc: any = {};
+    const updateDoc: any = draftFields(body);
     if (title) updateDoc.title = title;
     updateDoc.slug = targetSlug;
     if (subtitleKeywords !== undefined) updateDoc.subtitleKeywords = subtitleKeywords;
@@ -127,15 +127,6 @@ export async function PUT(
       updateDoc.faqs = faqs.map((f: any) => ({
         question: f.question || "",
         answer: f.answer || "",
-      }));
-    }
-
-    if (Array.isArray(reviewSnippets)) {
-      updateDoc.reviewSnippets = reviewSnippets.map((r: any) => ({
-        reviewerName: r.reviewerName || "Anonymous",
-        rating: typeof r.rating === "number" ? Math.min(5, Math.max(1, r.rating)) : 5,
-        reviewText: r.reviewText || "",
-        reviewDate: r.reviewDate || new Date().toLocaleDateString(),
       }));
     }
 

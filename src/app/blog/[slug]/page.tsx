@@ -1,102 +1,28 @@
 import { Metadata } from "next";
+import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ObjectId } from "mongodb";
 import { getDbAndBucket } from "@/lib/mongodb";
 import { SITE_URL } from "@/lib/site";
-import BlogDetailClient, { Blog, FAQ, Review } from "./BlogDetailClient";
+import { prepareArticle } from "@/lib/blog-article";
+import { pillarLinkForBlog } from "@/lib/blog-pillar-links";
+import BlogPost from "@/components/blog/BlogPost";
+import CompanyProfile from "@/components/blog/CompanyProfile";
 
-function cleanBlogContent(raw: string): string {
-  if (!raw) return "";
-  return raw
-    .replace(/href=["']\/services\/legal-strategy["']/gi, 'href="/services"')
-    .replace(/href=["']\/legal-notice-to-bank-format["']/gi, 'href="/send-legal-notice-online-india"')
-    .replace(/href=["']\/how-can-i-send-legal-notice["']/gi, 'href="/send-legal-notice-online-india"')
-    .replace(/href=["']\/resources["']/gi, 'href="/blog"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/delayed-payment-interest-calculator\/?["']/gi, 'href="/tools/msme-delayed-payment-interest-calculator"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/amazon-refund-not-received-legal-notice\/?["']/gi, 'href="/legal-notice-to/amazon"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/consumer-court-complaint-drafting-services\/?["']/gi, 'href="/services/refunds-and-consumer-complaints"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/unpaid-invoices-recovery-guide-for-indian-businesses\/?["']/gi, 'href="/recovery/unpaid-invoices"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/commercial-court-summary-suit-recovery-delhi-mumbai-bangalore\/?["']/gi, 'href="/law/order-37-summary-suit-money-recovery"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/msme-delayed-payment-interest-recovery-guide\/?["']/gi, 'href="/msme-delayed-payment-recovery-samadhan-vs-legal-notice"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/send-a-legal-notice\/swiggy-refund-not-recieved\/?["']/gi, 'href="/legal-notice-to/swiggy"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/send-a-legal-notice\/zomato-refund-not-recieved\/?["']/gi, 'href="/legal-notice-to/zomato"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/send-legal-notice\/?["']/gi, 'href="/send-legal-notice-online-india"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/online-lawyer-to-send-legal-notice\/?["']/gi, 'href="/send-legal-notice-online-india"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/legal-notice-online\/?["']/gi, 'href="/online-legal-notice"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/b2b-vendor-payment-recovery\/?["']/gi, 'href="/send-a-legal-notice/vendor-not-paying-pending-payment"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/failed-upi-transaction-money-stuck-in-bank\/?["']/gi, 'href="/law/rbi-failed-transaction-tat-compensation"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/ecommerce-fraud-refund-legal-notice\/?["']/gi, 'href="/send-a-legal-notice/online-refund-not-received"')
-    .replace(/href=["'](?:https?:\/\/(?:www\.)?legalrecovery\.in)?\/wrong-upi-transfer-money-recovery\/?["']/gi, 'href="/recovery/wrong-upi-transfer"')
-    .replace(/The Fake Quality Dispute Trap: Why Clients Invent Post-Delivery Defects/gi, 'The Fake Quality Dispute Trap: Why Clients Invent Defects')
-    .replace(/Section 42 Sale of Goods Act: How Deemed Acceptance Kills Bogus Excuses/gi, 'Section 42 Sale of Goods Act: How Deemed Acceptance Works');
-}
+const AUTHOR = {
+  name: "Anuj Anand Malik",
+  role: "Founder, AMA Legal Solutions",
+  bio: "Anuj Anand Malik, Founder of AMA Legal Solutions, is a trusted advocate, loan settlement expert, legal advisor, and banking lawyer. With over a decade of experience in loan settlement, corporate law, financial disputes, and compliance, he leads a result-driven law firm based in India that helps individuals, startups, and businesses achieve legal and financial stability.",
+  image: "/anujbhiya.png",
+  linkedInUrl: "https://www.linkedin.com/in/iamanujmalik/",
+};
 
-function mapDatabaseBlog(item: any): Blog {
-  const rawContent = cleanBlogContent(item.description || item.content || "");
-  
-  let imageUrl = "/blog_money_recovery.png";
-  if (item.image) {
-    imageUrl = item.image;
-  } else if (item.coverImage?.gridFsId) {
-    imageUrl = `/api/blog/image/${item.coverImage.gridFsId}`;
-  }
-
-  let formattedDate = "Recent";
-  const dateStr = item.date || item.publishedAt || item.createdAt;
-  if (dateStr) {
-    try {
-      formattedDate = new Date(dateStr).toLocaleDateString("en-US", {
-        year: "numeric",
-        month: "short",
-        day: "2-digit"
-      });
-    } catch (e) {
-      formattedDate = dateStr.split("T")[0];
-    }
-  }
-
-  let infographicUrl = "";
-  if (typeof item.infographicImage === "string") {
-    infographicUrl = item.infographicImage;
-  } else if (item.infographicImage?.gridFsId) {
-    infographicUrl = `/api/blog/image/${item.infographicImage.gridFsId}`;
-  }
-
-  return {
-    id: String(item._id || item.id),
-    title: item.title || "Untitled Article",
-    subtitle: item.subtitle || item.subtitleKeywords || "",
-    description: rawContent,
-    date: formattedDate,
-    image: imageUrl,
-    infographicImage: infographicUrl,
-    slug: item.slug || "",
-    author: "Anuj Anand Malik",
-    created: item.created || (item.createdAt ? new Date(item.createdAt).getTime() : Date.now()),
-    metaTitle: item.metaTitle || item.title || "",
-    metaDescription: item.metaDescription || item.subtitle || item.subtitleKeywords || "",
-    popularSearches: Array.isArray(item.popularSearches) ? item.popularSearches : []
-  };
-}
-
-function mapFaqs(item: any): FAQ[] {
-  const rawFaqs = item.faqs || [];
-  return rawFaqs.map((f: any, idx: number) => ({
-    id: String(f._id || f.id || idx),
-    question: f.question || "",
-    answer: f.answer || ""
-  }));
-}
-
-function mapReviews(item: any): Review[] {
-  const rawReviews = item.reviews || item.reviewSnippets || [];
-  return rawReviews.map((r: any, idx: number) => ({
-    id: String(r._id || r.id || idx),
-    name: r.name || r.reviewerName || "Anonymous",
-    rating: typeof r.rating === "number" ? r.rating : 5,
-    review: r.review || r.reviewText || ""
-  }));
-}
+const DEFAULT_COVER = "/blog_money_recovery.png";
+const imageUrl = (image?: { gridFsId?: string } | string | null): string =>
+  typeof image === "string" ? image : image?.gridFsId ? `/api/blog/image/${image.gridFsId}` : "";
+const coverUrl = (post: any): string => post.image || imageUrl(post.coverImage) || DEFAULT_COVER;
+const publishedOn = (post: any): string => post.date || post.publishedAt || post.createdAt || "";
+const indianDay = (value: string): string => new Date(value).toLocaleDateString("en-CA", { timeZone: "Asia/Kolkata" });
 
 const BLOG_TITLE_OVERRIDES: Record<string, string> = {
   "best-money-recovery-platform-india-2027":
@@ -185,13 +111,8 @@ export async function generateMetadata(
       ? rawMetaDescription.slice(0, 152).trim() + "..."
       : rawMetaDescription;
 
-  let imageUrl = "/blog_money_recovery.png";
-  if (blog.image) {
-    imageUrl = blog.image;
-  } else if (blog.coverImage?.gridFsId) {
-    imageUrl = `/api/blog/image/${blog.coverImage.gridFsId}`;
-  }
-  const absoluteImageUrl = imageUrl.startsWith("http") ? imageUrl : `${SITE_URL}${imageUrl}`;
+  const cover = coverUrl(blog);
+  const absoluteImageUrl = cover.startsWith("http") ? cover : `${SITE_URL}${cover}`;
 
   return {
     title: pageTitle,
@@ -255,16 +176,21 @@ export default async function BlogDetailPage(
     notFound();
   }
 
-  const blog = mapDatabaseBlog(blogDoc);
-  const slugKey = (blogDoc.slug || slug || "").toLowerCase();
-  const overrideDesc = BLOG_DESCRIPTION_OVERRIDES[slugKey];
-  if (overrideDesc) {
-    blog.metaDescription = overrideDesc;
-  } else if (blog.metaDescription && blog.metaDescription.length > 155) {
-    blog.metaDescription = blog.metaDescription.slice(0, 152).trim() + "...";
-  }
-  const faqs = mapFaqs(blogDoc);
-  const reviews = mapReviews(blogDoc);
+  const title: string = blogDoc.title || "Untitled Article";
+  const subtitle: string = blogDoc.subtitle || blogDoc.subtitleKeywords || "";
+  const cover = coverUrl(blogDoc);
+  const publishedAt = publishedOn(blogDoc);
+  const updatedAt: string = blogDoc.updatedAt || "";
+
+  const metaDescription: string = blogDoc.metaDescription || subtitle;
+  const description =
+    BLOG_DESCRIPTION_OVERRIDES[blogDoc.slug.toLowerCase()] ||
+    (metaDescription.length > 155 ? metaDescription.slice(0, 152).trim() + "..." : metaDescription);
+
+  const faqs: { question: string; answer: string }[] = (blogDoc.faqs || [])
+    .map((faq: any) => ({ question: faq.question || "", answer: faq.answer || "" }))
+    .filter((faq: { question: string; answer: string }) => faq.question && faq.answer);
+  const { html, sections } = prepareArticle(blogDoc.description || blogDoc.content || "", title);
 
   // Fetch candidate blogs and pick the 4 most topically relevant articles
   const candidateDocs = await db
@@ -296,7 +222,7 @@ export default async function BlogDetailPage(
     "complete", "online", "action", "after", "without", "under", "into", "over",
   ]);
   const currentTokens = new Set(
-    `${blog.title} ${blog.subtitle} ${blog.metaDescription}`
+    `${title} ${subtitle} ${description}`
       .toLowerCase()
       .replace(/[^a-z0-9\s]/g, " ")
       .split(/\s+/)
@@ -318,12 +244,16 @@ export default async function BlogDetailPage(
     .slice(0, 4)
     .map((item) => item.doc);
 
-  const relatedBlogs = scoredDocs.map(mapDatabaseBlog);
+  const relatedBlogs = scoredDocs.map((post) => ({
+    slug: post.slug,
+    title: post.title || "Untitled Article",
+    subtitle: post.subtitle || post.subtitleKeywords || "",
+    image: coverUrl(post),
+    date: publishedOn(post),
+  }));
 
-  const postUrl = `${SITE_URL}/blog/${blog.slug}`;
-  const absoluteImageUrl = blog.image
-    ? (blog.image.startsWith("http") ? blog.image : `${SITE_URL}${blog.image}`)
-    : `${SITE_URL}/blog_money_recovery.png`;
+  const postUrl = `${SITE_URL}/blog/${blogDoc.slug}`;
+  const absoluteImageUrl = cover.startsWith("http") ? cover : `${SITE_URL}${cover}`;
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -332,8 +262,8 @@ export default async function BlogDetailPage(
       "@type": "WebPage",
       "@id": postUrl,
     },
-    "headline": blog.title,
-    "description": blog.metaDescription || blog.subtitle || "",
+    "headline": title,
+    "description": description,
     "image": absoluteImageUrl,
     "datePublished": blogDoc.publishedAt || blogDoc.createdAt || new Date().toISOString(),
     "dateModified": blogDoc.updatedAt || blogDoc.publishedAt || blogDoc.createdAt || new Date().toISOString(),
@@ -365,22 +295,7 @@ export default async function BlogDetailPage(
     })),
   } : null;
 
-  // Reviews must live on a Google-supported type (LegalService / LocalBusiness),
-  // NOT on BlogPosting, otherwise the validator rejects them.
-  const ratingSum = reviews.reduce((sum, r) => sum + r.rating, 0);
-  const avgRating = reviews.length > 0 ? Number((ratingSum / reviews.length).toFixed(1)) : 5;
-
-  const reviewSchema = reviews.length > 0 ? {
-    "@context": "https://schema.org",
-    "@type": "LegalService",
-    "name": "LegalRecovery",
-    "image": `${SITE_URL}/lrlogo.svg`,
-    "url": SITE_URL,
-    "address": {
-      "@type": "PostalAddress",
-      "addressCountry": "IN",
-    },
-  } : null;
+  const pillar = pillarLinkForBlog(blogDoc.slug);
 
   return (
     <>
@@ -394,19 +309,38 @@ export default async function BlogDetailPage(
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
       )}
-      {reviewSchema && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
-        />
-      )}
-      <BlogDetailClient
-        blog={blog}
+      <BlogPost
+        post={{
+          slug: blogDoc.slug,
+          title,
+          subtitle,
+          date: publishedAt,
+          updated: updatedAt && publishedAt && indianDay(updatedAt) > indianDay(publishedAt) ? indianDay(updatedAt) : undefined,
+          image: cover,
+          imageAlt: blogDoc.imageAlt,
+          infographic: imageUrl(blogDoc.infographicImage),
+          infographicAlt: blogDoc.infographicAlt,
+          references: blogDoc.references,
+          aiAssisted: blogDoc.aiAssisted === true,
+        }}
+        html={html}
+        sections={sections}
+        author={AUTHOR}
         faqs={faqs}
-        reviews={reviews}
-        relatedBlogs={relatedBlogs}
+        related={relatedBlogs}
+        searches={(blogDoc.popularSearches || []).map((text: string) => ({ text: text.replace(/^#/, "").trim() }))}
+        intro={pillar && (
+          <p className="rounded-xl border border-red-100 bg-red-50/60 px-4 py-3 text-sm font-medium text-gray-700">
+            {pillar.lead}{" "}
+            <Link href={pillar.href} className="font-bold text-[#DC2626] underline">
+              {pillar.anchor}
+            </Link>
+            .
+          </p>
+        )}
+        company={<CompanyProfile />}
+        topClass="pt-24 md:pt-28"
       />
     </>
   );
 }
-
