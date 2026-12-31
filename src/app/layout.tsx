@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import RelatedRecoveryGuides from "@/components/RelatedRecoveryGuides";
 import TimedPopupModal from "@/components/TimedPopupModal";
 import { SITE_URL } from "@/lib/site";
+import { PLAY_STORE_URL } from "@/lib/app-links";
 import { Analytics } from "@vercel/analytics/next";
 import MetaPixel from "@/components/MetaPixel";
 import MicrosoftClarity from "@/components/MicrosoftClarity";
@@ -171,6 +172,23 @@ export default function RootLayout({
         "@id": `${SITE_URL}/#website`,
         url: SITE_URL,
         name: "Legal Recovery India",
+        publisher: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": `${SITE_URL}/#android-app`,
+        name: "Legal Recovery",
+        operatingSystem: "ANDROID",
+        applicationCategory: "BusinessApplication",
+        url: PLAY_STORE_URL,
+        installUrl: PLAY_STORE_URL,
+        offers: {
+          "@type": "Offer",
+          price: "0",
+          priceCurrency: "INR",
+        },
         publisher: {
           "@id": `${SITE_URL}/#organization`,
         },

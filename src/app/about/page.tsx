@@ -2,6 +2,7 @@
 
 import React from "react";
 import FAQSection, { FAQItem } from "@/components/FAQSection";
+import AppDownloadBanner from "@/components/AppDownloadBanner";
 import Image from "next/image";
 import {
   Shield,
@@ -536,6 +537,11 @@ export default function AboutPage() {
           FAQ SECTION
       ═══════════════════════════════════════ */}
       <FAQSection faqs={aboutFaqs} heading="About LegalRecovery — FAQs" subheading="Common questions about our platform, team, and approach." />
+
+      {/* Android app */}
+      <div className="bg-[#F8F9FB] px-5 sm:px-8 pb-16 sm:pb-20">
+        <AppDownloadBanner place="about_page" className="max-w-[820px] mx-auto" />
+      </div>
 
       {/* ═══════════════════════════════════════
           CTA STRIP

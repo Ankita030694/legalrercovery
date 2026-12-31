@@ -8,6 +8,7 @@ import { PHYSICAL_DISPATCH_FEE_PER_PARTY } from "@/lib/physical-dispatch";
 import { CONCILIATION_FEE_PER_PARTY } from "@/lib/conciliation-pricing";
 import { RECOVERY_TYPES } from "@/lib/recoveryTypes";
 import { WHATSAPP_CHAT_URL } from "@/lib/whatsapp-chat";
+import { PLAY_STORE_URL } from "@/lib/app-links";
 
 export const dynamic = "force-dynamic";
 
@@ -63,10 +64,7 @@ export async function GET() {
           process.env.MOBILE_INTRO_VIDEO_URL ||
           "https://www.legalrecovery.in/send-legal-notice"
         ).trim(),
-        playStore: (
-          process.env.MOBILE_PLAY_STORE_URL ||
-          "https://play.google.com/store/apps/details?id=in.legalrecovery.app"
-        ).trim(),
+        playStore: (process.env.MOBILE_PLAY_STORE_URL || PLAY_STORE_URL).trim(),
         appStore: (process.env.MOBILE_APP_STORE_URL || "").trim(),
       },
     },

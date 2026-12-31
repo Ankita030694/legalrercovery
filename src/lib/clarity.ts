@@ -18,7 +18,8 @@
  *                           (tag signup_blocked_field = email | state | other)
  *   signup_otp_send_failed  the tap went through but the OTP request failed
  *   signup_step2_back       "Back" to step 1
- * Other: whatsapp_button_click (floating "Chat on WhatsApp" button).
+ * Other: whatsapp_button_click (floating "Chat on WhatsApp" button),
+ *        play_store_click (any "Get it on Google Play" badge).
  */
 
 type ClarityFn = ((...args: unknown[]) => void) & { q?: unknown[] };

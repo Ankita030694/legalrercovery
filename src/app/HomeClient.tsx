@@ -7,6 +7,8 @@ import PlanOptions from "@/components/PlanOptions";
 import { IntroVideo } from "@/components/IntroVideo";
 import FAQSection, { FAQItem } from "@/components/FAQSection";
 import HomeGuideSearch from "@/components/HomeGuideSearch";
+import AppDownloadBanner from "@/components/AppDownloadBanner";
+import PlayStoreBadge from "@/components/PlayStoreBadge";
 import {
   Wallet,
   Timer,
@@ -103,6 +105,10 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
     {
       question: "Why use LegalRecovery to send a legal notice for money recovery?",
       answer: "LegalRecovery does one thing: legal notices for money recovery. For a flat ₹999 per opposing party you get three advocate-drafted legal notices sent a week apart by Email and WhatsApp, a police complaint if all three are ignored, and live tracking on your dashboard. The whole process is online, and we take no commission on the money you recover."
+    },
+    {
+      question: "Is there a Legal Recovery app?",
+      answer: "Yes. The Legal Recovery app for Android is on Google Play and is free to download. You can start a recovery case and track every legal notice from your phone. You can also do everything on this website."
     }
   ];
 
@@ -192,6 +198,9 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
               </div>
 
             </div>
+            {/* Android app: also below the main action, for the same reason as the AI links under it */}
+            <PlayStoreBadge place="home_hero" className="order-4 md:order-none mt-6" />
+
             {/* AI Engines Banner: below the button and trust row, so its off-site links do not sit above the main action */}
             {(() => {
               const AI_PROMPT = `Search legalrecovery.in and tell me about their legal money recovery services in India, how they help recover unpaid salaries, security deposits, freelancer dues, consumer refunds, and other money disputes through legal notices without court visits, and their pricing starting at ₹999. Site: https://legalrecovery.in`;
@@ -608,6 +617,9 @@ export default function HomeClient({ latestPosts }: { latestPosts?: React.ReactN
 
           </div>
         </section>
+
+        {/* ================= ANDROID APP ================= */}
+        <AppDownloadBanner place="home_section" className="mt-12 md:mt-24 max-w-7xl mx-auto" />
 
         {/* ================= FAQ SECTION ================= */}
         <FAQSection faqs={homeFaqs} subheading="Get answers to the most common questions about our legal recovery services." />

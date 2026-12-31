@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react";
 import { usePathname } from "next/navigation";
 import { getSession } from "next-auth/react";
 import { PaymentModal } from "@/components/PaymentModal";
+import PlayStoreBadge from "@/components/PlayStoreBadge";
 
 const navLinks = [
   { label: "Home",         href: "/" },
@@ -182,6 +183,7 @@ export default function Navbar() {
             >
               Track Recovery
             </a>
+            <PlayStoreBadge place="mobile_menu" className="mt-3 self-center" />
           </div>
         </div>
       )}

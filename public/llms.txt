@@ -9,6 +9,7 @@
 - Optional Speed Post: ₹450 per party for all three notices (₹150 per notice, charged at cost).
 - Optional video-call conciliation with the other side: ₹699 per party, held between the second and third notice.
 - How it works: the user fills in the facts of the dispute online (no document uploads), our team verifies the facts, and the first notice is sent within 24 hours. Notices go out on the letterhead of AMA Legal Solutions.
+- Android app: [Legal Recovery on Google Play](https://play.google.com/store/apps/details?id=com.legalrecovery.app), free to download, for starting a case and tracking each notice. The app is on Google Play only.
 
 ## Core service pages
 

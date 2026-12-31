@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { usePathname } from "next/navigation";
+import PlayStoreBadge from "@/components/PlayStoreBadge";
 
 const serviceLinks = [
   { label: "Salary Delay Recovery", href: "/services/recovery-of-salary-and-employment-dues" },
@@ -205,6 +206,9 @@ export default function Footer() {
                 </svg>
               </a>
             </div>
+
+            {/* Android app */}
+            <PlayStoreBadge place="footer" className="mt-6 ring-1 ring-white/25" />
 
             {/* AI Integration Logos */}
             {(() => {
@@ -437,6 +441,10 @@ export default function Footer() {
 
         <p className="mt-8 text-center text-[11px] text-gray-600 font-semibold tracking-wide select-text">
           Powered by AMA Legal Solutions&reg;
+        </p>
+
+        <p className="mt-2 text-center text-[10px] text-gray-600 select-text">
+          Google Play and the Google Play logo are trademarks of Google LLC.
         </p>
 
       </div>
