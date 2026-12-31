@@ -14,8 +14,12 @@ import { markSignupEntry } from "@/lib/signupEntry";
  *     some time spent), at most once per session and not again for a week after it is closed.
  *     It used to open 3 seconds after landing, which covers the page before a search visitor
  *     has read anything; Google treats that as an intrusive interstitial on mobile.
+ *
+ * Pages with a form of their own (data-inline-recovery-form) keep both out of its way: the bar
+ * hides while that form is on screen, and the popup never opens once someone starts filling it in.
  */
 
+const INLINE_FORM_SELECTOR = "[data-inline-recovery-form]";
 const POPUP_MIN_SECONDS = 30;
 const POPUP_MIN_SCROLL_FRACTION = 0.6;
 const POPUP_SNOOZE_MS = 7 * 24 * 60 * 60 * 1000;
@@ -54,6 +58,11 @@ function writeStorage(storage: "local" | "session", key: string, value: string) 
   } catch {}
 }
 
+function isInlineFormOnScreen(): boolean {
+  const rect = document.querySelector(INLINE_FORM_SELECTOR)?.getBoundingClientRect();
+  return !!rect && rect.bottom > 0 && rect.top < window.innerHeight;
+}
+
 export default function TimedPopupModal() {
   const [isOpen, setIsOpen] = useState(false);
   const [showBar, setShowBar] = useState(false);
@@ -66,7 +75,7 @@ export default function TimedPopupModal() {
   useEffect(() => {
     setShowBar(false);
     if (excluded) return;
-    const onScroll = () => setShowBar(window.scrollY > BAR_SHOW_AFTER_PX);
+    const onScroll = () => setShowBar(window.scrollY > BAR_SHOW_AFTER_PX && !isInlineFormOnScreen());
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -116,13 +125,20 @@ export default function TimedPopupModal() {
       if (e?.detail?.isOpen) done = true;
     };
 
+    const handleFocusIn = (e: FocusEvent) => {
+      // Someone is filling in the form on the page: don't cover it with a second one.
+      if ((e.target as Element | null)?.closest?.(INLINE_FORM_SELECTOR)) done = true;
+    };
+
     const interval = setInterval(maybeOpen, 2000);
     window.addEventListener("scroll", maybeOpen, { passive: true });
     window.addEventListener("paymentModalStateChange", handleModalStateChange);
+    document.addEventListener("focusin", handleFocusIn);
     return () => {
       clearInterval(interval);
       window.removeEventListener("scroll", maybeOpen);
       window.removeEventListener("paymentModalStateChange", handleModalStateChange);
+      document.removeEventListener("focusin", handleFocusIn);
     };
   }, [pathname, popupAllowed]);
 

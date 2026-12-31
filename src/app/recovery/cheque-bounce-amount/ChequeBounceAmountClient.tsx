@@ -6,6 +6,7 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { PaymentModal } from "@/components/PaymentModal";
+import ChequeNoticeDeadline from "./ChequeNoticeDeadline";
 
 // 10 Detailed FAQs for rendering and Schema
 const faqs = [
@@ -275,7 +276,7 @@ export default function ChequeBounceAmountClient() {
               Is a Repayment <span className="text-[#DC2626]">Cheque Bounced</span> or Dishonored?
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Act quickly. A bounced cheque is a serious criminal offense. Start your recovery campaigns under Section 138 NI Act and claim up to 20% interim compensation during the trial.
+              Act quickly. A bounced cheque can be a criminal offense under Section 138 of the NI Act, but only if a Section 138 notice is sent within 30 days. Check your last date below.
             </p>
             <button 
               onClick={() => setIsPaymentModalOpen(true)}
@@ -285,6 +286,8 @@ export default function ChequeBounceAmountClient() {
             </button>
           </div>
         </div>
+
+        <ChequeNoticeDeadline />
 
         {/* CRITICAL NOTE: As requested by the user, this wrapper does not have the 'container' class */}
         <div className="mx-auto px-4 max-w-8xl py-10">
@@ -329,7 +332,7 @@ export default function ChequeBounceAmountClient() {
                       The Supreme Court of India has consistently ruled that the objective of Section 138 is to provide a fast recovery mechanism and penalize dishonest transactions. In landmark rulings such as <strong>Dalmia Cement (Bharat) Ltd. v. Galaxy Traders &amp; Agencies Ltd. (2001)</strong>, the apex court clarified that the legislative intent was to enhance the credibility of negotiable instruments and promote efficiency in business activities.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      At LegalRecovery, our team specializes in guiding clients through the complex procedural steps of cheque bounce recoveries. We ensure that your evidence, starting with the Cheque Return Memo, is correctly compiled and that all legal notices are served within the strict timelines mandated by law, maximizing your chances of recovery.
+                      LegalRecovery sends advocate-drafted demand notices for the money you are owed. This page explains the separate Section 138 notice and the court process, so you know which papers to keep, starting with the Cheque Return Memo, and which dates to watch.
                     </p>
                     <div className="bg-red-50 p-6 rounded-2xl border-l-4 border-[#DC2626] italic text-xs sm:text-sm text-red-900 font-semibold leading-relaxed">
                       &quot;A bounced cheque is a criminal offense under Section 138. The law provides strict timelines to initiate legal actions, which, if followed correctly, yield fast-track recovery decrees and compensation.&quot;
@@ -400,7 +403,7 @@ export default function ChequeBounceAmountClient() {
                       <li><strong>The 15-Day Demand:</strong> An explicit demand to pay the exact cheque amount within 15 days of receiving the notice.</li>
                     </ul>
                     <p className="text-sm md:text-base leading-relaxed">
-                      Our panel of recovery advocates at LegalRecovery drafts custom notices, ensuring that the return memo details, delivery tracking logs, and legal codes are perfectly integrated. We digitally dispatch notices via verified email and WhatsApp to ensure proof of service is officially recorded, which is crucial for proving delivery in court.
+                      The notices LegalRecovery sends are general demand notices, not Section 138 notices. They state who you are, the amount owed and how many days the other side has to pay, and they go by email and WhatsApp. They do not include the cheque number or return memo details. If you may want to file a cheque bounce case, ask an advocate to send a Section 138 notice within the 30 days.
                     </p>
                   </div>
                 </section>
@@ -527,7 +530,7 @@ export default function ChequeBounceAmountClient() {
                       LegalRecovery is India&apos;s leading tech-enabled legal assistance platform. We combine the expertise of veteran recovery advocates with advanced tracking systems to provide a stress-free, transparent, and highly effective recovery experience.
                     </p>
                     <ul className="list-disc pl-6 space-y-3 text-sm text-slate-650">
-                      <li><strong>Custom Legal Notice:</strong> We do not send generic letters. Our team carefully reviews your UPI transactions, bank records, and chat logs to draft a notice that cites precise legal provisions tailored to your case.</li>
+                      <li><strong>Advocate-Drafted Demand Notice:</strong> Our team verifies the facts you enter. The notice states the amount owed and asks for payment or a written reply within a set number of days.</li>
                       <li><strong>Digital Evidence Certification:</strong> We handle the complex drafting of electronic certificates (under BSA Section 63) to ensure your WhatsApp messages and emails are ready for court.</li>
                       <li><strong>Director & Personal Trackers:</strong> If you lent to a business or if the borrower has a corporate standing, we dispatch notices digitally via email and WhatsApp to their homes and registered offices, maximizing reach and pressure.</li>
                       <li><strong>End-to-End Legal Support:</strong> From sending the first legal notice to representing you in Summary Suits, cheque bounce cases, and filing criminal complaints, our panel of labor and civil advocates handles it all.</li>

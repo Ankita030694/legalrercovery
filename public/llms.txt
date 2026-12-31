@@ -40,7 +40,7 @@
 - [LegalRecovery vs Vakilsearch for a Legal Notice](https://www.legalrecovery.in/legalrecovery-vs-vakilsearch-legal-notice): ₹999 for 3 notices against Vakilsearch's ₹1,499 to ₹2,499 for one.
 - [LegalRecovery vs LawRato for a Legal Notice](https://www.legalrecovery.in/legalrecovery-vs-lawrato-legal-notice): A flat fee against a fee quoted by the advocate.
 - [₹299 Legal Notice vs ₹999: What Do You Get?](https://www.legalrecovery.in/cheap-legal-notice-299-vs-999): One ₹299 notice from eDrafter or LegalPanel against three notices for ₹999.
-- [Flat Fee vs Success Fee for Money Recovery](https://www.legalrecovery.in/flat-fee-vs-success-fee-money-recovery): ₹999 upfront against 30% of the amount recovered, with worked examples.
+- [Recovery Agency Charges in India](https://www.legalrecovery.in/flat-fee-vs-success-fee-money-recovery): published agency rates of 8% to 30% of the amount recovered against a ₹999 flat fee, with worked examples.
 - [Legal Notice vs Consumer Court Complaint: Which Comes First?](https://www.legalrecovery.in/legal-notice-vs-consumer-court-complaint): Cost, time and which step to take first.
 
 ## Free tools, templates and Hindi guides
@@ -52,7 +52,7 @@
 
 ## B2B and institutional recovery (banks, NBFCs and businesses)
 
-- [India's Institutional & B2B Legal Recovery Infrastructure](https://www.legalrecovery.in/b2b-debt-recovery-india): Master B2B pillar hub linking all 25 industry recovery hubs, Representees multi-GSTIN workspace, bulk CSV dispatch (10 to 50,000+ cases), simultaneous Email + Business WhatsApp + Speed Post RPAD notices, and statutory routing across SARFAESI, PSS s.25, NI s.138, MSMED s.43B(h), Order XXXVII CPC, Commercial Courts s.12A, Arbitration, and IBC s.8.
+- [B2B Payment Recovery in India Without an Agency Commission](https://www.legalrecovery.in/b2b-debt-recovery-india): Master B2B pillar hub linking all 25 industry recovery hubs, Representees multi-GSTIN workspace, bulk CSV dispatch (10 to 50,000+ cases), simultaneous Email + Business WhatsApp + Speed Post RPAD notices, and statutory routing across SARFAESI, PSS s.25, NI s.138, MSMED s.43B(h), Order XXXVII CPC, Commercial Courts s.12A, Arbitration, and IBC s.8.
 
 - [Scaling Bank NPA Recovery via National Lok Adalats: Bulk Pre-Litigation Notice & Decree Playbook](https://www.legalrecovery.in/bank-pre-litigation-lok-adalat-bulk-npa-settlement-guide): Operational B2B banking recovery playbook for PSU, Gramin, Small Finance, and Cooperative Banks covering bulk Section 20(2) DLSA referral formatting, T-30 bilingual WhatsApp + Speed Post RPAD OTS priming notices, Section 21 deemed Civil Court Decrees at zero court fee, and CPC Order XXI execution.
 

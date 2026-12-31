@@ -29,7 +29,7 @@ export const ALL_SITEMAP_PAGES: SitemapItem[] = [
     timestamp: 1797661680000,
   },
   {
-    title: "Flat Fee vs Success Fee for Money Recovery",
+    title: "Recovery Agency Charges in India: 8% to 30% vs ₹999 Flat",
     href: "/flat-fee-vs-success-fee-money-recovery",
     category: "Guides",
     date: "2026-12-19",
@@ -218,7 +218,7 @@ export const ALL_SITEMAP_PAGES: SitemapItem[] = [
     timestamp: 1795309100000,
   },
   {
-    title: "B2B & Institutional Debt Recovery India (25+ Industries)",
+    title: "B2B Payment Recovery in India Without an Agency Commission",
     href: "/b2b-debt-recovery-india",
     category: "B2B & Institutional Recovery",
     date: "2026-11-20",
@@ -2662,7 +2662,7 @@ export const ALL_SITEMAP_PAGES: SitemapItem[] = [
     timestamp: 1794205000000,
   },
   {
-    title: "Legal Notice Charges in India (2026): What It Costs",
+    title: "Legal Notice Charges in India (2026): ₹999 to ₹15,000",
     href: "/legal-notice-charges",
     category: "Legal Notices",
     date: "9 Nov 2026",
@@ -3929,7 +3929,7 @@ export const ALL_SITEMAP_PAGES: SitemapItem[] = [
     timestamp: 1791878300000,
   },
   {
-    title: "Wrongful Termination & Unpaid Notice Period Salary Notice",
+    title: "Legal Notice to Employer for Illegal Termination",
     href: "/legal-notice-wrongful-termination-unpaid-notice-period-salary",
     category: "Legal Notices",
     date: "12 Oct 2026",
@@ -4679,7 +4679,7 @@ export const ALL_SITEMAP_PAGES: SitemapItem[] = [
     timestamp: 1787040000000,
   },
   {
-    title: "Recovery Under MSME Samadhan Portal",
+    title: "MSME Samadhaan: New Cases Now Go to the ODR Portal",
     href: "/recovery/msme-samadhan",
     category: "Recovery Claims",
     date: "18 Aug 2026",

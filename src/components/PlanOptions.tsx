@@ -9,11 +9,11 @@ import { trackClarityEvent } from "@/lib/clarity";
 import SampleNoticePreview from "@/components/SampleNoticePreview";
 
 /** List price per opposing party. The live price at checkout comes from the funnel settings. */
-const BASE_PRICE = 999;
+export const BASE_PRICE = 999;
 
 const inr = (n: number) => `₹${n.toLocaleString("en-IN")}`;
 
-const PLAN_POINTS = [
+export const PLAN_POINTS = [
   "3 advocate-drafted legal notices, a week apart",
   "1 police complaint if all 3 are ignored",
   "Sent by Email and WhatsApp",

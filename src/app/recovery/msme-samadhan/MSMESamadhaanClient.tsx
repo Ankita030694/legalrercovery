@@ -6,68 +6,57 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { PaymentModal } from "@/components/PaymentModal";
+import StartNoticeBlock from "@/components/StartNoticeBlock";
 
 // FAQ data for rendering and Schema
 const faqs = [
   {
-    question: "What is the official URL for the MSME Samadhan portal?",
-    answer: "The only official website of the MSME Samadhan portal is https://samadhaan.msme.gov.in. Exporters and B2B vendors must avoid unofficial websites that charge fee for registration."
+    question: "Is MSME Samadhaan closed to new cases?",
+    answer: "New delayed payment applications now go to the MSME ODR portal at odr.msme.gov.in. The Samadhaan website carries a notice saying so. Samadhaan is still online for cases that were filed there earlier."
   },
   {
-    question: "How do I log in to the MSME Samadhan portal?",
-    answer: "You log in using your valid Udyam Registration Number. The portal uses mobile OTP authentication linked to your Udyam profile or the Aadhaar card of the authorized representative."
+    question: "What is the official MSME ODR portal website?",
+    answer: "The official website is https://odr.msme.gov.in. It is run by the Ministry of Micro, Small and Medium Enterprises, and its helpline number is 1800-123-1901."
   },
   {
-    question: "What documents must I upload when filing an MSME Samadhan application?",
-    answer: "You must upload PDF files (under 1MB each) containing your Udyam Certificate, Purchase/Work Orders, Invoices, bank ledger statements, payment reminders, and a stamp paper affidavit if the agreement was oral."
+    question: "Who can file a delayed payment case on the MSME ODR portal?",
+    answer: "Only a micro or small enterprise with a Udyam Registration. The portal says medium enterprises cannot file, and neither can trading units registered under NIC codes 45, 46 and 47."
   },
   {
-    question: "Is there a limit on the number of invoices I can upload in a single case?",
-    answer: "The portal has fields for individual invoice uploads. Typically, you can enter up to 3 or 5 invoices in a single application. If you have more, you must combine them into a single consolidated PDF file and enter the aggregate details."
+    question: "I filed on Samadhaan earlier. Do I need to file again?",
+    answer: "Check the case on Samadhaan first, using the application or case number you got when you filed. The notice on the Samadhaan website is about new applications. If your case shows no progress, ask your state's Facilitation Council before filing again."
   },
   {
-    question: "What should I upload if I do not have a written Purchase Order?",
-    answer: "If you served the client based on oral instructions, you must draft and sign an affidavit on stamp paper declaring the oral agreement, work description, delivery, and payment terms, and upload it as a PDF."
+    question: "Do I need a purchase order to file on the MSME ODR portal?",
+    answer: "No. The portal says an agreement, purchase order or work order is not necessary to file. Upload one if you have it, because it makes the claim easier to prove."
   },
   {
-    question: "How can I track the status of my Samadhan application?",
-    answer: "You can track your case by clicking 'Check Case Status' on the homepage. Enter your Udyam Registration Number or the unique Application/Case Number received upon submission."
+    question: "Can I claim several unpaid invoices in one application?",
+    answer: "Yes. The portal lets you upload multiple invoices in one delayed payment application."
   },
   {
-    question: "What does 'Case Admitted' status mean on the portal?",
-    answer: "It means the regional MSEFC has scrutinized your documents and accepted your application for formal conciliation proceedings, issuing a notice to the buyer."
+    question: "Must I send a legal notice before filing on the MSME ODR portal?",
+    answer: "No. The portal says the law does not require one. Many suppliers still send a notice first, because it is quicker and may get the invoice paid without a case."
   },
   {
-    question: "How long does it take for a case to be resolved on the portal?",
-    answer: "Under Section 18(5) of the MSMED Act, the council is mandated to resolve the dispute (conciliation and arbitration) within ninety (90) days from the reference date."
+    question: "How much interest can I claim on a delayed MSME payment?",
+    answer: "Section 16 of the MSMED Act allows compound interest, with monthly rests, at three times the bank rate notified by the RBI. It runs from the day after the payment was due."
   },
   {
-    question: "Can the buyer ignore the notice sent by the MSME Samadhan portal?",
-    answer: "If the buyer ignores the 15-day notice or fails to respond, the case is automatically escalated to conciliation and subsequently to statutory arbitration, where the MSEFC can pass an ex-parte award."
+    question: "How long does an MSME delayed payment case take?",
+    answer: "Section 18(5) says a reference should be decided within 90 days. That is the target in the Act; the actual time depends on the Facilitation Council's workload."
   },
   {
-    question: "What is the fee for filing an application on the Samadhan portal?",
-    answer: "There is no fee for filing a case on the government portal. However, if the dispute is referred to an institutional arbitration center, nominal administrative or arbitrator fees may apply."
+    question: "How do I check my MSME ODR case status?",
+    answer: "Log in to the MSME ODR portal and open your case. For a case filed on Samadhaan, check it on the Samadhaan website instead."
   },
   {
-    question: "Can I edit my application after final submission on the portal?",
-    answer: "No, once submitted, the application cannot be edited. If there are critical errors or missing documents, you must withdraw the application and file a fresh one."
+    question: "Can the buyer challenge an award from the Facilitation Council?",
+    answer: "Yes, but under Section 19 of the MSMED Act the buyer must first deposit 75% of the awarded amount with the court."
   },
   {
-    question: "What happens if the buyer goes into liquidation during the Samadhan proceedings?",
-    answer: "Under the Insolvency and Bankruptcy Code (IBC), a moratorium under Section 14 is placed on all recovery actions. The MSEFC proceedings are stayed, and the supplier must file a claim with the Resolution Professional."
-  },
-  {
-    question: "Does the portal allow filing against individual consumers or retail buyers?",
-    answer: "No, the MSMED Act delayed payment protection is strictly B2B. You can only file against a buyer who is a business entity, corporate firm, government department, or PSU."
-  },
-  {
-    question: "What is the role of the Conciliation Officer on the portal?",
-    answer: "The Conciliation Officer or regional MSME official reviews the online case, schedules mediation meetings, facilitates negotiation, and records the settlement deed."
-  },
-  {
-    question: "How does the Section 19 pre-deposit rule protect the MSEFC award?",
-    answer: "It requires the buyer to deposit 75% of the total awarded award in court before they can challenge or appeal the award, deterring buyers from using courts to delay payment."
+    question: "Does LegalRecovery file cases on the MSME ODR portal?",
+    answer: "Not as part of the ₹999 plan. The plan covers three legal notices to the buyer and a police complaint if all three are ignored. You can file on the ODR portal yourself with your Udyam login."
   }
 ];
 
@@ -90,7 +79,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "MSME Samadhan Portal Recovery",
+      "name": "MSME Samadhaan",
       "item": "https://www.legalrecovery.in/recovery/msme-samadhan"
     }
   ]
@@ -99,8 +88,8 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "MSME Samadhan Portal Online Filing Guide | Delayed Payments Recovery",
-  "description": "Comprehensive step-by-step guide on filing B2B payment recovery cases on the MSME Samadhan portal. Learn about Udyam login, document checklist, and MSEFC status workflow.",
+  "headline": "MSME Samadhaan: New Cases Now Go to the ODR Portal",
+  "description": "New MSME delayed payment cases are filed on the MSME ODR portal, not Samadhaan. Who can file, what to keep ready, and what to do about a case already on Samadhaan.",
   "image": "https://www.legalrecovery.in/og-msme-samadhan.png",
   "author": {
     "@type": "Person",
@@ -116,7 +105,7 @@ const articleSchema = {
     }
   },
   "datePublished": "2026-06-06",
-  "dateModified": "2026-10-27"
+  "dateModified": "2026-12-22"
 };
 
 const faqSchema = {
@@ -135,13 +124,13 @@ const faqSchema = {
 const reviewSchema = {
   "@context": "https://schema.org",
   "@type": "Product",
-  "name": "MSME Samadhan Portal Support Services",
+  "name": "Legal Notice for Delayed MSME Payment",
   "image": "https://www.legalrecovery.in/og-msme-samadhan.png",
   "brand": {
     "@type": "Brand",
     "name": "LegalRecovery"
   },
-  "description": "Advocate-drafted legal assistance for filing, tracking, and representing cases on the MSME Samadhan Portal (samadhaan.msme.gov.in) in India.",
+  "description": "Three advocate-drafted legal notices to a business buyer that has not paid an MSME supplier, sent by email and WhatsApp.",
   "offers": {
     "@type": "Offer",
     "url": "https://www.legalrecovery.in/recovery/msme-samadhan",
@@ -238,16 +227,17 @@ export default function MSMESamadhaanClient() {
   };
 
   const tocSections = [
-    { id: "msme-samadhan-portal-overview", title: "1. MSME Samadhan Portal Overview & Digital System" },
-    { id: "step-by-step-filing-document-requirements", title: "2. Step-by-Step Filing Procedure & Document Requirements" },
-    { id: "msefc-scrutiny-case-status-workflow", title: "3. MSEFC Scrutiny & Case Status Workflow" },
-    { id: "conciliation-arbitration-award-execution", title: "4. Conciliation, Arbitration, and Award Execution" },
-    { id: "msme-advocate-notices-samadhan-strategy", title: "5. Advocate Notices & Samadhan Strategy" }
+    { id: "what-changed", title: "What changed on MSME Samadhaan" },
+    { id: "who-can-file", title: "Who can file on the ODR portal" },
+    { id: "how-to-file", title: "How to file a new case" },
+    { id: "old-samadhaan-cases", title: "If your case is already on Samadhaan" },
+    { id: "after-filing", title: "What happens after you file" },
+    { id: "legal-notice-first", title: "Sending a legal notice first" }
   ];
 
   const breadcrumbItems = [
     { label: "Recovery", href: "/recovery" },
-    { label: "MSME Samadhan Portal", href: "/recovery/msme-samadhan" },
+    { label: "MSME Samadhaan", href: "/recovery/msme-samadhan" },
   ];
 
   return (
@@ -284,22 +274,26 @@ export default function MSMESamadhaanClient() {
           
           <div className="relative z-20 container mx-auto px-4 text-center">
             <span className="inline-block text-[#DC2626] text-xs md:text-sm font-black uppercase tracking-widest mb-4 bg-red-950/30 px-4 py-1.5 rounded-full border border-[#DC2626]/20">
-              MSME Samadhan Support Portal
+              MSME delayed payments
             </span>
             <h1 className="text-3xl md:text-6xl font-black mb-6 leading-tight tracking-tight">
-              Online Dues Recovery via <span className="text-[#DC2626]">MSME Samadhan</span> Portal
+              MSME Samadhaan: New Cases Now Go to the <span className="text-[#DC2626]">ODR Portal</span>
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
-              Struggling to recover B2B delayed payments? Learn how to file a case on the official MSME Samadhan portal (samadhaan.msme.gov.in) step-by-step, upload required documents, and track MSEFC case status.
+              The Samadhaan website now tells suppliers to file new delayed payment applications on the MSME ODR portal, odr.msme.gov.in. Cases you filed on Samadhaan earlier are still checked there.
             </p>
-            <button 
-              onClick={() => setIsPaymentModalOpen(true)}
-              className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-extrabold py-4 px-10 md:py-5 md:px-14 rounded-xl transition-all transform hover:scale-[1.02] active:scale-100 shadow-xl shadow-red-950/20 text-sm md:text-lg cursor-pointer animate-pulse-slow"
+            <a
+              href="https://odr.msme.gov.in/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block bg-[#DC2626] hover:bg-[#B91C1C] text-white font-extrabold py-4 px-8 md:py-5 md:px-12 rounded-xl transition-colors text-sm md:text-lg"
             >
-              Start Samadhan Filing
-            </button>
+              Open the MSME ODR portal
+            </a>
           </div>
         </div>
+
+        <StartNoticeBlock heading="Send the buyer a legal notice before you file" recoveryType="business-invoice" />
 
         <div className="w-full max-w-[1600px] mx-auto px-4 md:px-8 xl:px-12 py-10">
           <div className="mb-6">
@@ -324,123 +318,101 @@ export default function MSMESamadhaanClient() {
 
               <div className="bg-white p-6 md:p-12 rounded-3xl shadow-sm space-y-12 border border-slate-100">
                 
-                {/* Section 1: MSME Samadhan Portal Overview & Digital System */}
-                <section id="msme-samadhan-portal-overview" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">1. MSME Samadhan Portal Overview &amp; Digital System</h2>
+                <section id="what-changed" className="scroll-mt-32">
+                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">What changed on MSME Samadhaan</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      The MSME Samadhan Portal, accessible at the official government website <strong>samadhaan.msme.gov.in</strong>, is a specialized digital platform launched by the Ministry of Micro, Small and Medium Enterprises (MSME) to facilitate B2B dispute resolution in India. Before the introduction of this portal, small business owners, manufacturers, and service vendors had to rely on traditional civil courts to recover outstanding debts. This was a process that could take years, draining the working capital and resources of the enterprise. The Samadhan portal was created to bridge this gap, acting as a digital gateway that allows micro and small enterprises (MSEs) to file claims online and seek relief under the delayed payment provisions of Chapter V of the MSMED Act, 2006.
+                      MSME Samadhaan (also spelled Samadhan) was the government website where small suppliers reported buyers who had not paid them. The <a href="https://samadhaan.msme.gov.in/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#DC2626] underline">Samadhaan website</a> now says that all new delayed payment applications are to be filed on the <a href="https://odr.msme.gov.in/" target="_blank" rel="noopener noreferrer" className="font-semibold text-[#DC2626] underline">MSME ODR portal</a>. ODR stands for online dispute resolution.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      It is critical to distinguish the MSME Samadhan portal from other statutory dispute resolution platforms in India, such as the Real Estate Regulatory Authority (RERA) portal, the state Labour Commissioner's conciliation portals (like SAMADHAN for industrial disputes), or the Debt Recovery Tribunal (DRT) e-filing systems. RERA is designed to protect homebuyers from builder defaults, labor portals conciliate employment disputes, and DRT handles recovery suits by banks. The MSME Samadhan portal, by contrast, is a B2B commercial debt recovery system. It is designed specifically for registered micro and small suppliers to claim unpaid invoices from commercial buyers, including private limited companies, MNCs, and public sector undertakings (PSUs). It is a specialized, advocate-drafted digital system that tracks transactions, flags defaulting buyers, and coordinates with state-level facilitation councils.
+                      Your rights have not moved with the website. They come from Sections 15 to 19 of the MSMED Act, 2006, and the same Micro and Small Enterprises Facilitation Councils (MSEFCs) handle the cases.
                     </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      The digital system operates as a transparent monitoring database. Every application filed on the portal is visible on a public dashboard, displaying the names of defaulting buyers, the outstanding amounts, and the progress of the cases. This transparency acts as a powerful reputational check. Large corporate houses and listed companies are highly sensitive to having their names listed on a government portal for payment defaults, as it affects their ESG scores, credit ratings, and corporate standing. The portal links the supplier, the buyer, the regional Micro and Small Enterprise Facilitation Council (MSEFC), and the Ministry of MSME, ensuring administrative oversight. This integrated network helps speed up the process, allowing for faster tracking and resolution of cases.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      Furthermore, the portal serves as a central data source for policy decisions. The Ministry of MSME uses the outstanding dues data to identify sectors with high default rates and implement corrective measures. It also helps AD Category-I banks monitor FEMA compliance, ensuring that delayed payment entries do not lead to caution-listing on the EDPMS portal. For small business owners, the portal provides a user-friendly, paperless mechanism to raise complaints and secure their payments without incurring heavy litigation expenses.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      At LegalRecovery, our team specializes in helping small businesses utilize the MSME Samadhan portal to recover their outstanding dues. We analyze your commercial records, verify your Udyam credentials, and draft the required portal petitions. We help you present a documented history of your transactions and navigate the MSEFC conciliation and arbitration stages. We help you assert your rights, ensuring that defaulting corporate buyers are held accountable under the law.
-                    </p>
-                    <div className="bg-red-50 p-6 rounded-2xl border-l-4 border-[#DC2626] italic text-xs sm:text-sm text-red-900 font-semibold leading-relaxed">
-                      &quot;The MSME Samadhan portal is a powerful digital enforcement tool. Leveraging this platform allows micro and small businesses to recover commercial debts quickly under the protective provisions of the MSMED Act.&quot;
-                    </div>
+                    <ul className="list-disc pl-6 space-y-2 text-sm md:text-base text-slate-650">
+                      <li><strong>New case:</strong> file on odr.msme.gov.in.</li>
+                      <li><strong>Case already filed on Samadhaan:</strong> check it on samadhaan.msme.gov.in.</li>
+                    </ul>
                   </div>
                 </section>
 
-                {/* Section 2: Step-by-Step Filing Procedure & Document Requirements */}
-                <section id="step-by-step-filing-document-requirements" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">2. Step-by-Step Filing Procedure &amp; Document Requirements</h2>
+                <section id="who-can-file" className="scroll-mt-32">
+                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">Who can file on the ODR portal</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      Filing a case on the MSME Samadhan portal requires careful preparation and strict compliance with the portal's technical and legal requirements. The filing process begins with a verification of eligibility. To file an application, the supplier must be registered as a Micro or Small Enterprise (MSE) and hold a valid <strong>Udyam Registration Certificate</strong> (medium enterprises are excluded from this mechanism). The supplier must log in to the portal using their Udyam Registration Number and enter the mobile number linked to the registration. The system verifies these details using data from the Udyam database, sending a one-time password (OTP) to the registered mobile number. Once authenticated, the user is redirected to the main application dashboard to enter the transaction and invoice details.
+                      The portal&apos;s own FAQs set out these rules:
                     </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      The application form requires entering detailed information about both the supplier and the buyer. The supplier must enter the buyer's corporate identity number (CIN), name, registered office address, email address, and contact numbers. Accurate buyer details are essential, as the portal uses these details to send automated notices and official summons. The supplier must also enter the details of the outstanding invoices, including invoice numbers, dates, principal amounts, and the dates the goods or services were delivered and accepted. Crucially, the application must include the compound interest due under Section 16 of the MSMED Act. This interest is calculated at three times (3x) the RBI bank rate, compounded monthly, from the day following the statutory due date (usually 45 days from delivery).
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      The supporting documents must be uploaded in PDF format, with a strict size limit of 1 megabyte (1MB) per document. The required documents include:
-                    </p>
-                    <ul className="list-disc pl-6 space-y-2 text-sm text-slate-650">
-                      <li><strong>Udyam Registration Certificate:</strong> confirming the supplier's registration status.</li>
-                      <li><strong>Purchase Orders (PO) or Work Orders:</strong> proving the contractual agreement.</li>
-                      <li><strong>Commercial Invoices:</strong> detailing the disputed amounts.</li>
-                      <li><strong>Delivery Proof:</strong> such as signed delivery challans, lorry receipts (LR), or email acknowledgments.</li>
-                      <li><strong>Payment Reminders:</strong> copies of email trails, letters, or WhatsApp messages requesting payment.</li>
-                      <li><strong>Stamp Paper Affidavit:</strong> if the agreement was oral, the supplier must upload an affidavit declaring the terms of the transaction, which must be executed on appropriate stamp paper and notarized.</li>
+                    <ul className="list-disc pl-6 space-y-2 text-sm md:text-base text-slate-650">
+                      <li>You need a Udyam Registration, and you must be a micro or small enterprise.</li>
+                      <li>Medium enterprises cannot file.</li>
+                      <li>Trading units registered under NIC codes 45, 46 and 47 cannot file.</li>
+                      <li>You should have been registered before the contract and the supply. Dues from before registration can be refused.</li>
                     </ul>
                     <p className="text-sm md:text-base leading-relaxed">
-                      Because the portal limits individual uploads, exporters and vendors often combine multiple invoices or purchase orders into a single consolidated PDF file. If you have several outstanding bills against the same buyer, you should enter the aggregate details on the form and attach the combined PDF. This consolidation makes it easier for the council to review the transaction trail, preventing administrative delays.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      Exporters and vendors must avoid common errors that can lead to the rejection of their applications. A frequent mistake is filing before the statutory 45-day window has expired. The portal will reject applications if the invoice is not overdue by at least 45 days from acceptance. Another error is uploading poor-quality or illegible PDFs, which can cause the council to reject the case during scrutiny. Additionally, the Udyam Certificate must be kept current, reflecting any updates to business address or classification. Our team assists suppliers in auditing their documentation, preparing notarized oral agreement affidavits, and filing their cases on the portal, ensuring compliance with all requirements.
+                      If you cannot use the portal, a legal notice and a civil recovery suit are still open to you. Our guide to <Link href="/msme-delayed-payment-recovery-samadhan-vs-legal-notice" className="font-semibold text-[#DC2626] underline">the MSME portal and a legal notice compared</Link> covers both routes.
                     </p>
                   </div>
                 </section>
 
-                {/* Section 3: MSEFC Scrutiny & Case Status Workflow */}
-                <section id="msefc-scrutiny-case-status-workflow" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">3. MSEFC Scrutiny &amp; Case Status Workflow</h2>
+                <section id="how-to-file" className="scroll-mt-32">
+                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">How to file a new case</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
+                    <ol className="list-decimal pl-6 space-y-2 text-sm md:text-base text-slate-650">
+                      <li>Check that the payment is overdue. Under Section 15, the buyer must pay by the agreed date, which cannot be more than 45 days after accepting the goods or services. With no written agreement, the limit is 15 days.</li>
+                      <li>Open odr.msme.gov.in and log in with your Udyam Registration.</li>
+                      <li>Enter the buyer&apos;s details, the unpaid invoices and the interest you are claiming. You can add several invoices to one application.</li>
+                      <li>Upload your documents, submit, and save the number you are given.</li>
+                    </ol>
                     <p className="text-sm md:text-base leading-relaxed">
-                      Once an application is submitted on the MSME Samadhan portal, it enters a structured administrative and legal workflow. The case status is updated dynamically, allowing both the supplier and the buyer to track the progress online using the unique application or case number. The first stage is <strong>MSEFC Scrutiny</strong>. The regional council, composed of representatives from industry associations, banking institutions, and government officials, reviews the application. They verify the supplier's Udyam registration, check the dates of the invoices against the registration date to ensure the contract was entered into post-registration, and examine the proof of delivery. If the documents are incomplete or the dispute falls outside the council's jurisdiction, the application is rejected, and the supplier must file a fresh case.
+                      <strong>Keep these ready:</strong>
                     </p>
+                    <ul className="list-disc pl-6 space-y-2 text-sm md:text-base text-slate-650">
+                      <li>Udyam Registration certificate</li>
+                      <li>The unpaid invoices</li>
+                      <li>Proof of delivery, such as a signed challan, lorry receipt or email confirming the work</li>
+                      <li>Purchase order, work order or agreement, if you have one. The portal says it is not compulsory.</li>
+                      <li>Your payment reminders and any replies</li>
+                      <li>A ledger showing what was paid and what is still due</li>
+                    </ul>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If the application passes scrutiny, the case status changes to <strong>Case Admitted</strong>, and a formal <strong>Notice to Buyer</strong> is issued. The portal sends an automated notification to the buyer's email address, and the council dispatches a physical notice to their registered corporate office. The notice informs the buyer that a case has been filed, detailing the outstanding principal and compound interest, and gives them a <strong>15-day notice period</strong> to respond. The buyer must either pay the dues directly to the supplier or file a detailed reply showing a genuine dispute. If the buyer pays the outstanding amount, the supplier updates the portal, and the case status changes to <strong>Mutual Settlement</strong>, closing the file.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      If the buyer refuses to pay or fails to respond within 15 days, the case is referred for formal conciliation, and the status changes to <strong>Referred to Conciliation</strong>. The MSEFC schedules joint mediation sessions, summoning both parties to appear. If conciliation fails due to the buyer's non-cooperation or lack of a settlement, the status changes to <strong>Referred to Arbitration</strong>. The council then initiates statutory arbitration under Section 18(3) of the Act. Once the arbitration is concluded, the council passes a final award, and the status changes to <strong>Case Disposed</strong>, allowing the supplier to execute the award in court.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      Understanding the meaning of each case status is essential to manage the recovery process effectively. For instance, if the status remains in &quot;Pending Scrutiny&quot; for more than 30 days, it indicates that the regional council is facing a backlog or requires additional documents. Suppliers must be proactive in responding to clarification requests, uploading supplementary files if required to avoid rejection.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      Our team helps you monitor your case status, respond to council queries, and prepare for hearings. We interface with the regional MSME council officials, ensuring that your application is processed efficiently and moved through the workflow without unnecessary administrative delays.
+                      For each screen in detail, read our <Link href="/msme-odr-portal-delayed-payment-guide" className="font-semibold text-[#DC2626] underline">MSME ODR portal guide</Link>. To work out the interest, use the <Link href="/tools/msme-delayed-payment-interest-calculator" className="font-semibold text-[#DC2626] underline">MSME delayed payment interest calculator</Link>.
                     </p>
                   </div>
                 </section>
 
-                {/* Section 4: Conciliation, Arbitration, and Award Execution */}
-                <section id="conciliation-arbitration-award-execution" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">4. Conciliation, Arbitration, and Award Execution</h2>
+                <section id="old-samadhaan-cases" className="scroll-mt-32">
+                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">If your case is already on Samadhaan</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      The dispute resolution process under the MSMED Act, 2006 is structured as a two-stage mechanism, designed to encourage mutual settlements before moving to binding arbitration. The first stage is the <strong>Conciliation Phase</strong> under Section 18(2) of the Act. The MSEFC acts as a conciliation body, summoning both the supplier and the buyer to appear before a Conciliation Officer or a designated panel. The council's role is to facilitate negotiations and help the parties reach an amicable settlement. If a settlement is reached, a formal <strong>Settlement Deed</strong> is signed, which has the same legal weight as an arbitral award. If the buyer defaults on the settlement terms, the supplier can execute the deed directly in court.
+                      Use the case status option on the Samadhaan website with the application or case number you received when you filed. The notice about the ODR portal is for new applications, so do not file the same invoices again without checking.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      If the buyer fails to attend the conciliation meetings, or if the negotiations fail, the council terminates the conciliation phase and refers the dispute to the <strong>Arbitration Phase</strong> under Section 18(3). The MSEFC can choose to arbitrate the dispute itself or refer it to an institutional arbitration center (such as the Delhi International Arbitration Centre - DIAC or the Mumbai Centre for International Arbitration - MCIA). The council acts as an arbitral tribunal under the Arbitration and Conciliation Act, 1996, conducting formal hearings, examining witness statements, and reviewing arguments. Exporters and B2B vendors are advised to be represented by qualified advocates during this phase to present their evidence and counter the buyer's objections.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      Upon concluding the hearings, the tribunal passes a final binding <strong>Arbitration Award</strong>. If the buyer refuses to comply, the award can be enforced in the local civil court as a decree. A major protection for the supplier is the <strong>Section 19 Pre-Deposit Rule</strong>. If the buyer wishes to challenge or appeal the award, they must <strong>deposit seventy-five percent (75%) of the awarded amount</strong> (including the principal and the accrued compound interest) with the court before the appeal can be heard. This requirement prevents buyers from filing frivolous appeals to delay payment. Once the court receives the deposit, it can release a portion to the supplier during the appeal, providing critical financial support.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      Once the arbitration award is passed, it represents a valid debt certificate. The supplier can file an execution petition in the District Court where the buyer's assets or bank accounts are located. The court can issue attachment orders, freezing the buyer's bank accounts, appointing receivers to manage their property, or directing the sale of their assets to satisfy the award, providing a highly effective enforcement path.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      Our team represents suppliers during these hearings, defends awards against challenges, and handles the court execution process to recover the dues. We ensure that your case is argued strongly, protecting your right to receive both the principal amount and the statutory compound interest.
+                      If the status has not changed for a long time, write to the Facilitation Council of your state with the case number and ask for the next date. The ODR portal lists the council addresses under Quick Links.
                     </p>
                   </div>
                 </section>
 
-                {/* Section 5: Advocate Notices & Samadhan Strategy */}
-                <section id="msme-advocate-notices-samadhan-strategy" className="scroll-mt-32">
-                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">5. Advocate Notices &amp; Samadhan Strategy</h2>
+                <section id="after-filing" className="scroll-mt-32">
+                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">What happens after you file</h2>
+                  <div className="prose prose-base max-w-none text-slate-650 space-y-6">
+                    <ul className="list-disc pl-6 space-y-2 text-sm md:text-base text-slate-650">
+                      <li><strong>Conciliation:</strong> the council, or an institution it appoints, tries to settle the matter between you and the buyer.</li>
+                      <li><strong>Arbitration:</strong> if that fails, the dispute is decided and an award is made. It can be enforced like a court decree.</li>
+                      <li><strong>Time limit:</strong> Section 18(5) sets a target of 90 days. Many cases take longer.</li>
+                      <li><strong>If the buyer challenges the award:</strong> Section 19 makes them deposit 75% of the amount with the court first.</li>
+                    </ul>
+                    <p className="text-sm md:text-base leading-relaxed">
+                      Interest under Section 16 is compounded monthly at three times the RBI bank rate, so the amount due grows while the buyer delays. Under Section 23, the buyer cannot deduct that interest from taxable income.
+                    </p>
+                  </div>
+                </section>
+
+                <section id="legal-notice-first" className="scroll-mt-32">
+                  <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">Sending a legal notice first</h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">
-                      A successful recovery strategy using the MSME Samadhan portal begins before the online application is filed, utilizing pre-litigation advocate notices to pressure the buyer. Many corporate buyers ignore standard email reminders or demand letters from small suppliers. However, receiving a formal <strong>Advocate-Drafted Legal Notice</strong> on a law firm's letterhead, outlining the details of a planned Samadhan portal filing, is far more effective. The notice cites Section 15 and 16 of the MSMED Act, warns of the 3x RBI compound interest penalty, and highlights the reputational impact of having the company's name listed on a public government database.
+                      The law does not require a legal notice before you file, and the ODR portal says so. It can still be the better first step. A notice puts the amount, the due date and the Section 16 interest in front of the buyer in writing, and gives them a deadline to pay before a case begins.
                     </p>
                     <p className="text-sm md:text-base leading-relaxed">
-                      The notice also emphasizes the tax consequences under Section 23 of the Act. Because interest paid on delayed MSME payments is <strong>not tax-deductible</strong>, buyers face a substantial financial penalty. Corporate legal departments are highly sensitive to this rule, and when they receive a notice outlining the tax implications, they often advise their management to settle the outstanding amount immediately during the notice period. The notice also warns of parallel legal actions, such as summary suits under Order 37 CPC, insolvency petitions under the IBC, or cheque bounce cases under Section 138 NI Act, raising the stakes for the buyer.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      At LegalRecovery, our team drafts custom notices tailored to your specific transaction. We include detailed interest calculations and reference your Udyam Certificate, leaving no room for the buyer to claim ignorance. We digitally dispatch the notice via verified email and WhatsApp to the company's registered corporate office, and send copies to the personal residential addresses of the directors. Piercing the corporate veil in this manner ensures that the directors are personally aware of the dispute, which often prompts the company's legal team to propose a settlement to protect their management from litigation.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      Additionally, we leverage notifications to trade bodies and chambers of commerce to impact the buyer's business reputation. This can prompt them to resolve the dispute to protect their creditworthiness. If the buyer responds with a settlement offer, we help you negotiate the terms and draft a binding settlement deed. This deed includes clear milestone dates, payment channels (wire transfers with SWIFT details), and a default clause that automatically activates the full original claim in case of default. By combining pre-litigation notices with the threat of portal filing, we help you recover your dues quickly and protect your business from cash-flow crises.
-                    </p>
-                    <p className="text-sm md:text-base leading-relaxed">
-                      Most corporate entities prefer to clear outstanding invoices rather than face public listing on a government portal. By setting out a clear timeline for portal filing and outlining the legal consequences of non-compliance, our notices provide the leverage needed to secure a prompt settlement, helping you avoid lengthy litigation and protect your cash flow.
+                      LegalRecovery sends three advocate-drafted notices, a week apart, by email and WhatsApp for ₹999 per opposing party. Our team verifies the facts before the first one goes out. Filing on the ODR portal is not part of this plan. If the notices do not work, you can file there yourself with your Udyam login, and the notices become part of your record.
                     </p>
                   </div>
                 </section>
@@ -514,28 +486,28 @@ export default function MSMESamadhaanClient() {
               {/* Quick Summary Card */}
               <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-left">
                 <h3 className="text-sm font-black text-slate-900 mb-4 tracking-tight uppercase border-b border-slate-100 pb-2">
-                  Recovery Summary
+                  At a glance
                 </h3>
                 <ul className="space-y-3.5 text-xs font-bold text-slate-500">
                   <li className="flex items-center gap-2.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#DC2626]" />
-                    Portal: samadhaan.msme.gov.in
+                    New cases: odr.msme.gov.in
                   </li>
                   <li className="flex items-center gap-2.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#DC2626]" />
-                    Upload Limit: PDF format under 1MB
+                    Earlier cases: samadhaan.msme.gov.in
                   </li>
                   <li className="flex items-center gap-2.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#DC2626]" />
-                    Validation: Mobile OTP via Udyam
+                    Who can file: micro and small enterprises
                   </li>
                   <li className="flex items-center gap-2.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#DC2626]" />
-                    Scrutiny: Council review of invoices
+                    Needed: Udyam Registration
                   </li>
                   <li className="flex items-center gap-2.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#DC2626]" />
-                    Workflow: Filed &rarr; Admitted &rarr; Conciliated
+                    Steps: conciliation, then arbitration
                   </li>
                 </ul>
               </div>
@@ -544,16 +516,16 @@ export default function MSMESamadhaanClient() {
               <div className="bg-gradient-to-br from-[#111827] to-[#020617] text-white p-6 rounded-2xl shadow-md relative overflow-hidden border border-slate-900 text-left">
                 <div className="absolute top-0 right-0 w-24 h-24 bg-[#DC2626] opacity-15 rounded-full blur-2xl pointer-events-none" />
                 <h3 className="text-sm font-black mb-2 uppercase tracking-wide text-white">
-                  Need Expert Help?
+                  Notice before you file
                 </h3>
                 <p className="text-[11px] text-slate-400 font-semibold mb-4 leading-relaxed">
-                  Our corporate and MSME advocates specialize in MSEFC filings, Samadhan portal cases, and fast-track debt recovery. Let us handle your legal notices and arbitration.
+                  Send the buyer three advocate-drafted legal notices for ₹999 per opposing party, by email and WhatsApp.
                 </p>
                 <button 
                   onClick={() => setIsPaymentModalOpen(true)}
                   className="w-full bg-[#DC2626] hover:bg-[#B91C1C] text-white font-extrabold py-3 px-4 rounded-xl text-xs transition-colors cursor-pointer text-center block"
                 >
-                  Consult Advocate Now
+                  Start for ₹999
                 </button>
               </div>
 

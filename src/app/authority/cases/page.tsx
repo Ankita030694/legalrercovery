@@ -17,7 +17,8 @@ import {
   Shield,
   Clock,
   Inbox,
-  Bell
+  Bell,
+  PlayCircle
 } from "lucide-react";
 
 /* ── Types ───────────────────────────────────────────── */
@@ -124,6 +125,8 @@ function CaseInspector() {
   const [clientNotifications, setClientNotifications] = useState<any[]>([]);
   const [isLoadingDetails, setIsLoadingDetails] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [isResuming, setIsResuming] = useState(false);
+  const [reloadKey, setReloadKey] = useState(0);
 
   // UX Tabs
   const [detailTab, setDetailTab] = useState<"profiles" | "timeline" | "notifications">("profiles");
@@ -215,7 +218,40 @@ function CaseInspector() {
     };
 
     loadDetails();
-  }, [selectedCaseId]);
+  }, [selectedCaseId, reloadKey]);
+
+  // Put a case that was marked recovered (e.g. by mistake) back into the notice queue.
+  const resumeCase = async () => {
+    if (!caseDetails) return;
+    const next = caseDetails.timeline.find(t => t.status === "cancelled");
+    if (!next) {
+      alert("This case has no stopped notices left to resume.");
+      return;
+    }
+    const due = next.scheduledAt && new Date(next.scheduledAt) > new Date()
+      ? `on ${formatDate(next.scheduledAt)}`
+      : "at the next dispatch run (within the hour)";
+    if (!confirm(`Resume ${caseDetails.caseId}?\n\n${next.label} will go out ${due}, and the remaining notices will follow on schedule. Any amount already recorded as recovered is kept.`)) return;
+
+    setIsResuming(true);
+    try {
+      const res = await fetch("/api/cases", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          id: caseDetails._id,
+          status: "active",
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || "Could not resume the case.");
+      setReloadKey(k => k + 1);
+    } catch (err: any) {
+      alert(err.message || "Could not resume the case.");
+    } finally {
+      setIsResuming(false);
+    }
+  };
 
   const selectCase = (caseId: string) => {
     setSelectedCaseId(caseId);
@@ -387,6 +423,16 @@ function CaseInspector() {
             </div>
 
             <div className="flex items-center gap-6">
+              {caseDetails.status === "recovered" && caseDetails.timeline.some(t => t.status === "cancelled") && (
+                <button
+                  onClick={resumeCase}
+                  disabled={isResuming}
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg border border-blue-200 bg-blue-50 text-blue-700 text-[11px] font-black uppercase tracking-wider hover:bg-blue-100 transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+                >
+                  {isResuming ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <PlayCircle className="w-3.5 h-3.5" />}
+                  Resume case
+                </button>
+              )}
               <div className="text-left sm:text-right">
                 <span className="text-[9px] font-black text-slate-400 uppercase tracking-widest block">Claim Amount</span>
                 <span className="text-xl font-black text-[#111827] tracking-tight block">

@@ -6,6 +6,7 @@ import { Check, ExternalLink } from "lucide-react";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PlanOptions from "@/components/PlanOptions";
 import { PaymentModal } from "@/components/PaymentModal";
+import StartNoticeBlock from "@/components/StartNoticeBlock";
 import {
   COMPARISON_HUB_PATH,
   COMPARISON_PAGES,
@@ -120,6 +121,8 @@ export default function ComparisonPageClient({ page }: { page: ComparisonPageDat
           </p>
         </div>
       </header>
+
+      {page.startBlockHeading && <StartNoticeBlock heading={page.startBlockHeading} />}
 
       <div className="mx-auto w-full max-w-4xl px-4 py-8 md:px-6 md:py-10">
         <Breadcrumbs

@@ -2,9 +2,10 @@ import { Metadata } from "next";
 import WrongfulTerminationClient from "./WrongfulTerminationClient";
 
 export const metadata: Metadata = {
-  title: "Wrongful Termination & Unpaid Salary Legal Notice",
+  title: "Legal Notice to Employer for Illegal Termination",
   description: "Fired without cause, put on fake PIP, or forced to resign? Send an advocate-drafted legal notice for wrongful termination and claim full severance pay.",
   keywords: [
+    "legal notice to employer for illegal termination",
     "legal notice for wrongful termination india",
     "forced resignation legal action india",
     "illegal termination without notice compensation",
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.legalrecovery.in/legal-notice-wrongful-termination-unpaid-notice-period-salary',
   },
   openGraph: {
-    title: "Wrongful Termination & Unpaid Salary Legal Notice",
+    title: "Legal Notice to Employer for Illegal Termination",
     description: "Fired suddenly without cause or forced to resign? Serve an Advocate-Drafted Legal Notice for wrongful termination & severance pay.",
     url: "https://www.legalrecovery.in/legal-notice-wrongful-termination-unpaid-notice-period-salary",
     type: "article",
@@ -27,13 +28,13 @@ export const metadata: Metadata = {
         url: "https://www.legalrecovery.in/blog_money_recovery.png",
         width: 1200,
         height: 630,
-        alt: "Wrongful Termination & Unpaid Salary Legal Notice",
+        alt: "Legal Notice to Employer for Illegal Termination",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Wrongful Termination & Unpaid Salary Legal Notice",
+    title: "Legal Notice to Employer for Illegal Termination",
     description: "Fired suddenly without cause or forced to resign? Serve an Advocate-Drafted Legal Notice for wrongful termination & severance pay.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",

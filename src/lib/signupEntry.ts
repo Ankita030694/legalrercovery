@@ -8,7 +8,7 @@
  *  - "navbar"       the "Recover My Money" button in the menu
  *  - "home_hero"    the home page's main button
  *  - "cta:<text>"   any other button, by its visible text (the ~340 in-page CTAs)
- *  - "inline"       a form placed directly on the page (/contact, /recover-my-money, /email-landing)
+ *  - "inline"       a form placed directly on the page (/contact, /recover-my-money, /email-landing, StartNoticeBlock pages)
  */
 
 const MAX_LEN = 80;

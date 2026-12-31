@@ -173,7 +173,7 @@ const FAQS: FAQItem[] = [
   {
     question: "How can I check my MSME ODR portal case status online?",
     answer:
-      "To track your MSME ODR portal case status, log in to the portal dashboard with your Udyam Registration Number and OTP, or use the public 'Case Status' tracker on the portal homepage by entering your Entrepreneur Memorandum / Udyam Number or the specific Application Reference Number generated at filing. The dashboard displays whether your reference is at the Pre-Notice Intimation stage, Online Conciliation/Mediation stage, Arbitral Institution Hearing stage, or Final Award stage.",
+      "To track your MSME ODR portal case status, log in to the portal at odr.msme.gov.in and open your case. The portal shows case status only after you log in. A case filed earlier on MSME Samadhaan is checked on samadhaan.msme.gov.in. The dashboard displays whether your reference is at the Pre-Notice Intimation stage, Online Conciliation/Mediation stage, Arbitral Institution Hearing stage, or Final Award stage.",
   },
   {
     question: "What happens if the buyer raises a fake quality dispute after 45 days to avoid paying MSME interest?",
@@ -196,6 +196,10 @@ const PRIMARY_SOURCES = [
   {
     title: "Micro, Small and Medium Enterprises Development (MSMED) Act, 2006 — Chapter V (Sections 15 to 24: Delayed Payments to Micro and Small Enterprises)",
     url: "https://www.indiacode.nic.in/handle/123456789/2013",
+  },
+  {
+    title: "MSME ODR Portal — Online Dispute Resolution for Delayed Payments (Ministry of MSME, Government of India)",
+    url: "https://odr.msme.gov.in/",
   },
   {
     title: "MSME Samadhaan — Delayed Payment Monitoring & Online Filing System (Ministry of MSME, Government of India)",
@@ -856,7 +860,7 @@ export default function MsmeOdrPortalGuidePage() {
                       </h3>
                     </div>
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed pl-10">
-                      Visit the official MSME delayed payment portal (<code>samadhaan.msme.gov.in</code> / unified MSME ODR portal interface) and select <strong>&quot;Case Filing for Entrepreneur / MSE Units&quot;</strong>. Enter your 19-character <strong>Udyam Registration Number (URN)</strong> (<code>UDYAM-XX-00-0000000</code>). The system sends a 6-digit OTP to the mobile number or email address registered on your Udyam certificate. Once authenticated, verify your auto-populated enterprise category (Micro or Small), GSTIN, factory/office address, and NIC 5-digit activity codes.
+                      Visit the official MSME ODR portal (<code>odr.msme.gov.in</code>) and log in. The older Samadhaan website now sends new delayed payment applications here. Enter your 19-character <strong>Udyam Registration Number (URN)</strong> (<code>UDYAM-XX-00-0000000</code>). The system sends a 6-digit OTP to the mobile number or email address registered on your Udyam certificate. Once authenticated, verify your auto-populated enterprise category (Micro or Small), GSTIN, factory/office address, and NIC 5-digit activity codes.
                     </p>
                   </li>
 
@@ -965,7 +969,7 @@ export default function MsmeOdrPortalGuidePage() {
                           MSME ODR / Samadhaan Case Status
                         </th>
                         <td className="p-3 sm:p-4">
-                          Log in to <code>samadhaan.msme.gov.in</code> → <em>Case Status</em> tab or Entrepreneur Dashboard
+                          Log in to <code>odr.msme.gov.in</code>. For a case filed earlier on Samadhaan, use <em>Case Status</em> on <code>samadhaan.msme.gov.in</code>
                         </td>
                         <td className="p-3 sm:p-4">
                           19-character Udyam Number or 12-digit Application / Case Number + Captcha
@@ -976,7 +980,7 @@ export default function MsmeOdrPortalGuidePage() {
                           Supplier / Entrepreneur Login
                         </th>
                         <td className="p-3 sm:p-4">
-                          <em>Case Filing for Entrepreneur / MSE Units</em> → Authenticate via Udyam OTP
+                          <code>odr.msme.gov.in</code> → <em>Login</em>
                         </td>
                         <td className="p-3 sm:p-4">
                           Active URN (<code>UDYAM-XX-00-XXXXXXX</code>) + mobile/email linked on Udyam portal

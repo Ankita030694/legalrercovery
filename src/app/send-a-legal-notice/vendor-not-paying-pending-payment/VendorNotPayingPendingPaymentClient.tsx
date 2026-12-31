@@ -6,6 +6,7 @@ import Script from 'next/script';
 import TableOfContents from '@/components/TableOfContents';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { PaymentModal } from '@/components/PaymentModal';
+import StartNoticeBlock from '@/components/StartNoticeBlock';
 
 /* ─── FAQ DATA ──────────────────────────────────────────────────────────── */
 const faqs = [
@@ -285,6 +286,8 @@ export default function VendorNotPayingPendingPaymentClient() {
             </button>
           </div>
         </div>
+
+        <StartNoticeBlock heading="Send a legal notice for your pending payment" recoveryType="business-invoice" />
 
         {/* ── ACHIEVEMENTS BANNER ───────────────────────────────────────── */}
         <div className="bg-white border-b border-slate-200 py-6 relative z-30 shadow-sm">

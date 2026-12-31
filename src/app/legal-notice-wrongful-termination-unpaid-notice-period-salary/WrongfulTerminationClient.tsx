@@ -6,6 +6,7 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { PaymentModal } from "@/components/PaymentModal";
+import StartNoticeBlock from "@/components/StartNoticeBlock";
 
 const faqs = [
   {
@@ -88,7 +89,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Wrongful Termination Legal Notice & Unpaid Notice Salary Recovery",
+  "headline": "Legal Notice to Employer for Illegal Termination or Forced Resignation",
   "description": "Sudden termination without cause or forced resignation? Learn how to recover unpaid notice period salary and severance pay under Indian labor laws.",
   "image": "https://www.legalrecovery.in/og-termination.png",
   "author": {
@@ -192,13 +193,15 @@ export default function WrongfulTerminationClient() {
               Labor Law Guide
             </span>
             <h1 className="text-3xl md:text-6xl font-black mb-6 leading-tight tracking-tight max-w-4xl mx-auto">
-              Wrongful Termination &amp; <span className="text-[#DC2626]">Notice Salary Recovery</span>
+              Legal Notice to Employer for <span className="text-[#DC2626]">Illegal Termination or Forced Resignation</span>
             </h1>
             <p className="text-sm md:text-xl mb-8 md:mb-12 max-w-3xl mx-auto text-slate-300 leading-relaxed font-medium">
               Sudden firing without cause or forced resignation breaks Indian labor laws. Learn how to recover your unpaid notice period salary and legal severance pay. Our platform helps you enforce your rights and get full compensation.
             </p>
           </div>
         </header>
+
+        <StartNoticeBlock heading="Send your employer a legal notice" recoveryType="salary-employment" />
 
         <div className="w-full max-w-[1600px] mx-auto px-4 md:px-8 xl:px-12 py-10">
           <nav className="mb-6" aria-label="Breadcrumb">

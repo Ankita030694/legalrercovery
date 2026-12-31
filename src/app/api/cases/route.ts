@@ -658,7 +658,44 @@ export async function PATCH(req: NextRequest) {
       updateDoc.caseManager = caseManager;
     }
 
-    if (status === "recovered" || (receivedAmount !== undefined && parseFloat(receivedAmount) >= (existingCase.stuckAmount || 0) && (existingCase.stuckAmount || 0) > 0)) {
+    let resumedFromRecovered = false;
+    if (status === "active" && existingCase.status === "recovered") {
+      // Resuming a case that was marked recovered (e.g. by mistake). Admin staff only.
+      if (!isSpecialAdmin) {
+        return NextResponse.json({ error: "Access denied. Feature restricted." }, { status: 403 });
+      }
+      const timeline: any[] = existingCase.timeline || [];
+      const currentIdx = (existingCase.currentStep || 1) - 1;
+      const resumeIdx = timeline[currentIdx]?.status === "cancelled"
+        ? currentIdx
+        : timeline.findIndex((t: any) => t.status === "cancelled");
+      if (resumeIdx < 0) {
+        return NextResponse.json({ error: "This case has no stopped notices left to resume." }, { status: 400 });
+      }
+
+      // Keep the original send time if it is still ahead; otherwise send at the next queue run.
+      const nowDate = new Date();
+      const original = timeline[resumeIdx].scheduledAt ? new Date(timeline[resumeIdx].scheduledAt) : null;
+      const sendAt = original && !isNaN(original.getTime()) && original > nowDate ? original : nowDate;
+      const formatDate = (d: Date) => d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
+
+      updateDoc.status = "active";
+      updateDoc.currentStep = resumeIdx + 1;
+      updateDoc.timeline = timeline.map((t: any, i: number) => {
+        if (t.status !== "cancelled") return t;
+        if (i === resumeIdx) {
+          return {
+            ...t,
+            status: "scheduled",
+            scheduledAt: sendAt.toISOString(),
+            date: formatDate(sendAt),
+            description: "Case resumed. Notice scheduled for dispatch",
+          };
+        }
+        return { ...t, status: "locked", description: "Case resumed. Goes out after the previous notice" };
+      });
+      resumedFromRecovered = true;
+    } else if (status === "recovered" || (receivedAmount !== undefined && parseFloat(receivedAmount) >= (existingCase.stuckAmount || 0) && (existingCase.stuckAmount || 0) > 0)) {
       const amt = recoveredAmount !== undefined ? parseFloat(recoveredAmount) : (receivedAmount !== undefined ? parseFloat(receivedAmount) : existingCase.stuckAmount);
       if (isNaN(amt) || amt < 0) {
         return NextResponse.json({ error: "Invalid recovered amount." }, { status: 400 });
@@ -715,6 +752,16 @@ export async function PATCH(req: NextRequest) {
       updateOps.$push = {
         remarksHistory: {
           text: remarks.trim(),
+          date: new Date().toISOString(),
+          author: (session.user as any)?.name || "Advocate Chambers"
+        }
+      };
+    }
+
+    if (resumedFromRecovered && !updateOps.$push) {
+      updateOps.$push = {
+        remarksHistory: {
+          text: "Case resumed after being marked recovered. Notices continue on schedule.",
           date: new Date().toISOString(),
           author: (session.user as any)?.name || "Advocate Chambers"
         }

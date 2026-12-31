@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import StartNoticeBlock from "@/components/StartNoticeBlock";
 import RelatedRecoveryGuides from "@/components/RelatedRecoveryGuides";
 import { SITE_URL, formatAltText } from "@/lib/site";
 import B2BHubTableOfContents from "./B2BHubTableOfContents";
@@ -11,11 +12,11 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/b2b-debt-recovery-india";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "B2B & Institutional Debt Recovery India | 25+ Industries";
+const PAGE_TITLE = "B2B Payment Recovery in India Without an Agency Commission";
 const PAGE_DESCRIPTION =
-  "Pre-litigation & B2B recovery engine for Banks, NBFCs, Hospitals & 25+ industries. Email, WhatsApp & Speed Post RPAD notices via AMA Legal panel.";
+  "Recover unpaid B2B invoices for ₹999 per opposing party, with no commission on what you recover. Bulk notices for banks, NBFCs, hospitals and 25+ industries.";
 const H1_TEXT =
-  "India's Institutional & B2B Legal Recovery Infrastructure: From ₹999 Single Advocate-Drafted Notices to 50,000-Case Enterprise Batch Dispatch";
+  "B2B Payment Recovery in India Without an Agency Commission";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -376,7 +377,7 @@ const SERVICE_SCHEMA = {
     "@type": "Offer",
     price: "999",
     priceCurrency: "INR",
-    description: "Single Advocate-Drafted Tri-Channel Statutory Notice Pilot",
+    description: "Three advocate-drafted legal notices, a week apart, by email and WhatsApp",
   },
 };
 
@@ -386,7 +387,7 @@ const ARTICLE_SCHEMA = {
   headline: H1_TEXT,
   description: PAGE_DESCRIPTION,
   datePublished: "2026-11-20T11:00:00+05:30",
-  dateModified: "2026-11-20T11:00:00+05:30",
+  dateModified: "2026-12-22T11:00:00+05:30",
   mainEntityOfPage: CANONICAL_URL,
   author: {
     "@type": "Person",
@@ -515,7 +516,7 @@ export default function B2BDebtRecoveryIndiaPage() {
               <div>
                 <p className="text-lg sm:text-2xl font-black text-emerald-400">₹999 Pilot</p>
                 <p className="text-[10px] sm:text-xs text-slate-400 mt-0.5">
-                  Single Advocate Notice + Tri-Channel
+                  Per Opposing Party, by Email &amp; WhatsApp
                 </p>
               </div>
               <div>
@@ -533,6 +534,8 @@ export default function B2BDebtRecoveryIndiaPage() {
             </div>
           </div>
         </section>
+
+        <StartNoticeBlock heading="Send a legal notice for an unpaid invoice" recoveryType="business-invoice" />
 
         {/* Main Content Layout */}
         <main className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 sm:pt-8 sm:pb-16">

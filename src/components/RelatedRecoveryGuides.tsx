@@ -1069,7 +1069,7 @@ const CLUSTERS: Record<string, { heading: string; items: GuideItem[] }> = {
         desc: "कंपनी, दोस्त या मकान मालिक को कानूनी नोटिस भेजने की पूरी प्रक्रिया, खर्च, वैध धाराएं और समय सीमा।",
       },
       {
-        title: "Legal Notice Charges in India (2026): What It Costs",
+        title: "Legal Notice Charges in India (2026): ₹999 to ₹15,000",
         href: "/legal-notice-charges",
         tag: "Pricing Guide",
         desc: "Transparent breakdown of legal notice costs by dispute type, city, advocate vs platform fees, and postal charges.",

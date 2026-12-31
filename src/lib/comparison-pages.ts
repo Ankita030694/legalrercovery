@@ -66,6 +66,8 @@ export interface ComparisonPageData {
   faqs: ComparisonFaq[];
   sources: ComparisonSource[];
   disclosure: string;
+  /** Shows the price and sign-up form under the page heading. */
+  startBlockHeading?: string;
 }
 
 const LAST_CHECKED = "19 December 2026";
@@ -634,26 +636,27 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
   /* ------------------------------------------------------------------ */
   {
     slug: "flat-fee-vs-success-fee-money-recovery",
-    metaTitle: "Flat Fee vs Success Fee for Money Recovery in India",
+    metaTitle: "Recovery Agency Charges in India: 8% to 30% vs ₹999 Flat",
     metaDescription:
-      "Flat fee vs success fee for money recovery: ₹999 paid upfront against 30% of what is recovered. See worked examples and when “no recovery, no fee” is better.",
+      "Recovery agency charges in India: published rates run from 8% to 30% of the amount recovered. Compare that with a ₹999 flat fee, with worked examples.",
     keywords: [
+      "recovery agency charges india",
+      "debt recovery agency fees",
       "flat fee vs success fee",
       "no recovery no fee india",
-      "recovery agency charges india",
       "money recovery success fee",
       "debt recovery commission india",
     ],
     eyebrow: "Pricing models",
-    h1: "Flat Fee vs Success Fee for Money Recovery",
+    h1: "Recovery Agency Charges in India: Success Fee vs Flat Fee",
     subtitle:
-      "A flat fee costs little but you pay it whatever happens. A success fee costs nothing upfront but takes a share of what you get back. The right choice depends on the amount.",
+      "Recovery agencies usually charge a success fee: a share of what you get back. A flat fee costs little but you pay it whatever happens. The right choice depends on the amount.",
     breadcrumb: "Flat fee vs success fee",
-    lastChecked: LAST_CHECKED,
-    lastCheckedIso: LAST_CHECKED_ISO,
+    lastChecked: "22 December 2026",
+    lastCheckedIso: "2026-12-22",
     quickAnswer: [
       "A flat fee is a fixed price paid upfront. LegalRecovery charges ₹999 per opposing party and takes no share of the money you recover.",
-      "A success fee is a percentage paid only if money comes back. FundRaksha Legal, for example, charges 30% of the amount recovered and nothing upfront.",
+      "A success fee is a percentage paid only if money comes back. The published rates we found for business dues are 8% to 15% at DebtCollectionAgency.co.in (an indicative range) and 30% at FundRaksha Legal, with nothing upfront at either.",
       "On ₹50,000 recovered, 30% is ₹15,000 against ₹999. A success fee makes sense when you cannot risk any money upfront, or when you want an advocate to negotiate and go to court for you.",
     ],
     tableTitle: "Flat fee and success fee compared",
@@ -711,7 +714,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
       },
     ],
     tableNote:
-      "FundRaksha Legal is used as the example because it publishes its fee. Other recovery agents charge different percentages, so ask for the rate in writing before you sign.",
+      "FundRaksha Legal is used as the example because it publishes one fixed rate. DebtCollectionAgency.co.in lists an indicative 8% to 15% on business dues, with court costs charged separately. Other agencies charge different percentages, so ask for the rate in writing before you sign.",
     sections: [
       {
         id: "how-each-works",
@@ -728,17 +731,17 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
           "The cost of a success fee grows with the amount. The cost of a flat fee does not. These examples assume the full amount is recovered.",
         ],
         bullets: [
-          "₹10,000 recovered: ₹999 flat fee, or ₹3,000 at 30%.",
-          "₹50,000 recovered: ₹999 flat fee, or ₹15,000 at 30%.",
-          "₹2,00,000 recovered: ₹999 flat fee, or ₹60,000 at 30%.",
-          "₹10,00,000 recovered: ₹999 flat fee, or ₹3,00,000 at 30%.",
+          "₹10,000 recovered: ₹999 flat fee, ₹800 at 8%, or ₹3,000 at 30%.",
+          "₹50,000 recovered: ₹999 flat fee, ₹4,000 at 8%, or ₹15,000 at 30%.",
+          "₹2,00,000 recovered: ₹999 flat fee, ₹16,000 at 8%, or ₹60,000 at 30%.",
+          "₹10,00,000 recovered: ₹999 flat fee, ₹80,000 at 8%, or ₹3,00,000 at 30%.",
         ],
       },
       {
         id: "break-even",
         title: "Where the two cross over",
         paragraphs: [
-          "At 30%, a success fee costs the same as ₹999 when the amount recovered is about ₹3,330. Above that, the flat fee is cheaper if you are paid.",
+          "At 30%, a success fee costs the same as ₹999 when the amount recovered is about ₹3,330. At 8%, the crossover is about ₹12,490. Above that, the flat fee is cheaper if you are paid.",
           "The other half of the sum is risk. With a flat fee, you lose ₹999 if nothing comes back. With a success fee, you lose nothing. So the honest comparison is this: are you willing to risk ₹999 to keep the other 30%?",
           "On a ₹50,000 claim, a success fee costs ₹14,001 more than the flat fee when the money is recovered. For most people that is worth a ₹999 risk. On a ₹4,000 claim, the difference is small and the risk-free option may suit you better.",
         ],
@@ -792,7 +795,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
       {
         question: "How much do recovery agencies charge in India?",
         answer:
-          "It varies, and many do not publish their rates. The one published rate we found and checked is FundRaksha Legal's 30% of the amount recovered with nothing upfront. Always ask for the percentage and the other costs in writing.",
+          "It varies, and many do not publish their rates. The two published rates we found and checked for business dues are an indicative 8% to 15% at DebtCollectionAgency.co.in and 30% at FundRaksha Legal, both taken from the amount recovered with nothing upfront. Court costs are extra at both. Always ask for the percentage and the other costs in writing.",
       },
       {
         question: "Does LegalRecovery take a commission on the money I recover?",
@@ -810,8 +813,12 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
           "Yes. Starting with three notices costs ₹999 and takes about three weeks. If the other side still does not pay, you can take the matter to a success-fee service or an advocate, and the notices become part of your record.",
       },
     ],
-    sources: [{ label: "FundRaksha Legal: fees and process", url: "https://legal.fundraksha.com/" }],
-    disclosure: `${DISCLOSURE_BASE} FundRaksha is a brand of its owner; LegalRecovery is not affiliated with it.`,
+    sources: [
+      { label: "FundRaksha Legal: fees and process", url: "https://legal.fundraksha.com/" },
+      { label: "DebtCollectionAgency.co.in: pricing", url: "http://debtcollectionagency.co.in/pricing/" },
+    ],
+    disclosure: `${DISCLOSURE_BASE} FundRaksha and DebtCollectionAgency.co.in are brands of their owners; LegalRecovery is not affiliated with either.`,
+    startBlockHeading: "Send a legal notice at a flat fee",
   },
 
   /* ------------------------------------------------------------------ */

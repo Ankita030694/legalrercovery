@@ -2,9 +2,10 @@ import { Metadata } from "next";
 import ChequeBounceAmountClient from "./ChequeBounceAmountClient";
 
 export const metadata: Metadata = {
-  title: "Recover Bounced Cheque Amount (Sec 138) | LegalRecovery",
-  description: "Faced with a bounced cheque in India? Learn the legal process under Section 138 NI Act, demand notice timelines, and how to recover your money.",
+  title: "Cheque Bounce Legal Notice Online | LegalRecovery",
+  description: "Has a cheque bounced? Check your 30-day deadline to send a legal notice, what a Section 138 notice must say, and what happens after the 15 days to pay.",
   keywords: [
+    "cheque bounce legal notice online",
     "recover bounced cheque amount",
     "section 138 ni act cheque bounce",
     "legal notice for cheque bounce timeline",
@@ -20,8 +21,8 @@ export const metadata: Metadata = {
     canonical: 'https://www.legalrecovery.in/recovery/cheque-bounce-amount',
   },
   openGraph: {
-    title: "Recover Bounced Cheque Amount (Sec 138) | LegalRecovery",
-    description: "Faced with a bounced cheque in India? Learn the legal process under Section 138 NI Act, demand notice timelines, and how to recover your money.",
+    title: "Cheque Bounce Legal Notice Online | LegalRecovery",
+    description: "Has a cheque bounced? Check your 30-day deadline to send a legal notice, what a Section 138 notice must say, and what happens after the 15 days to pay.",
     url: "https://www.legalrecovery.in/recovery/cheque-bounce-amount",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -31,14 +32,14 @@ export const metadata: Metadata = {
         url: "https://www.legalrecovery.in/blog_money_recovery.png",
         width: 1200,
         height: 630,
-        alt: "Recover Bounced Cheque Amount (Sec 138) | LegalRecovery",
+        alt: "Cheque Bounce Legal Notice Online | LegalRecovery",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Recover Bounced Cheque Amount (Sec 138) | LegalRecovery",
-    description: "Faced with a bounced cheque in India? Learn the legal process under Section 138 NI Act, demand notice timelines, and how to recover your money.",
+    title: "Cheque Bounce Legal Notice Online | LegalRecovery",
+    description: "Has a cheque bounced? Check your 30-day deadline to send a legal notice, what a Section 138 notice must say, and what happens after the 15 days to pay.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

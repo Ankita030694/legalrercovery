@@ -6,6 +6,7 @@ import Script from "next/script";
 import TableOfContents from "@/components/TableOfContents";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { PaymentModal } from "@/components/PaymentModal";
+import StartNoticeBlock from "@/components/StartNoticeBlock";
 
 const faqs = [
   {
@@ -247,6 +248,8 @@ export default function InsuranceClaimRecoveryClient() {
             </p>
           </div>
         </header>
+
+        <StartNoticeBlock heading="Send your insurer a legal notice" recoveryType="insurance-claim" />
 
         <div className="w-full max-w-[1600px] mx-auto px-4 md:px-8 xl:px-12 py-10">
           {/* Breadcrumbs Navigation */}

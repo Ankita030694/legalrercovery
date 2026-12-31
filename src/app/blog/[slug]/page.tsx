@@ -6,8 +6,10 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { SITE_URL } from "@/lib/site";
 import { prepareArticle } from "@/lib/blog-article";
 import { pillarLinkForBlog } from "@/lib/blog-pillar-links";
+import type { RecoveryType } from "@/lib/recoveryTypes";
 import BlogPost from "@/components/blog/BlogPost";
 import CompanyProfile from "@/components/blog/CompanyProfile";
+import StartNoticeBlock from "@/components/StartNoticeBlock";
 
 const AUTHOR = {
   name: "Anuj Anand Malik",
@@ -15,6 +17,14 @@ const AUTHOR = {
   bio: "Anuj Anand Malik, Founder of AMA Legal Solutions, is a trusted advocate, loan settlement expert, legal advisor, and banking lawyer. With over a decade of experience in loan settlement, corporate law, financial disputes, and compliance, he leads a result-driven law firm based in India that helps individuals, startups, and businesses achieve legal and financial stability.",
   image: "/anujbhiya.png",
   linkedInUrl: "https://www.linkedin.com/in/iamanujmalik/",
+};
+
+/** Posts that already bring in paying readers: price and sign-up form directly under the heading. */
+const START_BLOCKS: Record<string, { heading: string; recoveryType: RecoveryType }> = {
+  'employer-not-paying-fnf-legal-recovery': {
+    heading: 'Send your employer a legal notice for unpaid full and final settlement',
+    recoveryType: 'salary-employment',
+  },
 };
 
 const DEFAULT_COVER = "/blog_money_recovery.png";
@@ -296,6 +306,7 @@ export default async function BlogDetailPage(
   } : null;
 
   const pillar = pillarLinkForBlog(blogDoc.slug);
+  const startBlock = START_BLOCKS[blogDoc.slug];
 
   return (
     <>
@@ -329,6 +340,7 @@ export default async function BlogDetailPage(
         faqs={faqs}
         related={relatedBlogs}
         searches={(blogDoc.popularSearches || []).map((text: string) => ({ text: text.replace(/^#/, "").trim() }))}
+        notice={startBlock && <StartNoticeBlock {...startBlock} />}
         intro={pillar && (
           <p className="rounded-xl border border-red-100 bg-red-50/60 px-4 py-3 text-sm font-medium text-gray-700">
             {pillar.lead}{" "}

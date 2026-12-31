@@ -4,6 +4,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import RelatedRecoveryGuides from "@/components/RelatedRecoveryGuides";
 import { SITE_URL } from "@/lib/site";
 import { DEFAULT_FUNNEL_SETTINGS } from "@/lib/funnel-config";
+import StartNoticeBlock from "@/components/StartNoticeBlock";
 import LegalNoticeChargesCTA from "./LegalNoticeChargesCTA";
 import LegalNoticeChargesTableOfContents from "./LegalNoticeChargesTableOfContents";
 import LegalNoticeChargesCalculator from "./LegalNoticeChargesCalculator";
@@ -11,14 +12,14 @@ import LegalNoticeChargesCalculator from "./LegalNoticeChargesCalculator";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Legal Notice Charges in India (2026): What It Costs",
+  title: "Legal Notice Charges in India (2026): ₹999 to ₹15,000",
   description:
     "Legal notice fees by dispute type and city, what drives the price, delivery costs and what LegalRecovery charges, transparently.",
   alternates: {
     canonical: `${SITE_URL}/legal-notice-charges`,
   },
   openGraph: {
-    title: "Legal Notice Charges in India (2026): What It Costs",
+    title: "Legal Notice Charges in India (2026): ₹999 to ₹15,000",
     description:
       "Comprehensive breakdown of legal notice costs in India by dispute type, city advocate rates, India Post delivery fees, and our transparent ₹999 flat pricing with optional Speed Post.",
     url: `${SITE_URL}/legal-notice-charges`,
@@ -30,13 +31,13 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/blog_money_recovery.png`,
         width: 1200,
         height: 630,
-        alt: "Legal Notice Charges in India (2026): What It Costs",
+        alt: "Legal Notice Charges in India (2026): ₹999 to ₹15,000",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Legal Notice Charges in India (2026): What It Costs",
+    title: "Legal Notice Charges in India (2026): ₹999 to ₹15,000",
     description:
       "Comprehensive breakdown of legal notice costs in India by dispute type, city advocate rates, India Post delivery fees, and our transparent ₹999 flat pricing with optional Speed Post.",
     site: "@legalrecoveryin",
@@ -254,6 +255,8 @@ export default function LegalNoticeChargesPage() {
             </div>
           </div>
         </section>
+
+        <StartNoticeBlock heading="Send a legal notice at a flat fee" />
 
         {/* Content Layout with Table of Contents Sidebar */}
         <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 sm:pt-8 sm:pb-16">
