@@ -1,6 +1,7 @@
 import type { Db } from "mongodb";
 import { CONCILIATION_FEE_PER_PARTY, newCaseConciliation } from "./conciliation";
 import { sendLegalRecoveryEmail } from "./email";
+import { paymentAlert, pushToUser } from "./push";
 
 /** pending_payment.purpose for a conciliation bought from a case page after sign-up. */
 export const CONCILIATION_ADDON_PURPOSE = "conciliation_addon";
@@ -58,6 +59,7 @@ export async function applyConciliationAddonPayment(db: Db, pending: any, txnid:
 </div>`;
       await sendLegalRecoveryEmail(pending.contactEmail, `Conciliation added to case ${pending.conciliationCaseRef || ""}`, html).catch(() => false);
     }
+    await pushToUser(db, pending.existingUserId, paymentAlert);
   }
 
   await db.collection("pending_payment").deleteOne({ _id: pending._id });

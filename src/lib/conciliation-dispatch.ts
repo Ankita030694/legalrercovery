@@ -34,6 +34,7 @@ import {
 } from "./conciliation-notify";
 import { conciliationEventId, createMeetEvent } from "./google-calendar";
 import { sendLegalRecoveryEmail, sendNoticeEmail } from "./email";
+import { conciliationAlert, pushToUser } from "./push";
 import { validEmails } from "./recipient-emails";
 
 const HOUR = 60 * 60 * 1000;
@@ -80,10 +81,11 @@ function callDetails(caseDoc: any, clientName: string): CallDetails {
   };
 }
 
-async function setConciliation(db: Db, caseId: unknown, fields: Record<string, unknown>) {
+async function setConciliation(db: Db, caseDoc: any, fields: Record<string, unknown>) {
   const $set: Record<string, unknown> = { "conciliation.updatedAt": new Date().toISOString() };
   for (const [k, v] of Object.entries(fields)) $set[`conciliation.${k}`] = v;
-  await db.collection("cases").updateOne({ _id: caseId as any }, { $set });
+  await db.collection("cases").updateOne({ _id: caseDoc._id }, { $set });
+  await pushToUser(db, caseDoc.userId, conciliationAlert(caseDoc.caseId, fields.status));
 }
 
 async function makeCalendarEvent(db: Db, caseDoc: any, clientName: string, clientEmail: string) {
@@ -130,7 +132,7 @@ async function sendNotice(db: Db, caseDoc: any, now: Date, result: ConciliationR
         clickCount: 0,
       }))
     );
-    await setConciliation(db, caseDoc._id, { joinCodes });
+    await setConciliation(db, caseDoc, { joinCodes });
   }
   const links = { client: joinUrl(joinCodes.client), accused: joinUrl(joinCodes.accused), advocates: joinUrl(joinCodes.advocates) };
 
@@ -176,7 +178,7 @@ async function sendNotice(db: Db, caseDoc: any, now: Date, result: ConciliationR
   if (!emailSent && !whatsappSent) {
     const attempts = (Number(con.attempts) || 0) + 1;
     const giveUp = attempts >= MAX_SEND_ATTEMPTS;
-    await setConciliation(db, caseDoc._id, {
+    await setConciliation(db, caseDoc, {
       status: giveUp ? "unschedulable" : "booked",
       attempts,
       lastError: "The conciliation notice could not be delivered by email or WhatsApp.",
@@ -228,7 +230,7 @@ async function sendNotice(db: Db, caseDoc: any, now: Date, result: ConciliationR
   });
   await sendNoticeEmail(CONCILIATORS.map(c => c.email).join(","), brief.subject, brief.html, pdf, pdfName).catch(() => false);
 
-  await setConciliation(db, caseDoc._id, {
+  await setConciliation(db, caseDoc, {
     status: "notice_sent",
     noticeRef: d.noticeRef,
     noticeSentAt: now.toISOString(),
@@ -312,13 +314,13 @@ async function processCase(db: Db, caseDoc: any, now: Date, result: Conciliation
   if (con.status === "awaiting_slot" || con.status === "booked") {
     if (caseDoc.status !== "active") {
       if (con.booking?.key) await releaseBooking(db, con.booking.key, caseDoc._id);
-      await setConciliation(db, caseDoc._id, { status: "cancelled", lastError: `Case is ${caseDoc.status}.` });
+      await setConciliation(db, caseDoc, { status: "cancelled", lastError: `Case is ${caseDoc.status}.` });
       result.cancelled++;
       return;
     }
     const step = Number(caseDoc.currentStep) || 1;
     if (step >= 4) {
-      await setConciliation(db, caseDoc._id, { status: "unschedulable", lastError: "Notice 3 went out before the conciliation notice." });
+      await setConciliation(db, caseDoc, { status: "unschedulable", lastError: "Notice 3 went out before the conciliation notice." });
       result.problems.push(`${caseDoc.caseId}: notice 3 already sent`);
       await alertConciliationTeam(
         `Conciliation missed: ${caseDoc.caseId}`,
@@ -337,7 +339,7 @@ async function processCase(db: Db, caseDoc: any, now: Date, result: Conciliation
     if (!bookingStillWorks) {
       const booked = await autoBookEarliestSlot(db, caseDoc, now);
       if (!booked.ok) {
-        await setConciliation(db, caseDoc._id, { status: "unschedulable", lastError: booked.error });
+        await setConciliation(db, caseDoc, { status: "unschedulable", lastError: booked.error });
         result.problems.push(`${caseDoc.caseId}: no free slot`);
         await alertConciliationTeam(
           `No conciliation slot left: ${caseDoc.caseId}`,
@@ -361,16 +363,16 @@ async function processCase(db: Db, caseDoc: any, now: Date, result: Conciliation
       try {
         const client = await loadClient(db, caseDoc);
         const ev = await makeCalendarEvent(db, caseDoc, client.name, client.email);
-        if (ev.meetUrl) await setConciliation(db, caseDoc._id, { calendarEventId: ev.eventId, meetUrl: ev.meetUrl, lastError: null });
+        if (ev.meetUrl) await setConciliation(db, caseDoc, { calendarEventId: ev.eventId, meetUrl: ev.meetUrl, lastError: null });
       } catch (err: any) {
-        await setConciliation(db, caseDoc._id, { lastError: err?.message || String(err) });
+        await setConciliation(db, caseDoc, { lastError: err?.message || String(err) });
       }
     }
     if (!con.reminderSentAt && now.getTime() >= start - REMINDER_BEFORE_MS && now.getTime() < start) {
       await sendReminders(db, caseDoc, now, result);
     }
     if (now.getTime() > end + COMPLETE_AFTER_END_MS) {
-      await setConciliation(db, caseDoc._id, { status: "completed" });
+      await setConciliation(db, caseDoc, { status: "completed" });
       result.completed++;
     }
   }

@@ -28,6 +28,7 @@ import {
   fetchZohoMessageContent,
   ZohoMailContext,
 } from "./zoho-mail";
+import { inboxAlert, pushToUser } from "./push";
 
 export const INBOUND_COLLECTION = "inbound_emails";
 export const THREAD_COLLECTION = "email_threads";
@@ -972,6 +973,7 @@ export async function createNotificationForInbound(
     return inbound.notificationId;
   }
   const res = await db.collection("notifications").insertOne(doc);
+  await pushToUser(db, doc.userId, inboxAlert(doc));
 
   if (inbound.classification === "bounce") {
     const log = await db.collection("dispatch_logs").findOne(

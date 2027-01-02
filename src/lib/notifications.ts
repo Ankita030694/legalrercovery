@@ -2,6 +2,7 @@ import { Db, ObjectId } from "mongodb";
 import { sendPaymentSuccessEmail, sendClientNotificationEmail } from "./email";
 import { sendWatiPaymentSuccess, sendWatiClientNoticeNotification } from "./wati";
 import { generateCaseId } from "./case-id";
+import { noticeSentAlert, paymentAlert, policeComplaintAlert, pushToUser } from "./push";
 
 /**
  * Co-ordinates deduplicated dispatches of payment success emails and WATI WhatsApp alerts.
@@ -114,7 +115,8 @@ export async function processPaymentSuccessNotifications(
         : Promise.resolve(false),
       whatsappEnabled
         ? sendWatiPaymentSuccess(phone, name, receiptAmount, caseId)
-        : Promise.resolve(false)
+        : Promise.resolve(false),
+      pushToUser(db, user._id, paymentAlert)
     ]);
 
     console.log(`[Notification] Dispatches completed. Email status: ${emailSent}, WhatsApp status: ${whatsappSent}`);
@@ -227,6 +229,8 @@ AMA Legal Solutions`;
     }
   }
 
+  await pushToUser(db, caseDoc.userId, noticeSentAlert(caseDoc.caseId, step));
+
   return { emailSent, watiSent };
 }
 
@@ -279,5 +283,7 @@ export async function logPoliceComplaintClientNotification(
   } catch (logErr) {
     console.error("[Notification System] Error logging police complaint whatsapp notification:", logErr);
   }
+
+  await pushToUser(db, caseDoc.userId, policeComplaintAlert(caseDoc.caseId));
 }
 

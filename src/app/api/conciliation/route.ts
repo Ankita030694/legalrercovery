@@ -10,6 +10,7 @@ import {
   joinUrl,
   listSlotOptions,
 } from "@/lib/conciliation";
+import { callTimeAlert, pushToUser } from "@/lib/push";
 
 export const dynamic = "force-dynamic";
 
@@ -70,6 +71,7 @@ export async function POST(req: NextRequest) {
 
   const result = await bookSlot(db, caseDoc, String(body.date || ""), String(body.slotId || ""), isAdmin ? "admin" : "user");
   if (!result.ok) return NextResponse.json({ error: result.error }, { status: 409 });
+  if (isAdmin) await pushToUser(db, caseDoc.userId, callTimeAlert(caseDoc.caseId));
 
   const updated = await db.collection("cases").findOne({ _id: caseDoc._id });
   const slots = await listSlotOptions(db, updated);
