@@ -18,6 +18,10 @@
  *                           (tag signup_blocked_field = email | state | other)
  *   signup_otp_send_failed  the tap went through but the OTP request failed
  *   signup_step2_back       "Back" to step 1
+ * Resume page (/resume/<token>, the link in the follow-up messages):
+ *   resume_page_opened      the saved details loaded and the page is ready to pay
+ *   resume_pay_tap          a pay button was tapped (tag resume_pay_button = top | bottom)
+ *   resume_pay_blocked      that tap was stopped because the Speed Post question has no answer
  * Other: whatsapp_button_click (floating "Chat on WhatsApp" button),
  *        play_store_click (any "Get it on Google Play" badge).
  */

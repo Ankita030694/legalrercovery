@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState, useMemo } from "react";
+import React, { useEffect, useState, useMemo, useRef } from "react";
 import { useParams } from "next/navigation";
 import { signIn } from "next-auth/react";
 import Link from "next/link";
@@ -23,6 +23,7 @@ import { PhysicalDispatchChoice } from "@/components/PhysicalDispatchChoice";
 import { calculatePhysicalDispatchFee } from "@/lib/physical-dispatch";
 import { ConciliationChoice } from "@/components/ConciliationChoice";
 import { calculateConciliationFee } from "@/lib/conciliation-pricing";
+import { setClarityTag, trackClarityEvent } from "@/lib/clarity";
 
 interface ResumePayload {
   success: boolean;
@@ -91,6 +92,8 @@ export default function ExpressResumeCheckoutPage() {
   const [loggingIn, setLoggingIn] = useState(false);
   const [showBuyMore, setShowBuyMore] = useState(false);
   const [countdownText, setCountdownText] = useState<string>("");
+  // The Speed Post question, so a pay tap that still needs an answer can bring it into view.
+  const dispatchChoiceRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!token) return;
@@ -110,6 +113,7 @@ export default function ExpressResumeCheckoutPage() {
         }
         if (active) {
           setData(json);
+          if (json.status === "ready_for_payment") trackClarityEvent("resume_page_opened");
           if (json.lead) {
             setOppositionCount(Number(json.lead.oppositionCount) || 1);
             setPhysicalDispatch(typeof json.lead.physicalDispatch === "boolean" ? json.lead.physicalDispatch : null);
@@ -209,9 +213,17 @@ export default function ExpressResumeCheckoutPage() {
     form.submit();
   };
 
-  const handleProceedToPayment = async (isBuyMoreSlots = false) => {
+  const handleProceedToPayment = async (isBuyMoreSlots = false, button: "top" | "bottom" = "bottom") => {
+    if (!isBuyMoreSlots) {
+      setClarityTag("resume_pay_button", button);
+      trackClarityEvent("resume_pay_tap");
+    }
+
     if (physicalDispatch === null) {
       setShowPhysicalDispatchError(true);
+      // The question sits far below the top pay button, so bring it into view.
+      dispatchChoiceRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+      if (!isBuyMoreSlots) trackClarityEvent("resume_pay_blocked");
       return;
     }
 
@@ -512,10 +524,60 @@ export default function ExpressResumeCheckoutPage() {
             <h1 className="text-2xl sm:text-3xl font-black text-[#111827] tracking-tight">
               Complete Your Money Recovery Setup
             </h1>
-            <p className="text-xs sm:text-sm text-slate-500 font-semibold mt-1">
+            {/* Hidden on phones so the pay button below stays on the first screen */}
+            <p className="hidden sm:block text-sm text-slate-500 font-semibold mt-1">
               Zero waiting and zero paperwork. Dispatch formal recovery notices &amp; police intimations
               on autopilot in just a few clicks.
             </p>
+
+            {/* Pay button on the first screen. Most people open this link on a phone, where the
+                full button below sits more than two screens down. */}
+            <div className="mt-4 rounded-2xl border border-slate-200 bg-slate-50 p-4">
+              <div className="flex items-baseline justify-between gap-3">
+                <span className="text-xs font-black uppercase tracking-wider text-slate-500">
+                  Total payable now
+                </span>
+                <span className="text-right whitespace-nowrap">
+                  {hasDiscount && (
+                    <span className="text-xs text-slate-400 line-through mr-2 font-bold">
+                      ₹{(livePricing.totalOriginal + livePricing.physicalDispatchFee + livePricing.conciliationFee).toLocaleString("en-IN")}
+                    </span>
+                  )}
+                  <span className="text-2xl font-black text-[#111827]">
+                    ₹{livePricing.totalPayable.toLocaleString("en-IN")}
+                  </span>
+                </span>
+              </div>
+
+              <button
+                type="button"
+                onClick={() => handleProceedToPayment(false, "top")}
+                disabled={submitting}
+                className="mt-3 w-full py-3.5 px-5 rounded-xl bg-[#DC2626] hover:bg-[#B91C1C] active:bg-[#991B1B] text-white font-black text-base shadow-lg shadow-red-600/20 flex items-center justify-center gap-2 transition-all cursor-pointer touch-manipulation disabled:opacity-60"
+              >
+                {submitting ? (
+                  <>
+                    <Loader2 className="w-5 h-5 animate-spin" /> Opening Secure PayU Checkout...
+                  </>
+                ) : (
+                  <>
+                    <Lock className="w-4 h-4" />
+                    <span>Pay ₹{livePricing.totalPayable.toLocaleString("en-IN")} on PayU</span>
+                    <ArrowRight className="w-5 h-5" />
+                  </>
+                )}
+              </button>
+
+              {error && (
+                <p role="alert" className="mt-2 text-xs font-bold text-[#DC2626] text-center">
+                  {error}
+                </p>
+              )}
+
+              <p className="mt-2 text-[11px] font-semibold text-slate-500 text-center">
+                UPI, cards and net banking. Your details are saved; you can change them below.
+              </p>
+            </div>
           </div>
 
           <div className="p-6 sm:p-8 space-y-6">
@@ -613,7 +675,7 @@ export default function ExpressResumeCheckoutPage() {
               </div>
             </div>
 
-            <div className="bg-white border-2 border-slate-200 rounded-2xl p-4 sm:p-5">
+            <div ref={dispatchChoiceRef} className="bg-white border-2 border-slate-200 rounded-2xl p-4 sm:p-5">
               <PhysicalDispatchChoice
                 value={physicalDispatch}
                 onChange={handlePhysicalDispatchChange}
@@ -700,7 +762,7 @@ export default function ExpressResumeCheckoutPage() {
             {/* Primary 1-Click PayU CTA */}
             <button
               type="button"
-              onClick={() => handleProceedToPayment(false)}
+              onClick={() => handleProceedToPayment(false, "bottom")}
               disabled={submitting}
               className="w-full py-4 px-6 rounded-2xl bg-[#DC2626] hover:bg-[#B91C1C] text-white font-black text-base sm:text-lg shadow-xl shadow-red-600/20 flex items-center justify-center gap-2.5 transition-all cursor-pointer disabled:opacity-60"
             >
