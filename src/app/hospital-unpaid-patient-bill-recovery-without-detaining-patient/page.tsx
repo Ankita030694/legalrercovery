@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/hospital-unpaid-patient-bill-recovery-without-detaining-patient";
 const EXACT_H1 =
-  "Hospitals Cannot Detain Patients or Bodies—Here Is the Lawful Post-Discharge Protocol to Recover Unpaid ICU & Inpatient Bills";
+  "Lawful Post-Discharge Protocol to Recover Unpaid Hospital Bills";
 const META_TITLE = "How Hospitals Legally Recover Unpaid Patient Bills";
 const META_DESCRIPTION =
   "Bombay & Delhi HCs criminalize patient detention for unpaid bills. Enforce Discharge Undertakings & 15-day Civil Legal Notices to recover dues lawfully.";

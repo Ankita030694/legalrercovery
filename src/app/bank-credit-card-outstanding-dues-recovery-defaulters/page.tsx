@@ -10,9 +10,9 @@ import CreditCardRecoveryTabs from "./CreditCardRecoveryTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Recover Credit Card Outstanding Dues: Bank Legal Guide (54 chars)",
+  title: "Recover Credit Card Outstanding Dues: Bank Legal Guide",
   description:
-    "Legal framework for banks to recover delinquent credit card dues in India. Contractual liability, digital evidence compliance, and recovery notices. (148 chars)",
+    "Legal framework for banks to recover delinquent credit card dues in India. Contractual liability, digital evidence & recovery notices.",
   alternates: {
     canonical: `${SITE_URL}/bank-credit-card-outstanding-dues-recovery-defaulters`,
   },
@@ -177,7 +177,7 @@ const ARTICLE_SCHEMA = {
   "@type": "Article",
   headline: "How Banks Can Recover Outstanding Credit Card Dues from Defaulters",
   description:
-    "Legal framework for banks to recover delinquent credit card dues in India. Contractual liability, digital evidence compliance, and recovery notices.",
+    "Legal framework for banks to recover delinquent credit card dues in India. Contractual liability, digital evidence & recovery notices.",
   datePublished: "2026-11-13T14:38:43+05:30",
   dateModified: "2026-11-13T14:38:43+05:30",
   mainEntityOfPage: `${SITE_URL}/bank-credit-card-outstanding-dues-recovery-defaulters`,
@@ -340,7 +340,7 @@ export default function BankCreditCardOutstandingRecoveryPage() {
                   id="heading-statutory-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Legal Architecture for Recovering Delinquent Credit Card Balances in India
+                  Legal Architecture for Recovering Delinquent Credit Card Balances
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   In India&apos;s unsecured retail finance ecosystem, non-performing credit card receivables represent one of the most operationally challenging asset classes for scheduled commercial banks and authorized card-issuing NBFCs. Unlike mortgage or vehicle loans backed by registered property charges under the SARFAESI Act, credit cards are unsecured revolving credit facilities. When cardholders default after accumulating peak credit line utilization, lenders cannot repossess underlying collateral.

@@ -119,7 +119,7 @@ export default function PlanOptions({ onStart }: { onStart?: () => void }) {
         <a
           href={buildWhatsAppQuestionUrl()}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="noopener noreferrer nofollow"
           onClick={() => trackClarityEvent("plan_whatsapp_question_click")}
           className="inline-flex items-center gap-2 text-[13px] font-bold text-[#128C7E] underline"
         >

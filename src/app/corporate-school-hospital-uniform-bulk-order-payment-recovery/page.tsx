@@ -12,9 +12,9 @@ export const revalidate = 86400;
 const PAGE_URL = "/corporate-school-hospital-uniform-bulk-order-payment-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (127 chars) — kept verbatim in <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const HERO_HEADLINE =
-  "Stitched 5,000 Custom-Logo Uniforms and the Corporate, School or Security Agency Withheld the 50% Balance? Legal Recovery Guide";
+  "Stitched 5,000 Uniforms and the Buyer Withheld the 50% Balance?";
 
 const META_TITLE = "Corporate, School & Uniform Manufacturer Debt Recovery";
 const META_DESCRIPTION =

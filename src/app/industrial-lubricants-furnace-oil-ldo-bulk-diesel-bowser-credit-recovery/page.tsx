@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Credit Recovery for Industrial Lubricant Distributors, Furnace-Oil Traders & Highway/Doorstep Fleet-Diesel Suppliers";
+  "Credit Recovery for Lubricant, Furnace-Oil & Fleet-Diesel Suppliers";
 
 // Tightened from 63ch PDF draft to 57ch for Screaming Frog 30-60ch compliance
 const META_TITLE =
@@ -22,7 +22,7 @@ const META_TITLE =
 
 // Tightened from 163ch PDF draft to 152ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =
-  "Petroleum/HSD credit has <2% margin & zero GST cushion. Turn signed fuel indents & bowser flow-meter slips into rapid Order 37 CPC & NI s.138 recoveries.";
+  "Petroleum/HSD credit has <2% margin & zero GST cushion. Turn signed fuel indents & flow-meter slips into Order 37 & s.138 recoveries.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

@@ -63,7 +63,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Internet and Mobile Association of India (IAMAI) v. Reserve Bank of India (2020) 10 SCC 274 — Supreme Court Striking Down Crypto Banking Ban",
-    url: "https://main.sci.gov.in/supremecourt/2018/19323/19323_2018_4_1501_21151_Judgement_04-Mar-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Admissibility of Blockchain Hashes, Exchange Order Logs & UTR Receipts)",

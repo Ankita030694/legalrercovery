@@ -124,10 +124,10 @@ export default function InfluencerTalentAgencyPayoutRecoveryPage() {
           "@type": "WebPage",
           "@id": `${SITE_URL}/influencer-talent-management-agency-brand-campaign-payout-recovery`,
           url: `${SITE_URL}/influencer-talent-management-agency-brand-campaign-payout-recovery`,
-          name: "Influencer & Talent Management Agencies: Recovering Overdue Brand Campaign Invoices & Charging Extended-Usage / Whitelisting Penalties",
+          name: "Influencer & Talent Agencies: Recovering Overdue Campaign Invoices",
         },
         headline:
-          "Influencer & Talent Management Agencies: Recovering Overdue Brand Campaign Invoices & Charging Extended-Usage / Whitelisting Penalties",
+          "Influencer & Talent Agencies: Recovering Overdue Campaign Invoices",
         description:
           "Distinct from solo creators: talent agencies front creator payouts to protect roster loyalty while brands & media agencies sit on ₹15L–₹1Cr campaign invoices for 150 days!",
         image: `${SITE_URL}/blog_money_recovery.png`,
@@ -245,7 +245,7 @@ export default function InfluencerTalentAgencyPayoutRecoveryPage() {
 
           {/* Exact H1 Title */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Influencer & Talent Management Agencies: Recovering Overdue Brand Campaign Invoices & Charging Extended-Usage / Whitelisting Penalties
+            Influencer & Talent Agencies: Recovering Overdue Campaign Invoices
           </h1>
 
           {/* Executive Statutory Summary Box */}
@@ -339,7 +339,7 @@ export default function InfluencerTalentAgencyPayoutRecoveryPage() {
                   01
                 </span>
                 <h2 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-                  The Influencer Agency Cash-Trap: High Fronted Payouts vs Unpaid Brand Receivables
+                  The Influencer Agency Cash-Trap: Fronted Payouts vs Unpaid Dues
                 </h2>
               </div>
 

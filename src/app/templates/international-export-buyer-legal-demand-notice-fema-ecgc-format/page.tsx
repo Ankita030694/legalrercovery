@@ -13,12 +13,12 @@ const PAGE_PATH = "/templates/international-export-buyer-legal-demand-notice-fem
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository; attributed to Anuj Anand Malik (Advocate & Founder, AMA Legal Solutions).
 const EXACT_H1 =
-  "Ready-to-Use International Legal Demand Notice Format for Indian Exporters (Compliant with AD-Bank EDPMS Write-Off & ECGC Audit)";
+  "International Legal Demand Notice Format for Indian Exporters";
 
 const EXACT_TITLE = "Export Buyer Default Legal Notice Format (FEMA & ECGC)";
 
 const EXACT_DESCRIPTION =
-  "Downloadable cross-border export demand notice citing Bill of Lading, Shipping Bill No., Incoterms, UN CISG, ECGC credit reporting & RBI EDPMS FEMA audit.";
+  "Cross-border export demand notice citing Bill of Lading, Shipping Bill No., Incoterms, CISG, ECGC credit reporting & RBI EDPMS audit.";
 
 export const metadata: Metadata = {
   title: EXACT_TITLE,

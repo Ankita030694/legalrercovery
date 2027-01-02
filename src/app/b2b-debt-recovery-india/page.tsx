@@ -12,9 +12,9 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/b2b-debt-recovery-india";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "B2B Payment Recovery in India Without an Agency Commission";
+const PAGE_TITLE = "B2B Debt Recovery in India: ₹999, No Agency Commission";
 const PAGE_DESCRIPTION =
-  "Recover unpaid B2B invoices for ₹999 per opposing party, with no commission on what you recover. Bulk notices for banks, NBFCs, hospitals and 25+ industries.";
+  "Recover unpaid B2B invoices for ₹999 per opposing party, with no commission on what you recover. Bulk notices for banks, NBFCs and 25+ industries.";
 const H1_TEXT =
   "B2B Payment Recovery in India Without an Agency Commission";
 

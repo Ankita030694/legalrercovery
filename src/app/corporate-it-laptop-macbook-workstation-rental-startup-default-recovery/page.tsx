@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Funded Startup Laid Off 150 Remote Staff, Defaulted on Rental Invoices, and Can't Account for 80 Leased MacBooks? DaaS Recovery Playbook";
+  "Startup Defaulted on Laptop Rentals? DaaS Recovery Playbook";
 
 // Tightened from 67ch PDF draft to 57ch for Screaming Frog 30-60ch compliance
 const META_TITLE =

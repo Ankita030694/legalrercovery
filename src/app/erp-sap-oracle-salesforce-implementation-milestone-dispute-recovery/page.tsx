@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/erp-sap-oracle-salesforce-implementation-milestone-dispute-recovery";
 const EXACT_H1 =
-  "Recovering Stalled Blueprint, Go-Live & Hypercare Invoices for ERP & CRM Implementation Partners";
+  "Recovering Stalled Go-Live Invoices for ERP & CRM Partners";
 const META_TITLE = "ERP Milestone Dispute Recovery: SAP, Salesforce & Odoo";
 const META_DESCRIPTION =
-  "Client delayed ERP Go-Live over legacy master data and withholds milestones? Enforce Contract Act s.53/54 reciprocal promises, CR logs & Section 12A recovery.";
+  "Client delayed ERP Go-Live over legacy data and withholds milestones? Enforce Contract Act s.53/54, CR logs & Section 12A recovery.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {
@@ -482,7 +482,7 @@ export default function ErpMilestoneRecoveryPage() {
               </div>
 
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 leading-tight mb-4">
-                Anatomy of ERP Milestone Stalls: The Manufacturing &amp; Retail Master-Data Trap
+                Anatomy of ERP Milestone Stalls: The Master-Data Trap
               </h2>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-4">

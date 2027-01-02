@@ -34,7 +34,8 @@ export default function AppDownloadBanner({
       <div className="flex items-start sm:items-center gap-4">
         <img
           src="/favicon/apple-touch-icon.png"
-          alt=""
+          alt="Legal Recovery app icon"
+          title="Legal Recovery app"
           width={180}
           height={180}
           loading="lazy"

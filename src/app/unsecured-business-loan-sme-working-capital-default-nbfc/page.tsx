@@ -11,8 +11,8 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/unsecured-business-loan-sme-working-capital-default-nbfc";
 const EXACT_H1 =
-  "Recovering ₹5L–₹75L Unsecured SME Business Loans & Merchant Cash Advances (EDI): Dual Criminal + Commercial Attachment Strategy";
-const META_TITLE = "Unsecured SME Business Loan & Merchant Cash Advance Recovery";
+  "Recovering Unsecured SME Business Loans & Merchant Cash Advances";
+const META_TITLE = "Unsecured SME Loan & Merchant Cash Advance Recovery";
 const META_DESCRIPTION =
   "Borrower routing POS/UPI sales to dodge EDI or EMIs? Deploy PSS Act s.25 criminal notices + Commercial Court Order 38 Rule 5 attachment.";
 

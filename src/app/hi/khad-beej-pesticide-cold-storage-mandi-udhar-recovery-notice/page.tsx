@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const CANONICAL_URL = `${SITE_URL}/hi/khad-beej-pesticide-cold-storage-mandi-udhar-recovery-notice`;
 
 const EXACT_H1 =
-  "खाद-बीज-पेस्टीसाइड डीलर, राइस/दाल मिल और कोल्ड स्टोरेज मालिकों के लिए गाइड: फंसा हुआ सीज़नल उधार और किराया कानूनन कैसे वसूलें?";
+  "खाद-बीज डीलर, मिल और कोल्ड स्टोरेज: फंसा उधार और किराया कैसे वसूलें?";
 
 const META_TITLE = "खाद-बीज डीलर, कोल्ड स्टोरेज व मंडी उधार की कानूनी वसूली";
 
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     languages: {
       "hi-IN": CANONICAL_URL,
       "en-IN": `${SITE_URL}/industries/agri-inputs-cold-storage-food-processing-recovery`,
-      "x-default": CANONICAL_URL,
+      "x-default": `${SITE_URL}/industries/agri-inputs-cold-storage-food-processing-recovery`,
     },
   },
   openGraph: {

@@ -12,10 +12,10 @@ export const revalidate = 86400;
 const PAGE_PATH = "/mudra-cgtmse-collateral-free-msme-loan-recovery-banks";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 const EXACT_H1 =
-  "Recovering Mudra (Shishu/Kishore/Tarun) & CGTMSE-Covered NPAs: Legal Notice Prerequisites for Guarantee Claims";
+  "Recovering Mudra & CGTMSE-Covered NPAs: Legal Notice Prerequisites";
 const META_TITLE = "Mudra & CGTMSE Unsecured Bank Loan Recovery & Claims";
 const META_DESCRIPTION =
-  "How banks satisfy CGTMSE / NCGTC legal-initiation prerequisites and recover unsecured Mudra & MSME loans economically through bulk pre-litigation notices.";
+  "How banks meet CGTMSE / NCGTC legal-initiation prerequisites and recover unsecured Mudra & MSME loans through bulk pre-litigation notices.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

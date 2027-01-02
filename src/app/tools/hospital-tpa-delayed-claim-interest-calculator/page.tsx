@@ -15,7 +15,7 @@ const PAGE_TITLE = "Hospital TPA Delayed Claim Penal Interest Calculator (IRDAI)
 const PAGE_DESCRIPTION =
   "Calculate statutory penal interest owed by Health Insurers & TPAs to hospitals on delayed cashless claims & wrongful deductions under IRDAI norms.";
 const H1_TEXT =
-  "Interactive Hospital RCM & IRDAI Delayed TPA/Insurance Claim Penal Interest Calculator (Bank Rate + 2%)";
+  "Hospital RCM & Delayed TPA Claim Penal Interest Calculator";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

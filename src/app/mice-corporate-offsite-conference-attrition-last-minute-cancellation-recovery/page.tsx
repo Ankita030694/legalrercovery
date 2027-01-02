@@ -25,7 +25,7 @@ export const revalidate = 86400;
 const PAGE_URL =
   "/mice-corporate-offsite-conference-attrition-last-minute-cancellation-recovery";
 const EXACT_H1 =
-  "Enforcing Hotel Room-Block Attrition & Last-Minute MICE Offsite Cancellation Clauses Against Corporate Clients";
+  "Enforcing Hotel Room-Block Attrition & MICE Cancellation Clauses";
 // Tightened to 52 chars (within 30-60ch limit) preserving primary keyword
 const META_TITLE = "Corporate MICE Cancellation & Attrition Fee Recovery";
 // Tightened to 149 chars (within 120-155ch limit) preserving statutory facts
@@ -79,12 +79,12 @@ const PRIMARY_SOURCES = [
   {
     title:
       "Kailash Nath Associates v. Delhi Development Authority — (2015) 4 SCC 136 (Proof of Loss & Genuine Pre-Estimate under Section 74)",
-    url: "https://main.sci.gov.in/",
+    url: "https://www.sci.gov.in/",
   },
   {
     title:
       "Oil & Natural Gas Corporation Ltd. v. Saw Pipes Ltd. — (2003) 5 SCC 705 (Enforceability of Agreed Liquidated Damages)",
-    url: "https://main.sci.gov.in/",
+    url: "https://www.sci.gov.in/",
   },
   {
     title:

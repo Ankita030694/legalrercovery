@@ -18,7 +18,7 @@ const META_TITLE =
 const META_DESCRIPTION =
   "Paid ₹4L MCA ROC stamp duty upfront or ran a 9-month CIRP while CoC banks stalled IRP fees? Enforce IBBI s.5(13)/53(1)(a), ICSI rules & Order 37 CPC.";
 const EXACT_H1 =
-  "Fee & Out-of-Pocket Filing Recovery for Practicing Company Secretaries (PCS), IBBI Registered Valuers & Insolvency Resolution Professionals";
+  "Fee Recovery for Company Secretaries, Valuers & Insolvency RPs";
 
 export const metadata: Metadata = {
   title: META_TITLE,

@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/ecgc-export-credit-insurance-claim-legal-notice-default-procedure";
 const EXACT_H1 =
-  "Filing a Bulletproof ECGC Export Default Claim: Default Declaration Timelines, Mandatory Buyer Legal Notice & Unconditional EDPMS Write-Off (Clause C.24)";
+  "Filing an ECGC Export Default Claim: Timelines, Notice & Write-Off";
 const META_TITLE = "ECGC Export Default Claim: Legal Notice & EDPMS Closure";
 const META_DESCRIPTION =
   "Protect your 80–90% ECGC payout: Form 205 overdue reporting, audit-ready Legal Notices to foreign buyers & RBI Clause C.24 EDPMS write-off.";

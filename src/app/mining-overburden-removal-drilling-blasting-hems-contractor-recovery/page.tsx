@@ -13,7 +13,7 @@ const PAGE_URL = "/mining-overburden-removal-drilling-blasting-hems-contractor-r
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const H1_TEXT =
-  "Mining Leaseholder Suspended Operations or Disputed Volumetric Survey Measurements—Withholding Crores on Your HEMM / Overburden Fleet?";
+  "Mining Lessee Withholding Crores on Your HEMM / Overburden Fleet?";
 
 const META_TITLE = "Mining Overburden, Drilling & HEMM Contractor Recovery";
 const META_DESCRIPTION =

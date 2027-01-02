@@ -166,7 +166,7 @@ const FAQS = [
 const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "How Banks Can Recover Outstanding Loans from Defaulting Borrowers in India",
+  headline: "How Banks Can Recover Loans from Defaulting Borrowers in India",
   description:
     "Legal guide for banks to recover defaulted loans in India. Explore SARFAESI Act, DRT applications, Section 138 NI Act, and summary suits.",
   datePublished: "2026-11-13T12:00:00+05:30",
@@ -219,7 +219,7 @@ const BREADCRUMB_SCHEMA = {
     {
       "@type": "ListItem",
       position: 4,
-      name: "How Banks Can Recover Outstanding Loans from Defaulting Borrowers in India",
+      name: "How Banks Can Recover Loans from Defaulting Borrowers in India",
       item: `${SITE_URL}/bank-loan-recovery-process-defaulting-borrowers-india`,
     },
   ],
@@ -276,7 +276,7 @@ export default function BankLoanRecoveryProcessPage() {
 
             {/* MANDATORY H1: MUST MATCH EXACT STRING */}
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              How Banks Can Recover Outstanding Loans from Defaulting Borrowers in India
+              How Banks Can Recover Loans from Defaulting Borrowers in India
             </h1>
 
             {/* Answer Box First: 40-60 Words Directly Under H1 */}
@@ -333,7 +333,7 @@ export default function BankLoanRecoveryProcessPage() {
                   id="heading-framework-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Legal Framework for Bank Loan Recovery from Defaulting Borrowers in India
+                  Legal Framework for Bank Loan Recovery from Defaulting Borrowers
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Non-Performing Assets (NPAs) and deliberate credit defaults place significant operational stress on India&apos;s banking infrastructure. When corporate debtors, retail mortgagors, or MSME promoters cease servicing scheduled term loan installments or overdraw Cash Credit (CC) limits, financial institutions cannot rely on protracted civil suits that span generations. Indian jurisprudence provides a specialized, expedited statutory framework empowering scheduled commercial banks, regional rural banks, and housing finance companies to seize collateral, attach liquid assets, and enforce personal guarantees.

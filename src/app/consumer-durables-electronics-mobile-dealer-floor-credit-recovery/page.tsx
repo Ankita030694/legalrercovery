@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/consumer-durables-electronics-mobile-dealer-floor-credit-recovery";
 const EXACT_H1 =
-  "Post-Diwali / Summer Season Credit Default by Multi-Brand Electronics & Mobile Dealers: IMEI/Serial-Number Tracking & Rapid Recovery";
+  "Post-Season Credit Default by Electronics & Mobile Dealers: Recovery";
 const META_TITLE = "Consumer Electronics & Mobile Dealer Credit Recovery";
 const META_DESCRIPTION =
   "Recover unpaid stock credit from mobile, TV & appliance dealers. Defeat oral price-drop claims using IMEI tracking, CPC Order 37 & Order 38 Rule 5.";

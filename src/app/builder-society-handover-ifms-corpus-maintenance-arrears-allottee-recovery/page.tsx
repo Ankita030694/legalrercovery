@@ -15,7 +15,7 @@ const PAGE_TITLE = "Post-OC Allottee Refusing Possession & CAM: RERA s.19(10)";
 const PAGE_DESCRIPTION =
   "Under RERA s.19(10), allottees must take possession within 2 months of OC. Recover post-OC holding charges, CAM arrears & IFMS corpus from investors.";
 const H1_TEXT =
-  "Project Received OC, Yet Investor-Allottees Won't Take Possession or Pay Maintenance/IFMS? Enforcing RERA Section 19(10) Holding & CAM Dues";
+  "Allottees Won't Take Possession or Pay Maintenance After OC?";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -455,7 +455,7 @@ export default function BuilderSocietyHandoverRecoveryPage() {
               >
                 <div className="border-b border-slate-200 pb-3">
                   <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                    The Speculative Investor Crisis: Why Handover Deficits Threaten Developers
+                    The Investor Crisis: Why Handover Deficits Threaten Developers
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
                     How Unoccupied Units Create Multi-Crore Facility Gaps Before Society Handover

@@ -55,15 +55,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Nath Bros. Exim International Ltd. v. Best Roadways Ltd. (2000) 4 SCC 553 — Supreme Court of India on Strict Common Carrier Liability",
-    url: "https://main.sci.gov.in/judgment/judis/16766.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Patel Roadways Ltd. v. Birla Yamaha Ltd. (2000) 4 SCC 91 — Supreme Court on Consumer Forum Jurisdiction Over Road Carriers",
-    url: "https://main.sci.gov.in/judgment/judis/16591.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharathi Knitting Co. v. DHL Worldwide Express Courier (1996) 4 SCC 704 — Supreme Court on Consignment Note Liability Exclusions",
-    url: "https://main.sci.gov.in/judgment/judis/13354.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Admissibility of Unboxing Videos, WhatsApp Chats & GPS Proofs)",

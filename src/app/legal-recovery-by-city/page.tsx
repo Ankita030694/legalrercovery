@@ -6,13 +6,13 @@ import CityDirectoryExplorer from "@/components/CityDirectoryExplorer";
 export const metadata: Metadata = {
   title: "Legal Recovery Services by City | Legal Recovery",
   description:
-    "Find the best online legal notice service for recovery and debt collection across various cities in India. Get advocate-drafted legal notices with Legal Recovery.",
+    "Find an online legal notice service for money recovery in your city. Advocate-drafted legal notices sent across India by Legal Recovery.",
   alternates: {
     canonical: 'https://www.legalrecovery.in/legal-recovery-by-city',
   },
   openGraph: {
     title: "Legal Recovery Services by City | Legal Recovery",
-    description: "Find the best online legal notice service for recovery and debt collection across various cities in India. Get advocate-drafted legal notices with Legal Recovery.",
+    description: "Find an online legal notice service for money recovery in your city. Advocate-drafted legal notices sent across India by Legal Recovery.",
     url: "https://www.legalrecovery.in/legal-recovery-by-city",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Legal Recovery Services by City | Legal Recovery",
-    description: "Find the best online legal notice service for recovery and debt collection across various cities in India. Get advocate-drafted legal notices with Legal Recovery.",
+    description: "Find an online legal notice service for money recovery in your city. Advocate-drafted legal notices sent across India by Legal Recovery.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

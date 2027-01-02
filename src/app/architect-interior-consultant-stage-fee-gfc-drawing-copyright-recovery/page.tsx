@@ -13,9 +13,9 @@ const PAGE_URL =
   "/architect-interior-consultant-stage-fee-gfc-drawing-copyright-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (149 chars) — kept verbatim in BOTH <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Developer Got Municipal Sanction & GFC Drawings—Then Replaced Your Firm to Dodge Final Architectural Fees? COA Regulation 2(1)(xii) & Copyright Guide";
+  "Developer Replaced Your Firm to Dodge Final Architectural Fees?";
 
 // 57 chars — tightened from 70ch PDF draft for Screaming Frog 30–60ch limit while preserving primary keyword
 const META_TITLE = "Builder Constructing From Drawings? Unpaid Architect Fees";

@@ -363,7 +363,7 @@ export default function BulkRecoveryCasesClient() {
 
                 {/* Quick Answer Block */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm md:text-base text-slate-700 font-medium leading-relaxed">
                     Recovery of unpaid dues for business across multiple defaulting debtors is achieved through a structured bulk legal notice framework supported by statutory enforcement under Indian commercial statutes. Creditors issue advocate-drafted statutory demand notices simultaneously to defaulting buyers, establishing a strict 15-day compliance window and invoking compound interest under Section 16 of the MSMED Act, 2006, summary suits under Order 37 of the Code of Civil Procedure, 1908, or criminal prosecution under Section 138 of the Negotiable Instruments Act, 1881. Consolidating multi-debtor commercial claims into an all-in-one recovery system lowers legal costs by up to 85% and prompts rapid out-of-court settlements without protracted trial litigation.
                   </p>

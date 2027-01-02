@@ -15,7 +15,7 @@ const PAGE_TITLE = "Commercial Tenant Broke Lock-In? Recover Rent & Fit-Out Cost
 const PAGE_DESCRIPTION =
   "Commercial tenant vacated mid-lock-in? Recover unexpired lock-in rent, unamortized fit-out CapEx & brokerage under Contract Act s.74 and HC precedents.";
 const H1_TEXT =
-  "Commercial Tenant Vacated Mid-Lock-In? How Landlords Recover Unexpired Lock-In Rent, Brokerage & CapEx Fit-Out Costs";
+  "Tenant Vacated Mid-Lock-In? Recover Unexpired Rent & Fit-Out Costs";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -390,7 +390,7 @@ export default function CommercialLeaseLockInBreachPage() {
               >
                 <div className="border-b border-slate-200 pb-3">
                   <h2 className="text-xl sm:text-2xl font-black tracking-tight text-slate-900">
-                    The Commercial Lock-In Dilemma: Why Mere Rent Claims Fail in Indian Courts
+                    The Commercial Lock-In Dilemma: Why Mere Rent Claims Fail in Court
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
                     Understanding the Tension Between Contractual Lock-In Clauses and Section 74 Damages

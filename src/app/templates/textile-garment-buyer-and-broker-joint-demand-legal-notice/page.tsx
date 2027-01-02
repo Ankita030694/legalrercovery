@@ -13,7 +13,7 @@ const PAGE_PATH = "/templates/textile-garment-buyer-and-broker-joint-demand-lega
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository; attributed to Anuj Anand Malik (Advocate & Founder, AMA Legal Solutions).
 const EXACT_H1 =
-  "Editable Legal Demand Notice for Textile Mills & Garment Manufacturers (Includes Co-Noticee Textile Broker / Agent Clause)";
+  "Editable Legal Demand Notice for Textile Mills & Garment Makers";
 
 const EXACT_TITLE = "Textile & Garment Unpaid Bill Notice (Buyer + Broker)";
 

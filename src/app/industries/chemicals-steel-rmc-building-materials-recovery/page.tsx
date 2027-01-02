@@ -15,13 +15,18 @@ const PAGE_TITLE = "RMC, TMT Steel, Building Materials & Chemical Recovery";
 const PAGE_DESCRIPTION =
   "Recover ₹5L–₹10Cr+ site & factory supply ledgers from builders, EPC contractors & plants using Weighbridge/MTC/E-Way proof, Order 37 & IBC Section 8.";
 const H1_TEXT =
-  "High-Ticket B2B Debt Recovery for RMC Plants, Steel/Cement Traders, Building-Material Brands, Chemical & Polymer Suppliers";
+  "B2B Debt Recovery for RMC, Steel, Cement, Chemical & Polymer Suppliers";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
   description: PAGE_DESCRIPTION,
   alternates: {
     canonical: CANONICAL_URL,
+    languages: {
+      "en-IN": "https://www.legalrecovery.in/industries/chemicals-steel-rmc-building-materials-recovery",
+      "hi-IN": "https://www.legalrecovery.in/hi/building-material-sariya-cement-rmc-udhar-recovery-notice",
+      "x-default": "https://www.legalrecovery.in/industries/chemicals-steel-rmc-building-materials-recovery",
+    },
   },
   openGraph: {
     title: PAGE_TITLE,
@@ -296,7 +301,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "National Company Law Tribunal (NCLT) & Supreme Court Judgments Portal",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

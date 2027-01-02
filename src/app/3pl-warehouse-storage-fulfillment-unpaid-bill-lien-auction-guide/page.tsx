@@ -11,19 +11,19 @@ export const revalidate = 86400;
 
 const CANONICAL_URL = `${SITE_URL}/3pl-warehouse-storage-fulfillment-unpaid-bill-lien-auction-guide`;
 const PAGE_H1 =
-  "D2C or Enterprise Client Stopped Paying 3PL Storage Bills & Left Dead Stock Blocking 500 Pallets? Lawful Lien & Auction-Disposal Guide";
+  "Client Stopped Paying 3PL Storage Bills? Lien & Auction-Disposal Guide";
 
 export const metadata: Metadata = {
   title: "3PL Warehouse Unpaid Storage Bills & Dead-Stock Lien Sale",
   description:
-    "D2C client stopped paying 3PL warehouse fees? Execute Section 170 bailee lien, statutory valuation, 15-day auction notice, and CPC Order 37 deficit recovery.",
+    "D2C client stopped paying 3PL warehouse fees? Use Section 170 bailee lien, valuation, 15-day auction notice & Order 37 recovery.",
   alternates: {
     canonical: CANONICAL_URL,
   },
   openGraph: {
     title: "3PL Warehouse Unpaid Storage Bills & Dead-Stock Lien Sale",
     description:
-      "D2C client stopped paying 3PL warehouse fees? Execute Section 170 bailee lien, statutory valuation, 15-day auction notice, and CPC Order 37 deficit recovery.",
+      "D2C client stopped paying 3PL warehouse fees? Use Section 170 bailee lien, valuation, 15-day auction notice & Order 37 recovery.",
     url: CANONICAL_URL,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "3PL Warehouse Unpaid Storage Bills & Dead-Stock Lien Sale",
     description:
-      "D2C client stopped paying 3PL warehouse fees? Execute Section 170 bailee lien, statutory valuation, 15-day auction notice, and CPC Order 37 deficit recovery.",
+      "D2C client stopped paying 3PL warehouse fees? Use Section 170 bailee lien, valuation, 15-day auction notice & Order 37 recovery.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -225,7 +225,7 @@ export default function ThreePLWarehouseLienAuctionGuidePage() {
     "@type": "Article",
     headline: PAGE_H1,
     description:
-      "D2C client stopped paying 3PL warehouse fees? Execute Section 170 bailee lien, statutory valuation, 15-day auction notice, and CPC Order 37 deficit recovery.",
+      "D2C client stopped paying 3PL warehouse fees? Use Section 170 bailee lien, valuation, 15-day auction notice & Order 37 recovery.",
     image: [`${SITE_URL}/blog_money_recovery.png`],
     author: {
       "@type": "Person",

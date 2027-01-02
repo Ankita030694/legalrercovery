@@ -854,7 +854,7 @@ export const RecoveryForm = ({ variant = "default", defaultRecoveryType }: Recov
             <a
               href={buildWhatsAppQuestionUrl()}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noopener noreferrer nofollow"
               onClick={() => trackClarityEvent("signup_whatsapp_question_click")}
               className="font-bold text-[#128C7E] underline"
             >

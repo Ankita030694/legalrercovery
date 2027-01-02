@@ -17,7 +17,7 @@ const PAGE_SLUG = "cloud-reseller-aws-azure-gcp-microsoft-csp-unpaid-consumption
 const CANONICAL_URL = `${SITE_URL}/${PAGE_SLUG}`;
 
 const PAGE_H1 =
-  "Existential Working-Capital Protection for AWS, Azure, GCP & Microsoft NCE Partners: Recovering Unpaid Cloud Consumption & Annual License Commitments";
+  "Recovering Unpaid Cloud Consumption for AWS, Azure & GCP Partners";
 const META_TITLE = "AWS, Azure & MS CSP Cloud Reseller Unpaid Bill Recovery";
 const META_DESCRIPTION =
   "Indian CSPs must pay AWS/Azure even if clients default. Enforce Order 37 CPC summary recovery, root console suspension & personal director guarantees.";
@@ -325,7 +325,7 @@ export default function CloudResellerRecoveryPage() {
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight mb-4">
-                The Asymmetric CSP Risk Trap: Thin Margins vs. Unconditional Hyperscaler Debt
+                The CSP Risk Trap: Thin Margins vs Unconditional Hyperscaler Debt
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mb-4">
@@ -392,7 +392,7 @@ export default function CloudResellerRecoveryPage() {
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight mb-4">
-                5-Stage Operational Escalation Protocol: From Telemetry Anomaly to Garnishee Order
+                5-Stage Escalation Protocol: Telemetry Anomaly to Garnishee Order
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mb-6">

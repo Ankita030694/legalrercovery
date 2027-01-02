@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Factory Consuming Your Rooftop OPEX Solar Power While Defaulting on PPA Bills & Locking the Factory Gate? Urgent Section 9 & Buyout Playbook";
+  "Factory Using Your Rooftop Solar Power but Defaulting on PPA Bills?";
 
 // Tightened from 61ch PDF draft to 53ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "OPEX / RESCO Solar PPA Default: Buyout & Repossession";

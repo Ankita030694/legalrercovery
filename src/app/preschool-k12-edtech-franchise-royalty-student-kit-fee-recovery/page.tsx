@@ -13,7 +13,7 @@ const PAGE_PATH = "/preschool-k12-edtech-franchise-royalty-student-kit-fee-recov
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Preschool Franchisee Admitted 90 Children, Declared Only 30 on Your ERP to Dodge Student-Kit Fees, and Photocopied Books? Franchisor Playbook";
+  "Preschool Franchisee Under-Reporting Students? Franchisor Playbook";
 
 const META_TITLE = "Preschool & K-12 Franchise Student-Kit & Royalty Recovery";
 const META_DESCRIPTION =

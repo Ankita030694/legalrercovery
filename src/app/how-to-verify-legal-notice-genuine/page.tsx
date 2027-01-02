@@ -67,11 +67,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Bar Council of India Rules (Rules Governing Advocates Standards of Professional Conduct and Etiquette under Advocates Act, 1961)",
-    url: "http://www.barcouncilofindia.org/about/professional-standards/",
+    url: "https://www.barcouncilofindia.org/",
   },
   {
     title: "Supreme Court of India Suo Motu Writ Petition (C) No. 3/2020 — Service of Notices, Summons & Exchange of Pleadings via WhatsApp & Email",
-    url: "https://main.sci.gov.in/supremecourt/2020/10901/10901_2020_31_1_22998_Order_10-Jul-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

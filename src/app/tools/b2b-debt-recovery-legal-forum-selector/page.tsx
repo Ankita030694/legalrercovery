@@ -12,8 +12,8 @@ import B2bForumSelectorCTA from "./B2bForumSelectorCTA";
 const PAGE_PATH = "/tools/b2b-debt-recovery-legal-forum-selector";
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 const EXACT_H1 =
-  "Interactive B2B & Institutional Recovery Forum Decision Engine: Find Your Fastest Statutory Track in 30 Seconds";
-const META_TITLE = "B2B Recovery Forum Selector: MSME vs Order 37 vs IBC & DRT";
+  "B2B Recovery Forum Decision Engine: Find Your Fastest Legal Track";
+const META_TITLE = "B2B Recovery Forum Selector: MSME, Order 37, IBC or DRT";
 const META_DESCRIPTION =
   "Answer 6 inputs (Creditor, Udyam Tier, Amount, Cheque/e-NACH/Contract, Debtor) to rank IBC s.8, DRT, SARFAESI, PSS s.25, MSME ODR & Order 37.";
 const OG_ALT = formatAltText("B2B Debt Recovery Legal Forum Selector Decision Engine");

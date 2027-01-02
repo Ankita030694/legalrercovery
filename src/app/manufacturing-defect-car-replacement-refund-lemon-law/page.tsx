@@ -63,11 +63,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Hyundai Motor India Ltd. v. Shailendra Bhatnagar (2022) SCC OnLine SC 483 — Supreme Court on Safety Defect & Product Liability",
-    url: "https://main.sci.gov.in/supremecourt/2021/28221/28221_2021_11_1502_35043_Judgement_21-Apr-2022.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "C.N. Anantharam v. Fiat India Ltd. & Ors. (2011) 1 SCC 460 — Supreme Court on Manufacturing Defect Replacement vs Refund",
-    url: "https://main.sci.gov.in/judgment/judis/37255.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Admissibility of Job Cards, Telematics & Video Proof)",

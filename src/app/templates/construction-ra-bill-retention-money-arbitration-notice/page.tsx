@@ -24,7 +24,7 @@ import {
 export const revalidate = 86400;
 
 const EXACT_H1 =
-  "Contractor Legal Notice Pack: Unpaid RA/Final Bill Demand, Post-DLP Retention Release & Protest-Under-Duress No-Claim Letter";
+  "Contractor Legal Notice Pack: RA/Final Bill & Retention Release";
 
 const EXACT_TITLE =
   "Construction RA Bill & Retention Money Legal Notice Format";

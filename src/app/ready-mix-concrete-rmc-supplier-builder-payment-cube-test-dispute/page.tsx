@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/ready-mix-concrete-rmc-supplier-builder-payment-cube-test-dispute";
 const EXACT_H1 =
-  "Builder Poured 2,000 Cu.M of Ready-Mix Concrete (RMC) and Now Claims '28-Day Cube Strength Failure' to Dodge ₹1.2 Crore? Legal Playbook";
+  "Builder Claims 'Cube Strength Failure' to Dodge Your RMC Bill?";
 const META_TITLE = "RMC Supplier Payment Recovery: Beat Bogus Cube Failures";
 const META_DESCRIPTION =
   "Expose un-witnessed site cube tests violating IS 456/IS 516 curing norms, prove plant retention-cube strength & recover unpaid RMC bills fast.";

@@ -54,7 +54,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India: Pravasi Legal Cell v. Union of India & Ors. (2020) 10 SCC 724 (Mandatory Cash Refund & Credit Shell Ruling)",
-    url: "https://main.sci.gov.in/supremecourt/2020/10966/10966_2020_34_1501_24151_Judgement_01-Oct-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "National Consumer Disputes Redressal Commission (NCDRC): SpiceJet Ltd. v. Ranju Aery (Online Booking Jurisdiction & Cancellation Damages)",

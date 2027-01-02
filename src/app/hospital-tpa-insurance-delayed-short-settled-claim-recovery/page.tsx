@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/hospital-tpa-insurance-delayed-short-settled-claim-recovery";
 const EXACT_H1 =
-  "Recovering Arbitrary TPA Deductions, Delayed Cashless Settlements & Penal Interest for Network Hospitals";
+  "Recovering TPA Deductions & Delayed Cashless Settlements";
 const META_TITLE = "Hospital vs TPA: Recover Delayed & Short-Settled Claims";
 const META_DESCRIPTION =
-  "TPAs slashing 20–35% off cashless bills or delaying payouts 120+ days? Enforce MOU package rates & IRDAI penal interest (Bank Rate + 2%) via legal notice.";
+  "TPAs slashing 20–35% off cashless bills or delaying payouts 120+ days? Enforce MOU rates & IRDAI penal interest via legal notice.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

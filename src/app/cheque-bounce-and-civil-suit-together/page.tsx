@@ -63,15 +63,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Sri Krishna Agencies v. State of Andhra Pradesh (2009) 1 SCC 69 (Simultaneous Criminal & Civil Remedies Maintainable)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — D. Purushotama Reddy & Anr. v. K. Sateesh (2008) 8 SCC 505 (Doctrine Against Double Recovery & Adjustment of Compensation)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Sanjabij Tari v. Kishore S. Borcar (Special Leave Appeal No. 7130/2024, Decided 25 September 2025 — Nationwide Cheque Bounce Trial Directions)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for Return Memos, Notice Emails & Bank Statements)",

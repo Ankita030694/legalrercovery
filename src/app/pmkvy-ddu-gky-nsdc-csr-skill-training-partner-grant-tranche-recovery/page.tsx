@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_PATH = "/pmkvy-ddu-gky-nsdc-csr-skill-training-partner-grant-tranche-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 const EXACT_H1 =
-  "Recovering Stuck 30%–50% Assessment & Placement Tranches From State Skill Development Missions (SSDMs) & Corporate CSR Foundations";
+  "Recovering Stuck Skilling Tranches From SSDMs & CSR Foundations";
 const META_TITLE = "PMKVY, DDU-GKY, SSDM & CSR Tranche Recovery Guide";
 const META_DESC =
   "Stuck PMKVY, DDU-GKY, SSDM & CSR Tranche-2/3 payouts despite AEBAS logs & placement audit? Use CPC s.80, MOU arbitration & Art. 226 writs.";

@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const CANONICAL_URL = `${SITE_URL}/cold-chain-reefer-transport-unpaid-freight-spoilage-counterclaim`;
 const PAGE_H1 =
-  "Cold-Chain & Reefer Fleet Freight Recovery: Using Pulp-Temp & Telematics Logs to Defeat Bogus 'Cargo Spoilage' Freight Deductions";
+  "Cold-Chain & Reefer Freight Recovery: Defeating 'Spoilage' Deductions";
 
 export const metadata: Metadata = {
   title: "Reefer Cold-Chain Freight Recovery: Defeat Spoilage Claims",

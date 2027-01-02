@@ -13,7 +13,7 @@ const CANONICAL_URL = `${SITE_URL}/hi/kapda-vyapari-textile-garment-udhar-vasool
 const ENGLISH_EQUIVALENT_URL = `${SITE_URL}/industries/textiles-apparel-garment-recovery`;
 
 const EXACT_H1 =
-  "सूरत, भिवंडी, लुधियाना, भीलवाड़ा और तिरुपुर के कपड़ा व्यापारियों के लिए गाइड: दलाल/पार्टी से फंसा हुआ पेमेंट कानूनन कैसे वसूलें?";
+  "कपड़ा व्यापारी गाइड: दलाल या पार्टी से फंसा पेमेंट कैसे वसूलें?";
 
 const META_TITLE = "कपड़ा व्यापार व गारमेंट उधार कैसे वसूलें? (Legal Notice)";
 

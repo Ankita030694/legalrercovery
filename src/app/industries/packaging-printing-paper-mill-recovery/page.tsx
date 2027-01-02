@@ -13,9 +13,9 @@ const PAGE_URL = "/industries/packaging-printing-paper-mill-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Packaging, Corrugated Box, Printing & Paper Mill Recovery"; // 57 chars
 const PAGE_DESCRIPTION =
-  "92%+ Indian packaging units are Micro/Small Udyam MSMEs. Recover overdue FMCG/pharma carton bills, cylinder costs & unlifted pouches via s.43B(h) & s.55."; // 153 chars
+  "92%+ Indian packaging units are Micro/Small MSMEs. Recover overdue carton bills, cylinder costs & unlifted pouches via s.43B(h) & s.55."; // 153 chars
 const H1_TEXT =
-  "Invoice, Cylinder & Custom-Printed Inventory Recovery for Corrugated Box Makers, Flexible Converters, Printers & Paper Mills"; // 124 chars
+  "Invoice & Inventory Recovery for Box Makers, Converters & Printers"; // 124 chars
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

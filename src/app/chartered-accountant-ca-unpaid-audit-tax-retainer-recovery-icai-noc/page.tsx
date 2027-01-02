@@ -17,7 +17,7 @@ const META_TITLE = "CA Unpaid Audit Fee Recovery: ICAI Clause (8) & Civil Law";
 const META_DESCRIPTION =
   "ICAI bars holding client Tally books hostage, yet Chapter VII Guidelines forbid an incoming CA from accepting an audit with undisputed fees unpaid.";
 const EXACT_H1 =
-  "Client Switched Auditors Without Paying Your Statutory Audit & GST Litigation Fees? ICAI Clause (8) 'Undisputed Audit Fee' Rules & Legal Notice Guide";
+  "Client Switched Auditors Without Paying Audit Fees? ICAI Rules";
 
 export const metadata: Metadata = {
   title: META_TITLE,

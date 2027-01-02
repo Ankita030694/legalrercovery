@@ -11,19 +11,19 @@ export const revalidate = 86400;
 
 const CANONICAL_URL = `${SITE_URL}/sponsorship-fee-default-conference-sports-festival-organizer-recovery`;
 const PAGE_H1 =
-  "Title or Powered-By Sponsor Enjoyed Full Stage Branding, Booth & Keynote Slot—and Defaulted Post-Event? Sponsorship Recovery Playbook";
+  "Sponsor Enjoyed Full Branding and Defaulted? Sponsorship Recovery";
 
 export const metadata: Metadata = {
-  title: "Sponsor Defaulted on Sponsorship Fee After Event? Recovery Guide",
+  title: "Sponsor Defaulted on Fees After the Event? Recovery Guide",
   description:
-    "Title sponsor enjoyed stage branding & defaulted post-event? Recover unpaid sponsorship fees via CPC Order 37 summary suit, BSA 2023 s.63 proof & MSMED Act.",
+    "Title sponsor enjoyed stage branding & defaulted post-event? Recover sponsorship fees via Order 37 suit, BSA s.63 proof & MSMED Act.",
   alternates: {
     canonical: CANONICAL_URL,
   },
   openGraph: {
-    title: "Sponsor Defaulted on Sponsorship Fee After Event? Recovery Guide",
+    title: "Sponsor Defaulted on Fees After the Event? Recovery Guide",
     description:
-      "Title sponsor enjoyed stage branding & defaulted post-event? Recover unpaid sponsorship fees via CPC Order 37 summary suit, BSA 2023 s.63 proof & MSMED Act.",
+      "Title sponsor enjoyed stage branding & defaulted post-event? Recover sponsorship fees via Order 37 suit, BSA s.63 proof & MSMED Act.",
     url: CANONICAL_URL,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -39,9 +39,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sponsor Defaulted on Sponsorship Fee After Event? Recovery Guide",
+    title: "Sponsor Defaulted on Fees After the Event? Recovery Guide",
     description:
-      "Title sponsor enjoyed stage branding & defaulted post-event? Recover unpaid sponsorship fees via CPC Order 37 summary suit, BSA 2023 s.63 proof & MSMED Act.",
+      "Title sponsor enjoyed stage branding & defaulted post-event? Recover sponsorship fees via Order 37 suit, BSA s.63 proof & MSMED Act.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -346,7 +346,7 @@ export default function SponsorshipRecoveryPage() {
                     1
                   </span>
                   <h2 className="text-xl sm:text-2xl font-black text-slate-900">
-                    The Post-Event Leverage Collapse: Why Brand Sponsors Default After Receiving 100% Visibility
+                    Why Brand Sponsors Default After Receiving 100% Visibility
                   </h2>
                 </div>
 

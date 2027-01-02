@@ -10,7 +10,7 @@ import PharmaStockistNoticeWorkspace from "./PharmaStockistNoticeWorkspace";
 export const revalidate = 86400;
 
 const EXACT_H1 =
-  "Editable Legal Demand Notice Format for Pharma Companies, Stockists & Surgical Distributors (With Security-Cheque Presentation Clause)";
+  "Legal Demand Notice Format for Pharma Companies & Stockists";
 
 const EXACT_DESCRIPTION =
   "Ready-to-use legal notice draft for unpaid pharma & surgical invoices: batch/DL/GSTIN schedule, expiry-deduction bar & NI Act s.20 security cheque notice.";
@@ -78,7 +78,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Bir Singh v. Mukesh Kumar (2019) 4 SCC 197 (Authority to Fill Blank Signed Cheque for Existing Debt)",
-    url: "https://main.sci.gov.in/judgment/judis/46124.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

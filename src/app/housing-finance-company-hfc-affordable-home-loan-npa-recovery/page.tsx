@@ -11,8 +11,8 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/housing-finance-company-hfc-affordable-home-loan-npa-recovery";
 const EXACT_H1 =
-  "Housing Finance Company (HFC) NPA Recovery: ₹1 Lakh SARFAESI Advantage, Tripartite Builder Defaults & Informal-Income Cures";
-const META_TITLE = "HFC Affordable Home Loan & Subvention NPA Recovery Playbook";
+  "Housing Finance Company NPA Recovery: SARFAESI & Builder Defaults";
+const META_TITLE = "HFC Affordable Home Loan NPA Recovery Playbook";
 const META_DESCRIPTION =
   "RBI-registered HFCs hold a ₹1 Lakh SARFAESI floor (vs NBFC ₹20L). Master affordable housing possession, CERSAI checks & builder tripartite recovery.";
 

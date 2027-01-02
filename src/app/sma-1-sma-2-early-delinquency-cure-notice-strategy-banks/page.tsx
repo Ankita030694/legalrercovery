@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_PATH = "/sma-1-sma-2-early-delinquency-cure-notice-strategy-banks";
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 const EXACT_H1 =
-  "Arresting SMA-2 to NPA Roll-Rates (61–90 DPD): Why Advocate-Drafted Cure Notices Outperform Telecalling 3x";
+  "Arresting SMA-2 to NPA Roll-Rates With Advocate Cure Notices";
 
 const META_TITLE = "Stopping SMA-2 Slippage to NPA: Bank Cure Notice Guide";
 const META_DESCRIPTION =

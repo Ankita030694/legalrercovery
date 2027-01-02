@@ -15,7 +15,7 @@ const PAGE_TITLE = "Tenant Deducted 10% Rent TDS (194-I) & Didn't Deposit? Fix";
 const PAGE_DESCRIPTION =
   "Cash-strapped tenants pay 90% rent, pocket 10% TDS & skip 26AS deposit. Shield yourself under IT Act s.205 & compel deposit via s.276B legal notice.";
 const H1_TEXT =
-  "Corporate Tenant Paid 90% Rent and Pocketed the 10% TDS Without Depositing It in Form 26AS? Legal Notice + Section 205/276B Action Plan";
+  "Tenant Deducted 10% TDS on Rent but Never Deposited It? Action Plan";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -417,7 +417,7 @@ export default function CommercialTenantTdsRecoveryPage() {
                   01
                 </span>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight">
-                  The 10% TDS Deduction Scam: How Defaulting Tenants Siphon Landlord Cash
+                  The 10% TDS Scam: How Defaulting Tenants Siphon Landlord Cash
                 </h2>
               </div>
 
@@ -455,7 +455,7 @@ export default function CommercialTenantTdsRecoveryPage() {
                   02
                 </span>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight">
-                  Statutory Immunity Under Section 205: Why the IT Department Cannot Penalize You
+                  Section 205 Immunity: Why the IT Department Cannot Penalize You
                 </h2>
               </div>
 

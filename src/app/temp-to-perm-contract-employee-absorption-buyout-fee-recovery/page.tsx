@@ -180,7 +180,7 @@ const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "Temp-to-Perm Conversion & 'Rebadging' Fee Recovery: When a Client Moves Your Contract Workforce to Internal Payroll or a Cheaper Vendor",
+    "Temp-to-Perm Conversion & 'Rebadging' Fee Recovery for Staffing Firms",
   description:
     "Client converted your contract associates to direct payroll or another vendor without paying C2H buyout fees? Enforce Contract Act s.73/74 & recover dues.",
   datePublished: "2026-11-17T10:00:00+05:30",
@@ -295,7 +295,7 @@ export default function TempToPermBuyoutRecoveryPage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              Temp-to-Perm Conversion &amp; &apos;Rebadging&apos; Fee Recovery: When a Client Moves Your Contract Workforce to Internal Payroll or a Cheaper Vendor
+              Temp-to-Perm Conversion &amp; &apos;Rebadging&apos; Fee Recovery for Staffing Firms
             </h1>
 
             {/* Executive Statutory Summary Box (40–60 words) with inline parent Hub link in first 250 words */}
@@ -364,7 +364,7 @@ export default function TempToPermBuyoutRecoveryPage() {
                     id="heading-overview-title"
                     className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight"
                   >
-                    The Commercial Anatomy of C2H Buyout Evasion and Mass Workforce Rebadging
+                    The Anatomy of C2H Buyout Evasion and Mass Workforce Rebadging
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
                     How enterprise clients destroy contract staffing margins by poaching trained talent and holding final invoices hostage
@@ -446,7 +446,7 @@ export default function TempToPermBuyoutRecoveryPage() {
                     id="heading-statutory-basis-title"
                     className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight"
                   >
-                    Statutory Framework: Debunking the Section 27 Restraint Myth under Indian Law
+                    Debunking the Section 27 Restraint Myth under Indian Law
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
                     Why corporate legal counsel cannot hide behind employee freedom of trade to evade commercial C2H conversion fees

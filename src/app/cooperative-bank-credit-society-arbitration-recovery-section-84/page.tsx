@@ -14,9 +14,9 @@ const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 const HERO_IMAGE_URL = `${SITE_URL}/blog_money_recovery.png`;
 
 const EXACT_H1 =
-  "Loan Recovery Playbook for Urban Cooperative Banks & Credit Societies: Registrar Arbitration, s.84 & SARFAESI";
+  "Loan Recovery Playbook for Cooperative Banks & Credit Societies";
 const META_TITLE =
-  "Cooperative Bank & Credit Society Recovery: s.84 & SARFAESI";
+  "Cooperative Bank & Credit Society Recovery: Section 84";
 const META_DESCRIPTION =
   "Legal recovery guide for Urban Cooperative Banks & Credit Societies: SARFAESI (Pandurang Chaugule SC), MSCS Act s.84 arbitration & two-surety notices.";
 

@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/pay-when-paid-back-to-back-clause-subcontractor-recovery-india";
 const EXACT_H1 =
-  "Defeating Abusive 'Back-to-Back / Pay-When-Paid' Clauses When the Main EPC Contractor Withholds Your Subcontract Dues Indefinitely";
-const META_TITLE = "'Pay-When-Paid' Clause Defense: Subcontractor Recovery India";
+  "Defeating 'Back-to-Back / Pay-When-Paid' Clauses as a Subcontractor";
+const META_TITLE = "Pay-When-Paid Clause Defense: Subcontractor Recovery";
 const META_DESCRIPTION =
-  "Main contractor hiding behind a back-to-back clause? Indian High Courts limit pay-when-paid terms to a reasonable time under Indian Contract Act s.23 & s.46.";
+  "Main contractor hiding behind a back-to-back clause? High Courts limit pay-when-paid terms to a reasonable time under Contract Act s.23 & s.46.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

@@ -13,13 +13,13 @@ const PAGE_URL =
   "/woven-sacks-pp-raffia-fibc-jumbo-bag-manufacturer-payment-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (94 chars) — kept verbatim in BOTH <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Receivable Recovery for PP Woven-Sack, BOPP Rice/Fertilizer Bag & FIBC Jumbo-Bag Manufacturers";
+  "Receivable Recovery for PP Woven-Sack & FIBC Jumbo-Bag Makers";
 
 // Exact PDF/JSON Meta Title (60 chars — compliant with 30–60ch Screaming Frog limit)
 const META_TITLE =
-  "PP Woven Sack, BOPP Bag & FIBC Jumbo-Bag Maker Debt Recovery";
+  "PP Woven Sack & FIBC Jumbo-Bag Maker Debt Recovery";
 
 // Exact PDF/JSON Meta Description (154 chars — compliant with 120–155ch Screaming Frog limit)
 const META_DESCRIPTION =

@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/imported-coal-petcoke-biomass-supplier-gcv-moisture-deduction-recovery";
 const EXACT_H1 =
-  "Boiler Plant Burned Your Entire 2,000-MT Imported Coal Lot—and Slapped an ₹18 Lakh 'Low GCV / High Moisture' Debit Note 45 Days Later!";
+  "Boiler Plant Burned Your Coal, Then Raised a 'Low GCV' Debit Note?";
 const META_TITLE = "Imported Coal, Petcoke & Biomass GCV Recovery Guide";
 const META_DESCRIPTION =
   "Boiler burned your coal? Unilateral factory GCV/moisture cuts are void under Sale of Goods s.42. Enforce SGS/NABL referee reports, Order 37 & IBC s.8.";

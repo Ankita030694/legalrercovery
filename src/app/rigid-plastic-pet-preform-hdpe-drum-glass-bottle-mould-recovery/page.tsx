@@ -13,9 +13,9 @@ const PAGE_URL =
   "/rigid-plastic-pet-preform-hdpe-drum-glass-bottle-mould-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (127 chars) — kept verbatim in BOTH <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Rigid Plastic, PET Preform, HDPE Drum & Glass Bottle Makers: Using Custom Blow-Mould Lien & MSME Law to Recover Overdue Ledgers";
+  "Rigid Plastic, PET & Glass Bottle Makers: Mould Lien & Recovery";
 
 // 58 chars — tightened from 63ch PDF draft for Screaming Frog 30–60ch limit while preserving primary keyword
 const META_TITLE =

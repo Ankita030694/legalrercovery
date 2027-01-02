@@ -16,9 +16,9 @@ const PAGE_TITLE = "Section 25 PSS Act (e-NACH / ECS Bounce) Notice Format";
 // TRIM_FOR_SF_SEO: Tightened from 167ch PDF description to 147ch preserving all statutory facts
 const PAGE_DESCRIPTION =
   "Court-tested Section 25 PSS Act notice format for NBFCs & Banks: UMRN fields, NPCI return memo, exact bounced EMI vs loan-balance trap warning.";
-// PDF Exact H1 (128ch) — kept strictly identical to ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const H1_TEXT =
-  "Statutory Demand Notice Format Under Section 25 of the Payment & Settlement Systems Act, 2007 (e-NACH / ECS / AutoPay Dishonour)";
+  "Section 25 PSS Act Demand Notice Format for e-NACH Dishonour";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository — wire named Bar Council-enrolled NBFC panel advocate reviewer once created.
 

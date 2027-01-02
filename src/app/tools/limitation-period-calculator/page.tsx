@@ -63,11 +63,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Sampuran Singh & Ors. v. Niranjan Kaur & Ors. (1999) 2 SCC 679 (Acknowledgment Must Precede Expiry of Limitation)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — State of Kerala & Ors. v. V.R. Kalliyanikutty & Anr. (1999) 3 SCC 657 (Time-Barred Debts Cannot Be Recovered via Coercive Revenue Recovery)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Admissibility of WhatsApp & Email Debt Acknowledgments)",

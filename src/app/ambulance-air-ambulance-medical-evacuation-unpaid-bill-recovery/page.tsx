@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/ambulance-air-ambulance-medical-evacuation-unpaid-bill-recovery";
 const EXACT_H1 =
-  "Recovering Unpaid Air-Ambulance Charter, Bed-to-Bed Repatriation & Hospital Fleet Contract Receivables";
+  "Recovering Unpaid Air-Ambulance & Hospital Fleet Receivables";
 const META_TITLE = "Air Ambulance & Emergency Medical Fleet Unpaid Bill Recovery";
 const META_DESCRIPTION =
   "Recover unpaid air-ambulance charters and ALS fleet contracts. Enforce digital emergency approvals under BSA s.63, IRDAI rules & CPC Order 37.";

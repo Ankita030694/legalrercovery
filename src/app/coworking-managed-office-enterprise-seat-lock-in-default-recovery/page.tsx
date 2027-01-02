@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/coworking-managed-office-enterprise-seat-lock-in-default-recovery";
 const EXACT_H1 =
-  "Legal Playbook for Co-Working & Managed-Office Operators: Access-Card Suspension, Zero-Eviction-Suit Licensing & Enterprise CapEx Recovery";
+  "Legal Playbook for Co-Working & Managed-Office Operators";
 const META_TITLE = "Co-Working & Managed Office Default & Lock-In Recovery";
 const META_DESCRIPTION =
   "Co-working contracts are B2B service licenses, not tenancies. Recover lock-in fees, suspend RFID access, and claim fit-out CapEx without rent-court delays.";

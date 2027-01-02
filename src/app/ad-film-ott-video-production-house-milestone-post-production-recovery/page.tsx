@@ -10,14 +10,14 @@ import FilmProducerScenarioTabs from "./FilmProducerScenarioTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Ad-Film, OTT & VFX Production House Unpaid Milestone Recovery",
+  title: "Ad-Film, OTT & VFX Production House Payment Recovery",
   description:
     "Production houses pay crew & camera cash upfront before shoot! Enforce Master-File withholding, Copyright s.17 Producer Rights & broadcast takedowns.",
   alternates: {
     canonical: `${SITE_URL}/ad-film-ott-video-production-house-milestone-post-production-recovery`,
   },
   openGraph: {
-    title: "Ad-Film, OTT & VFX Production House Unpaid Milestone Recovery",
+    title: "Ad-Film, OTT & VFX Production House Payment Recovery",
     description:
       "Production houses pay crew & camera cash upfront before shoot! Enforce Master-File withholding, Copyright s.17 Producer Rights & broadcast takedowns.",
     url: `${SITE_URL}/ad-film-ott-video-production-house-milestone-post-production-recovery`,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ad-Film, OTT & VFX Production House Unpaid Milestone Recovery",
+    title: "Ad-Film, OTT & VFX Production House Payment Recovery",
     description:
       "Production houses pay crew & camera cash upfront before shoot! Enforce Master-File withholding, Copyright s.17 Producer Rights & broadcast takedowns.",
     site: "@legalrecoveryin",
@@ -190,7 +190,7 @@ export default function FilmProducerRecoveryPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Brand or Ad Agency Aired Your Commercial Without Clearing Final Post-Production & Pack-Up Overruns? Film Producer Recovery Guide",
+      "Brand Aired Your Commercial Without Paying? Film Producer Recovery",
     description:
       "Production houses pay crew, camera rental & studio cash upfront before shoot day! Enforce Master-File withholding, Copyright s.17 Producer Rights & broadcast takedown notices.",
     image: `${SITE_URL}/blog_money_recovery.png`,
@@ -287,7 +287,7 @@ export default function FilmProducerRecoveryPage() {
 
           {/* Exact Plan H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Brand or Ad Agency Aired Your Commercial Without Clearing Final Post-Production &amp; Pack-Up Overruns? Film Producer Recovery Guide
+            Brand Aired Your Commercial Without Paying? Film Producer Recovery
           </h1>
 
           {/* 40-60 Word Executive Statutory Summary Box */}
@@ -389,7 +389,7 @@ export default function FilmProducerRecoveryPage() {
                 </span>
                 <div>
                   <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                    Statutory Grounding: Why the Ad-Film Producer Holds the Legal Upper Hand
+                    Why the Ad-Film Producer Holds the Legal Upper Hand
                   </h2>
                   <p className="text-xs text-slate-500 font-medium">
                     Copyright Act 1957 s.2(uu) &amp; s.17 | Indian Contract Act 1872 s.170

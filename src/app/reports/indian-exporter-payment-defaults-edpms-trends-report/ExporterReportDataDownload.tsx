@@ -61,7 +61,7 @@ export default function ExporterReportDataDownload({
   const copyCitation = (type: "apa" | "bibtex") => {
     const citation =
       type === "apa"
-        ? `LegalRecovery Research Bureau. (2026). 2026–2027 Indian Export Receivables Risk Report: Default Rates by Trade Corridor, Payment Term (CAD vs DA vs Open Account) & EDPMS Closure. LegalRecovery.in. https://www.legalrecovery.in/reports/indian-exporter-payment-defaults-edpms-trends-report`
+        ? `LegalRecovery Research Bureau. (2026). Indian Export Receivables Risk Report 2026–2027: Defaults & EDPMS. LegalRecovery.in. https://www.legalrecovery.in/reports/indian-exporter-payment-defaults-edpms-trends-report`
         : `@techreport{legalrecovery_exporter_edpms_2026,
   author = {LegalRecovery Research Bureau},
   title = {2026--2027 Indian Export Receivables Risk Report: Default Rates by Trade Corridor, Payment Term (CAD vs DA vs Open Account) & EDPMS Closure},
@@ -113,7 +113,7 @@ export default function ExporterReportDataDownload({
           Cite This Study (Trade Journals, EPC Circulars &amp; CFO Memos)
         </span>
         <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 font-mono text-xs text-slate-300 leading-relaxed break-all">
-          LegalRecovery Research Bureau. (2026). 2026–2027 Indian Export Receivables Risk Report: Default Rates by Trade Corridor, Payment Term (CAD vs DA vs Open Account) &amp; EDPMS Closure. LegalRecovery.in. https://www.legalrecovery.in/reports/indian-exporter-payment-defaults-edpms-trends-report
+          LegalRecovery Research Bureau. (2026). Indian Export Receivables Risk Report 2026–2027: Defaults &amp; EDPMS. LegalRecovery.in. https://www.legalrecovery.in/reports/indian-exporter-payment-defaults-edpms-trends-report
         </div>
 
         <div className="flex flex-wrap items-center gap-2 pt-1">

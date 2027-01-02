@@ -13,9 +13,9 @@ const PAGE_URL =
   "/custom-printed-flexible-packaging-pouches-cartons-unlifted-stock-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// PDF Exact H1 (147ch); kept verbatim in <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Printed 5 Tons of Brand-Logo Laminate Pouches & Mono-Cartons—and the Buyer Changed Artwork or Stopped Lifting Stock? Recover 100% Price + Cylinders";
+  "Buyer Changed Artwork or Stopped Lifting Printed Pouches? Recover";
 
 // Tightened from 71ch PDF draft to 56ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "Buyer Not Lifting Custom-Printed Pouches? Price Recovery";

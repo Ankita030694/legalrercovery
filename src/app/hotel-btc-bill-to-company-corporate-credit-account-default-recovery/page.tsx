@@ -23,7 +23,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/hotel-btc-bill-to-company-corporate-credit-account-default-recovery";
 const EXACT_H1 =
-  "Recovering Aged 'Bill-to-Company' (BTC) City-Ledger Accounts for Business Hotels, Resorts & Corporate Serviced Apartments";
+  "Recovering Aged Bill-to-Company Ledgers for Hotels & Resorts";
 // Tightened to 53 chars (within 30-60ch limit) preserving primary keyword
 const META_TITLE = "Hotel 'Bill-to-Company' (BTC) Credit Default Recovery";
 // Tightened to 146 chars (within 120-155ch limit) preserving statutory facts

@@ -15,7 +15,7 @@ const PAGE_TITLE = "Telecom, Enterprise ISP, Data Center, CPaaS & MSP Recovery";
 const PAGE_DESCRIPTION =
   "Recover unpaid ILL/MPLS leased lines, rack colocation lock-ins, postpaid SMS/WhatsApp/voice bursts, OFC contractor bills & unreturned Cisco/Fortinet CPE.";
 const H1_TEXT =
-  "Enterprise Billing, Lock-In & Hardware Recovery for ISPs, Data Centers, Cloud Hosts, CPaaS Platforms & Managed IT Providers";
+  "Billing & Hardware Recovery for ISPs, Data Centers & Cloud Hosts";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

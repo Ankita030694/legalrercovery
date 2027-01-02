@@ -14,7 +14,7 @@ const PAGE_PATH =
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "3-in-1 Equipment Rental Legal Notice Pack: Hire-Arrears Demand, BNS Section 316 Bailee Return Notice & Project-Owner Gate-Pass Release Notice";
+  "Equipment Rental Legal Notice Pack: Arrears, Return & Gate-Pass";
 
 const EXACT_TITLE = "Unreturned Rented Machinery, Arrears & Gate-Pass Notice";
 

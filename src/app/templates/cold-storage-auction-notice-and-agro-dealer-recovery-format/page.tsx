@@ -14,13 +14,13 @@ const PAGE_PATH =
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Agri & Cold-Chain Legal Template Pack: (1) Statutory Registered Pre-Auction Notice for Cold Storages + (2) Agro-Input Dealer Ledger Recovery Notice";
+  "Cold Storage Pre-Auction Notice & Agro-Dealer Recovery Templates";
 
 const EXACT_TITLE =
-  "Cold Storage Pre-Auction Notice & Agro-Dealer Demand Format";
+  "Cold Storage Pre-Auction Notice & Agro-Dealer Format";
 
 const EXACT_DESCRIPTION =
-  "Consumer-court-proof Cold Storage Pre-Auction RPAD Notice (Lot No., Bag Count, Rent, 15-Day Redemption) + Agro-Input & Feed Dealer Ledger Demand Format.";
+  "Cold storage pre-auction RPAD notice (lot no., bag count, rent, 15-day redemption) plus an agro-input and feed dealer ledger demand format.";
 
 export const metadata: Metadata = {
   title: EXACT_TITLE,

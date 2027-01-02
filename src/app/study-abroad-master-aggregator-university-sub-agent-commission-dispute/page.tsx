@@ -12,9 +12,9 @@ export const revalidate = 86400;
 const PAGE_URL = "/study-abroad-master-aggregator-university-sub-agent-commission-dispute";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF H1 (130 chars) — matched verbatim in <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "B2B Overseas Education Commission Recovery: When Master Aggregators Receive Foreign University Payouts & Withhold Sub-Agent Shares";
+  "Overseas Education Commission Recovery From Master Aggregators";
 
 const META_TITLE = "Study-Abroad Aggregator Withholding Sub-Agent Commissions";
 const META_DESCRIPTION =

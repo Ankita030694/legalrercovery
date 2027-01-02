@@ -10,9 +10,9 @@ import CreditCardRecoveryTabs from "./CreditCardRecoveryTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Credit Card Default: Legal Recovery Options for Banks (53 chars)",
+  title: "Credit Card Default: Legal Recovery Options for Banks",
   description:
-    "Explore legal recovery options for banks dealing with credit card payment defaults in India. From legal notices to digital arbitration and court decrees. (156 chars)",
+    "Legal recovery options for banks facing credit card payment defaults in India: legal notices, digital arbitration and court decrees.",
   alternates: {
     canonical: `${SITE_URL}/credit-card-payment-default-legal-recovery-options-banks`,
   },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Credit Card Default: Legal Recovery Options for Banks",
     description:
-      "Explore legal recovery options for banks dealing with credit card payment defaults in India. From legal notices to digital arbitration and court decrees.",
+      "Legal recovery options for banks facing credit card payment defaults in India: legal notices, digital arbitration and court decrees.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -177,7 +177,7 @@ const ARTICLE_SCHEMA = {
   "@type": "Article",
   headline: "Credit Card Payment Default: Legal Recovery Options Available to Banks",
   description:
-    "Explore legal recovery options for banks dealing with credit card payment defaults in India. From legal notices to digital arbitration and court decrees.",
+    "Legal recovery options for banks facing credit card payment defaults in India: legal notices, digital arbitration and court decrees.",
   datePublished: "2026-11-13T14:40:00+05:30",
   dateModified: "2026-11-13T14:40:00+05:30",
   mainEntityOfPage: `${SITE_URL}/credit-card-payment-default-legal-recovery-options-banks`,

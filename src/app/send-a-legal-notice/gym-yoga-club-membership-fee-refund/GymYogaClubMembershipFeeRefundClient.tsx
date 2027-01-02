@@ -409,9 +409,9 @@ export default function GymYogaClubMembershipFeeRefundClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A consumer can serve an advocate-drafted statutory legal notice to a gym, yoga studio, or fitness club demanding a full prorated refund of unutilized membership fees under{' '}
                     <span className="font-semibold text-slate-800">

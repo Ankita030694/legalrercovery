@@ -13,14 +13,14 @@ const PAGE_URL = "/terminated-rogue-franchisee-using-brand-signboard-royalty-rec
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "The 'Rogue Holdover Franchisee' Playbook: Stopping Signboard Misuse ('Lookalike Rebranding'), Swiggy/Zomato Listings & Recovering Royalty Arrears";
+  "Rogue Holdover Franchisee: Stop Signboard Misuse & Recover Royalty";
 
 // Tightened from 70ch PDF draft to 59ch for Screaming Frog 30-60ch compliance
-const META_TITLE = "Terminated Franchisee Using Brand Signboard? Stop & Recover";
+const META_TITLE = "Ex-Franchisee Using Your Brand Signboard? Stop & Recover";
 
 // Tightened from 170ch PDF draft to 154ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =
-  "Terminated franchisee using your signboard or lookalike name on Swiggy/Zomato? Execute Sec. 9 injunction, Local Commissioner raids & recover royalty arrears.";
+  "Terminated franchisee using your signboard or a lookalike name on Swiggy/Zomato? Get a Sec. 9 injunction and recover royalty arrears.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

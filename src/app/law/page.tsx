@@ -3,9 +3,9 @@ import SectionHub, { hubMetadata, type HubGroup } from "@/components/SectionHub"
 
 export const revalidate = 86400;
 
-const TITLE = "Indian Money Recovery Laws Explained: Acts, Rules and Rulings";
+const TITLE = "Indian Money Recovery Laws: Acts, Rules and Rulings";
 const DESCRIPTION =
-  "Plain-English guides to the laws behind money recovery in India: Code on Wages, RBI rules, consumer and e-commerce rules, cheque bounce, MSME and IBC.";
+  "Plain-English guides to the laws behind money recovery in India: Code on Wages, RBI rules, consumer rules, cheque bounce, MSME and IBC.";
 
 export const metadata = hubMetadata({ path: "/law", title: TITLE, description: DESCRIPTION });
 

@@ -345,7 +345,7 @@ export default function UnfairTradePracticeClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Consumers face unfair trade practices whenever a company engages in false advertising, hidden pricing, or misleading warranties to secure a commercial advantage. Sending a formal legal notice for an unfair trade practice complaint provides the offending business a stringent 15-day deadline to rectify the financial injury and cease the deceptive behavior. Failure to comply establishes robust grounds to seek a full refund and punitive damages through litigation under the Consumer Protection Act.
                   </p>

@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/recruitment-agency-90-day-replacement-clause-abuse-fee-recovery";
 const EXACT_H1 =
-  "Stopping '90-Day Replacement Guarantee' Abuse: Why Clients Cannot Delay Day-30 Placement Invoices or Demand Refunds After Constructive Dismissal";
+  "Stopping '90-Day Replacement Guarantee' Abuse on Placement Invoices";
 const META_TITLE = "Client Using 90-Day Replacement Clause to Delay Fee?";
 const META_DESCRIPTION =
   "Client withholding Day-30 placement invoice citing 90-day replacement? Enforce Condition Precedent under Contract Act s.51-54. Stop free credit abuse now.";

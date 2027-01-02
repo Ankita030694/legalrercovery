@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Bank Loan Recovery Below ₹20 Lakh (Outside DRT): 5 Routes",
   description:
-    "Cannot file a DRT OA for loans under ₹20 Lakh? Compare Order 37 Summary Suits, Commercial Court s.12A, PSS Act s.25, Arbitration & Lok Adalat for banks.",
+    "Cannot file a DRT OA for loans under ₹20 Lakh? Compare Order 37 summary suits, Commercial Court s.12A, PSS Act s.25, arbitration & Lok Adalat.",
   alternates: {
     canonical: `${SITE_URL}/bank-loan-recovery-below-20-lakhs-drt-threshold-options`,
   },
   openGraph: {
     title: "Bank Loan Recovery Below ₹20 Lakh (Outside DRT): 5 Routes",
     description:
-      "Cannot file a DRT OA for loans under ₹20 Lakh? Compare Order 37 Summary Suits, Commercial Court s.12A, PSS Act s.25, Arbitration & Lok Adalat for banks.",
+      "Cannot file a DRT OA for loans under ₹20 Lakh? Compare Order 37 summary suits, Commercial Court s.12A, PSS Act s.25, arbitration & Lok Adalat.",
     url: `${SITE_URL}/bank-loan-recovery-below-20-lakhs-drt-threshold-options`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Bank Loan Recovery Below ₹20 Lakh (Outside DRT): 5 Routes",
     description:
-      "Cannot file a DRT OA for loans under ₹20 Lakh? Compare Order 37 Summary Suits, Commercial Court s.12A, PSS Act s.25, Arbitration & Lok Adalat for banks.",
+      "Cannot file a DRT OA for loans under ₹20 Lakh? Compare Order 37 summary suits, Commercial Court s.12A, PSS Act s.25, arbitration & Lok Adalat.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -117,9 +117,9 @@ const FAQS = [
 const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "Recovering Unsecured & Retail Bank NPAs Below the ₹20 Lakh DRT Pecuniary Threshold",
+  headline: "Recovering Bank NPAs Below the ₹20 Lakh DRT Threshold",
   description:
-    "Cannot file a DRT OA for loans under ₹20 Lakh? Compare Order 37 Summary Suits, Commercial Court s.12A, PSS Act s.25, Arbitration & Lok Adalat for banks.",
+    "Cannot file a DRT OA for loans under ₹20 Lakh? Compare Order 37 summary suits, Commercial Court s.12A, PSS Act s.25, arbitration & Lok Adalat.",
   datePublished: "2026-11-19T10:00:00+05:30",
   dateModified: "2026-11-19T10:00:00+05:30",
   mainEntityOfPage: `${SITE_URL}/bank-loan-recovery-below-20-lakhs-drt-threshold-options`,
@@ -235,7 +235,7 @@ export default function Sub20LakhRecoveryOptionsPage() {
 
           {/* Single Page H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Recovering Unsecured &amp; Retail Bank NPAs Below the ₹20 Lakh DRT Pecuniary Threshold
+            Recovering Bank NPAs Below the ₹20 Lakh DRT Threshold
           </h1>
 
           {/* Executive Statutory Summary Box */}

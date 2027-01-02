@@ -14,9 +14,9 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Client Secured Its RBI Cyber-Audit Sign-Off, NABH Accreditation or ₹10 Cr State PLI Subsidy—and Froze Your Final Advisory Fee?";
+  "Client Got Its Audit or Subsidy and Froze Your Advisory Fee?";
 
-const META_TITLE = "ISO/NABH, CERT-In Audit, Subsidy & ESG Advisory Fee Recovery";
+const META_TITLE = "ISO, NABH, CERT-In Audit & ESG Advisory Fee Recovery";
 
 const META_DESCRIPTION =
   "Client amnesia after RBI cyber-audit sign-off, NABH accreditation or state PLI subsidy? Enforce advisory milestone letters, Order 37 CPC & Section 43B(h).";

@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/visiting-consultant-doctor-unpaid-professional-fee-from-hospital";
 const EXACT_H1 =
-  "Hospital Withholding Visiting Consultant or Surgeon Payouts? How Doctors Recover Unpaid Retainers, Surgical Shares & 194J Fees";
+  "Hospital Withholding Consultant Payouts? How Doctors Recover Fees";
 const META_TITLE = "Visiting Doctor & Surgeon Unpaid Hospital Fee Recovery Guide";
 const META_DESCRIPTION =
   "Visiting specialists are Section 194J professionals, not workmen. Use Form 26AS TDS entries, OT logs & legal notices to recover unpaid hospital arrears.";

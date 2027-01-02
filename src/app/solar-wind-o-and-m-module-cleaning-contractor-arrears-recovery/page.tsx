@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Solar or Wind IPP Deducting Grid-Curtailment & Inverter OEM Downtime from Your Monthly O&M or Robotic Cleaning Bills?";
+  "Solar or Wind IPP Deducting Curtailment From Your O&M Bills?";
 
 const META_TITLE = "Solar & Wind O&M Contractor Arrears & SLA Recovery";
 

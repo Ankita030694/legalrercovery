@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/industrial-chemicals-solvents-dyes-pigments-invoice-recovery";
 const EXACT_H1 =
-  "Once Your Solvent Tanker Is Pumped Into the Buyer's Underground Storage Tank, How Do You Defeat 'Low Purity' Payment Excuses?";
+  "Solvent Delivered to the Buyer's Tank: Defeating 'Low Purity' Excuses";
 const META_TITLE = "Industrial Chemical, Solvent & Dye Supplier Debt Recovery";
 const META_DESCRIPTION =
   "Beat post-decanting chemical purity excuses using Sale of Goods Act s.42, sealed retention samples, Order 37 CPC, MSME 3x interest & IBC s.8.";

@@ -15,7 +15,7 @@ const PAGE_TITLE = "NBFC-MFI & Microfinance Delinquency Recovery (RBI Safe)";
 const PAGE_DESCRIPTION =
   "With MFI PAR-90 rising under strict RBI & MFIN rules, learn where legal notices work: ₹75K–₹3L graduated MSME loans, Lok Adalat & ring-leader defaults.";
 const H1_TEXT =
-  "Navigating Rural & Semi-Urban MFI Delinquency Spikes: RBI-Compliant Legal Notices for High-Ticket Graduated Loans & Ring-Leader Defaults";
+  "MFI Delinquency Spikes: RBI-Compliant Legal Notices for Defaults";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

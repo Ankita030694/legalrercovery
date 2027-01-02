@@ -55,19 +55,19 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court Landmark Judgment: NEPC Micon Ltd. v. Magma Leasing Ltd. (1999) 4 SCC 253 (Account Closed attracts Section 138)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court 3-Judge Bench Ruling: Laxmi Dyechem v. State of Gujarat (2012) 13 SCC 375 (Signature Mismatch & Refer to Drawer attract Section 138)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court Landmark Judgment: Goaplast (P) Ltd. v. Chico Ursula D'Souza (2003) 3 SCC 232 (Stop Payment attracts Section 138)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court Nationwide Directions: Sanjabij Tari v. Kishore S. Borcar (Criminal Appeal No. 3968/2025, Decided 25 Sep 2025)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Reserve Bank of India (RBI) Cheque Truncation System (CTS) Procedural Guidelines & Standard Return Reason Codes",

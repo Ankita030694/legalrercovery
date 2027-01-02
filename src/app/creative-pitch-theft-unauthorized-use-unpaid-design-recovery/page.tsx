@@ -10,9 +10,9 @@ import PitchTheftNoticeCTA from "./PitchTheftNoticeCTA";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Brand Stole Your Creative Pitch? Indian Copyright & Breach Law",
+  title: "Brand Stole Your Creative Pitch? Copyright & Breach Law",
   description:
-    "Did a brand reject your advertising pitch deck and execute your campaign? Enforce Copyright Act s.51 & Breach of Confidence under Zee Telefilms precedents.",
+    "Did a brand reject your pitch deck and still run your campaign? Enforce Copyright Act s.51 & Breach of Confidence under Zee Telefilms.",
   alternates: {
     canonical: `${SITE_URL}/creative-pitch-theft-unauthorized-use-unpaid-design-recovery`,
   },
@@ -54,7 +54,7 @@ export default function PitchTheftRecoveryPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Pitch Theft in Indian Advertising & Design: Enforcing Breach of Confidence & Copyright Infringement When a Brand Executes Your 'Rejected' Pitch",
+      "Pitch Theft in Indian Advertising: Breach of Confidence & Copyright",
     description:
       "Comprehensive legal analysis for Indian advertising, branding, UI/UX, and event agencies on prosecuting creative pitch theft under Section 51 of the Copyright Act, 1957, and the equitable breach of confidence doctrine established in Zee Telefilms v. Sundial Communications.",
     author: {
@@ -189,7 +189,7 @@ export default function PitchTheftRecoveryPage() {
 
           {/* Single H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Pitch Theft in Indian Advertising & Design: Enforcing Breach of Confidence & Copyright Infringement When a Brand Executes Your &apos;Rejected&apos; Pitch
+            Pitch Theft in Indian Advertising: Breach of Confidence & Copyright
           </h1>
 
           {/* Executive Statutory Summary Box */}
@@ -295,7 +295,7 @@ export default function PitchTheftRecoveryPage() {
               </div>
 
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-4 tracking-tight">
-                The Idea-Expression Dichotomy in Indian Pitch Thefts: Navigating R.G. Anand v. Delux Films
+                Idea vs Expression in Indian Pitch Thefts: R.G. Anand v. Delux Films
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mb-4">
@@ -350,7 +350,7 @@ export default function PitchTheftRecoveryPage() {
               </div>
 
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-4 tracking-tight">
-                Equitable Action for Breach of Confidence: Zee Telefilms v. Sundial Communications
+                Breach of Confidence: Zee Telefilms v. Sundial Communications
               </h2>
 
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mb-4">

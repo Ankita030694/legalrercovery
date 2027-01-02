@@ -15,7 +15,7 @@ const PAGE_TITLE = "Export & Cross-Border Debt Recovery | FEMA, EDPMS & ECGC";
 const PAGE_DESCRIPTION =
   "Recover unpaid DA/DP/Open-Account export bills from US, EU, UK, UAE, Africa & LatAm buyers while protecting your IEC from RBI EDPMS Caution-Listing.";
 const H1_TEXT =
-  "International Buyer Default Recovery, ECGC Claim Compliance & RBI EDPMS Regularization for Indian Exporters & Importers";
+  "Buyer Default Recovery, ECGC Claims & EDPMS for Indian Exporters";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

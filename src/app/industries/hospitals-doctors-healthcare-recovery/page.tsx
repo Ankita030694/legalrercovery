@@ -15,7 +15,7 @@ const PAGE_TITLE = "Hospital, Doctor & Healthcare RCM Legal Recovery Desk India"
 const PAGE_DESCRIPTION =
   "Recover unpaid post-discharge patient bills, delayed TPA/insurer claims, CGHS/ECHS arrears & B2B lab dues without illegal patient detention or brand risk.";
 const H1_TEXT =
-  "Ethical, Article-21 Compliant Debt & Claim Recovery for Hospitals, Doctors, Clinics & Diagnostic Chains";
+  "Ethical Debt & Claim Recovery for Hospitals, Doctors & Clinics";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

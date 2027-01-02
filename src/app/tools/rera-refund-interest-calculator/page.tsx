@@ -65,17 +65,17 @@ const PRIMARY_SOURCES = [
   {
     title:
       "Supreme Court of India — M/s Newtech Promoters and Developers Pvt. Ltd. v. State of U.P. & Ors., (2021) 18 SCC 1 (3-Judge Bench)",
-    url: "https://main.sci.gov.in/supremecourt/2020/36577/36577_2020_34_1501_31510_Judgement_11-Nov-2021.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title:
       "Supreme Court of India — Experion Developers Pvt. Ltd. v. Sushma Ashok Shiroor, (2022) 15 SCC 286 (Interest From Each Payment Date)",
-    url: "https://main.sci.gov.in/supremecourt/2021/14045/14045_2021_4_1501_34821_Judgement_07-Apr-2022.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title:
       "Supreme Court of India — Imperia Structures Ltd. v. Anil Patni & Anr., (2020) 10 SCC 783 (Concurrent RERA & CPA Remedies)",
-    url: "https://main.sci.gov.in/supremecourt/2019/9796/9796_2019_35_1501_24532_Judgement_02-Nov-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title:

@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/section-43bh-march-31-corporate-buyer-tax-disallowance-notice-strategy";
 const EXACT_H1 =
-  "Weaponizing Section 43B(h) & Tax-Audit Clause 22: How Micro & Small Manufacturers Collect 90% of Overdue Corporate Invoices Before March 31";
+  "Using Section 43B(h) to Collect Overdue Invoices Before March 31";
 const META_TITLE = "Using Section 43B(h) Notices to Collect Overdue MSME Bills";
 const META_DESCRIPTION =
   "MSME creditor playbook: send formal Section 43B(h) CFO & Statutory Auditor intimations before March 31 to trigger immediate overdue corporate payouts.";

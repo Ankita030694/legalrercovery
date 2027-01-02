@@ -15,7 +15,7 @@ const PAGE_TITLE = "Bank Loan & NPA Legal Recovery Platform India | Bulk Notices
 const PAGE_DESCRIPTION =
   "End-to-end statutory legal notice drafting and bulk Email, WhatsApp & Speed Post RPAD dispatch for PSU, Private, Small Finance & Cooperative Banks.";
 const H1_TEXT =
-  "Pre-Litigation Loan Recall & NPA Legal Recovery Infrastructure for Indian Banks";
+  "Pre-Litigation Loan Recall & NPA Legal Recovery for Indian Banks";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

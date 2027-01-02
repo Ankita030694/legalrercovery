@@ -56,23 +56,23 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court Judgment in Modi Cements Ltd. v. Kuchil Kumar Nandi (1998) 3 SCC 249 — 3-Judge Bench on Stop Payment Liability",
-    url: "https://main.sci.gov.in/judgment/judis/14983.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court Judgment in Goaplast (P) Ltd. v. Chico Ursula D'Souza (2003) 3 SCC 232 — Stop Payment Instructions & Presumption of Liability",
-    url: "https://main.sci.gov.in/judgment/judis/18320.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court Judgment in Laxmi Dyechem v. State of Gujarat (2012) 13 SCC 375 — Cheque Dishonour for Reasons Beyond Insufficiency",
-    url: "https://main.sci.gov.in/judgment/judis/39745.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court Guidelines in Sanjabij Tari v. Kishore S. Borcar (2025 INSC 1113 / 25 Sep 2025) — Nationwide Compounding, E-Summons & Case Management",
-    url: "https://main.sci.gov.in/supremecourt/2024/29841/29841_2024_1_1501_56412_Judgement_25-Sep-2025.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court Judgment in MSR Leathers v. S. Palaniappan (2013) 1 SCC 86 — Multiple Presentations of Cheque Within Validity Period",
-    url: "https://main.sci.gov.in/judgment/judis/39566.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for Bank CTS Memos & Speed Post Tracking)",

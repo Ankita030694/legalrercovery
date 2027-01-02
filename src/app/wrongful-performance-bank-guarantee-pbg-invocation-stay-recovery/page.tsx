@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/wrongful-performance-bank-guarantee-pbg-invocation-stay-recovery";
 const EXACT_H1 =
-  "When a Buyer Retaliates by Invoking Your Performance Bank Guarantee (PBG): Urgent Section 9 Stay Standards & Post-Encashment Recovery";
+  "Buyer Invoked Your Performance Bank Guarantee? Stay & Recovery";
 const META_TITLE = "Wrongful Bank Guarantee Invocation: Injunction & Restitution";
 const META_DESCRIPTION =
   "Buyer retaliated by invoking your PBG? Learn how to obtain a Section 9 stay under egregious fraud or special equities, plus post-encashment restitution.";

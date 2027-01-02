@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/pharma-expired-goods-breakage-credit-note-dispute-stockist-recovery";
 const EXACT_H1 =
-  "Defeating Arbitrary 'Expired & Breakage Return' Deductions in Pharma Stockist Recovery: GST Section 34 & Cap Enforcement";
+  "Defeating 'Expired & Breakage Return' Deductions in Pharma Recovery";
 const META_TITLE = "Pharma Expiry & Breakage Credit-Note Dispute Recovery";
 const META_DESCRIPTION =
   "Defaulting pharma stockists dump expired stock or claim 12% breakage to evade dues. Enforce 1.5–2% contract caps and CBIC GST Circular 72 rules.";

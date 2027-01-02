@@ -12,7 +12,7 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Textile Broker / Adatiya Liability When Buyer Defaults",
   description:
-    "Del Credere agency law under Contract Act s.182-212 and BNS s.318 conspiracy remedies when an outstation fabric buyer vanishes with unpaid consignments.",
+    "Del Credere agency law under Contract Act s.182-212 and BNS s.318 remedies when an outstation fabric buyer vanishes without paying.",
   alternates: {
     canonical: `${SITE_URL}/textile-commission-agent-broker-adatiya-buyer-default-liability`,
   },
@@ -121,7 +121,7 @@ export default function TextileBrokerBuyerDefaultLiabilityPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "When a Textile Broker's 'Guaranteed' Outstation Buyer Vanishes With ₹40 Lakh of Fabric: Del Credere Agency Law & BNS Section 318 Conspiracy",
+      "Textile Broker's Buyer Vanished With Your Fabric? Del Credere Law",
     description:
       "Comprehensive B2B recovery operational guide for textile manufacturers on Del Credere agency law, broker-buyer collusion, mandi bust-out scams, and BNS Section 318 criminal conspiracy remedies.",
     image: `${SITE_URL}/blog_money_recovery.png`,
@@ -251,7 +251,7 @@ export default function TextileBrokerBuyerDefaultLiabilityPage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              When a Textile Broker&apos;s &apos;Guaranteed&apos; Outstation Buyer Vanishes With ₹40 Lakh of Fabric: Del Credere Agency Law &amp; BNS Section 318 Conspiracy
+              Textile Broker&apos;s Buyer Vanished With Your Fabric? Del Credere Law
             </h1>
 
             {/* Executive Summary Box */}

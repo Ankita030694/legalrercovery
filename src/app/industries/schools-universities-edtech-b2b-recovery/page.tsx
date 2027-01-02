@@ -15,7 +15,7 @@ const PAGE_TITLE = "Private Schools, Universities & EdTech B2B Fee/Debt Recovery
 const PAGE_DESCRIPTION =
   "Recover unpaid school/hostel fees from parents under RTE s.5(3) & Order 37 CPC without withholding TCs—plus B2B EdTech, publisher & skill-grant dues.";
 const H1_TEXT =
-  "RTE & High-Court Compliant Fee & B2B Receivable Recovery for Private Schools, Universities, Publishers & EdTech Vendors";
+  "Fee & Receivable Recovery for Schools, Universities & EdTech Vendors";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

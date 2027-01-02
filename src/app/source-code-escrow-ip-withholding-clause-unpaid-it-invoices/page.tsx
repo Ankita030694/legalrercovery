@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/source-code-escrow-ip-withholding-clause-unpaid-it-invoices";
 const EXACT_H1 =
-  "Can an Indian IT Company Withhold Source Code or Suspend Servers for Non-Payment? The Legal Line Between IP Lien & IT Act Section 66 Crime";
+  "Can an IT Company Withhold Source Code for Non-Payment?";
 const META_TITLE = "Withholding Source Code vs 'Kill-Switch' (IT Act s.43/66)";
 const META_DESCRIPTION =
-  "Never plant a kill-switch or wipe client data under IT Act s.43/66. Learn the 100% lawful way to withhold Git IP & enforce copyright liens under Indian law.";
+  "Never plant a kill-switch or wipe client data under IT Act s.43/66. Learn the lawful way to withhold Git IP & enforce copyright liens.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {
@@ -363,7 +363,7 @@ export default function SourceCodeWithholdingPage() {
                   1
                 </span>
                 <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                  Statutory Dilemma: The Thin Line Between Lawful IP Lien and IT Act Crime
+                  The Thin Line Between Lawful IP Lien and IT Act Crime
                 </h2>
               </div>
 

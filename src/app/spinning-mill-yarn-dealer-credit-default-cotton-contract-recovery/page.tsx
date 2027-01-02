@@ -126,7 +126,7 @@ export default function SpinningMillYarnRecoveryPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Cotton/Yarn Prices Dropped 12% and the Buyer Refuses to Lift Booked Yarn Lots? Enforcing Forward-Rate Difference Damages & Mill Ledgers",
+      "Buyer Refuses to Lift Booked Yarn After a Price Drop? Recover Damages",
     description:
       "When yarn prices fall, buyers ghost forward contracts. Recover contract-vs-market difference under Sale of Goods s.56, SIMA arbitration & MSMED Act.",
     image: `${SITE_URL}/blog_money_recovery.png`,
@@ -256,7 +256,7 @@ export default function SpinningMillYarnRecoveryPage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              Cotton/Yarn Prices Dropped 12% and the Buyer Refuses to Lift Booked Yarn Lots? Enforcing Forward-Rate Difference Damages &amp; Mill Ledgers
+              Buyer Refuses to Lift Booked Yarn After a Price Drop? Recover Damages
             </h1>
 
             {/* Executive Summary Box */}
@@ -390,7 +390,7 @@ export default function SpinningMillYarnRecoveryPage() {
                   <span>Statutory Core Doctrine</span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight">
-                  Enforcing Sale of Goods Act §56: Rate-Difference Damages for Non-Acceptance
+                  Sale of Goods Act §56: Rate-Difference Damages for Non-Acceptance
                 </h2>
                 <div className="prose prose-slate max-w-none text-xs sm:text-sm md:text-base leading-relaxed space-y-4 text-slate-700">
                   <p>

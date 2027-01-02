@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/cghs-echs-ayushman-bharat-esic-empanelled-hospital-dues-recovery";
 const EXACT_H1 =
-  "Recovering Crores in Pending CGHS, ECHS, ESIC & Ayushman Bharat (PM-JAY) Empanelment Bills: Section 80 CPC & Writ Strategy";
+  "Recovering Pending CGHS, ECHS, ESIC & Ayushman Bharat Bills";
 const META_TITLE = "CGHS, ECHS, ESIC & PM-JAY Hospital Arrears Recovery";
 const META_DESCRIPTION =
-  "Private hospitals face 6–24 month freezes on CGHS, ECHS, ESIC & PM-JAY dues. Actionable guide to Section 80 CPC notices & High Court Article 226 Writs.";
+  "Private hospitals face 6–24 month freezes on CGHS, ECHS, ESIC & PM-JAY dues. Guide to Section 80 CPC notices & Article 226 writs.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {
@@ -391,7 +391,7 @@ export default function HospitalEmpanelledDuesRecoveryPage() {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight mb-4">
-                  Why Do Government Schemes Freeze Private Hospital Bills for 6–24 Months?
+                  Why Do Government Schemes Freeze Hospital Bills for 6–24 Months?
                 </h2>
                 <div className="prose prose-slate max-w-none text-xs sm:text-sm md:text-base leading-relaxed text-slate-700 space-y-4">
                   <p>

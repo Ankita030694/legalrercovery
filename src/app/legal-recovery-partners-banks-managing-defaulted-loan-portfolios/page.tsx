@@ -339,7 +339,7 @@ export default function LegalRecoveryPartnersBanksPage() {
                   id="heading-partnership-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Strategic Balance-Sheet Partnership: The Economics of NPA Portfolio Legal Segmentation
+                  Balance-Sheet Partnership: Economics of NPA Legal Segmentation
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Indian scheduled commercial banks, regional rural banks, and digital NBFCs face unprecedented pressure to accelerate Non-Performing Asset (NPA) resolutions. While gross non-performing assets have contracted across public and private sectors, the residual defaulted portfolios are increasingly concentrated in complex retail personal loans, unsecured FinTech micro-credit, stressed MSME loan-against-property (LAP) lines, and long-standing revolving credit card charge-offs.
@@ -359,7 +359,7 @@ export default function LegalRecoveryPartnersBanksPage() {
                     id="heading-judicial-rulings-title"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    4 Landmark Judicial Rulings Governing Institutional Loan Recovery Partnerships
+                    4 Landmark Rulings on Institutional Loan Recovery Partnerships
                   </h2>
                   <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
                     Apex Court Precedents

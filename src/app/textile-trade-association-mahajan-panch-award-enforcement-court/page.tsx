@@ -25,16 +25,16 @@ import {
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Enforcing Textile Market Association (Mahajan) Arbitration Awards",
+  title: "Enforcing Textile Mahajan Association Arbitration Awards",
   description:
-    "When invoice-printed Mahajan arbitration awards survive Section 7/34 scrutiny, and when MSME ODR or Order 37 executes 5x faster against outstation buyers.",
+    "When invoice-printed Mahajan arbitration awards survive Section 7/34 scrutiny, and when MSME ODR or Order 37 works 5x faster.",
   alternates: {
     canonical: `${SITE_URL}/textile-trade-association-mahajan-panch-award-enforcement-court`,
   },
   openGraph: {
-    title: "Enforcing Textile Market Association (Mahajan) Arbitration Awards",
+    title: "Enforcing Textile Mahajan Association Arbitration Awards",
     description:
-      "When invoice-printed Mahajan arbitration awards survive Section 7/34 scrutiny, and when MSME ODR or Order 37 executes 5x faster against outstation buyers.",
+      "When invoice-printed Mahajan arbitration awards survive Section 7/34 scrutiny, and when MSME ODR or Order 37 works 5x faster.",
     url: `${SITE_URL}/textile-trade-association-mahajan-panch-award-enforcement-court`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -50,9 +50,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Enforcing Textile Market Association (Mahajan) Arbitration Awards",
+    title: "Enforcing Textile Mahajan Association Arbitration Awards",
     description:
-      "When invoice-printed Mahajan arbitration awards survive Section 7/34 scrutiny, and when MSME ODR or Order 37 executes 5x faster against outstation buyers.",
+      "When invoice-printed Mahajan arbitration awards survive Section 7/34 scrutiny, and when MSME ODR or Order 37 works 5x faster.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -194,7 +194,7 @@ export default function TextileMahajanArbitrationEnforcementPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Are Printed 'Subject to Textile Mahajan / Market Association Arbitration' Invoice Clauses Legally Enforceable in Civil Execution Courts?",
+      "Are Textile Mahajan Arbitration Clauses on Invoices Enforceable?",
     description:
       "Critical legal reality for cloth traders: when an invoice-printed Mahajan arbitration award survives Section 7/34 scrutiny—and when MSME ODR or Order 37 works 5x faster!",
     mainEntityOfPage: {
@@ -285,7 +285,7 @@ export default function TextileMahajanArbitrationEnforcementPage() {
 
           {/* Exact H1 verbatim matching Article Schema */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Are Printed &apos;Subject to Textile Mahajan / Market Association Arbitration&apos; Invoice Clauses Legally Enforceable in Civil Execution Courts?
+            Are Textile Mahajan Arbitration Clauses on Invoices Enforceable?
           </h1>
 
           {/* Executive Statutory Summary Box */}

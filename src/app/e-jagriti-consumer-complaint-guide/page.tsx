@@ -59,11 +59,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Neena Aneja & Anr. v. Jai Prakash Associates Ltd. (2022) 2 SCC 161 on Consideration Paid Jurisdiction Rule",
-    url: "https://main.sci.gov.in/judgment/judis/47948.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — M/s Experion Developers Pvt. Ltd. v. Sushma Ashok Shiroor (2022) SCC OnLine SC 478 on Interest & Restitution",
-    url: "https://main.sci.gov.in/judgment/judis/49250.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for Digital Invoices, Chats, & e-Notices)",

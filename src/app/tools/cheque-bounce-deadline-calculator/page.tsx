@@ -55,7 +55,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Sanjabij Tari v. Kishore S. Borcar (Criminal Appeal No. 3968 of 2025, Decided 25 September 2025)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Reserve Bank of India (RBI) Notification on Cheque Validity Period (DBOD.AML.BC.No.47/14.01.001/2011-12)",

@@ -172,7 +172,7 @@ const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "Recovering Delayed State Medical Services Corporation, GeM & Govt Hospital Tender Invoices Without Blacklisting Risk",
+    "Recovering Delayed Govt Hospital & GeM Tender Invoices Safely",
   description:
     "Supplied medicines or surgicals to State Medical Corp or GeM tenders stuck 12+ months? Recover via MSMED s.16 interest, CRC rules & Article 226 stays.",
   datePublished: "2026-11-16T10:00:00+05:30",
@@ -321,7 +321,7 @@ export default function StateMedicalTenderRecoveryPage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              Recovering Delayed State Medical Services Corporation, GeM &amp; Govt Hospital Tender Invoices Without Blacklisting Risk
+              Recovering Delayed Govt Hospital &amp; GeM Tender Invoices Safely
             </h1>
 
             {/* Executive Statutory Summary Box */}

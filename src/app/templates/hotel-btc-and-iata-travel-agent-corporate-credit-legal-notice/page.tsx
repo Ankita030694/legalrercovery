@@ -13,12 +13,12 @@ const PAGE_PATH = "/templates/hotel-btc-and-iata-travel-agent-corporate-credit-l
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository; attributed to Anuj Anand Malik (Advocate & Founder, AMA Legal Solutions).
 const EXACT_H1 =
-  "Hospitality & Travel Credit Legal Notice Pack: (1) Hotel BTC City-Ledger Demand Notice + (2) IATA Travel Agent Flown-PNR Recovery Notice";
+  "Hospitality & Travel Legal Notice Pack: Hotel BTC & IATA Agent Dues";
 
 const EXACT_TITLE = "Hotel BTC City-Ledger & Travel Agent Credit Notice Format";
 
 const EXACT_DESCRIPTION =
-  "Downloadable ready-to-use notice formats featuring Guest Folio / BTC Voucher / Airline PNR / GDS Ticket-Number schedules & GSTR-2B acceptance estoppel.";
+  "Ready-to-use notice formats with Guest Folio, BTC Voucher, Airline PNR & GDS ticket schedules plus GSTR-2B acceptance estoppel.";
 
 export const metadata: Metadata = {
   title: EXACT_TITLE,

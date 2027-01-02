@@ -13,7 +13,7 @@ const PAGE_URL =
   "/rbi-edpms-unrealized-shipping-bill-write-off-caution-list-legal-notice";
 
 const EXACT_H1 =
-  "Clearing Aged Shipping Bills in RBI EDPMS: How Formal Advocate Legal Notices Satisfy AD-Bank 'Futile Recovery / Disproportionate Cost' Write-Off Norms";
+  "Clearing Aged Shipping Bills in EDPMS With Advocate Legal Notices";
 
 const META_TITLE = "RBI EDPMS Shipping Bill Write-Off & Caution-List Guide";
 

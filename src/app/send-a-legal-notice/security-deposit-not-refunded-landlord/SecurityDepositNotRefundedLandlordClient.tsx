@@ -341,7 +341,7 @@ export default function SecurityDepositNotRefundedLandlordClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A legal notice to a landlord for not giving back the security deposit is a formal statutory demand prepared on verified facts that requires the landlord to refund the full unreturned deposit with interest within 15 days of receipt. Under Section 108 of the Transfer of Property Act, 1882, the Indian Contract Act, 1872, and the Model Tenancy Act, landlords cannot arbitrarily forfeit rental deposits or make unreasonable deductions for normal wear and tear once the tenant vacates and hands over vacant possession. Serving a verified legal notice establishes essential pre-litigation proof, entitling the commercial or residential tenant to claim 12% to 18% annual penal interest and initiate a Summary Suit under Order XXXVII of the Code of Civil Procedure or institute proceedings before the competent Rent Authority or Commercial Court.
                   </p>

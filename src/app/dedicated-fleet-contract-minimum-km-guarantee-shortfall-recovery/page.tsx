@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const CANONICAL_URL = `${SITE_URL}/dedicated-fleet-contract-minimum-km-guarantee-shortfall-recovery`;
 const PAGE_H1 =
-  "Bought 20 Custom Trucks Against a 3-Year Dedicated Fleet Contract and the Shipper Cut Volumes? Enforcing Minimum-Km Guarantees & Lock-Ins";
+  "Shipper Cut Volumes on a Dedicated Fleet Contract? Enforce Minimum Km";
 
 export const metadata: Metadata = {
   title: "Dedicated Fleet Minimum-Km Guarantee Shortfall Recovery",

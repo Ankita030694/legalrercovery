@@ -333,7 +333,7 @@ export default function ArbitrationPersonalLoanDefaultsPage() {
                     id="heading-overview-title"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    The Strategic Imperative: Why Institutional Arbitration Beats Civil Courts for Retail Loan Recovery
+                    Why Institutional Arbitration Beats Civil Courts for Retail Loans
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
                     Overcoming the Unsecured Lending Dilemma: Speed, Cost Efficiency, and Nationwide Execution Power
@@ -391,7 +391,7 @@ export default function ArbitrationPersonalLoanDefaultsPage() {
                     id="heading-court-orders-title"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    Landmark Judicial Precedents: Judicial Backing for Bank Loan Arbitration
+                    Landmark Precedents: Judicial Backing for Bank Loan Arbitration
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
                     Supreme Court and High Court Standards Governing Arbitrator Independence, Electronic Consent, and Section 36 Decrees

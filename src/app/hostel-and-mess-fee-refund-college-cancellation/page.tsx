@@ -63,7 +63,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Islamic Academy of Education v. State of Karnataka (2003) 6 SCC 697 on Advance Fee Prohibition",
-    url: "https://main.sci.gov.in/judgment/judis/19307.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for Digital Admission Receipts & Surrender Emails)",

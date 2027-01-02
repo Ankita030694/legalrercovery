@@ -20,7 +20,7 @@ import LCScenarioTabs from "./LCScenarioTabs";
 export const metadata: Metadata = {
   title: "Wrongful LC Discrepancy Rejection: UCP 600 Guide",
   description:
-    "Issuing bank missed the 5-day deadline or sent a defective SWIFT? Under UCP 600 Art. 16(f), it is precluded from claiming discrepancies. Recover export dues now.",
+    "Issuing bank missed the 5-day deadline or sent a defective SWIFT? UCP 600 Art. 16(f) bars its discrepancy claim. Recover export dues.",
   keywords: [
     "letter of credit lc wrongful discrepancy rejection ucp 600 article 14 16",
     "issuing bank missed 5 banking days deadline ucp 600 article 16f",
@@ -36,14 +36,23 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Wrongful LC Discrepancy Rejection: UCP 600 Guide",
     description:
-      "Issuing bank missed the 5-day deadline or sent a defective SWIFT? Under UCP 600 Art. 16(f), it is precluded from claiming discrepancies. Recover export dues now.",
+      "Issuing bank missed the 5-day deadline or sent a defective SWIFT? UCP 600 Art. 16(f) bars its discrepancy claim. Recover export dues.",
     url: "https://www.legalrecovery.in/letter-of-credit-lc-wrongful-discrepancy-dishonour-ucp-600-recovery",
     siteName: "LegalRecovery.in",
     locale: "en_IN",
     type: "article",
+    images: [
+      {
+        url: "https://www.legalrecovery.in/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "LegalRecovery.in",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["https://www.legalrecovery.in/opengraph-image.png"],
     title: "Wrongful LC Discrepancy Rejection: UCP 600 Guide",
     description:
       "Foreign bank manufactured bogus LC discrepancies? Learn how UCP 600 Articles 14 & 16(f) preclude refusal and enforce full export payment.",
@@ -58,7 +67,7 @@ const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "Issuing Bank Manufactured Bogus Discrepancies to Dishonour an Irrevocable Letter of Credit (LC)? Enforcing UCP 600 Articles 14 & 16(c)/(f)",
+    "Bank Dishonoured Your Letter of Credit on Bogus Discrepancies?",
   description:
     "Authoritative creditor-side legal guide on enforcing ICC UCP 600 Articles 14, 16(c), and 16(f) against foreign issuing banks that manufacture bogus document discrepancies, miss the 5-banking-day examination deadline, or release bills of lading without payment.",
   url: "https://www.legalrecovery.in/letter-of-credit-lc-wrongful-discrepancy-dishonour-ucp-600-recovery",
@@ -226,7 +235,7 @@ export default function LetterOfCreditDishonourUCP600Page() {
 
           {/* Exact Plan H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Issuing Bank Manufactured Bogus Discrepancies to Dishonour an Irrevocable Letter of Credit (LC)? Enforcing UCP 600 Articles 14 &amp; 16(c)/(f)
+            Bank Dishonoured Your Letter of Credit on Bogus Discrepancies?
           </h1>
 
           {/* Executive Statutory Summary Box (40–60 words under H1 with inline parent hub link) */}

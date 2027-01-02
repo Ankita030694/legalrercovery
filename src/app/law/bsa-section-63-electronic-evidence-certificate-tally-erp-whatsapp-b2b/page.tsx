@@ -69,12 +69,12 @@ const PRIMARY_SOURCES = [
   {
     title:
       "Supreme Court of India: Arjun Panditrao Khotkar v. Kailash Kushanrao Gorantyal, (2020) 7 SCC 1 (3-Judge Bench on Mandatory Certificate & Primary vs Secondary Electronic Record)",
-    url: "https://main.sci.gov.in/",
+    url: "https://www.sci.gov.in/",
   },
   {
     title:
       "Supreme Court of India: Anvar P.V. v. P.K. Basheer, (2014) 10 SCC 473 (Special Law Overriding General Secondary Evidence Rules)",
-    url: "https://main.sci.gov.in/",
+    url: "https://www.sci.gov.in/",
   },
 ];
 
@@ -295,7 +295,7 @@ const FAQ_ITEMS = [
 
 export default function BsaSection63Page() {
   const pageTitle =
-    "Replacing Old 65B Affidavits: How B2B Creditors Certify Tally/SAP Ledgers, E-Way Bills, Emails & WhatsApp Chats Under Section 63 of BSA, 2023";
+    "Section 63 BSA Certificate for Tally Ledgers, Emails & WhatsApp";
   const pageUrl = `${SITE_URL}${PAGE_PATH}`;
 
   const breadcrumbItems = [

@@ -342,7 +342,7 @@ export default function RecoveryLongPendingCreditCardDuesPage() {
                   id="heading-framework-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Legal Framework for Banks Recovering Aged 180+ DPD Credit Card Portfolios
+                  Legal Framework for Recovering Aged 180+ DPD Credit Card Portfolios
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   In retail banking operations, credit card balances reaching 90 Days Past Due (DPD) are classified as Non-Performing Assets (NPAs). Once accounts cross the 180+ DPD mark without voluntary repayment, scheduled commercial banks and non-banking financial companies (NBFCs) execute prudential accounting write-offs to comply with Reserve Bank of India prudential provisioning guidelines.

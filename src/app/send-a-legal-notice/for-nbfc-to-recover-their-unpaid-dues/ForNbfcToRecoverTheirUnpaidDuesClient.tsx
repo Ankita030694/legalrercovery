@@ -322,7 +322,7 @@ export default function ForNbfcToRecoverTheirUnpaidDuesClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Non-Banking Financial Companies (NBFCs) and institutional lenders can issue an advocate-drafted statutory legal notice to recover defaulted loans, outstanding credit facilities, and bounced EMIs from defaulting borrowers and co-guarantors. The legal notice serves as an enforceable pre-litigation demand granting the debtor a mandatory 15-day cure window (or 60 days under SARFAESI Section 13(2)) to settle the outstanding principal, contractual interest, and penal charges. Failure to discharge the debt empowers the NBFC to initiate attachment of mortgaged assets without court intervention, lodge criminal complaints under Section 138 of the Negotiable Instruments Act or Section 25 of the Payment and Settlement Systems Act, and institute recovery proceedings before the Debt Recovery Tribunal.
                   </p>

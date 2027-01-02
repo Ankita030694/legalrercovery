@@ -355,7 +355,7 @@ export default function BulkDebtRecoveryServicesForBanksIndiaPage() {
                   id="heading-institutional-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Enterprise Debt Recovery Architecture for Indian Commercial Banks and Financial Institutions
+                  Enterprise Debt Recovery Architecture for Indian Banks
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Managing non-performing assets (NPAs) across scheduled commercial banks, public sector lenders, private sector institutions, Small Finance Banks (SFBs), and systemically important NBFCs is one of the most operationally demanding mandates in Indian banking. When retail, micro-enterprise, vehicle, or commercial credit portfolios slip into Special Mention Account (SMA-1 and SMA-2) buckets, recovery velocity is dictated by the speed, accuracy, and statutory force of the legal response.

@@ -15,7 +15,7 @@ const PAGE_TITLE = "Developers, Commercial Landlords & Co-Working Debt Recovery"
 const PAGE_DESCRIPTION =
   "Recover RERA Section 19 allottee defaults, commercial lock-in breaches, CAM/utility arrears, unpaid TDS & co-working seat contracts across India.";
 const H1_TEXT =
-  "Institutional Receivables & Lease Recovery for Real Estate Promoters, Grade-A Landlords, Malls, Warehouses & Co-Working Operators";
+  "Receivables & Lease Recovery for Developers, Landlords & Malls";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

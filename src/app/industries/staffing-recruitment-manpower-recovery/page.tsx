@@ -15,7 +15,7 @@ const PAGE_TITLE = "Recruitment, Staffing, Manpower & FMS Debt Recovery India";
 const PAGE_DESCRIPTION =
   "Recover unpaid 8.33%–16% placement fees, prosecute client 'backdoor hires', and collect overdue temp-staffing payroll & security/housekeeping FMS bills.";
 const H1_TEXT =
-  "Placement Fee, Backdoor-Hire & Monthly Payroll Invoice Recovery for Recruitment, Staffing & Facility Management Agencies";
+  "Placement Fee & Payroll Invoice Recovery for Staffing Agencies";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

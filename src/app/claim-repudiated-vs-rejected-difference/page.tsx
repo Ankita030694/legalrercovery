@@ -67,11 +67,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Manmohan Nanda v. United India Assurance Co. Ltd. (2022) 10 SCC 431 (Uberrima Fides & Repudiation Doctrine)",
-    url: "https://main.sci.gov.in/judgment/judis/49045.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Gurmel Singh v. Branch Manager, National Insurance Co. Ltd. (2022) 7 SCC 738 (Technical Rejection Struck Down)",
-    url: "https://main.sci.gov.in/judgment/judis/49603.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

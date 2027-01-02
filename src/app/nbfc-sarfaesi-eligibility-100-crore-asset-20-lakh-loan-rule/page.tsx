@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_PATH = "/nbfc-sarfaesi-eligibility-100-crore-asset-20-lakh-loan-rule";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 const EXACT_H1 =
-  "NBFC SARFAESI Eligibility Decoded: The ₹100 Cr Asset / ₹20 Lakh Debt Rule & How Smaller LAP Lenders Enforce Mortgages";
+  "NBFC SARFAESI Eligibility: The ₹100 Cr Asset / ₹20 Lakh Debt Rule";
 const META_TITLE = "NBFC SARFAESI Eligibility: ₹100 Cr Asset & ₹20L Rule";
 const META_DESCRIPTION =
   "Check NBFC SARFAESI eligibility under MoF S.O. 856(E) (₹100 Cr asset, ₹20L debt floors), plus fast-track Arbitration & Order 34/37 LAP alternatives.";

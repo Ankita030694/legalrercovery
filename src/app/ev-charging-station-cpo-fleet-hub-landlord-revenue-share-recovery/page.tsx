@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Legal Recovery for EV Charge Point Operators (CPOs) & Charger OEMs: B2B EV-Fleet Charging Defaults & Host-Site DC Fast-Charger Repossession";
+  "Legal Recovery for EV Charge Point Operators & Charger OEMs";
 
 // Tightened to 48ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "EV Charging CPO Fleet Billing & Charger Recovery";

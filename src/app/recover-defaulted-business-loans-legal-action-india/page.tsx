@@ -335,7 +335,7 @@ export default function RecoverDefaultedBusinessLoansPage() {
                   id="heading-statutory-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Commercial Debt Default Landscape: Legal Recourse for Banks &amp; Institutional Lenders
+                  Commercial Debt Default: Legal Recourse for Banks &amp; Lenders
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   When a commercial enterprise or MSME defaults on its structured term debt, working capital limit, or project finance loan, scheduled commercial banks and non-banking financial companies (NBFCs) face an urgent race against asset dissipation. Delinquent borrowers often employ strategic litigation maneuvers, corporate restructuring shelters, or promoter asset transfers to stall recovery proceedings.
@@ -352,7 +352,7 @@ export default function RecoverDefaultedBusinessLoansPage() {
                     id="heading-case-citations-title"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    4 Landmark Judicial Rulings on Commercial Loan Recovery &amp; Collateral Seizure
+                    4 Landmark Rulings on Commercial Loan Recovery &amp; Collateral
                   </h2>
                   <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
                     Verifiable Court Records

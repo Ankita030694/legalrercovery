@@ -71,7 +71,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India Ruling on Unenforceable Contractual Penalties — Kailash Nath Associates v. DDA (2015) 4 SCC 136",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

@@ -11,19 +11,19 @@ export const revalidate = 86400;
 
 const CANONICAL_URL = `${SITE_URL}/industrial-warehouse-3pl-shed-lease-rent-dilapidation-recovery`;
 const PAGE_H1 =
-  "Recovering Unpaid Rent, VDF Floor Dilapidation, DISCOM Dues & Hazardous-Waste Cleanup from Defaulting Warehouse & Factory Tenants";
+  "Recovering Rent & Damage Costs From Warehouse & Factory Tenants";
 
 export const metadata: Metadata = {
   title: "Warehouse & Factory Shed Rent, Damage & PCB Recovery",
   description:
-    "Logistics lessee defaulted on Grade-A warehouse rent, damaged VDF flooring, or left unpaid HT power bills & toxic waste? Complete landlord recovery playbook.",
+    "Lessee defaulted on warehouse rent, damaged VDF flooring, or left unpaid HT power bills & toxic waste? Landlord recovery playbook.",
   alternates: {
     canonical: CANONICAL_URL,
   },
   openGraph: {
     title: "Warehouse & Factory Shed Rent, Damage & PCB Recovery",
     description:
-      "Logistics lessee defaulted on Grade-A warehouse rent, damaged VDF flooring, or left unpaid HT power bills & toxic waste? Complete landlord recovery playbook.",
+      "Lessee defaulted on warehouse rent, damaged VDF flooring, or left unpaid HT power bills & toxic waste? Landlord recovery playbook.",
     url: CANONICAL_URL,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Warehouse & Factory Shed Rent, Damage & PCB Recovery",
     description:
-      "Logistics lessee defaulted on Grade-A warehouse rent, damaged VDF flooring, or left unpaid HT power bills & toxic waste? Complete landlord recovery playbook.",
+      "Lessee defaulted on warehouse rent, damaged VDF flooring, or left unpaid HT power bills & toxic waste? Landlord recovery playbook.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -177,7 +177,7 @@ const ARTICLE_SCHEMA = {
   "@type": "Article",
   headline: PAGE_H1,
   description:
-    "Logistics lessee defaulted on Grade-A warehouse rent, damaged VDF flooring, or left unpaid HT power bills & toxic waste? Complete landlord recovery playbook.",
+    "Lessee defaulted on warehouse rent, damaged VDF flooring, or left unpaid HT power bills & toxic waste? Landlord recovery playbook.",
   datePublished: "2026-11-16T10:00:00+05:30",
   dateModified: "2026-11-16T10:00:00+05:30",
   mainEntityOfPage: CANONICAL_URL,

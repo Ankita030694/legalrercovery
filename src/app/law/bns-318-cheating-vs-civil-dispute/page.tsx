@@ -71,7 +71,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India Judgment on Breach of Contract vs Criminal Cheating — Dalip Kaur & Ors. v. Jagnar Singh & Anr. (2009) 14 SCC 696",
-    url: "https://main.sci.gov.in/judgment/judis/35165.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

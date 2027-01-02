@@ -59,15 +59,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Kailash Nath Associates v. Delhi Development Authority & Anr. (2015) 4 SCC 136 — Supreme Court on Section 74 Earnest Money Forfeiture & Proof of Loss",
-    url: "https://main.sci.gov.in/jonew/judis/42264.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Satish Batra v. Sudhir Rawal (2013) 1 SCC 345 — Supreme Court Distinction Between Earnest Money (Bayana) and Part-Payment Advance",
-    url: "https://main.sci.gov.in/jonew/judis/39653.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Fateh Chand v. Balkishan Dass, AIR 1963 SC 1405 (5-Judge Constitution Bench) — Forfeiture of Advance Exceeding Earnest Money Held Impermissible Under Section 74",
-    url: "https://main.sci.gov.in/jonew/judis/3650.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Real Estate (Regulation and Development) Act, 2016 (RERA) — Section 12, Section 13 (10% Advance Cap Before Registered Agreement) & Section 18",

@@ -323,7 +323,7 @@ export default function ForBanksToRecoverTheirUnpaidDuesClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Commercial banks and financial institutions in India issue an advocate-drafted statutory legal notice to recover defaulted loans, overdue Cash Credit lines, and Non-Performing Assets from defaulting borrowers, corporate entities, and personal guarantors. The legal notice serves as an enforceable pre-litigation demand granting the debtor a mandatory statutory cure window—typically 15 days for general contractual defaults or 60 days under SARFAESI Section 13(2)—to remit outstanding dues in full. Failure to discharge the debt empowers the bank to take physical possession of mortgaged collateral without civil court intervention, initiate criminal prosecution under Section 138 of the Negotiable Instruments Act or Section 25 of the Payment and Settlement Systems Act, and file recovery proceedings before the Debt Recovery Tribunal.
                   </p>

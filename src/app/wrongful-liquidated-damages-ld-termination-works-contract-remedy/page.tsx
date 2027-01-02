@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/wrongful-liquidated-damages-ld-termination-works-contract-remedy";
 const EXACT_H1 =
-  "Countering Arbitrary 10% Liquidated Damages (LD) Deductions & 'Risk-and-Cost' Terminations: Enforcing *Kailash Nath* Actual-Loss Proof";
+  "Countering Arbitrary Liquidated Damages & Risk-and-Cost Terminations";
 const META_TITLE = "Employer Deducted 10% LD? Contractor Recovery Under s.74";
 const META_DESCRIPTION =
   "Developer deducted 10% LD to wipe out your final bill? Under Kailash Nath v. DDA, LD cannot be an automatic windfall without proving actual legal injury.";

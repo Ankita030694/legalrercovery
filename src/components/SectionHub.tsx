@@ -29,8 +29,6 @@ export function hubMetadata({
     description,
     alternates: {
       canonical: url,
-      // The Hindi hub has no English twin, so it declares its own language only.
-      ...(locale === "hi_IN" ? { languages: { "hi-IN": url } } : {}),
     },
     openGraph: {
       title,

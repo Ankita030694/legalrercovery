@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/tax-invoice-eway-bill-grn-proof-checklist-b2b-summary-suit";
 const EXACT_H1 =
-  "The Ultimate B2B Evidentiary Weapon: Using Buyer's GST ITC Availment, E-Way Bill Part-B & FASTag Logs When Signed GRNs Are Missing";
+  "Proving Delivery With Buyer's GST ITC, E-Way Bill & FASTag Logs";
 const META_TITLE = "Buyer Claimed GST ITC But Denies Delivery? Court Proof Guide";
 const META_DESCRIPTION =
   "Buyer claims goods never received? Prove delivery in court via their GST ITC claim under CGST s.16(2)(b), E-Way Bill Part-B, and FASTag toll RFID logs.";

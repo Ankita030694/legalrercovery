@@ -15,7 +15,7 @@ const PAGE_TITLE = "Blocked GST ITC & Vendor Default Recovery Calculator";
 const PAGE_DESCRIPTION =
   "Calculate blocked GST ITC, Section 50 interest at 18% & DRC-01 penalties from vendor non-filing. Compute exact indemnity recoverable via legal notice.";
 const H1_TEXT =
-  "Interactive Blocked GST ITC, Section 50 Interest & DRC-01 Penalty Vendor Indemnity Calculator";
+  "Blocked GST ITC, Section 50 Interest & Vendor Indemnity Calculator";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -111,7 +111,7 @@ export default function BlockedGstItcCalculatorPage() {
       {
         "@type": "WebApplication",
         "@id": `${CANONICAL_URL}#webapp`,
-        name: "Interactive Blocked GST ITC, Section 50 Interest & DRC-01 Penalty Vendor Indemnity Calculator",
+        name: "Blocked GST ITC, Section 50 Interest & Vendor Indemnity Calculator",
         url: CANONICAL_URL,
         applicationCategory: "BusinessApplication",
         operatingSystem: "All (Web Browser)",

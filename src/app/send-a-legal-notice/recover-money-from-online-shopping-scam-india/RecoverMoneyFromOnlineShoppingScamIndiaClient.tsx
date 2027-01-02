@@ -422,9 +422,9 @@ export default function RecoverMoneyFromOnlineShoppingScamIndiaClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Consumers in India can recover money lost to online shopping scams by immediately dialing the 1930 National Cybercrime helpline within 2 to 24 hours to freeze suspicious fund transfers under the Citizen Financial Cyber Fraud Reporting and Management System. Simultaneously, serving an advocate-drafted statutory legal notice upon the fraudulent merchant and the payment aggregator enforces mandatory refund obligations under the{' '}
                     <strong className="text-slate-900 font-semibold">
@@ -939,7 +939,7 @@ export default function RecoverMoneyFromOnlineShoppingScamIndiaClient() {
                     </li>
                     <li>
                       <span className="font-semibold text-slate-800">
-                        Supreme Court of India — Landmark E-Commerce &amp; Consumer Protection Precedents, main.sci.gov.in
+                        Supreme Court of India — Landmark E-Commerce &amp; Consumer Protection Precedents, sci.gov.in
                       </span>
                     </li>
                   </ol>

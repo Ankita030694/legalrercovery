@@ -13,7 +13,7 @@ const PAGE_PATH = "/agriculture-kcc-kisan-credit-card-non-wilful-npa-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Recovering High-Value Agriculture & KCC NPAs Legally: Navigating SARFAESI Section 31(i), State RRCs & Lok Adalats";
+  "Recovering Agriculture & KCC NPAs: SARFAESI, RRCs & Lok Adalats";
 
 const META_TITLE =
   "Agriculture & KCC NPA Recovery: s.31(i), RRC & Lok Adalat";

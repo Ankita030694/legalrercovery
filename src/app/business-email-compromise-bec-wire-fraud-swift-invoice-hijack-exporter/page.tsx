@@ -28,16 +28,16 @@ export const revalidate = 86400;
 
 // Canonical and Meta details precisely matching PDF / 300url.txt spec with strict 60/155 char SEO budget
 export const metadata: Metadata = {
-  title: "Foreign Buyer Paid a Spoofed 'Changed Bank Account' Email (BEC)? Law",
+  title: "Buyer Paid a Spoofed 'Changed Bank Account' Email (BEC)?",
   description:
-    "Hackers spoofed an IBAN and your overseas buyer wired export funds to a hacker? Learn legal liability, SWIFT recall protocol, and cross-border recovery steps.",
+    "Hackers spoofed an IBAN and your overseas buyer paid the wrong account? Learn liability, SWIFT recall protocol & cross-border recovery.",
   alternates: {
     canonical: `${SITE_URL}/business-email-compromise-bec-wire-fraud-swift-invoice-hijack-exporter`,
   },
   openGraph: {
-    title: "Foreign Buyer Paid a Spoofed 'Changed Bank Account' Email (BEC)? Law",
+    title: "Buyer Paid a Spoofed 'Changed Bank Account' Email (BEC)?",
     description:
-      "Hackers spoofed an IBAN and your overseas buyer wired export funds to a hacker? Learn legal liability, SWIFT recall protocol, and cross-border recovery steps.",
+      "Hackers spoofed an IBAN and your overseas buyer paid the wrong account? Learn liability, SWIFT recall protocol & cross-border recovery.",
     url: `${SITE_URL}/business-email-compromise-bec-wire-fraud-swift-invoice-hijack-exporter`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -53,9 +53,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Foreign Buyer Paid a Spoofed 'Changed Bank Account' Email (BEC)? Law",
+    title: "Buyer Paid a Spoofed 'Changed Bank Account' Email (BEC)?",
     description:
-      "Hackers spoofed an IBAN and your overseas buyer wired export funds to a hacker? Learn legal liability, SWIFT recall protocol, and cross-border recovery steps.",
+      "Hackers spoofed an IBAN and your overseas buyer paid the wrong account? Learn liability, SWIFT recall protocol & cross-border recovery.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -152,7 +152,7 @@ export default function BusinessEmailCompromisePage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Business Email Compromise (BEC) in Export-Import: Foreign Buyer Wired USD 150,000 to a Hacker's 'Updated IBAN'—Is the Buyer Still Liable to Pay You?",
+      "BEC in Export-Import: Is the Buyer Still Liable After Paying a Hacker?",
     description:
       "Comprehensive legal guide for Indian exporters when an overseas buyer wires funds to a spoofed IBAN. Commercial liability allocation, SWIFT GPI recall protocols, EDPMS regularisation, and legal demand strategies.",
     image: `${SITE_URL}/blog_money_recovery.png`,
@@ -278,7 +278,7 @@ export default function BusinessEmailCompromisePage() {
 
           {/* Exact H1 (148 chars) verbatim */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Business Email Compromise (BEC) in Export-Import: Foreign Buyer Wired USD 150,000 to a Hacker's 'Updated IBAN'—Is the Buyer Still Liable to Pay You?
+            BEC in Export-Import: Is the Buyer Still Liable After Paying a Hacker?
           </h1>
 
           {/* Executive Statutory Summary Box (40–60 words below H1) */}

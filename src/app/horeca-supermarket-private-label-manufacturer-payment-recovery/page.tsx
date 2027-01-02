@@ -11,19 +11,19 @@ export const revalidate = 86400;
 
 const CANONICAL_URL = `${SITE_URL}/horeca-supermarket-private-label-manufacturer-payment-recovery`;
 const PAGE_H1 =
-  "D2C Brand Stopped Paying Your Third-Party Cosmetics, Personal Care or Food Manufacturing Plant? Custom Batch & Packaging Recovery";
+  "D2C Brand Stopped Paying Your Contract Manufacturing Plant?";
 
 export const metadata: Metadata = {
   title: "Private-Label Cosmetics & FMCG Manufacturer Debt Recovery",
   description:
-    "Manufactured custom serum bottles or snack pouches for a D2C brand that stopped paying? Recover dues via MSMED Act s.15-18 & Sale of Goods Act s.55 fast.",
+    "Made custom serum bottles or snack pouches for a D2C brand that stopped paying? Recover dues via MSMED Act s.15-18 & SGA s.55.",
   alternates: {
     canonical: CANONICAL_URL,
   },
   openGraph: {
     title: "Private-Label Cosmetics & FMCG Manufacturer Debt Recovery",
     description:
-      "Manufactured custom serum bottles or snack pouches for a D2C brand that stopped paying? Recover dues via MSMED Act s.15-18 & Sale of Goods Act s.55 fast.",
+      "Made custom serum bottles or snack pouches for a D2C brand that stopped paying? Recover dues via MSMED Act s.15-18 & SGA s.55.",
     url: CANONICAL_URL,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Private-Label Cosmetics & FMCG Manufacturer Debt Recovery",
     description:
-      "Manufactured custom serum bottles or snack pouches for a D2C brand that stopped paying? Recover dues via MSMED Act s.15-18 & Sale of Goods Act s.55 fast.",
+      "Made custom serum bottles or snack pouches for a D2C brand that stopped paying? Recover dues via MSMED Act s.15-18 & SGA s.55.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],

@@ -59,7 +59,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — DAV Public School v. Senior Manager, Indian Bank, (2019) 20 SCC 31 (Bank Liability for Unauthorised Net-Banking Fund Transfers & Deficiency in Service)",
-    url: "https://main.sci.gov.in/supremecourt/2011/31594/31594_2011_3_1501_19129_Judgement_18-Dec-2019.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "High Court of Kerala — Tony Enterprises v. Reserve Bank of India & Ors., 2019 SCC OnLine Ker 5359 (WP(C) No. 28823 of 2017 — Strict Bank Liability for SIM-Swap & Digital Security Breaches)",

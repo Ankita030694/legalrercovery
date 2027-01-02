@@ -13,7 +13,7 @@ const CANONICAL_URL = `${SITE_URL}/hi/factory-msme-b2b-udhar-bill-recovery-legal
 const ENGLISH_EQUIVALENT_URL = `${SITE_URL}/msme-delayed-payment-recovery-samadhan-vs-legal-notice`;
 
 export const metadata: Metadata = {
-  title: "फैक्ट्री और व्यापार का रुका हुआ पेमेंट कैसे वसूलें? (B2B Legal Notice)",
+  title: "फैक्ट्री और व्यापार का रुका पेमेंट कैसे वसूलें? (B2B नोटिस)",
   description:
     "पार्टी माल लेकर GST बिल का पेमेंट लटका रही है? जानिए ई-वे बिल, MSME समाधान, सेक्शन 43B(h) और ₹999 एडवोकेट लीगल नोटिस से बिना कोर्ट गए तेज़ रिकवरी का तरीका।",
   alternates: {
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "फैक्ट्री और व्यापार का रुका हुआ पेमेंट कैसे वसूलें? (B2B Legal Notice)",
+    title: "फैक्ट्री और व्यापार का रुका पेमेंट कैसे वसूलें? (B2B नोटिस)",
     description:
       "पार्टी माल लेकर GST बिल का पेमेंट लटका रही है? जानिए ई-वे बिल, MSME समाधान, सेक्शन 43B(h) और ₹999 एडवोकेट लीगल नोटिस से बिना कोर्ट गए तेज़ रिकवरी का तरीका।",
     url: CANONICAL_URL,
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "फैक्ट्री और व्यापार का रुका हुआ पेमेंट कैसे वसूलें? (B2B Legal Notice)",
+    title: "फैक्ट्री और व्यापार का रुका पेमेंट कैसे वसूलें? (B2B नोटिस)",
     description:
       "पार्टी माल लेकर GST बिल का पेमेंट लटका रही है? जानिए ई-वे बिल, MSME समाधान, सेक्शन 43B(h) और ₹999 एडवोकेट लीगल नोटिस से बिना कोर्ट गए तेज़ रिकवरी का तरीका।",
     site: "@legalrecoveryin",
@@ -83,11 +83,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Silpi Industries v. Kerala State Road Transport Corporation (2021 SCC OnLine SC 439) — Date-of-Contract MSME Nexus",
-    url: "https://main.sci.gov.in/judgment/judis/47990.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Gujarat State Civil Supplies Corp. Ltd. v. Mahakali Foods Pvt. Ltd. (2023) 6 SCC 401 — Overriding Effect of MSMED Act",
-    url: "https://main.sci.gov.in/judgment/judis/49982.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 
@@ -181,7 +181,7 @@ export default function FactoryMsmeRecoveryPage() {
   const ARTICLE_SCHEMA = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "फैक्ट्री, कारखाने और B2B व्यापार का फंसा हुआ पेमेंट (GST बिल) कानूनन कैसे वसूलें? MSME 45-दिन नियम और वकील नोटिस गाइड",
+    headline: "फैक्ट्री और B2B व्यापार का फंसा पेमेंट (GST बिल) कानूनन कैसे वसूलें?",
     description:
       "पार्टी माल लेकर GST बिल का पेमेंट लटका रही है? जानिए ई-वे बिल, MSME समाधान, सेक्शन 43B(h) और ₹999 एडवोकेट लीगल नोटिस से बिना कोर्ट गए तेज़ रिकवरी का तरीका।",
     image: `${SITE_URL}/blog_money_recovery.png`,
@@ -284,7 +284,7 @@ export default function FactoryMsmeRecoveryPage() {
 
           {/* Exact Verbatim H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            फैक्ट्री, कारखाने और B2B व्यापार का फंसा हुआ पेमेंट (GST बिल) कानूनन कैसे वसूलें? MSME 45-दिन नियम और वकील नोटिस गाइड
+            फैक्ट्री और B2B व्यापार का फंसा पेमेंट (GST बिल) कानूनन कैसे वसूलें?
           </h1>
 
           {/* Executive Statutory Summary Box with Parent Hub Link in first 250 words */}

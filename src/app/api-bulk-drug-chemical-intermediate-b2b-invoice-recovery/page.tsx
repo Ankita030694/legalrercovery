@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/api-bulk-drug-chemical-intermediate-b2b-invoice-recovery";
 const EXACT_H1 =
-  "High-Ticket B2B Debt Recovery for API, Bulk Drug & Pharma Excipient Manufacturers: Defeating Late Pharmacopoeia Rejection Claims";
+  "Debt Recovery for API, Bulk Drug & Excipient Manufacturers";
 const META_TITLE = "API, Bulk Drug & Excipient Manufacturer Debt Recovery";
 const META_DESCRIPTION =
   "API & intermediate invoices run ₹25L–₹5Cr+. Defeat late QC rejection pretexts using retention-sample protocols, Order 37 suits & IBC Section 8 notices.";

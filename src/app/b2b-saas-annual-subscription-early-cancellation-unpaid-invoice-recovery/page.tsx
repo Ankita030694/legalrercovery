@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/b2b-saas-annual-subscription-early-cancellation-unpaid-invoice-recovery";
 const EXACT_H1 =
-  "Enforcing Non-Cancellable Annual & Multi-Year B2B SaaS Order Forms When Enterprise Customers Default Mid-Term";
+  "Enforcing Non-Cancellable B2B SaaS Order Forms on Mid-Term Default";
 const META_TITLE = "B2B SaaS Annual Contract Breach & Subscription Recovery";
 const META_DESCRIPTION =
-  "Client signed an annual SaaS order form with quarterly billing and stopped paying? Enforce full ACV under Contract Act s.73/74 with DPDP-safe account freeze.";
+  "Client signed an annual SaaS order form and stopped paying? Enforce full ACV under Contract Act s.73/74 with a DPDP-safe freeze.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

@@ -11,11 +11,11 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/commercial-property-section-106-termination-mesne-profits-suit-guide";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "Section 106 TPA Commercial Lease Termination & Mesne Profits";
+const PAGE_TITLE = "Section 106 TPA Lease Termination & Mesne Profits Guide";
 const PAGE_DESCRIPTION =
-  "Post-Vidya Drolia (SC), non-Rent-Control commercial leases ARE arbitrable! Enforce 15-day Section 106 termination, penal mesne profits & Commercial Court.";
+  "Post-Vidya Drolia (SC), non-Rent-Control commercial leases are arbitrable. Enforce 15-day Section 106 termination and penal mesne profits.";
 const H1_TEXT =
-  "Terminating Defaulting Commercial Leases Under Section 106 TPA: Enforcing Penal Holdover Mesne Profits & Fast-Track Arbitration (*Vidya Drolia*)";
+  "Section 106 TPA: Ending Commercial Leases & Claiming Mesne Profits";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

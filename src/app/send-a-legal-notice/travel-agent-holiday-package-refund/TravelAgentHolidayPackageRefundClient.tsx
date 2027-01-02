@@ -433,9 +433,9 @@ export default function TravelAgentHolidayPackageRefundClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     An aggrieved traveler or consumer can serve an advocate-drafted statutory legal notice to a travel agent or tour operator under <strong className="text-slate-900 font-semibold">Section 2(11) and Section 2(47) of the Consumer Protection Act, 2019</strong>, demanding full refund of advance package payments, unrendered hotel stays, and cancelled excursion fees within 15 days. If a travel agency unilaterally alters the agreed itinerary, downgrades accommodation standards, or withholds refunds after trip cancellations due to unforeseen events, the tour operator commits an actionable deficiency of service and unfair trade practice under <strong className="text-slate-900 font-semibold">Section 73 and Section 56 of the Indian Contract Act, 1872</strong>. Serving a formal legal notice establishes crucial pre-litigation proof before filing a digital complaint on the <strong className="text-slate-900 font-semibold">E-Daakhil portal</strong> or initiating recovery proceedings before the District Consumer Disputes Redressal Commission for principal refund, 12% to 18% annual interest, and substantial compensation for mental agony.
                   </p>
@@ -511,7 +511,7 @@ export default function TravelAgentHolidayPackageRefundClient() {
                     <p className="text-sm md:text-base leading-relaxed">
                       Furthermore, the Supreme Court of India in the landmark ruling{' '}
                       <a
-                        href="https://main.sci.gov.in/judgment/judis/47101.pdf"
+                        href="https://www.sci.gov.in/judgements-judgement-date/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-purple-600 hover:text-purple-800 hover:underline"
@@ -913,7 +913,7 @@ export default function TravelAgentHolidayPackageRefundClient() {
                     </li>
                     <li>
                       <span className="font-semibold text-slate-800">
-                        Supreme Court of India — Pravasi Legal Cell &amp; Ors. v. Union of India (2020) Airline &amp; Package Refund Directives (main.sci.gov.in)
+                        Supreme Court of India — Pravasi Legal Cell &amp; Ors. v. Union of India (2020) Airline &amp; Package Refund Directives (sci.gov.in)
                       </span>
                     </li>
                     <li>

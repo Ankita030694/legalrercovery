@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/pcd-pharma-franchise-monopoly-distributor-default-recovery";
 const EXACT_H1 =
-  "PCD Pharma Franchise Recovery Playbook: Recovering District Distributor Credit Ledgers & Revoking Territory Monopoly";
+  "PCD Pharma Franchise Recovery: Distributor Ledgers & Territory";
 const META_TITLE = "PCD Pharma Franchise Default & Monopoly Revocation Notice";
 const META_DESCRIPTION =
   "For Chandigarh, Panchkula, Ambala & Gujarat PCD pharma companies: revoke district monopoly rights cleanly and recover overdue stock & security cheques.";

@@ -4,6 +4,16 @@ import BlogListingClient, { BlogPost } from "./BlogListingClient";
 
 export const revalidate = 300;
 
+// Posts whose address now redirects to a guide (see next.config.ts). Listing them would send
+// visitors and crawlers through a redirect, so they are left out of the blog index.
+const REDIRECTED_SLUGS = new Set([
+  "recover-money-from-transaction-mistake",
+  "money-recovery-blinkit-wrongful-delivery",
+  "money-recovery-zepto-wrongful-delivery",
+  "money-recovery-instamart-wrongful-product-delivery",
+  "understanding-charges-for-legal-notice",
+]);
+
 function inferCategory(blog: any): string {
   const text = `${blog.title || ""} ${blog.subtitle || blog.subtitleKeywords || ""} ${blog.metaDescription || ""}`.toLowerCase();
   if (
@@ -92,7 +102,7 @@ async function getPublishedBlogs(): Promise<BlogPost[]> {
       .toArray();
 
     const mapped = docs
-      .filter((item: any) => item.slug)
+      .filter((item: any) => item.slug && !REDIRECTED_SLUGS.has(String(item.slug).toLowerCase()))
       .map((item: any) => {
         const rawContent = item.description || item.content || "";
         const cleanExcerpt =

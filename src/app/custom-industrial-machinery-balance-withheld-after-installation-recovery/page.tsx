@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/custom-industrial-machinery-balance-withheld-after-installation-recovery";
 const EXACT_H1 =
-  "Enforcing Sale of Goods Act Section 42 When a Factory Runs Your Machinery Commercially While Withholding the Final 10–20% Balance";
+  "Buyer Runs Your Machinery but Withholds the Balance? Section 42";
 const META_TITLE = "Buyer Running Machine in Production Without Paying Balance?";
 const META_DESCRIPTION =
-  "Under Sale of Goods Act Section 42, running delivered machinery for commercial production constitutes deemed acceptance, defeating belated defect excuses.";
+  "Under Sale of Goods Act Section 42, running delivered machinery for production is deemed acceptance, defeating late defect excuses.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_URL = "/private-university-medical-engineering-college-semester-fee-recovery";
 const FULL_URL = `${SITE_URL}${PAGE_URL}`;
 const EXACT_H1 =
-  "UGC-Compliant Tuition & Hostel Fee Recovery for Private Universities & Professional Colleges";
+  "UGC-Compliant Tuition & Hostel Fee Recovery for Private Colleges";
 
 export const metadata: Metadata = {
   title: "Private University & College Unpaid Semester Fee Recovery",

@@ -11,9 +11,9 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/law/section-25-payment-and-settlement-systems-act-nach-bounce";
 const PAGE_H1 =
-  "Section 25 of the Payment & Settlement Systems Act, 2007: The Complete Lender Playbook for e-NACH, ECS & UPI AutoPay Dishonour";
+  "Section 25 PSS Act: Lender Playbook for e-NACH & AutoPay Bounce";
 const META_TITLE =
-  "Section 25 PSS Act (e-NACH & AutoPay Bounce): Lender Guide";
+  "Section 25 PSS Act: e-NACH Bounce Guide for Lenders";
 const META_DESCRIPTION =
   "90% of digital loans use e-NACH/UPI AutoPay, not cheques. Master Section 25 PSS Act timelines (30+15+30 days), NPCI return codes & jurisdiction.";
 

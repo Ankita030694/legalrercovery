@@ -338,7 +338,7 @@ export default function LegalSolutionsBanksPersonalLoansPage() {
                   id="heading-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Unsecured Retail Dilemma: Why SARFAESI Fails and Fast Civil Decrees Win
+                  The Unsecured Retail Dilemma: SARFAESI Fails, Civil Decrees Win
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Retail personal loan portfolios and digital unsecured credit lines represent the fastest-growing yet most legally vulnerable segment of Indian banking. When a secured corporate or home loan defaults, scheduled commercial banks readily invoke Section 13 of the SARFAESI Act, 2002 to seize real estate or hypothecated plant machinery without stepping into a civil court. However, personal loans are fundamentally non-collateralized.

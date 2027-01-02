@@ -27,7 +27,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/banquet-hall-destination-wedding-post-event-balance-cheque-bounce";
 const H1_TITLE =
-  "Wedding Over, Guests Gone—and the Host Issued 'Stop Payment' on the ₹12 Lakh Extra-Pax & Bar Balance Cheque! Venue Recovery Playbook";
+  "Host Stopped Payment on the Wedding Balance Cheque? Venue Playbook";
 const META_TITLE = "Wedding Host Stopped Payment on Banquet / Resort Bill? Fix";
 const META_DESCRIPTION =
   "Wedding host blocked your banquet or resort balance cheque? Recover extra-pax & bar dues under NI Act s.138, s.143A & Contract Act s.74 fast.";

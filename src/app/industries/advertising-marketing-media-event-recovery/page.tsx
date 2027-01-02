@@ -13,9 +13,9 @@ const PAGE_URL = "/industries/advertising-marketing-media-event-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Advertising, Digital Marketing, PR, Media & Event Recovery";
 const PAGE_DESCRIPTION =
-  "Recover unpaid SEO/performance retainers, upfront Meta/Google/TV/OOH media outlays, post-event balances & film shoots via Contract + Copyright Takedown law.";
+  "Recover unpaid SEO/performance retainers, upfront media outlays, post-event balances & film shoot dues via Contract + Copyright law.";
 const H1_TEXT =
-  "Retainer, Media-Spend & Production Balance Recovery for Agencies, PR Firms, Film Houses & Event Organizers";
+  "Balance Recovery for Agencies, PR Firms, Film Houses & Organizers";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

@@ -451,9 +451,9 @@ export default function LeaveEncashmentNotPaidByEmployerClient() {
                   id="quick-answer"
                   className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl"
                 >
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     An employee, executive, or workman in India can serve an advocate-drafted
                     statutory legal notice to an employer for unpaid leave encashment under{' '}

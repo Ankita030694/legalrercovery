@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Credit & Forward-Booking Recovery for Solar Module Makers & Inverter Distributors: Serial-Number Warranty Hold & PDC Enforcement";
+  "Credit Recovery for Solar Module Makers & Inverter Distributors";
 
 // Tightened from 64ch PDF draft to 52ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "Solar Module, Inverter & BOS Credit Default Recovery";

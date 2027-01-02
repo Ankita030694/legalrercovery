@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/rera-section-19-builder-recovery-from-defaulting-homebuyer-allottee";
 const EXACT_H1 =
-  "Promoter Rights Under RERA Section 19(6), 19(7) & 11(5): Recovering Construction-Linked Demand Defaults & Executing Valid Unit Cancellations";
+  "Promoter Rights Under RERA: Demand Defaults & Unit Cancellations";
 const META_TITLE = "RERA Section 19(6)–(7): How Builders Recover Allottee Dues";
 const META_DESCRIPTION =
-  "Allottee defaulting on construction slabs? Enforce SBI MCLR + 2% interest, file Promoter RERA recovery complaints, or execute lawful Section 11(5) flat cancellations.";
+  "Allottee defaulting on construction slabs? Enforce MCLR + 2% interest, file RERA recovery complaints, or cancel under Section 11(5).";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {
@@ -435,7 +435,7 @@ export default function ReraSection19BuilderRecoveryPage() {
               >
                 <div className="border-b border-slate-200 pb-3">
                   <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight">
-                    Statutory Framework: RERA Section 19(6), 19(7) &amp; 19(10) Allottee Duties
+                    Statutory Framework: RERA Section 19(6), 19(7) &amp; 19(10) Duties
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
                     The Forgotten Provisions: How Parliament Imposed Strict Reciprocal Obligations on Homebuyers

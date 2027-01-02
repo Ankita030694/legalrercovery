@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/hospital-long-stay-patient-abandonment-unpaid-bill-legal-protocol";
 const EXACT_H1 =
-  "Medico-Legal & Financial Recovery Protocol When Relatives Abandon a Long-Stay ICU, Neuro or Elderly Patient Without Paying Bills";
+  "Relatives Abandoned a Long-Stay Patient Without Paying? Protocol";
 const META_TITLE = "Abandoned Patient & Unpaid ICU Bill: Hospital Legal Protocol";
 const META_DESCRIPTION =
   "Bed blocked for months with kin untraceable? Police/DM intimation, safe Govt hospital transfer & civil recovery under Contract & Senior Citizens Acts.";

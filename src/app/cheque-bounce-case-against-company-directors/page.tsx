@@ -59,19 +59,19 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Aneeta Hada v. Godfather Travels & Tours Pvt. Ltd. (2012) 5 SCC 661 — Supreme Court 3-Judge Bench on Company Arraignment Mandate",
-    url: "https://main.sci.gov.in/judgment/judis/39294.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "SMS Pharmaceuticals Ltd. v. Neeta Bhalla & Anr. (2005) 8 SCC 89 — Supreme Court 3-Judge Bench on Specific Averments Against Directors",
-    url: "https://main.sci.gov.in/judgment/judis/27187.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "S.P. Mani & Mohan Dairy v. Snehalatha Elangovan (2023) SCC OnLine SC 1238 — Supreme Court on Quashing Threshold for Accused Directors",
-    url: "https://main.sci.gov.in/supremecourt/2022/28807/28807_2022_10_1502_44754_Judgement_16-May-2023.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Sunita Palita & Ors. v. Panchami Stone Quarry (2022) 10 SCC 152 — Supreme Court Protection for Non-Executive Independent Directors",
-    url: "https://main.sci.gov.in/supremecourt/2022/19448/19448_2022_13_1502_37350_Judgement_01-Aug-2022.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Admissibility of MCA Records & Digital Notices)",

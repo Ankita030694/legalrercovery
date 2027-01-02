@@ -15,7 +15,7 @@ const PAGE_TITLE = "Recovering Truck Halting, Detention & Demurrage Dues";
 const PAGE_DESCRIPTION =
   "Shippers clear freight while cutting ₹2,500–₹6,000/day truck halting and container demurrage dues. Prove gate arrival via GPS and E-Way logs to recover.";
 const H1_TEXT =
-  "Consignee Detained Your Trailers at Factory Gate for 10 Days and Refuses Halting Charges? GPS/FASTag Proof & Recovery Playbook";
+  "Consignee Detained Your Trailers and Refuses Halting Charges?";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

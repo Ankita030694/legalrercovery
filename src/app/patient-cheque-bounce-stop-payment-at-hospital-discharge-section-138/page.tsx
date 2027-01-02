@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/patient-cheque-bounce-stop-payment-at-hospital-discharge-section-138";
 const EXACT_H1 =
-  "Prosecuting Dishonoured & 'Stop-Payment' Cheques Issued at Hospital Discharge: Third-Party Relative Cheques & Coercion Defenses";
+  "Prosecuting Dishonoured Cheques Issued at Hospital Discharge";
 const META_TITLE = "Patient Cheque Bounce at Hospital Discharge | Section 138";
 const META_DESCRIPTION =
   "Relative gave a cheque at hospital discharge and stopped payment? SC (ICDS v. Beena Shabeer) holds third-party cheques 100% liable under NI Act s.138.";
@@ -142,15 +142,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India: ICDS Ltd. v. Beena Shabeer & Anr. (2002) 6 SCC 426 (Third-Party Cheque Liability)",
-    url: "https://main.sci.gov.in/judgment",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India: Goaplast (P) Ltd. v. Chico Ursula D'Souza (2003) 3 SCC 232 (Stop Payment Doctrine)",
-    url: "https://main.sci.gov.in/judgment",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India: Bir Singh v. Mukesh Kumar (2019) 4 SCC 197 (Section 139 Presumption of Consideration)",
-    url: "https://main.sci.gov.in/judgment",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Code of Civil Procedure, 1908 (Order XXXVII — Summary Procedure on Bills & Cheques)",

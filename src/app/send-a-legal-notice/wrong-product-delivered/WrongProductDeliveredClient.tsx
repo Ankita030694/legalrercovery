@@ -308,7 +308,7 @@ export default function WrongProductDeliveredClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Consumers can send a legal notice for a wrong product delivered under the Consumer Protection Act, 2019, by demanding an immediate refund or replacement from the seller and the e-commerce platform. A legally drafted notice provides a 15-day ultimatum to the retail entity to rectify the deficiency in service. Failure to comply with the legal notice allows the consumer to file a formal complaint in the District Consumer Disputes Redressal Commission seeking the principal amount, compensation for mental agony, and legal costs.
                   </p>

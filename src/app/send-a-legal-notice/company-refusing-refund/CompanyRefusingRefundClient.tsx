@@ -308,7 +308,7 @@ export default function CompanyRefusingRefundClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Consumers have a statutory right to send a legal notice to any company refusing a refund for deficient services or defective products under the Consumer Protection Act, 2019. This formal notice acts as a binding legal ultimatum, granting the defaulting corporate entity exactly 15 days to process the withheld money before litigation begins. If the company ignores the legal notice, the consumer can proceed to file a complaint with the consumer commission seeking the principal amount, accrued interest, and punitive damages.
                   </p>

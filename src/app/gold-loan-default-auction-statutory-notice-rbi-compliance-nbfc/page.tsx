@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_PATH = "/gold-loan-default-auction-statutory-notice-rbi-compliance-nbfc";
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 const EXACT_H1 =
-  "RBI-Compliant Gold Loan Default & Public Auction Protocol for NBFCs: LTV Breach, Vernacular Notices & Deficit Recovery";
+  "RBI-Compliant Gold Loan Default & Public Auction Protocol for NBFCs";
 const META_TITLE = "Gold Loan Auction Notice & RBI Compliance for NBFCs";
 const META_DESCRIPTION =
   "Avoid RBI penalties & gold restoration orders. Contract Act s.176 pre-auction notice timelines, local taluka rules, 75% LTV & deficit recovery for NBFCs.";

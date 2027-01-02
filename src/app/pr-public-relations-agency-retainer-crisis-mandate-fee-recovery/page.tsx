@@ -10,14 +10,14 @@ import PRScenarioTabs from "./PRScenarioTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "PR & Communications Agency Unpaid Retainer & Crisis Fee Recovery",
+  title: "PR Agency Unpaid Retainer & Crisis Fee Recovery",
   description:
     "Ethical PR agencies cannot guarantee editorial placement in ET/Mint. Enforce earned media disclaimers, MSMED 45-day statutory payment, & notice fees.",
   alternates: {
     canonical: `${SITE_URL}/pr-public-relations-agency-retainer-crisis-mandate-fee-recovery`,
   },
   openGraph: {
-    title: "PR & Communications Agency Unpaid Retainer & Crisis Fee Recovery",
+    title: "PR Agency Unpaid Retainer & Crisis Fee Recovery",
     description:
       "Ethical PR agencies cannot guarantee editorial placement in ET/Mint. Enforce earned media disclaimers, MSMED 45-day statutory payment, & notice fees.",
     url: `${SITE_URL}/pr-public-relations-agency-retainer-crisis-mandate-fee-recovery`,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "PR & Communications Agency Unpaid Retainer & Crisis Fee Recovery",
+    title: "PR Agency Unpaid Retainer & Crisis Fee Recovery",
     description:
       "Ethical PR agencies cannot guarantee editorial placement in ET/Mint. Enforce earned media disclaimers, MSMED 45-day statutory payment, & notice fees.",
     site: "@legalrecoveryin",
@@ -147,7 +147,7 @@ export default function PRPublicRelationsRetainerCrisisRecoveryPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Startup Got Its Funding Press Coverage—and Stopped Paying Your PR Retainer? Enforcing Earned-Media Disclaimers & Notice-Period Fees",
+      "Startup Got Press Coverage and Stopped Paying Your PR Retainer?",
     description:
       "Ethical PR agencies cannot guarantee editorial placement in ET/Mint. Enforce earned media disclaimers, MSMED 45-day statutory payment, & notice fees.",
     url: pageUrl,
@@ -281,7 +281,7 @@ export default function PRPublicRelationsRetainerCrisisRecoveryPage() {
 
           {/* Single Page H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Startup Got Its Funding Press Coverage—and Stopped Paying Your PR Retainer? Enforcing Earned-Media Disclaimers & Notice-Period Fees
+            Startup Got Press Coverage and Stopped Paying Your PR Retainer?
           </h1>
 
           {/* Executive Statutory Summary Box (40–60 words under H1 with inline parent link) */}
@@ -392,7 +392,7 @@ export default function PRPublicRelationsRetainerCrisisRecoveryPage() {
               </div>
 
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight">
-                The Post-Funding PR Trap: How High-Growth Startups Exploit Boutique Communications Agencies
+                The Post-Funding PR Trap: How Startups Exploit Boutique PR Agencies
               </h2>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
@@ -429,7 +429,7 @@ export default function PRPublicRelationsRetainerCrisisRecoveryPage() {
               </div>
 
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight">
-                The Legal Boundary: Why Indian Law Strictly Separates Earned Media Advisory from Paid Advertising
+                Why Indian Law Separates Earned Media Advisory from Paid Advertising
               </h2>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed">

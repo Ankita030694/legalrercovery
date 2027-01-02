@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/executive-search-cxo-retainer-milestone-success-fee-recovery";
 const EXACT_H1 =
-  "Enforcing 1/3–1/3–1/3 Retained CXO Search Mandates: Recovering Shortlist Tranches, Cancelled-Search Kill Fees & Understated ESOP/CTC Fees";
+  "Enforcing Retained CXO Search Mandates: Tranches & Kill Fees";
 const META_TITLE = "Retained CXO Search Shortlist & Closure Fee Recovery";
 const META_DESCRIPTION =
-  "Delivered a CXO market map and shortlist, but the client froze hiring or hid sign-on bonuses to evade fees? Recover unpaid retained search milestones under CPC.";
+  "Delivered a CXO shortlist, but the client froze hiring or hid sign-on bonuses to evade fees? Recover unpaid retained search milestones.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {
@@ -434,7 +434,7 @@ export default function ExecutiveSearchRecoveryPage() {
                   02
                 </span>
                 <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
-                  The 1/3–1/3–1/3 Retained Milestone Architecture &amp; Legal Crystallization
+                  The 1/3–1/3–1/3 Retained Milestone Structure &amp; Crystallization
                 </h2>
               </div>
               <div className="prose prose-slate max-w-none text-xs sm:text-sm md:text-base leading-relaxed text-slate-700 space-y-4">

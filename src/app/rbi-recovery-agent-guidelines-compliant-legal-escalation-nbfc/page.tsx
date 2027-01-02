@@ -15,7 +15,7 @@ const PAGE_TITLE = "RBI Recovery Guidelines (2026): Audit-Safe NBFC Notices";
 const PAGE_DESCRIPTION =
   "RBI fines hit NBFCs for rogue agent calls. Shift 30–90 DPD collections from risky field/voice tactics to 100% RBI-compliant advocate legal notices.";
 const H1_TEXT =
-  "RBI Recovery Agent Directions & Digital Lending Compliance: Replacing Telecalling Liability with Audit-Safe Legal Notices";
+  "RBI Recovery Agent Directions: Audit-Safe Legal Notices for Lenders";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

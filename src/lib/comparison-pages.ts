@@ -90,7 +90,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     slug: "legalrecovery-vs-vakilsearch-legal-notice",
     metaTitle: "LegalRecovery vs Vakilsearch: Legal Notice Price Compared",
     metaDescription:
-      "LegalRecovery vs Vakilsearch for a legal notice: ₹999 for 3 notices against ₹1,499 to ₹2,499 for one. Compare price, delivery, refund promise and follow-up.",
+      "LegalRecovery vs Vakilsearch for a legal notice: ₹999 for 3 notices against ₹1,499 to ₹2,499 for one. Compare price, delivery, refunds and follow-up.",
     keywords: [
       "legalrecovery vs vakilsearch",
       "vakilsearch legal notice",
@@ -272,7 +272,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     slug: "legalrecovery-vs-lawrato-legal-notice",
     metaTitle: "LegalRecovery vs LawRato: Legal Notice Fees Compared",
     metaDescription:
-      "LegalRecovery vs LawRato for a legal notice: a flat ₹999 for 3 notices against a fee set by the advocate. Compare cost, calls, delivery and what comes next.",
+      "LegalRecovery vs LawRato for a legal notice: a flat ₹999 for 3 notices against a fee set by the advocate. Compare cost, calls, delivery and next steps.",
     keywords: [
       "legalrecovery vs lawrato",
       "lawrato legal notice fees",
@@ -454,7 +454,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     slug: "cheap-legal-notice-299-vs-999",
     metaTitle: "₹299 Legal Notice vs ₹999: What Each Price Gets You",
     metaDescription:
-      "A ₹299 legal notice from eDrafter or LegalPanel buys one notice by email or WhatsApp. ₹999 at LegalRecovery buys 3 notices and a police complaint. Compare.",
+      "A ₹299 legal notice from eDrafter or LegalPanel buys one notice by email or WhatsApp. ₹999 at LegalRecovery buys 3 notices and a police complaint.",
     keywords: [
       "₹299 legal notice",
       "cheap legal notice online",

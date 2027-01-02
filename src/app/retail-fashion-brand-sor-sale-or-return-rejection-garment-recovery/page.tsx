@@ -10,16 +10,16 @@ import GarmentSorScenarioTabs from "./GarmentSorScenarioTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Fashion Retailer Dumping Unsold Stock or Forcing SOR Deductions?",
+  title: "Fashion Retailer Forcing SOR Returns or Deductions?",
   description:
-    "Retail chain signed AQL Passed at your factory yet dumps unsold festive stock back as defective? Stop unauthorized SOR returns & recover outright dues under SGA s.24.",
+    "Retail chain passed AQL at your factory yet dumps unsold stock back as defective? Stop unauthorized SOR returns & recover your dues.",
   alternates: {
     canonical: `${SITE_URL}/retail-fashion-brand-sor-sale-or-return-rejection-garment-recovery`,
   },
   openGraph: {
-    title: "Fashion Retailer Dumping Unsold Stock or Forcing SOR Deductions?",
+    title: "Fashion Retailer Forcing SOR Returns or Deductions?",
     description:
-      "Retail chain signed AQL Passed at your factory yet dumps unsold festive stock back as defective? Stop unauthorized SOR returns & recover outright dues under SGA s.24.",
+      "Retail chain passed AQL at your factory yet dumps unsold stock back as defective? Stop unauthorized SOR returns & recover your dues.",
     url: `${SITE_URL}/retail-fashion-brand-sor-sale-or-return-rejection-garment-recovery`,
     type: "article",
     siteName: "LegalRecovery India",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fashion Retailer Dumping Unsold Stock or Forcing SOR Deductions?",
+    title: "Fashion Retailer Forcing SOR Returns or Deductions?",
     description:
       "Stop fashion retail chains from converting outright purchase orders into SOR consignment returns. Enforce Sale of Goods Act Section 24 and MSMED Act 45-day payment rules.",
     creator: "@legalrecoveryin",
@@ -77,7 +77,7 @@ export default function GarmentSorRecoveryPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Apparel Vendors vs Large-Format Fashion Retailers: Stopping Unauthorized End-of-Season Returns, Forced Markdowns & Post-QC Rejections",
+      "Apparel Vendors vs Fashion Retailers: Returns, Markdowns & Rejections",
     description:
       "Operational decision tree, statutory remedies under Sale of Goods Act Section 24, MSMED Act 45-day payment mandates, and commercial recovery protocols for apparel and knitwear manufacturers against national retail chains and fashion e-commerce portals.",
     url: pageUrl,
@@ -227,7 +227,7 @@ export default function GarmentSorRecoveryPage() {
 
           {/* Single Page H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Apparel Vendors vs Large-Format Fashion Retailers: Stopping Unauthorized End-of-Season Returns, Forced Markdowns &amp; Post-QC Rejections
+            Apparel Vendors vs Fashion Retailers: Returns, Markdowns &amp; Rejections
           </h1>
 
           {/* Executive Statutory Summary Box */}

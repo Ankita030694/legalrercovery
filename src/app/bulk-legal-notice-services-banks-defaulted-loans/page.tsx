@@ -335,7 +335,7 @@ export default function BulkLegalNoticeServicesBanksDefaultedLoansPage() {
                   id="heading-bank-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Industrial-Scale Legal Notice Infrastructure for Defaulted Bank Portfolios
+                  Legal Notice Infrastructure at Scale for Defaulted Bank Portfolios
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Indian commercial banks, Small Finance Banks (SFBs), and systemically important NBFCs manage retail and SME loan books comprising tens of thousands of delinquent accounts. When borrowers breach Days Past Due (DPD) 30, 60, or 90 thresholds, traditional tele-calling agencies and collection intermediaries quickly encounter structural ceilings. Telephonic follow-ups lack statutory enforceability, leaving lending institutions exposed to mounting aging buckets, severe provisioning penalties under RBI prudential norms, and inevitable slippage into Gross Non-Performing Assets (GNPA).

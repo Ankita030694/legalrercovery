@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/auto-ancillary-oem-arbitrary-debit-note-tooling-cost-recovery";
 const EXACT_H1 =
-  "Recovering Unamortized Die/Tooling Investments & Arbitrary Retrospective Debit Notes for Auto-Ancillary & Component Suppliers";
+  "Recovering Tooling Investments & Debit Notes for Auto-Ancillaries";
 const META_TITLE = "Auto-Ancillary Recovery: OEM Debit Notes & Tooling Dues";
 const META_DESCRIPTION =
   "Invested in custom dies or facing unilateral OEM debit notes? Recover unamortized tooling capital & disputed deductions under MSMED Act & Contract Act.";

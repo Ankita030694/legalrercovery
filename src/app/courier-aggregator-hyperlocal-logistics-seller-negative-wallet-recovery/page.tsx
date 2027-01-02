@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const CANONICAL_URL = `${SITE_URL}/courier-aggregator-hyperlocal-logistics-seller-negative-wallet-recovery`;
 const PAGE_H1 =
-  "Bulk Legal Recovery for E-Commerce Courier & Shipping Aggregators: Negative Seller Wallets, RTO Surges & Volumetric Weight Arrears";
+  "Bulk Legal Recovery for E-Commerce Courier & Shipping Aggregators";
 const META_TITLE = "Courier Aggregator: Negative Seller Wallet & RTO Recovery";
 const META_DESCRIPTION =
   "D2C sellers abandoning courier accounts after RTO & volumetric weight audits push wallets negative? Enforce IT Act s.10A terms & recover in bulk.";

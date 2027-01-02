@@ -14,7 +14,7 @@ export default function WhatsAppChatButton() {
     <a
       href={buildWhatsAppStartUrl()}
       target="_blank"
-      rel="noopener noreferrer"
+      rel="noopener noreferrer nofollow"
       aria-label="Chat with Legal Recovery on WhatsApp"
       onClick={() => {
         trackMetaEvent("Contact", { content_name: "WhatsApp chat button", content_category: pathname });

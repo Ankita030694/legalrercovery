@@ -13,9 +13,9 @@ const PAGE_URL =
   "/commercial-offset-printer-posm-retail-branding-corporate-gifting-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (129 chars) — kept verbatim in BOTH <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Delivered 10,000 Diwali Hampers or 2,000 Retail Store POSM Signboards—and Procurement Froze Your Final Payment? Recovery Playbook";
+  "Delivered Hampers or POSM Signboards and Payment Froze? Playbook";
 
 // 54 chars — tightened from 66ch PDF draft for Screaming Frog 30–60ch limit while preserving primary keyword
 const META_TITLE = "Commercial Printing, POSM & Corporate Gifting Recovery";

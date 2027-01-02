@@ -67,15 +67,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Sulbha Prakash Motegaonkar v. Life Insurance Corporation of India (Civil Appeal No. 8245 of 2015)",
-    url: "https://main.sci.gov.in/judgment/judis/43038.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Life Insurance Corporation of India & Anr. v. Asha Goel & Anr. (2001) 2 SCC 160",
-    url: "https://main.sci.gov.in/judgment/judis/17498.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Manmohan Nanda v. United India Insurance Co. Ltd. (2022) 10 SCC 431",
-    url: "https://main.sci.gov.in/supremecourt/2020/7144/7144_2020_35_1502_32269_Judgement_06-Dec-2021.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

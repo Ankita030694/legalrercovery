@@ -64,7 +64,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Maruti Udyog Ltd. v. Susheel Kumar Gabgotra & Anr. (2006) 4 SCC 644 — Supreme Court on Replacement and Defect Rectification in New Cars",
-    url: "https://main.sci.gov.in/judgment/judis/27608.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Tata Motors Ltd. & Anr. v. Rajesh Tyagi & Anr. (NCDRC RP No. 2632 of 2012) — National Commission on Concealed Transit Damage and Repainted Panels",
@@ -72,7 +72,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Hyundai Motor India Ltd. v. Shailendra Bhatnagar (Civil Appeal No. 3001 of 2022) — Supreme Court on Safety Defects & Vehicle Replacement",
-    url: "https://main.sci.gov.in/supremecourt/2021/3001/3001_2021_14_1501_35154_Judgement_21-Apr-2022.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for Photos, Paint Meter Logs & WhatsApp Disclosures)",

@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/home-healthcare-icu-at-home-eldercare-unpaid-billing-recovery";
 const EXACT_H1 =
-  "Debt & Asset Recovery for Home-Healthcare, Home-ICU, Assisted Living & Nursing Agencies in India";
+  "Debt & Asset Recovery for Home-Healthcare & Nursing Agencies";
 const META_TITLE = "Home Healthcare & ICU Eldercare Unpaid Bill Recovery";
 const META_DESCRIPTION =
   "Recover unpaid 24x7 home-ICU nursing bills, NRI-sponsored eldercare arrears, unreturned bedside medical monitors, and nurse-poaching penalties ethically.";
@@ -418,7 +418,7 @@ export default function HomeHealthcareRecoveryPage() {
                 <span>The Home-Healthcare Financial Crisis</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 leading-tight mb-4">
-                Operational Reality: Why Home-ICU, Eldercare &amp; Nursing Agencies Face 35% Bad-Debt Exposure
+                Why Home-ICU, Eldercare &amp; Nursing Agencies Face 35% Bad Debt
               </h2>
               <div className="prose prose-slate max-w-none text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed space-y-4">
                 <p>
@@ -458,7 +458,7 @@ export default function HomeHealthcareRecoveryPage() {
                 <span>Escalation Protocol</span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 leading-tight mb-4">
-                5-Stage Legal Escalation Protocol for Home Healthcare &amp; Assisted Living Defaults
+                5-Stage Legal Escalation Protocol for Home Healthcare Defaults
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 mb-6 leading-relaxed">
                 A structured, legally vetted decision path for home healthcare finance teams, nursing bureau operators, and palliative center directors to systematically transition from informal bedside reminders to high-impact statutory notices and court asset retrieval.

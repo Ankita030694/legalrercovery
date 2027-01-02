@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/templates/rmc-steel-chemical-building-material-demand-legal-notice";
 const EXACT_H1 =
-  "Ready-to-Use Legal Demand Notice Format for RMC, TMT Steel, Chemical & Polymer Suppliers (With MTC / Weighbridge / E-Way Bill Annexure)";
+  "Legal Demand Notice Format for RMC, Steel & Chemical Suppliers";
 const META_TITLE = "RMC, Steel, Chemical & Building-Material Legal Notice Format";
 const META_DESCRIPTION =
-  "Heavy-supply demand notice format with E-Way, Dharamkanta & MTC Batch annexures, Sale of Goods s.42 acceptance lock, Order 37 CPC & Pre-IBC warning.";
+  "Heavy-supply demand notice format with E-Way, Dharamkanta & MTC annexures, Sale of Goods s.42 lock, Order 37 CPC & Pre-IBC warning.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

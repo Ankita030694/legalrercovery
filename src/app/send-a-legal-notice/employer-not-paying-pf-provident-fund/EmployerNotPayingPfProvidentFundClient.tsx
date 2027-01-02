@@ -323,7 +323,7 @@ export default function EmployerNotPayingPfProvidentFundClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     An employee can issue an advocate-drafted statutory legal notice to an employer for not depositing deducted Provident Fund (PF) contributions with the Employees&apos; Provident Fund Organisation (EPFO). The legal notice establishes an enforceable 15-day pre-litigation deadline demanding immediate remittance of accumulated arrears along with 12% statutory interest under Section 7Q and damages under Section 14B of the EPF &amp; MP Act, 1952. Non-compliance empowers the employee to initiate criminal prosecution for criminal breach of trust under Section 405/406 of the Indian Penal Code (Section 316 BNS) and file statutory recovery proceedings before the Regional Provident Fund Commissioner (RPFC).
                   </p>

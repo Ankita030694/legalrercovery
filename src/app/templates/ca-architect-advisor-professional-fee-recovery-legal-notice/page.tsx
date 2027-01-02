@@ -15,10 +15,10 @@ const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "CA, Architect & Deal-Advisor Fee Recovery Legal Notice Pack";
 // TRIM_FOR_SF_SEO: Tightened from 166ch to 154ch preserving all statutory facts
 const PAGE_DESCRIPTION =
-  "Council-ethics-verified notice templates for CAs, architects & advisors using UDIN logs, Form 26AS 194J TDS admissions, Balance Sheet provisions & COA rules.";
-// PDF Exact H1 (152ch) — kept strictly identical to ARTICLE_SCHEMA.headline
+  "Notice templates for CAs, architects & advisors using UDIN logs, Form 26AS 194J TDS admissions, balance sheet provisions & COA rules.";
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const H1_TEXT =
-  "Professional Practice Legal Template Pack: CA Audit/Tax Arrears Notice (+ Incoming Auditor Letter), Architect IP+Fee Notice & Mandate Tail-Breach Notice";
+  "Professional Fee Recovery Templates for CAs, Architects & Advisors";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository — wire named Bar Council-enrolled corporate & commercial litigation panel advocate reviewer once created.
 

@@ -59,11 +59,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India Benchmark Judgment: Bihari Chowdhary & Anr. v. State of Bihar & Ors., (1984) 2 SCC 627",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India Ruling on Section 80(3) Substantial Compliance: Ghanshyam Dass & Ors. v. Dominion of India, (1984) 3 SCC 46",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Micro, Small and Medium Enterprises Development (MSMED) Act, 2006 — Sections 15–18 & Section 24 (Overriding Effect on Government Tenders)",

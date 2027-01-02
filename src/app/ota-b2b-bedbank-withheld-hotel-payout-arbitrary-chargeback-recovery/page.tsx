@@ -13,9 +13,9 @@ const PAGE_URL = "/ota-b2b-bedbank-withheld-hotel-payout-arbitrary-chargeback-re
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "OTA or B2B Bed-Bank Withholding Hotel Payouts? Legal Guide";
 const PAGE_DESCRIPTION =
-  "Hotels lose 12–20% revenue to unilateral OTA extranet holds, declined VCC cards & defaulting B2B bed-banks. Enforce MSMED Act s.15–18 & recover dues fast.";
+  "Hotels lose 12–20% revenue to OTA extranet holds, declined VCC cards & defaulting bed-banks. Enforce MSMED Act s.15–18 & recover dues.";
 const H1_TEXT =
-  "Hoteliers vs OTAs & B2B Wholesalers: Recovering Frozen Extranet Settlements, Failed VCC Cards & Arbitrary 'Guest Relocation' Penalties";
+  "Hoteliers vs OTAs: Recovering Frozen Settlements & Unfair Penalties";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

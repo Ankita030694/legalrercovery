@@ -14,7 +14,7 @@ export const revalidate = 86400;
 const PAGE_URL = "/reports/indian-exporter-payment-defaults-edpms-trends-report";
 const META_TITLE = "India Export Payment Defaults & EDPMS Report (2026–27)";
 const META_DESCRIPTION =
-  "Study for FIEO, EEPC, APEDA & AEPC exporters mapping buyer default corridors, BEC wire-fraud, CAD/DA risk & RBI EDPMS write-off recovery benchmarks.";
+  "Study for FIEO, EEPC, APEDA & AEPC exporters mapping buyer default corridors, BEC wire fraud, CAD/DA risk & RBI EDPMS write-off benchmarks.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

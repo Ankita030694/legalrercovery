@@ -13,11 +13,11 @@ const PAGE_PATH = "/central-kitchen-commissary-franchise-supply-invoice-default-
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "QSR & Cafe Brands: Recovering Unpaid Central-Kitchen Commissary Invoices & Halting Dangerous Unauthorized Local Sourcing by Defaulting Outlets";
+  "QSR & Cafe Brands: Recovering Unpaid Central-Kitchen Invoices";
 
 const META_TITLE = "QSR Central-Kitchen & Commissary Supply Debt Recovery";
 const META_DESCRIPTION =
-  "Defaulting QSR franchisees cut to Cash-Before-Delivery buy cheap local sauces—risking YOUR FSSAI license. Serve Cure-or-Suspension & PSS s.25 notices.";
+  "Defaulting QSR franchisees cut to cash-before-delivery buy cheap local sauces, risking your FSSAI licence. Serve cure-or-suspension & PSS s.25 notices.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

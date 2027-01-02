@@ -13,7 +13,7 @@ const PAGE_URL = "/horeca-food-service-meat-seafood-dairy-restaurant-chain-recov
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Restaurant, Pub or Cloud-Kitchen Chain Shut Outlets Without Paying Your HoReCa Food/Dairy/Meat Ledger? Fast Recovery Playbook";
+  "Restaurant Chain Shut Without Paying Your HoReCa Supply Ledger?";
 
 // Tightened from 67ch PDF draft to 57ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "HoReCa Food, Dairy & Meat: Restaurant & QSR Debt Recovery";

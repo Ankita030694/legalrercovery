@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const CANONICAL_URL = `${SITE_URL}/hi/building-material-sariya-cement-rmc-udhar-recovery-notice`;
 
 const EXACT_H1 =
-  "बिल्डर या ठेकेदार सरिया, सीमेंट, RMC, टाइल्स या हार्डवेयर का लाखों दबाकर बैठा है? धर्मकांटा पर्ची और ई-वे बिल से कानूनी वसूली गाइड";
+  "बिल्डर या ठेकेदार पर सरिया, सीमेंट, RMC का बकाया? कानूनी वसूली गाइड";
 
 const META_TITLE = "बिल्डर/ठेकेदार से सरिया, सीमेंट व मटेरियल का पैसा वसूलें";
 
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     languages: {
       "hi-IN": CANONICAL_URL,
       "en-IN": `${SITE_URL}/industries/chemicals-steel-rmc-building-materials-recovery`,
-      "x-default": CANONICAL_URL,
+      "x-default": `${SITE_URL}/industries/chemicals-steel-rmc-building-materials-recovery`,
     },
   },
   openGraph: {

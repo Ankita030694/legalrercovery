@@ -13,7 +13,7 @@ const PAGE_PATH = "/templates/ibc-section-8-form-3-form-4-demand-notice-editable
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Statutory IBC Section 8 Operational Creditor Pack: Editable Form 3, Form 4, Default-Computation Sheet & Board Resolution (Rule 5 Compliant)";
+  "IBC Section 8 Demand Notice Pack: Editable Form 3 & Form 4";
 
 const META_TITLE = "IBC Section 8 Form 3 & Form 4 Demand Notice Word Pack";
 const META_DESCRIPTION =
@@ -104,7 +104,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court: Mobilox Innovations Pvt. Ltd. v. Kirusa Software Pvt. Ltd. (2018) 1 SCC 353",
-    url: "https://main.sci.gov.in/supremecourt/2017/25478/25478_2017_Judgement_21-Sep-2017.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Ministry of Corporate Affairs (MCA) — Company Master Data & KMP Verification Portal",

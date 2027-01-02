@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/blank-signed-security-cheque-section-20-138-ni-act-distributor-recovery";
 const EXACT_H1 =
-  "How Companies Legally Fill & Prosecute Blank Signed Dealer Security Cheques: Section 20 NI Act, *Bir Singh* & *Sripati Singh* Protocol";
+  "How Companies Fill & Prosecute Blank Dealer Security Cheques";
 const META_TITLE = "Filling Signed Security Cheques: SC Bir Singh Law";
 const META_DESCRIPTION =
-  "Supreme Court confirms payees can fill crystallized debt on signed blank security cheques under Section 20 NI Act. Follow this 7-day pre-deposit notice SOP.";
+  "Supreme Court confirms payees can fill crystallized debt on signed blank security cheques (s.20 NI Act). Follow this 7-day notice SOP.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

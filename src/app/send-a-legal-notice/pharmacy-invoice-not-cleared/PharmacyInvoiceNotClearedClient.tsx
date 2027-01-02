@@ -308,7 +308,7 @@ export default function PharmacyInvoiceNotClearedClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Pharmaceutical distributors, wholesalers, and manufacturers can issue a formal advocate-drafted legal notice to recover unpaid pharmacy invoices from defaulting retail chemists, pharmacy chains, or hospitals. The legal notice establishes an enforceable 15-day pre-litigation ultimatum demanding the principal invoice amount along with statutory compound interest under the Micro, Small and Medium Enterprises Development (MSMED) Act, 2006 or commercial contractual terms. Non-compliance empowers the supplier to initiate expedited summary recovery proceedings in commercial courts or file an insolvency petition for operational debt.
                   </p>

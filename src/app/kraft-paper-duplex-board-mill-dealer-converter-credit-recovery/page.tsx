@@ -12,9 +12,9 @@ export const revalidate = 86400;
 const PAGE_URL = "/kraft-paper-duplex-board-mill-dealer-converter-credit-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (129 chars) — kept verbatim in BOTH <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Receivable Recovery for Kraft, Duplex & Writing-Paper Mills and Paper Merchants: Defeating Post-Slitting/Printing Reel Complaints";
+  "Receivable Recovery for Kraft, Duplex & Paper Mills and Merchants";
 
 // 55 chars — tightened from 61ch PDF draft to comply with Screaming Frog 30–60ch rule while preserving primary keyword
 const META_TITLE = "Kraft Paper, Duplex Mill & Paper Merchant Debt Recovery";

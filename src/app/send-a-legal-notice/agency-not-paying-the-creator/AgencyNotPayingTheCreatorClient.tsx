@@ -410,9 +410,9 @@ export default function AgencyNotPayingTheCreatorClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A digital content creator, influencer, or video producer can serve an advocate-drafted statutory legal notice to an advertising or talent management agency under{' '}
                     <span className="font-semibold text-slate-800">

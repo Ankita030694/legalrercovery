@@ -59,7 +59,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — M/s Newtech Promoters and Developers Pvt. Ltd. v. State of UP & Ors., (2021) 18 SCC 1 (Unconditional Right to Refund Under Section 18)",
-    url: "https://main.sci.gov.in/supremecourt/2021/16750/16750_2021_34_1501_31312_Judgement_11-Nov-2021.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "MahaRERA Order No. 35/2022 — Prescribed Model Allotment Letter & Statutory Booking Cancellation Forfeiture Ceiling (0% to 2% Cap)",

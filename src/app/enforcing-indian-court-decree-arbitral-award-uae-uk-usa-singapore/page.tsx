@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Enforcing Indian Decrees & Arbitral Awards in UAE, UK & US",
   description:
-    "Cross-border guide for Indian creditors enforcing civil decrees under CPC Section 44A vs New York Convention arbitral awards in the UAE, UK, Singapore & USA.",
+    "Guide for Indian creditors enforcing decrees under CPC Section 44A vs New York Convention awards in the UAE, UK, Singapore & USA.",
   alternates: {
     canonical: `${SITE_URL}/enforcing-indian-court-decree-arbitral-award-uae-uk-usa-singapore`,
   },
   openGraph: {
     title: "Enforcing Indian Decrees & Arbitral Awards in UAE, UK & US",
     description:
-      "Cross-border guide for Indian creditors enforcing civil decrees under CPC Section 44A vs New York Convention arbitral awards in the UAE, UK, Singapore & USA.",
+      "Guide for Indian creditors enforcing decrees under CPC Section 44A vs New York Convention awards in the UAE, UK, Singapore & USA.",
     url: `${SITE_URL}/enforcing-indian-court-decree-arbitral-award-uae-uk-usa-singapore`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Enforcing Indian Decrees & Arbitral Awards in UAE, UK & US",
     description:
-      "Cross-border guide for Indian creditors enforcing civil decrees under CPC Section 44A vs New York Convention arbitral awards in the UAE, UK, Singapore & USA.",
+      "Guide for Indian creditors enforcing decrees under CPC Section 44A vs New York Convention awards in the UAE, UK, Singapore & USA.",
     images: [`${SITE_URL}/blog_money_recovery.png`],
   },
   keywords: [
@@ -54,7 +54,7 @@ const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline":
-    "Cross-Border Enforcement Matrix for Indian Creditors: New York Convention Arbitral Awards vs Reciprocating Decrees (UAE, UK & Singapore)",
+    "Cross-Border Enforcement for Indian Creditors: Awards vs Decrees",
   "description":
     "Why a SIAC/MCIA/DIAC Arbitral Award enforces in 170+ countries (including the USA & EU) while a civil decree relies on Reciprocating Territory notifications (like UAE & UK).",
   "mainEntityOfPage": {
@@ -181,7 +181,7 @@ export default function EnforcingIndianCourtDecreePage() {
 
           {/* Single H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Cross-Border Enforcement Matrix for Indian Creditors: New York Convention Arbitral Awards vs Reciprocating Decrees (UAE, UK & Singapore)
+            Cross-Border Enforcement for Indian Creditors: Awards vs Decrees
           </h1>
 
           {/* Executive Statutory Summary Box */}
@@ -303,7 +303,7 @@ export default function EnforcingIndianCourtDecreePage() {
                   2
                 </span>
                 <h2 className="text-xl sm:text-2xl font-black text-slate-900">
-                  Statutory Foundations: CPC Sections 44A, 13, and the New York Convention
+                  Statutory Basis: CPC Sections 44A, 13 and the New York Convention
                 </h2>
               </div>
 

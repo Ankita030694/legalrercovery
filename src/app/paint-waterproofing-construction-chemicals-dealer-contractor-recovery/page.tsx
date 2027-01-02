@@ -12,10 +12,10 @@ export const revalidate = 86400;
 const PAGE_URL =
   "/paint-waterproofing-construction-chemicals-dealer-contractor-recovery";
 const EXACT_H1 =
-  "Recovering Waterproofing, Industrial Epoxy Flooring & Construction-Chemical Dues: Separating '10-Year Product Warranty' from 30-Day Invoice Payment";
+  "Recovering Waterproofing, Epoxy Flooring & Construction-Chemical Dues";
 const META_TITLE = "Waterproofing, Epoxy & Construction-Chemical Recovery";
 const META_DESCRIPTION =
-  "Builders misuse 10-year waterproofing warranty bonds to withhold 20% bills. Issue bonds upon 100% payment, defeat substrate blame & recover chemical dues.";
+  "Builders misuse 10-year waterproofing warranty bonds to withhold 20% bills. Issue bonds on full payment & recover chemical dues.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

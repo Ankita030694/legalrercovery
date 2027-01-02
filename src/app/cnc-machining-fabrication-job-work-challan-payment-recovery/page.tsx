@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/cnc-machining-fabrication-job-work-challan-payment-recovery";
 const EXACT_H1 =
-  "Unpaid CNC Machining, Coating & Fabrication Job-Work Bills: How to Exercise Your Statutory Bailee Lien Under Section 170 Legally";
+  "Unpaid CNC & Fabrication Job-Work Bills: Your Section 170 Lien";
 const META_TITLE = "Job-Work & Fabrication Unpaid Charges: Section 170 Lien";
 const META_DESCRIPTION =
   "Unpaid CNC machining or fabrication bills? Exercise your statutory Particular Lien under Section 170 Contract Act and recover dues under CGST Section 143.";
@@ -425,7 +425,7 @@ export default function JobWorkPaymentRecoveryPage() {
                     01
                   </span>
                   <h2 className="text-lg sm:text-xl md:text-2xl font-black text-slate-900 tracking-tight">
-                    The Job-Worker&apos;s Dilemma: Police Threats vs Statutory Bailee Lien Under Section 170
+                    The Job-Worker&apos;s Dilemma: Police Threats vs Section 170 Lien
                   </h2>
                 </div>
 
@@ -461,7 +461,7 @@ export default function JobWorkPaymentRecoveryPage() {
                     02
                   </span>
                   <h2 className="text-lg sm:text-xl md:text-2xl font-black text-slate-900 tracking-tight">
-                    Section 170 Particular Lien vs Section 171 General Lien: The Legal Boundary
+                    Section 170 Particular Lien vs Section 171 General Lien
                   </h2>
                 </div>
 

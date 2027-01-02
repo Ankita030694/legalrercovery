@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Kharif/Rabi Harvest Over, Dealer Collected Cash From Farmers—and Now Claims 'Poor Seed Germination / Low Pesticide Efficacy' to Skip ₹18 Lakh?";
+  "Dealer Blaming 'Poor Seed Germination' to Skip ₹18 Lakh? Recovery";
 
 // Tightened from 69ch PDF draft to 50ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "Agrochemical & Seed Dealer Credit Default Recovery";

@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_URL = "/education-loan-default-borrower-co-applicant-recovery-banks";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const EXACT_H1 =
-  "Recovering Defaulted Education Loans When the Student Moves Abroad: Co-Obligor & Electronic Service Guide";
+  "Recovering Education Loans When the Student Moves Abroad";
 const META_TITLE = "Education Loan NPA Recovery: NRI Student & Co-Borrower";
 const META_DESCRIPTION =
   "Serve valid CPC Order V Rule 25 electronic notices on NRI student defaulters while enforcing Contract Act s.43 parent co-obligor liability & CGFSEL.";

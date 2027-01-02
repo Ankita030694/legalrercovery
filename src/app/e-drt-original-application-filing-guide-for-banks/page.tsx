@@ -13,7 +13,7 @@ const PAGE_PATH = "/e-drt-original-application-filing-guide-for-banks";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Filing Original Applications (OA) on e-DRT: Bankers' Books Evidence, Attachment & Recovery Certificate Guide";
+  "Filing e-DRT Original Applications: Evidence & Recovery Certificate";
 const META_TITLE =
   "e-DRT Original Application (Section 19) Bank Filing Playbook";
 const META_DESCRIPTION =

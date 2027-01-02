@@ -63,11 +63,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Fateh Chand v. Balkishan Dass, AIR 1963 SC 1405 (1964 SCR (1) 515) — Supreme Court 5-Judge Constitution Bench on Section 74 Security Deposit Forfeiture",
-    url: "https://main.sci.gov.in/judgment/judis/3656.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Kailash Nath Associates v. Delhi Development Authority (DDA), (2015) 4 SCC 136 — Supreme Court on Proof of Actual Loss for Forfeiture",
-    url: "https://main.sci.gov.in/judgment/judis/42246.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Admissibility of WhatsApp Notices, UPI Receipts & Room Handover Videos)",

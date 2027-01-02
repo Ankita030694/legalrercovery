@@ -15,6 +15,11 @@ export const metadata: Metadata = {
     "Can a transporter hold cargo for unpaid freight? Learn Particular vs General Lien under Contract Act & Carriage by Road Act to avoid criminal FIRs.",
   alternates: {
     canonical: `${SITE_URL}/transporter-carrier-lien-holding-cargo-unpaid-freight-carriage-act`,
+    languages: {
+      "en-IN": "https://www.legalrecovery.in/transporter-carrier-lien-holding-cargo-unpaid-freight-carriage-act",
+      "hi-IN": "https://www.legalrecovery.in/hi/transport-bilty-truck-bhada-recovery-legal-notice",
+      "x-default": "https://www.legalrecovery.in/transporter-carrier-lien-holding-cargo-unpaid-freight-carriage-act",
+    },
   },
   openGraph: {
     title: "Can Transporter Hold Cargo for Unpaid Freight? Carrier Lien",
@@ -215,7 +220,7 @@ export default function TransporterLienPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Transporter's Right of Lien Decoded: Holding Current vs Past Consignments for Unpaid Freight Without Triggering Theft/Extortion FIRs",
+      "Transporter's Right of Lien: Holding Consignments for Unpaid Freight",
     description:
       "Critical distinction for fleet owners: statutory Particular Lien applies to the current shipment's freight—holding cargo for old ledger dues requires explicit GR General-Lien clauses + Notice!",
     image: [`${SITE_URL}/blog_money_recovery.png`],
@@ -289,7 +294,7 @@ export default function TransporterLienPage() {
 
             {/* Single Page H1 - Exactly matching headline in schema */}
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              Transporter&apos;s Right of Lien Decoded: Holding Current vs Past Consignments for Unpaid Freight Without Triggering Theft/Extortion FIRs
+              Transporter&apos;s Right of Lien: Holding Consignments for Unpaid Freight
             </h1>
 
             {/* Executive Statutory Summary Box (40–60 words) */}

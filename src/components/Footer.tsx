@@ -178,7 +178,7 @@ export default function Footer() {
           <div className="flex flex-col items-start">
             {/* Logo */}
             <a href="/" className="flex items-center mb-6 select-none cursor-pointer" aria-label="LegalRecovery Home">
-              <img src="/lrwhite.svg" alt="LegalRecovery" width={3236} height={601} className="h-8 sm:h-9 w-auto object-contain" />
+              <img src="/lrwhite.svg" alt="LegalRecovery" title="LegalRecovery" width={3236} height={601} className="h-8 sm:h-9 w-auto object-contain" />
               <span className="sr-only">LegalRecovery Home</span>
             </a>
 
@@ -244,6 +244,7 @@ export default function Footer() {
                           style={{ height: ai.h }}
                           className="w-auto brightness-0 invert"
                           alt={ai.name}
+                          title={ai.name}
                         />
                       </button>
                     ))}

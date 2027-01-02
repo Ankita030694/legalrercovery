@@ -67,7 +67,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India: State of Punjab v. Labour Court Jullundur (Continuous Service & Non-forfeiture)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Madras High Court: Metatur Turf Club v. Appellate Authority (Continuous Service 240-day Rule Benchmark)",

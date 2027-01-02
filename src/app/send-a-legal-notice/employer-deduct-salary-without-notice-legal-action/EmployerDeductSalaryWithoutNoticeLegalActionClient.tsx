@@ -414,9 +414,9 @@ export default function EmployerDeductSalaryWithoutNoticeLegalActionClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     An employee or corporate professional can issue an advocate-drafted statutory legal notice to an employer for deducting salary without prior written notice under{' '}
                     <span className="font-semibold text-slate-800">
@@ -894,10 +894,10 @@ export default function EmployerDeductSalaryWithoutNoticeLegalActionClient() {
                       <span className="text-slate-700">Industrial Disputes Act, 1947 — Section 33C(2) (Recovery of Money Due from Employer), indiacode.nic.in</span>
                     </li>
                     <li>
-                      <span className="text-slate-700">Supreme Court of India — State of Punjab v. K.R. Erry &amp; Sobhag Rai Mehta (1973) 1 SCC 120, main.sci.gov.in</span>
+                      <span className="text-slate-700">Supreme Court of India — State of Punjab v. K.R. Erry &amp; Sobhag Rai Mehta (1973) 1 SCC 120, sci.gov.in</span>
                     </li>
                     <li>
-                      <span className="text-slate-700">Supreme Court of India — M/s Bennett Coleman &amp; Co. Ltd. v. Punya Priya Das Gupta (1969) 2 SCC 1, main.sci.gov.in</span>
+                      <span className="text-slate-700">Supreme Court of India — M/s Bennett Coleman &amp; Co. Ltd. v. Punya Priya Das Gupta (1969) 2 SCC 1, sci.gov.in</span>
                     </li>
                     <li>
                       <span className="text-slate-700">Ministry of Corporate Affairs (MCA) — Company Master Data &amp; Corporate Identification Number (CIN), mca.gov.in</span>

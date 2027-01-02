@@ -15,7 +15,7 @@ const PAGE_TITLE = "Equipment Rental, Cranes, Scaffolding & IT Leasing Recovery"
 const PAGE_DESCRIPTION =
   "Recover unpaid plant, DG & IT rental bills AND rescue ₹10L–₹10Cr of unreturned cranes, scaffolding & laptops via BNS s.316, Bailment & Court Receivers.";
 const H1_TEXT =
-  "Monthly Hire Arrears, Gate-Pass Release & Asset Repossession Desk for Equipment Rental & B2B Leasing Companies";
+  "Hire Arrears, Gate-Pass & Repossession Desk for Equipment Lessors";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

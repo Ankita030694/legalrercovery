@@ -14,7 +14,7 @@ const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 const HERO_IMAGE_URL = `${SITE_URL}/blog_money_recovery.png`;
 
 const EXACT_H1 =
-  "Handling Broken One-Time Settlements (OTS): Revocation Notices, Upfront Forfeiture & Full Liability Revival";
+  "Broken One-Time Settlements (OTS): Revocation & Liability Revival";
 const META_TITLE =
   "Borrower Defaulted on OTS? Revocation & Debt Revival Guide";
 const META_DESCRIPTION =

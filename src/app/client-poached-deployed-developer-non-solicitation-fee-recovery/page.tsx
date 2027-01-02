@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/client-poached-deployed-developer-non-solicitation-fee-recovery";
 const EXACT_H1 =
-  "Enforcing B2B Non-Solicitation & Resource-Buyout Fees When a Client Secretly Hires Your Deployed Software Engineers";
+  "Client Hired Your Deployed Engineers? Enforcing Buyout Fees";
 const META_TITLE = "Client Poached Your Deployed Engineer? Recover Buyout Fees";
 const META_DESCRIPTION =
-  "Employee non-competes face Section 27, but B2B commercial developer conversion and buyout fee clauses against client companies ARE enforceable under s.74.";
+  "Employee non-competes face Section 27, but B2B developer conversion and buyout fee clauses against clients ARE enforceable.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {
@@ -449,7 +449,7 @@ export default function ClientPoachedDeveloperRecoveryPage() {
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight mb-4">
-                5-Stage Operational Escalation Protocol: From Discovery to Buyout Recovery
+                5-Stage Escalation Protocol: From Discovery to Buyout Recovery
               </h2>
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed mb-6">
                 Recovering commercial placement fees from an evasive client requires a structured legal escalation that bypasses emotional disputes with the developer and focuses clinical financial pressure on the client company&apos;s Chief Financial Officer and General Counsel.

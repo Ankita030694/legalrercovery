@@ -167,7 +167,7 @@ const FAQS = [
 const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "How Banks Can Recover Credit Card Outstanding Balances Through Arbitration",
+  headline: "How Banks Recover Credit Card Balances Through Arbitration",
   description:
     "How banks resolve high-volume credit card defaults using fast-track arbitration in India. Section 7 clauses, online hearings, and award execution.",
   datePublished: "2026-11-13T15:10:00+05:30",
@@ -276,7 +276,7 @@ export default function CreditCardArbitrationPage() {
 
             {/* MANDATORY: <h1> MUST MATCH THIS EXACT STRING */}
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              How Banks Can Recover Credit Card Outstanding Balances Through Arbitration
+              How Banks Recover Credit Card Balances Through Arbitration
             </h1>
 
             {/* Answer Box First: 40-60 Words Directly Under H1 */}
@@ -333,7 +333,7 @@ export default function CreditCardArbitrationPage() {
                   id="heading-arbitration-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Bypassing Judicial Gridlocks: Why Institutional Lenders Choose Arbitration for Credit Cards
+                  Why Institutional Lenders Choose Arbitration for Credit Cards
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Unsecured retail credit cards represent one of the highest credit risk segments for Indian commercial banks and NBFCs. When a cardholder stops paying EMIs or minimum amount dues (MAD), the account transitions to a Non-Performing Asset (NPA) after 90 days. However, conventional recovery avenues present severe statutory bottlenecks: Debt Recovery Tribunals (DRT) refuse jurisdiction for balances under ₹20 Lakhs under the SARFAESI and RDB Acts, while civil court summary suits under Order XXXVII of the CPC take 3 to 7 years to obtain an executable decree.

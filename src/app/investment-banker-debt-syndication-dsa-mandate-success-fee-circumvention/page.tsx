@@ -17,7 +17,7 @@ const META_TITLE = "Client Bypassed Your 2% Loan or M&A Mandate Success Fee?";
 const META_DESCRIPTION =
   "Investment bankers, debt syndicators & M&A advisors: enforce Exclusive Mandate & 18-Month Tail Clauses, Contract Act s.73/205 & Sec 9 / Order 38 liens.";
 const EXACT_H1 =
-  "Prepared the CMA/IM, Introduced the Bank or Investor, Got the Term Sheet—and the Promoter Closed Directly to Dodge Your 2% Success Fee!";
+  "Promoter Closed the Deal Directly to Dodge Your 2% Success Fee?";
 
 export const metadata: Metadata = {
   title: META_TITLE,

@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/digital-marketing-seo-agency-retainer-default-low-roas-excuse-recovery";
 const EXACT_H1 =
-  "Defeating the 'Low ROAS / Fewer Leads' Excuse: How Digital Marketing & SEO Agencies Recover Unpaid Retainers & Notice-Period Fees";
+  "Defeating the 'Low ROAS' Excuse: Recovering Agency Retainers";
 const META_TITLE = "Client Refusing Agency Retainer Blaming Low ROAS or Leads?";
 const META_DESCRIPTION =
-  "Marketing retainers are best-efforts service contracts, not sales insurance. Recover unpaid agency retainers & notice fees using SOW logs & Copyright Act s.51.";
+  "Marketing retainers are best-efforts contracts, not sales insurance. Recover unpaid retainers & notice fees using SOW logs & s.51.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

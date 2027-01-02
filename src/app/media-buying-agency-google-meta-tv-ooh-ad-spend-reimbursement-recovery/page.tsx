@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/media-buying-agency-google-meta-tv-ooh-ad-spend-reimbursement-recovery";
 const EXACT_H1 =
-  "Paid ₹50 Lakh to Google, Meta, TV Networks or Print Publications on Your Agency Line—and the Brand Defaulted? Urgent Recovery Playbook";
+  "Brand Defaulted After You Paid Its Ad Spend? Agency Recovery Playbook";
 const META_TITLE = "Media Buying Agency: Recover Unpaid Google & Meta Ad Spend";
 const META_DESCRIPTION =
-  "Fronted ad spend on your agency credit line? Enforce signed Release Orders, Section 222 Contract indemnity, INS credit embargoes & Order 37 CPC recovery.";
+  "Fronted ad spend on your agency credit line? Enforce signed Release Orders, Section 222 indemnity, INS embargoes & Order 37 recovery.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

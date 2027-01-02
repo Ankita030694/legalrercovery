@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Salesman Pocketed Retailer Cash? BNS s.316(4) Recovery",
   description:
-    "Wholesale distributors lose lakhs when field salesmen pocket retailer cash or UPI. Enforce BNS s.316(4) (up to 7 yrs jail) & recover via Fidelity Insurance.",
+    "Distributors lose lakhs when field salesmen pocket retailer cash or UPI. Enforce BNS s.316(4) & recover via Fidelity Insurance.",
   alternates: {
     canonical: `${SITE_URL}/field-salesman-collection-agent-cash-misappropriation-recovery-bns-316`,
   },
   openGraph: {
     title: "Salesman Pocketed Retailer Cash? BNS s.316(4) Recovery",
     description:
-      "Wholesale distributors lose lakhs when field salesmen pocket retailer cash or UPI. Enforce BNS s.316(4) (up to 7 yrs jail) & recover via Fidelity Insurance.",
+      "Distributors lose lakhs when field salesmen pocket retailer cash or UPI. Enforce BNS s.316(4) & recover via Fidelity Insurance.",
     url: `${SITE_URL}/field-salesman-collection-agent-cash-misappropriation-recovery-bns-316`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Salesman Pocketed Retailer Cash? BNS s.316(4) Recovery",
     description:
-      "Wholesale distributors lose lakhs when field salesmen pocket retailer cash or UPI. Enforce BNS s.316(4) (up to 7 yrs jail) & recover via Fidelity Insurance.",
+      "Distributors lose lakhs when field salesmen pocket retailer cash or UPI. Enforce BNS s.316(4) & recover via Fidelity Insurance.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -172,9 +172,9 @@ export default function FieldSalesmanMisappropriationRecoveryPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Field Sales Executive Collected Cash/UPI Into Personal Account from Retailers and Vanished: BNS Section 316(4), Fidelity Insurance & Recovery",
+      "Sales Executive Collected Cash and Vanished: BNS 316(4) & Recovery",
     description:
-      "Wholesale distributors lose lakhs when field salesmen pocket retailer cash or UPI. Enforce BNS s.316(4) (up to 7 yrs jail) & recover via Fidelity Insurance.",
+      "Distributors lose lakhs when field salesmen pocket retailer cash or UPI. Enforce BNS s.316(4) & recover via Fidelity Insurance.",
     image: `${SITE_URL}/blog_money_recovery.png`,
     author: {
       "@type": "Person",
@@ -313,7 +313,7 @@ export default function FieldSalesmanMisappropriationRecoveryPage() {
 
           {/* Single Page H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Field Sales Executive Collected Cash/UPI Into Personal Account from Retailers and Vanished: BNS Section 316(4), Fidelity Insurance &amp; Recovery
+            Sales Executive Collected Cash and Vanished: BNS 316(4) &amp; Recovery
           </h1>
 
           {/* Executive Statutory Summary Box */}

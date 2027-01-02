@@ -10,7 +10,7 @@ import CreditCardDefaultersProblemTabs from "./CreditCardDefaultersProblemTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Legal Action Against Credit Card Defaulters in India",
+  title: "Legal Action on Credit Card Defaulters in India: Bank Guide",
   description:
     "Comprehensive guide for banks taking legal action against credit card defaulters in India. Civil summary suits, arbitration, and RBI compliance.",
   alternates: {
@@ -336,7 +336,7 @@ export default function CreditCardDefaultersPage() {
                   id="heading-legal-framework-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Legal Rights and Statutory Enforcement Mechanisms for Credit Card Issuers in India
+                  Legal Rights and Enforcement Mechanisms for Credit Card Issuers
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Managing delinquency across credit card portfolios presents institutional lenders with a distinct legal challenge. Unlike mortgage loans, auto loans, or secured commercial credit lines, credit cards represent unsecured revolving credit. Consequently, card issuers cannot initiate immediate asset seizure under Section 13(4) of the SARFAESI Act, 2002. Historically, financial institutions reacted to this structural limitation by outsourcing collections to aggressive field recovery agencies—an approach that frequently culminated in borrower harassment complaints, severe brand damage, and regulatory censure by the Reserve Bank of India (RBI).
@@ -353,7 +353,7 @@ export default function CreditCardDefaultersPage() {
                     id="heading-judicial-rulings-title"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    4 Landmark Judicial Precedents Governing Credit Card Debt Recovery &amp; Agency Conduct
+                    4 Landmark Precedents on Credit Card Debt Recovery &amp; Agency Conduct
                   </h2>
                   <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
                     Verifiable Court Records

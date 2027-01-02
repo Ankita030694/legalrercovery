@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Recovering Loans from Willful Defaulters: Legal Guide",
   description:
-    "Legal strategies for banks to recover loans from willful defaulters in India. RBI willful defaulter classification, forensic audits, and BNS criminal action.",
+    "Legal strategies for banks to recover loans from willful defaulters in India: RBI classification, forensic audits & BNS action.",
   alternates: {
     canonical: `${SITE_URL}/bank-recovery-overdue-loans-willful-defaulters`,
   },
   openGraph: {
     title: "Recovering Loans from Willful Defaulters: Legal Guide",
     description:
-      "Legal strategies for banks to recover loans from willful defaulters in India. RBI willful defaulter classification, forensic audits, and BNS criminal action.",
+      "Legal strategies for banks to recover loans from willful defaulters in India: RBI classification, forensic audits & BNS action.",
     url: `${SITE_URL}/bank-recovery-overdue-loans-willful-defaulters`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Recovering Loans from Willful Defaulters: Legal Guide",
     description:
-      "Legal strategies for banks to recover loans from willful defaulters in India. RBI willful defaulter classification, forensic audits, and BNS criminal action.",
+      "Legal strategies for banks to recover loans from willful defaulters in India: RBI classification, forensic audits & BNS action.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -173,7 +173,7 @@ const ARTICLE_SCHEMA = {
   "@type": "Article",
   headline: "How Banks Can Recover Overdue Loans from Willful Defaulters",
   description:
-    "Legal strategies for banks to recover loans from willful defaulters in India. RBI willful defaulter classification, forensic audits, and BNS criminal action.",
+    "Legal strategies for banks to recover loans from willful defaulters in India: RBI classification, forensic audits & BNS action.",
   datePublished: "2026-11-13T13:10:00+05:30",
   dateModified: "2026-11-13T13:10:00+05:30",
   mainEntityOfPage: `${SITE_URL}/bank-recovery-overdue-loans-willful-defaulters`,
@@ -338,7 +338,7 @@ export default function WillfulDefaulterRecoveryPage() {
                   id="heading-wilful-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Statutory Powers of Banks Against Deliberate Loan Siphoning &amp; Willful Default
+                  Powers of Banks Against Loan Siphoning &amp; Willful Default
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   When commercial borrowers deliberately divert sanctioned credit lines, siphoning liquidity into offshore accounts, promoter-controlled shell enterprises, or circular billing webs, the recovery problem transitions from a commercial contract dispute into an organized economic offense. Scheduled commercial banks, public sector lenders, and financial institutions cannot afford to treat willful defaulters as ordinary Non-Performing Assets (NPAs).

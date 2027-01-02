@@ -15,7 +15,7 @@ const PAGE_TITLE = "CHA & Forwarder Customs Duty & Ocean Freight Recovery";
 const PAGE_DESCRIPTION =
   "Paid shipping line DO, CFS, or ICEGATE customs duty and importer defaulted? Enforce Contract Act s.222 indemnity & recover unpaid freight.";
 const H1_TEXT =
-  "Urgent Recovery for CHAs & Freight Forwarders: Unpaid Ocean/Air Freight, Upfront ICEGATE Duty/CFS Reimbursements & Abandoned Cargo Indemnity";
+  "Recovery for CHAs & Freight Forwarders: Unpaid Freight & Duty Outlays";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

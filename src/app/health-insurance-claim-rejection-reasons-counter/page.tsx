@@ -71,7 +71,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Manmohan Nanda v. United India Insurance Co. Ltd. (2022) 10 SCC 431 (Scope of PED Disclosure & Medical Nexus)",
-    url: "https://main.sci.gov.in/judgment/judis/49015.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

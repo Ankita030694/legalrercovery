@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/unpaid-ra-bills-uncertified-measurement-book-contractor-recovery";
 const EXACT_H1 =
-  "Recovering Unpaid Running Account (RA) & Final Bills When the Developer or PMC Deliberately Stalls Measurement Certification";
+  "Recovering Unpaid RA & Final Bills When Certification Is Stalled";
 const META_TITLE = "Employer Refusing to Certify RA Bills? Contractor Recovery";
 const META_DESCRIPTION =
   "Developer or PMC stalling RA bills or forcing a No-Claim Certificate? Follow Supreme Court Ambica Construction rules, protest notices & recovery steps.";

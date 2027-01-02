@@ -67,7 +67,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Basalingappa v. Mudibasappa (2019) 5 SCC 418 (Rebuttal of Presumption Under Section 139 NI Act)",
-    url: "https://main.sci.gov.in/judgment/judis/46513.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

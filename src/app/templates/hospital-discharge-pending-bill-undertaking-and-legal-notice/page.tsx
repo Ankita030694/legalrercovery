@@ -19,9 +19,9 @@ const PAGE_TITLE = "Hospital Pending-Bill Undertaking & Legal Notice Pack";
 const PAGE_DESCRIPTION =
   "Free ready-to-use hospital templates: (1) Non-coercive Discharge Bill Undertaking & Promissory Note, and (2) Post-Discharge Civil Recovery Legal Notice.";
 
-// PDF Exact H1 (130ch) — strictly identical to ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const H1_TEXT =
-  "2-in-1 Healthcare RCM Legal Pack: Discharge Pending-Bill Undertaking (Attendant Co-Guarantee) + 15-Day Post-Discharge Legal Notice";
+  "Healthcare RCM Legal Pack: Discharge Undertaking & Legal Notice";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -450,7 +450,7 @@ export default function HospitalDischargePendingBillTemplatePage() {
                   id="heading-article-21-crisis-title"
                   className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Article 21 Discharge Dilemma: Why Hospitals Cannot Detain Patients at Discharge
+                  The Article 21 Dilemma: Why Hospitals Cannot Detain Patients
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Every hospital admission and billing desk in India faces an agonizing bottleneck at 11:00 PM: a clinically stabilized patient is ready for discharge, but their cashless insurance claim was partially rejected by the TPA, or their family cannot clear the remaining &rupee;85,000 or &rupee;2,50,000 inpatient balance. In the past, hospitals routinely withheld discharge summaries, stationed security guards outside rooms, or refused to release the patient until the bill was settled.

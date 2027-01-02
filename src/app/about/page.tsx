@@ -155,10 +155,11 @@ export default function AboutPage() {
 
             <div className="relative w-full h-[220px] sm:h-[280px] overflow-hidden rounded-2xl mb-8 lg:hidden">
               <Image
-                src="/edited.png"
+                src="/edited.webp"
                 alt="LegalRecovery team"
-                width={3200}
-                height={3200}
+                title="LegalRecovery team"
+                width={1200}
+                height={1200}
                 priority
                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="w-full h-full object-cover"
@@ -199,10 +200,11 @@ export default function AboutPage() {
                             h-[220px] sm:h-[280px] lg:h-[420px] xl:h-[750px]
                             overflow-hidden rounded-2xl lg:rounded-none">
               <Image
-                src="/edited.png"
+                src="/edited.webp"
                 alt="LegalRecovery team"
-                width={3200}
-                height={3200}
+                title="LegalRecovery team"
+                width={1200}
+                height={1200}
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="w-full h-full object-cover"

@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/veterinary-pharma-nutraceutical-ayurvedic-distributor-recovery";
 const EXACT_H1 =
-  "Dealer & Contract-Manufacturing Debt Recovery for Veterinary Pharma, AYUSH/Ayurvedic & FSSAI Nutraceutical Brands";
+  "Debt Recovery for Veterinary Pharma, AYUSH & Nutraceutical Brands";
 const META_TITLE = "Veterinary Pharma, AYUSH & Nutraceutical Distributor Dues";
 const META_DESCRIPTION =
   "Recover rural veterinary dealer ledgers, AYUSH stockist arrears & private-label nutraceutical manufacturing dues via fast-track legal notices & MSME ODR.";

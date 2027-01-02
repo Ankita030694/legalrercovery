@@ -71,11 +71,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India Landmark Judgment on Section 18 Limitation Act — Khan Bahadur Shapoor Fredoom Mazda v. Durga Prosad Chamaria (AIR 1961 SC 1236)",
-    url: "https://main.sci.gov.in/judgment",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India Ruling on Section 19 Part-Payment & Limitation Reset — Sant Lal Mahton v. Kamla Prasad (AIR 1951 SC 477)",
-    url: "https://main.sci.gov.in/judgment",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

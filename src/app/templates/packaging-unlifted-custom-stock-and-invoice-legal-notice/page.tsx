@@ -14,7 +14,7 @@ const PAGE_PATH =
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Packaging & Printing Legal Notice Template: Overdue Invoice Demand + 15-Day Notice to Lift Custom-Printed Inventory (With Godown Rent & Cylinder Lien)";
+  "Packaging & Printing Legal Notice: Invoice & Stock-Lifting Demand";
 
 const EXACT_TITLE = "Packaging Invoice & Unlifted Stock Legal Notice Format";
 

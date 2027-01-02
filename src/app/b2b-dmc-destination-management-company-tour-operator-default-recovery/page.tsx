@@ -13,7 +13,7 @@ const PAGE_PATH = "/b2b-dmc-destination-management-company-tour-operator-default
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Retail Travel Agent Sent a Fake NEFT/SWIFT Screenshot on Arrival Morning—and Never Paid Your DMC Land Package? Legal Recovery Guide";
+  "Travel Agent Sent a Fake Payment Screenshot? DMC Recovery Guide";
 
 const META_TITLE = "B2B DMC & Tour Operator Travel Agent Debt Recovery";
 const META_DESCRIPTION =

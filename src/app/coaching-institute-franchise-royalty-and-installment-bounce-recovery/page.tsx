@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_PATH = "/coaching-institute-franchise-royalty-and-installment-bounce-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 const EXACT_H1 =
-  "Coaching Franchisee Collected Full Student Fees, Defaulted on Brand Royalty & Changed Its Signboard Overnight? Franchisor Legal Playbook";
+  "Coaching Franchisee Defaulted on Royalty and Changed Its Signboard?";
 const META_TITLE = "Coaching Franchisee Royalty Default & Poaching Recovery";
 const META_DESC =
   "Navigate coaching-chain franchise royalty defaults, test-series IP theft, faculty mass-poaching & MoE 2024 pro-rata compliant installment recovery.";
@@ -322,7 +322,7 @@ export default function CoachingFranchiseRecoveryPage() {
                   1
                 </span>
                 <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
-                  Why Rogue Coaching Franchisees Rebrand Overnight After April Admissions
+                  Why Rogue Coaching Franchisees Rebrand Overnight After Admissions
                 </h2>
               </div>
 

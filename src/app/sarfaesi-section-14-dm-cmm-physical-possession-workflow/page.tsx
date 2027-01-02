@@ -210,7 +210,7 @@ export default function SarfaesiSection14Page() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "SARFAESI Section 14 Physical Possession: 9-Point Affidavit, 30–60 Day Timeline & DM Delay Remedies",
+      "SARFAESI Section 14 Possession: Affidavit, Timeline & DM Remedies",
     description:
       "Step-by-step bank guide to filing defect-free Section 14 SARFAESI applications before DM/CMM, 9-point statutory affidavits, panchnama & High Court remedies.",
     mainEntityOfPage: {
@@ -332,7 +332,7 @@ export default function SarfaesiSection14Page() {
 
           {/* Single Page H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            SARFAESI Section 14 Physical Possession: 9-Point Affidavit, 30–60 Day Timeline &amp; DM Delay Remedies
+            SARFAESI Section 14 Possession: Affidavit, Timeline &amp; DM Remedies
           </h1>
 
           {/* Executive Statutory Summary Box */}

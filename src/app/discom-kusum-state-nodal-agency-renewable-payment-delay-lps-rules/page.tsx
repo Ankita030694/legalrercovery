@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Recovering Overdue DISCOM Tariff Invoices & State Nodal Agency (PM-KUSUM / Solar Pump) Subsidies: Electricity LPS Rules & Section 86(1)(f)";
+  "Recovering Overdue DISCOM Tariff Invoices & Solar Pump Subsidies";
 
 // Tightened from 66ch PDF draft to 51ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "DISCOM & SNA Solar Payment Delays: LPS Rules & SERC";

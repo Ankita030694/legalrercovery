@@ -59,7 +59,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — State of Maharashtra v. Tapas D. Neogy (1999) 7 SCC 685 (Bank Account as Property & Mandatory Safeguards)",
-    url: "https://main.sci.gov.in/judgment/judis/15865.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Gujarat High Court — Tarun Kumar v. State of Gujarat (R/SCR.A/13812/2024 — Mandate Restricting Account Freeze to Disputed Layer Sum)",

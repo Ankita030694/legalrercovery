@@ -13,13 +13,13 @@ const PAGE_PATH = "/templates/franchisor-royalty-default-termination-signboard-t
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "2-Stage Franchisor Legal Notice Pack: (1) 15-Day Royalty/Commissary Cure Notice + (2) Termination, Signboard De-Branding & Aggregator Delisting Notice";
+  "Franchisor Legal Notice Pack: Royalty Cure & Termination Notices";
 
 const EXACT_TITLE =
   "Franchisor Royalty Default & Signboard Takedown Notice";
 
 const EXACT_DESCRIPTION =
-  "Ready-to-use franchisor templates for Royalty/MMG/Ad-Fund arrears, POS-bypass penalties, 48-hr signboard removal & Zomato/Swiggy/Google IP takedowns.";
+  "Ready-to-use franchisor templates for royalty/MMG/ad-fund arrears, POS-bypass penalties, 48-hr signboard removal & Zomato/Swiggy IP takedowns.";
 
 const HERO_IMAGE_ALT = formatAltText(
   "2-Stage Franchisor Royalty Default Termination and Signboard Takedown Legal Notice"

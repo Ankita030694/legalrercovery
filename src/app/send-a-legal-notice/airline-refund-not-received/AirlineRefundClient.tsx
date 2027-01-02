@@ -308,7 +308,7 @@ export default function AirlineRefundClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Consumers can send a legal notice for an airline refund not received to demand immediate reimbursement for a canceled or delayed flight under the Consumer Protection Act, 2019. A formally drafted legal notice provides a strict 15-day ultimatum to the airline and the travel booking portal to return the full ticket amount and pay compensation for the deficiency in service. Failure to comply with the statutory notice empowers the passenger to file a formal complaint in the District Consumer Disputes Redressal Commission seeking the principal amount, accrued interest, and legal costs.
                   </p>

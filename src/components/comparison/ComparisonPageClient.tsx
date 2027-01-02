@@ -137,7 +137,7 @@ export default function ComparisonPageClient({ page }: { page: ComparisonPageDat
           id="quick-answer"
           className="scroll-mt-28 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7"
         >
-          <h2 className="text-lg font-black tracking-tight text-[#111827] sm:text-xl">Quick answer</h2>
+          <h2 className="text-lg font-black tracking-tight text-[#111827] sm:text-xl">Quick answer: {page.breadcrumb}</h2>
           <ul className="mt-4 space-y-3">
             {page.quickAnswer.map((point) => (
               <li key={point} className="flex items-start gap-3 text-[15px] font-medium leading-relaxed text-slate-700">

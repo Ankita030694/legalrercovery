@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/white-label-subcontracted-agency-unpaid-software-invoice-recovery";
 const EXACT_H1 =
-  "When a White-Label Agency Bills the End-Client and Ghosts Your Dev Shop: NDA Traps, IP Retention & Payment Recovery";
+  "White-Label Agency Ghosted Your Dev Shop? IP & Payment Recovery";
 const META_TITLE = "White-Label Agency Not Paying Your Dev Shop? Legal Fix";
 const META_DESCRIPTION =
   "Built the platform under a white-label NDA, prime agency got paid by end-client & ghosted you? Enforce IP non-transfer & Copyright Act s.19 breach notices.";
@@ -308,7 +308,7 @@ export default function WhiteLabelSubcontractorRecoveryPage() {
                   01
                 </span>
                 <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                  The White-Label Margin Squeeze: Why Prime Agencies Ghost Indian Dev Shops
+                  The White-Label Margin Squeeze: Why Prime Agencies Ghost Dev Shops
                 </h2>
               </div>
 
@@ -356,7 +356,7 @@ export default function WhiteLabelSubcontractorRecoveryPage() {
                   02
                 </span>
                 <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                  5-Stage White-Label Escalation Protocol: From Default to Debt &amp; IP Recovery
+                  5-Stage White-Label Escalation Protocol: Default to IP Recovery
                 </h2>
               </div>
 

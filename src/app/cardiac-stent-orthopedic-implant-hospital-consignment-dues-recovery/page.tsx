@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/cardiac-stent-orthopedic-implant-hospital-consignment-dues-recovery";
 const EXACT_H1 =
-  "Hospital Consumed Your Stents or Ortho Implants in OT Without Raising a PO? Consignment Stock & Receivable Recovery Guide";
+  "Hospital Used Your Stents or Implants Without a PO? Recovery Guide";
 const META_TITLE = "Cardiac Stent & Ortho Implant Consignment Dues Recovery";
 const META_DESCRIPTION =
   "Recover unpaid hospital dues for cardiac stents & ortho implants on consignment. Enforce Sale of Goods Act s.24 with OT stickers & legal notice.";

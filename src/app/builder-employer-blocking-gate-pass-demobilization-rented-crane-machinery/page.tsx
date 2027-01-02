@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Builder Terminated the Contractor and Locked YOUR ₹4 Crore Rented Crane / Piling Rig Inside the Site Gate! Urgent Gate-Pass & Idle-Rent Recovery";
+  "Builder Locked Your Rented Crane Inside the Site? Gate-Pass Recovery";
 
 const META_TITLE = "Project Owner Blocking Gate-Pass for Rented Crane? Law";
 

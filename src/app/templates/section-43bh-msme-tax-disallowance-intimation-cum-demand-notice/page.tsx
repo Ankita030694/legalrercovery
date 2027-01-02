@@ -10,7 +10,7 @@ import Section43bhWorkspace from "./Section43bhWorkspace";
 export const revalidate = 86400;
 
 const EXACT_H1 =
-  "2-Stage MSME Collection Template Pack: (1) Polite CFO Section 43B(h) Tax-Disallowance Advisory + (2) Formal Advocate Section 16 Interest Notice";
+  "MSME Collection Templates: 43B(h) Advisory & Section 16 Notice";
 
 const EXACT_TITLE = "Section 43B(h) MSME CFO Intimation & Demand Notice Format";
 
@@ -374,7 +374,7 @@ export default function Section43bhNoticePage() {
                   1
                 </span>
                 <h2 className="text-lg sm:text-xl md:text-2xl font-black tracking-tight text-slate-900">
-                  The 2-Tier Escalation Framework: Preserve Ties While Enforcing Q4 Cash Payout
+                  The 2-Tier Escalation Framework: Keep Ties While Enforcing Payout
                 </h2>
               </div>
 
@@ -435,7 +435,7 @@ export default function Section43bhNoticePage() {
                   2
                 </span>
                 <h2 className="text-lg sm:text-xl md:text-2xl font-black tracking-tight text-slate-900">
-                  Interactive Notice Workspace: Generate Stage 1 Advisory or Stage 2 Legal Demand
+                  Notice Workspace: Generate Stage 1 Advisory or Stage 2 Demand
                 </h2>
               </div>
               <p className="text-xs sm:text-sm text-slate-600">

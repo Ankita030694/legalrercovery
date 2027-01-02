@@ -13,7 +13,7 @@ const PAGE_URL = "/industrial-gas-oxygen-nitrogen-argon-co2-cylinder-retention-r
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const H1_TEXT =
-  "Factory or Hospital Holding 300 PESO-Embossed Oxygen/Argon Cylinders Without Paying Gas Bills or Cylinder Rent? BNS s.316 & PESO Recovery";
+  "Unpaid Gas Bills & Retained Cylinders: BNS s.316 & PESO Recovery";
 
 const META_TITLE = "Industrial Gas Cylinder Retention & Rent Recovery (PESO)";
 const META_DESCRIPTION =

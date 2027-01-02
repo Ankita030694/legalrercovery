@@ -14,6 +14,11 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: "https://www.legalrecovery.in/msme-delayed-payment-recovery-samadhan-vs-legal-notice",
+    languages: {
+      "en-IN": "https://www.legalrecovery.in/msme-delayed-payment-recovery-samadhan-vs-legal-notice",
+      "hi-IN": "https://www.legalrecovery.in/hi/factory-msme-b2b-udhar-bill-recovery-legal-notice",
+      "x-default": "https://www.legalrecovery.in/msme-delayed-payment-recovery-samadhan-vs-legal-notice",
+    },
   },
   openGraph: {
     title: "MSME Samadhaan vs Legal Notice: 45-Day Payment Rule",

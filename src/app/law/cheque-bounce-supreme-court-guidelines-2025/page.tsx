@@ -55,15 +55,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Sanjabij Tari v. Kishore S. Borcar & Anr. (Criminal Appeal No. 1755 of 2010, Delivered 25 September 2025)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Damodar S. Prabhu v. Sayed Babalal H. (2010) 5 SCC 663 (Compounding Guidelines Under Section 147 NI Act)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — In Re: Expeditious Trial of Cases under Section 138 of N.I. Act (Suo Motu Writ Petition (Crl.) No. 2 of 2020)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for WhatsApp, Email & SMS Service)",

@@ -329,7 +329,7 @@ export default function ZomatoRefundNotRecievedClient() {
 
                 {/* Quick-Answer Block (Strictly No Anaphora) */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A legal notice for a Zomato refund not received is a formal statutory demand prepared on verified facts and served upon Zomato Limited requiring immediate reimbursement of wrongfully retained consumer funds. This formal legal document cites actionable violations under Section 2(11) for deficiency in service and Section 2(47) for unfair trade practices under the Consumer Protection Act, 2019, alongside Rule 4(11) of the Consumer Protection (E-Commerce) Rules, 2020. Serving this advocate notice establishes a mandatory 15-day pre-litigation compliance window, compelling Zomato&rsquo;s corporate legal department to credit the principal refund with 18% statutory interest and compensation before formal consumer court proceedings commence.
                   </p>

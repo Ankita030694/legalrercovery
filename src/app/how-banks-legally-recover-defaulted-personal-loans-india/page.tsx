@@ -344,7 +344,7 @@ export default function BankPersonalLoanRecoveryPage() {
                   id="heading-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Statutory Machinery for Banks to Recover Defaulted Personal Loans in India
+                  How Banks Recover Defaulted Personal Loans in India: The Statutes
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Personal loans represent one of the fastest-growing yet highest-risk asset classes in Indian retail banking. Unlike housing finance, vehicle loans, or commercial working capital lines, personal loans are strictly <strong>unsecured credit facilities</strong>. There is no underlying immovable mortgage, no hypothecated vehicle chassis, and no pledged warehouse inventory that can be attached unilaterally under the SARFAESI Act, 2002.

@@ -68,7 +68,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — C.C. Alavi Haji v. Palapetty Muhammed (2007) 6 SCC 555 (Deemed Service of Registered Speed Post Notice)",
-    url: "https://main.sci.gov.in/judgment/judis/29087.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "High Court of Delhi — Kross Television India Pvt. Ltd. v. One Network Entertainment (2017) (Service of Notice via WhatsApp & Email Validated)",

@@ -323,7 +323,7 @@ export default function ForBusinessToRecoverTheirUnpaidDuesClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A legal notice for a business to recover unpaid dues is an advocate-drafted statutory demand letter served on defaulting buyers, corporate clients, or commercial debtors who fail to pay for supplied goods or rendered services. The legal notice formally sets out the contractual transaction history, itemizes overdue GST invoices and statutory compound interest, and grants the debtor a mandatory 15-day cure window to discharge the outstanding liability in full. Failure to settle the dues within the notice period enables the creditor business to initiate an expedited Commercial Summary Suit under Order XXXVII of the Code of Civil Procedure, file for statutory recovery under Section 18 of the MSMED Act, 2006, prosecute dishonored cheques under Section 138 of the Negotiable Instruments Act, or trigger Corporate Insolvency Resolution under the Insolvency and Bankruptcy Code.
                   </p>

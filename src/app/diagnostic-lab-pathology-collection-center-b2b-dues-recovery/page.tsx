@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/diagnostic-lab-pathology-collection-center-b2b-dues-recovery";
 const EXACT_H1 =
-  "Accounts Receivable & Legal Recovery for Diagnostic Chains & Reference Labs: PCC Franchisees, Nursing Homes & Corporate Camps";
+  "Legal Recovery for Diagnostic Chains & Reference Labs";
 const META_TITLE = "Diagnostic Lab & Pathology Franchise B2B Dues Recovery";
 const META_DESCRIPTION =
-  "Recover overdue B2B lab dues from defaulting PCC collection centers and nursing homes. Enforce credit freezes, NI Act s.138, and Commercial Court remedies.";
+  "Recover overdue B2B lab dues from defaulting collection centers and nursing homes. Enforce credit freezes, NI Act s.138 & court remedies.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

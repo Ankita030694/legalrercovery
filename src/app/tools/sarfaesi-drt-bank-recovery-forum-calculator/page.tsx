@@ -15,7 +15,7 @@ const PAGE_TITLE = "SARFAESI, DRT Fee & Bank Recovery Forum Calculator India";
 const PAGE_DESCRIPTION =
   "Enter lender type, principal + interest, collateral & borrower entity to check SARFAESI/DRT/IBC eligibility, 60-day dates & Rule 7 DRT fees.";
 const H1_TEXT =
-  "Interactive Bank & Lender Recovery Forum Selector + DRT OA Fee & SARFAESI Timeline Calculator";
+  "Bank Recovery Forum Selector + DRT Fee & SARFAESI Calculator";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

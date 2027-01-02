@@ -340,7 +340,7 @@ export default function BulkRecoveryNoticeSendThroughEmailWhatsappSpeedpostSolut
 
                 {/* Quick Answer Block (No anaphora, direct 2-4 sentences) */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Recovery of unpaid dues for business requires commercial creditors to initiate formal statutory action by serving an advocate-drafted demand notice concurrently across Email, WhatsApp, and India Post Speed Post. This multi-channel notice gives the corporate debtor a strict 15-day ultimatum to clear the outstanding principal plus accrued interest before legal escalation commences. If the defaulting enterprise refuses settlement, the business can immediately initiate summary proceedings under Order 37 of the Code of Civil Procedure, file for conciliation under Section 18 of the MSMED Act, or lodge a complaint under Section 138 of the Negotiable Instruments Act for bounced cheques.
                   </p>
@@ -367,7 +367,7 @@ export default function BulkRecoveryNoticeSendThroughEmailWhatsappSpeedpostSolut
                 {/* Section 2 */}
                 <section id="tri-channel-advantage" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">
-                    2. The Tri-Channel Advantage: Synchronous Email, WhatsApp &amp; Speed Post Dispatch
+                    2. The Tri-Channel Advantage: Email, WhatsApp &amp; Speed Post Dispatch
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">

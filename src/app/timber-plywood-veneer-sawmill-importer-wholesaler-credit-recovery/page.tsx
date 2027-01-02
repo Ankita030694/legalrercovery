@@ -13,7 +13,7 @@ const PAGE_URL = "/timber-plywood-veneer-sawmill-importer-wholesaler-credit-reco
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const H1_TEXT =
-  "Credit Recovery for Gandhidham Timber Importers & Yamunanagar / Perumbavoor Plywood, Veneer & MDF Manufacturers";
+  "Credit Recovery for Timber Importers & Plywood Manufacturers";
 
 const META_TITLE = "Timber Importers & Yamunanagar Plywood Credit Recovery";
 const META_DESCRIPTION =

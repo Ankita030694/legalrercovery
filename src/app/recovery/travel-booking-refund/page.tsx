@@ -3,7 +3,7 @@ import TravelRefundClient from "./TravelRefundClient";
 
 export const metadata: Metadata = {
   title: "Travel Booking Refund Recovery in India | LegalRecovery",
-  description: "Delayed or denied travel booking refunds from OTAs, hotels, or tour operators in India? Know your consumer rights and get expert legal help to recover dues.",
+  description: "Delayed or denied travel booking refund from an OTA, hotel or tour operator in India? Know your consumer rights and get legal help to recover dues.",
   keywords: [
     "travel booking refund recovery",
     "online travel agency refund delay",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Travel Booking Refund Recovery in India | LegalRecovery",
-    description: "Delayed or denied travel booking refunds from OTAs, hotels, or tour operators in India? Know your consumer rights and get expert legal help to recover dues.",
+    description: "Delayed or denied travel booking refund from an OTA, hotel or tour operator in India? Know your consumer rights and get legal help to recover dues.",
     url: "https://www.legalrecovery.in/recovery/travel-booking-refund",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Travel Booking Refund Recovery in India | LegalRecovery",
-    description: "Delayed or denied travel booking refunds from OTAs, hotels, or tour operators in India? Know your consumer rights and get expert legal help to recover dues.",
+    description: "Delayed or denied travel booking refund from an OTA, hotel or tour operator in India? Know your consumer rights and get legal help to recover dues.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

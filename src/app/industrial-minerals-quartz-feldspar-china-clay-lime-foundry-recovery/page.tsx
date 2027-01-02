@@ -13,7 +13,7 @@ const PAGE_URL = "/industrial-minerals-quartz-feldspar-china-clay-lime-foundry-r
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const H1_TEXT =
-  "Mineral Grinding & Calcining Plants (Beawar, Udaipur, Bhuj, Ongole & Katni): Recovering Ceramic, Glass & Steel-Plant Receivables";
+  "Recovering Dues for Mineral Grinding & Calcining Plants";
 
 const META_TITLE = "Industrial Minerals (Quartz, Clay & Silica) Debt Recovery";
 const META_DESCRIPTION =

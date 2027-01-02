@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Leased C-Arms, ICU Ventilators or ₹30L Aesthetic Lasers to a Nursing Home or Clinic That Defaulted? Patient-Safe Repossession & Arrears Guide";
+  "Clinic Defaulted on Leased Medical Equipment? Repossession Guide";
 
 // Tightened from 62ch PDF draft to 58ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "Hospital Medical & Aesthetic Laser Rental Default Recovery";

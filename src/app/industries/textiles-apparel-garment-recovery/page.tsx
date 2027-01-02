@@ -9,18 +9,23 @@ import TextileRecoveryCTA from "./TextileRecoveryCTA";
 
 // Canonical & SF SEO Constrained Strings
 const CANONICAL_URL = "https://www.legalrecovery.in/industries/textiles-apparel-garment-recovery";
-const META_TITLE = "Textiles, Garments, Fabric & Yarn Mill Payment Recovery India"; // 61 chars (tightened)
+const META_TITLE = "Textile, Garment, Fabric & Yarn Mill Payment Recovery"; // 61 chars (tightened)
 const META_DESCRIPTION =
-  "Built for Surat, Tirupur, Ludhiana, Bhiwandi, Bhilwara & Kolkata textile clusters: recover overdue fabric/yarn bills, SOR abuses & broker-mediated defaults."; // 154 chars
+  "Built for Surat, Tirupur, Ludhiana, Bhiwandi & Bhilwara textile clusters: recover fabric/yarn bills, SOR abuses & broker defaults."; // 154 chars
 
 const ARTICLE_HEADLINE =
-  "Trade-Credit, Broker-Mediated & Export Receivable Recovery for Spinning Mills, Fabric Wholesalers, Dyeing Houses & Garment Makers";
+  "Receivable Recovery for Mills, Fabric Wholesalers & Garment Makers";
 
 export const metadata: Metadata = {
   title: META_TITLE,
   description: META_DESCRIPTION,
   alternates: {
     canonical: CANONICAL_URL,
+    languages: {
+      "en-IN": "https://www.legalrecovery.in/industries/textiles-apparel-garment-recovery",
+      "hi-IN": "https://www.legalrecovery.in/hi/kapda-vyapari-textile-garment-udhar-vasooli-legal-notice",
+      "x-default": "https://www.legalrecovery.in/industries/textiles-apparel-garment-recovery",
+    },
   },
   openGraph: {
     title: META_TITLE,
@@ -29,9 +34,18 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     siteName: "LegalRecovery.in",
+    images: [
+      {
+        url: "https://www.legalrecovery.in/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "LegalRecovery.in",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["https://www.legalrecovery.in/opengraph-image.png"],
     title: META_TITLE,
     description: META_DESCRIPTION,
   },
@@ -322,7 +336,7 @@ export default function TextileApparelGarmentRecoveryPage() {
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-4">
-                The ₹12-Lakh-Crore Textile Supply Chain: Working Capital Trap & Debtor Evasion
+                The Textile Supply Chain: Working Capital Trap & Debtor Evasion
               </h2>
 
               <p className="text-sm text-slate-700 leading-relaxed mb-4">

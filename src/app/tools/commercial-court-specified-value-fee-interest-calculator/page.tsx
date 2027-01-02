@@ -13,7 +13,7 @@ const PAGE_PATH = "/tools/commercial-court-specified-value-fee-interest-calculat
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Interactive Commercial Court Specified-Value (Section 12), Accrued Interest & State-Wise Ad-Valorem Court-Fee Calculator";
+  "Commercial Court Specified Value, Interest & Court-Fee Calculator";
 const META_TITLE = "Commercial Court Specified Value & Court-Fee Calculator";
 const META_DESCRIPTION =
   "Calculate Principal + Pre-Suit Interest under s.12 Commercial Courts Act (₹3L+ threshold) & compare state court fees in Delhi, MH, KA, GJ, TN & UP.";

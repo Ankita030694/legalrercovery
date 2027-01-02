@@ -356,7 +356,7 @@ export default function EndToEndLegalRecoveryPage() {
                   id="heading-executive-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Institutional NPA Bottleneck: Why Fragmented Recovery Vendors Fail Banks &amp; NBFCs
+                  The NPA Bottleneck: Why Fragmented Recovery Vendors Fail Lenders
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   As Indian credit markets expand across retail unsecured personal loans, digital credit apps, revolving credit cards, and SME overdrafts, financial institutions face escalating non-performing asset (NPA) provisioning pressures under RBI&apos;s Prudential Framework for Resolution of Stressed Assets. Historically, banks and non-banking financial companies (NBFCs) outsourced delinquent loan recovery across an uncoordinated patchwork of ground tele-calling agencies, disparate regional recovery agents, and isolated local advocates.

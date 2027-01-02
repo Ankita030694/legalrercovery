@@ -15,7 +15,7 @@ const PAGE_TITLE = "Manufacturing, Machinery & OEM Supplier Debt Recovery India"
 const PAGE_DESCRIPTION =
   "Recover withheld commissioning balances, OEM arbitrary debit notes, cancelled tooling costs, CNC job-work dues & industrial dealer ledgers across India.";
 const H1_TEXT =
-  "Commercial Debt & Retention Recovery for Manufacturers, Heavy Machinery Makers & OEM Ancillary Units";
+  "Debt & Retention Recovery for Manufacturers & OEM Ancillary Units";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

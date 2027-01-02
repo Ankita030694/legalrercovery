@@ -14,7 +14,7 @@ const PAGE_TITLE = "Enforce Arbitral Award (s.36): 100% Deposit & IBC Leverage";
 const PAGE_DESCRIPTION =
   "Section 34 filing gives no automatic stay. Enforce Section 36 execution, compel 100% court deposit, invoke NITI Aayog 75% PSU payout rules, or trigger IBC.";
 const PAGE_H1 =
-  "Won the Arbitration Award, Still Waiting for Money? Enforcing Section 36 Execution, 100% Court-Deposit Mandates, PSU 75% Payout Rules & IBC";
+  "Won an Arbitration Award? Enforcing Section 36 Execution in India";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

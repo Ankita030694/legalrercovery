@@ -52,7 +52,7 @@ const PRIMARY_SOURCES = [
   {
     title:
       "Supreme Court of India Judgment in Pravasi Legal Cell & Ors. v. Union of India & Ors. (2020) 10 SCC 724 — Mandatory Direct Cash Refund & Interest Benchmark",
-    url: "https://main.sci.gov.in/supremecourt/2020/10966/10966_2020_33_1502_24151_Judgement_01-Oct-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title:

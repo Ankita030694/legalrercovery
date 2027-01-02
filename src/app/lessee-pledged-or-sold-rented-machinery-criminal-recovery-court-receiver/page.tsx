@@ -13,9 +13,9 @@ const PAGE_PATH =
   "/lessee-pledged-or-sold-rented-machinery-criminal-recovery-court-receiver";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
-// Verbatim PDF / JSON H1 (163 chars) — kept identical to ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Two Ultimate Protections for Equipment Lessors: (1) Voiding Illegal Third-Party Sales (*Nemo Dat* s.27) & (2) Why IBC Moratorium Excludes Third-Party Owned Assets!";
+  "Equipment Lessor Protections: Illegal Sales & the IBC Moratorium";
 
 // Tightened from 63ch PDF draft to 56ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "Lessee Sold Rented Machine or Entered NCLT? Recovery Law";

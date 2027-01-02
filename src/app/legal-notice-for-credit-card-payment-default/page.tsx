@@ -337,7 +337,7 @@ export default function CreditCardDefaultLegalNoticePage() {
                   id="heading-statutory-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Statutory Overview: Legal Foundations for Credit Card Default Demand Notices
+                  Legal Foundations for Credit Card Default Demand Notices
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   In India, credit card lending operates as an unsecured revolving credit line governed primarily by the <span className="font-semibold text-slate-900">Indian Contract Act, 1872</span> and regulatory circulars issued by the <span className="font-semibold text-slate-900">Reserve Bank of India (RBI)</span>. When a cardholder ignores repeated monthly billing statements, exceeds 90 days past due (DPD), or transitions into Non-Performing Asset (NPA) classification, the lending institution must transition from administrative recovery to formal legal recourse.

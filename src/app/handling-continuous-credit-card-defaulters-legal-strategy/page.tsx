@@ -29,7 +29,7 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/blog_money_recovery.png`,
         width: 1200,
         height: 630,
-        alt: "How Banks Can Handle Customers Who Continuously Default on Credit Card Payments",
+        alt: "How Banks Can Handle Repeat Credit Card Payment Defaulters",
       },
     ],
   },
@@ -166,7 +166,7 @@ const FAQS = [
 const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "How Banks Can Handle Customers Who Continuously Default on Credit Card Payments",
+  headline: "How Banks Can Handle Repeat Credit Card Payment Defaulters",
   description:
     "Legal recourse for banks dealing with chronic, continuous credit card defaulters in India. CIBIL reporting, card cancellation, and civil litigation.",
   datePublished: "2026-11-13T15:00:00+05:30",
@@ -273,7 +273,7 @@ export default function HandlingContinuousDefaultersPage() {
 
             {/* MANDATORY: <h1> MUST MATCH THIS EXACT STRING */}
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              How Banks Can Handle Customers Who Continuously Default on Credit Card Payments
+              How Banks Can Handle Repeat Credit Card Payment Defaulters
             </h1>
 
             {/* Answer Box First: 40-60 Words Directly Under H1 */}

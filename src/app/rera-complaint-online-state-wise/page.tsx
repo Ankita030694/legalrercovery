@@ -33,10 +33,6 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: PAGE_URL,
-    languages: {
-      "en-IN": PAGE_URL,
-      "x-default": PAGE_URL,
-    },
   },
   openGraph: {
     title: "RERA Complaint Online: State-Wise Process, Fees & Format",
@@ -130,15 +126,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India: M/s Newtech Promoters and Developers Pvt. Ltd. v. State of UP & Ors., 2021 SCC OnLine SC 1044 (Unconditional Refund & Form M vs Form N Jurisdiction)",
-    url: "https://main.sci.gov.in/supremecourt/2021/16750/16750_2021_34_1501_31312_Judgement_11-Nov-2021.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India: Imperia Structures Ltd. v. Anil Patni & Anr., (2020) 10 SCC 783 (Concurrent RERA & Consumer Forum Jurisdiction)",
-    url: "https://main.sci.gov.in/supremecourt/2019/9796/9796_2019_35_1501_24557_Judgement_02-Nov-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India: Experion Developers Pvt. Ltd. v. Sushma Ashok Shiroor, (2022) 15 SCC 286 (Interest From Each Date of Deposit)",
-    url: "https://main.sci.gov.in/supremecourt/2022/6027/6027_2022_3_1501_34824_Judgement_07-Apr-2022.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Maharashtra Real Estate Regulatory Authority (MahaRERA) & MahaCRITI Online Complaint Portal",

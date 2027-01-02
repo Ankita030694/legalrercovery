@@ -13,7 +13,7 @@ const PAGE_URL = "/commercial-vehicle-construction-equipment-finance-recovery-nb
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Commercial Vehicle & Construction Equipment Finance Recovery: Section 9 Court Receivers, Interstate Seizure & Loss-on-Sale Suits";
+  "Commercial Vehicle & Construction Equipment Finance Recovery";
 
 const META_TITLE = "Commercial Vehicle & Equipment Finance Recovery for NBFCs";
 const META_DESCRIPTION =

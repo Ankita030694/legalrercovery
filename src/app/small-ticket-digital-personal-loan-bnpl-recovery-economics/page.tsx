@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/small-ticket-digital-personal-loan-bnpl-recovery-economics";
 const EXACT_H1 =
-  "Unit-Economics Playbook for Small-Ticket Fintech & BNPL Defaults (₹5,000–₹1,00,000): Digital Notices, CIC Leverage & Batch ODR";
+  "Unit-Economics Playbook for Small-Ticket Fintech & BNPL Defaults";
 const META_TITLE = "Small-Ticket Digital Loan & BNPL Recovery (₹5K–₹1L)";
 const META_DESCRIPTION =
   "Don't spend ₹15K litigating an ₹18K BNPL default. Learn unit-positive BSA s.63 digital notices, 30-day CIC pre-reporting alerts & s.29B batch ODR.";

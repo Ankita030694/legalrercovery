@@ -59,7 +59,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India Benchmark Judgment: IDBI Trusteeship Services Ltd. v. Hubtown Ltd. (2017) 1 SCC 568",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Negotiable Instruments Act, 1881 (Act No. 26 of 1881) — Section 4 (Promissory Notes) & Section 138 (Cheques)",

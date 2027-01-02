@@ -335,7 +335,7 @@ export default function HowBanksRecoverUnsecuredLoansPage() {
                   id="heading-challenges-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Legal Reality of Unsecured Loan Recovery: Why SARFAESI Fails and Civil Statutes Prevail
+                  Unsecured Loan Recovery: Why SARFAESI Fails and Civil Statutes Win
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Unsecured retail personal loans, credit card balances, FinTech micro-credit, and zero-collateral MSME business credit lines represent the fastest-growing yet most legally vulnerable segments of Indian institutional lending. Unlike home or industrial loans backed by registered mortgage deeds, unsecured facilities fall entirely outside the enforcement powers of the SARFAESI Act, 2002. A bank recovery officer cannot issue a 60-day possession notice under Section 13(2) or seize a physical factory gate under Section 13(4) when no underlying security interest was created at disbursal.

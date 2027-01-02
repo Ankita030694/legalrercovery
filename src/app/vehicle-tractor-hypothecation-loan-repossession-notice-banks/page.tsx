@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_URL =
   "/vehicle-tractor-hypothecation-loan-repossession-notice-banks";
 const PAGE_H1 =
-  "Lawful Hypothecated Vehicle & Tractor Repossession for Banks: Pre-Seizure Notice, Police Intimation & Deficit Recovery";
+  "Lawful Vehicle & Tractor Repossession for Banks: Notice to Recovery";
 const META_TITLE =
   "Hypothecated Vehicle Loan Seizure: Pre-Repossession Law";
 const META_DESCRIPTION =

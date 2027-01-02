@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/hospital-corporate-credit-tie-up-psu-medical-bill-recovery";
 const EXACT_H1 =
-  "Recovering Overdue Corporate Credit Letters, Annual Health-Checkup & Occupational Health Center (OHC) Invoices for Hospitals";
+  "Recovering Corporate Credit & Health-Checkup Invoices for Hospitals";
 const META_TITLE = "Hospital Corporate Tie-Up & PSU Medical Bill Recovery";
 const META_DESCRIPTION =
   "Recover overdue corporate credit letters, factory OHC retainers & PSU medical bills with ledger reconciliation & Order 37 CPC / Sec 80 notices.";

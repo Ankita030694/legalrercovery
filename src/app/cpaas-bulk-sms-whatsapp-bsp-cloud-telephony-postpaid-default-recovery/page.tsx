@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/cpaas-bulk-sms-whatsapp-bsp-cloud-telephony-postpaid-default-recovery";
 const EXACT_H1 =
-  "Meta & Telcos Bill You Monthly for Every WhatsApp Conversation & DLT SMS—How CPaaS & Cloud-Telephony Providers Recover Postpaid Enterprise Defaults";
+  "How CPaaS & Cloud-Telephony Providers Recover Postpaid Defaults";
 const META_TITLE = "WhatsApp BSP, Bulk SMS & Cloud Telephony Debt Recovery";
 const META_DESCRIPTION =
   "WhatsApp BSPs pay Meta ₹0.80+ per template upfront on thin margins. Use BSA s.63 CDR/Webhook logs & rapid legal notices to recover postpaid bursts.";

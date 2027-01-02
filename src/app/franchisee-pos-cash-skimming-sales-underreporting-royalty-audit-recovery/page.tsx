@@ -13,7 +13,7 @@ const PAGE_PATH = "/franchisee-pos-cash-skimming-sales-underreporting-royalty-au
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Catching & Recovering Skimmed Royalties When Franchisees Route Walk-In Sales Through Personal UPI QR Codes & Unauthorized Raw Materials";
+  "Recovering Skimmed Royalties When Franchisees Under-Report Sales";
 
 const META_TITLE = "Franchisee POS Bypass via Personal UPI: Royalty Audit";
 const META_DESCRIPTION =

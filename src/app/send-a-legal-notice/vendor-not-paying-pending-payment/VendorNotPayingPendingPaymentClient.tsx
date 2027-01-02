@@ -438,9 +438,9 @@ export default function VendorNotPayingPendingPaymentClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Under <strong className="text-slate-900 font-semibold">Section 15 and Section 16 of the Micro, Small and Medium Enterprises Development (MSMED) Act, 2006</strong>, <strong className="text-slate-900 font-semibold">Section 70 and Section 73 of the Indian Contract Act, 1872</strong>, and <strong className="text-slate-900 font-semibold">Section 55 of the Sale of Goods Act, 1930</strong>, a vendor or supplier has the statutory right to issue an advocate-drafted legal notice demanding immediate settlement of overdue commercial invoices with compound interest at three times the RBI benchmark rate. The legal notice establishes a mandatory 15-day peremptory demand, formalizes documentary proof of debt (Purchase Orders, Delivery Challans, and GST E-Invoices), and serves as an indispensable prerequisite before filing an MSEFC claim on the MSME Samadhaan portal, initiating Pre-Institution Mediation under Section 12A of the Commercial Courts Act, 2015, or filing an Order 37 summary suit in civil court.
                   </p>

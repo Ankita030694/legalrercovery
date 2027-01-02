@@ -59,11 +59,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Zonal General Manager, Ircon International Ltd. v. Vinay Heavy Equipments, (2015) 13 SCC 680 (Back-to-Back Clauses Cannot Defeat Subcontractor Entitlement)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Food Corporation of India v. Vikas Majdoor Kamdar Sahkari Mandli Ltd., (2007) 13 SCC 544 (Section 70 Quantum Meruit Compensation for Extra Work Beyond BOQ)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Arbitration and Conciliation Act, 1996 — Section 9 (Interim Attachment of Project Receivables), Section 11 & 12(5) (Neutral Arbitrator), and Section 21 (Notice Invoking Arbitration)",

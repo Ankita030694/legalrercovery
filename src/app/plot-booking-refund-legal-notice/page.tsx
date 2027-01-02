@@ -1520,34 +1520,34 @@ export default function PlotBookingRefundLegalNoticePage() {
                 <li>
                   <strong>M/s Newtech Promoters and Developers Pvt. Ltd. v. State of UP &amp; Ors.</strong>, (2021) 18 SCC 1 (Supreme Court 3-Judge Bench judgment on unconditional Section 18(1) RERA refund and interest):{" "}
                   <a
-                    href="https://main.sci.gov.in/supremecourt/2021/16758/16758_2021_33_1501_31312_Judgement_11-Nov-2021.pdf"
+                    href="https://www.sci.gov.in/judgements-judgement-date/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-amber-700 hover:underline break-all"
                   >
-                    https://main.sci.gov.in/supremecourt/2021/16758/16758_2021_33_1501_31312_Judgement_11-Nov-2021.pdf
+                    https://www.sci.gov.in/judgements-judgement-date/
                   </a>
                 </li>
                 <li>
                   <strong>Experion Developers Pvt. Ltd. v. Sushma Ashok Shiroor</strong>, (2022) 15 SCC 286 (Supreme Court judgment on 10% earnest money cap and refund interest from each payment date):{" "}
                   <a
-                    href="https://main.sci.gov.in/supremecourt/2021/14394/14394_2021_12_1501_34824_Judgement_07-Apr-2022.pdf"
+                    href="https://www.sci.gov.in/judgements-judgement-date/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-amber-700 hover:underline break-all"
                   >
-                    https://main.sci.gov.in/supremecourt/2021/14394/14394_2021_12_1501_34824_Judgement_07-Apr-2022.pdf
+                    https://www.sci.gov.in/judgements-judgement-date/
                   </a>
                 </li>
                 <li>
                   <strong>Narne Construction Pvt. Ltd. v. Union of India &amp; Ors.</strong>, (2012) 5 SCC 359 (Supreme Court ruling bringing plotted layout development within Consumer Protection jurisdiction):{" "}
                   <a
-                    href="https://main.sci.gov.in/jonew/judis/39321.pdf"
+                    href="https://www.sci.gov.in/judgements-judgement-date/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-amber-700 hover:underline break-all"
                   >
-                    https://main.sci.gov.in/jonew/judis/39321.pdf
+                    https://www.sci.gov.in/judgements-judgement-date/
                   </a>
                 </li>
                 <li>

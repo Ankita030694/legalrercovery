@@ -13,9 +13,9 @@ const PAGE_URL = "/industries/nbfc-fintech-loan-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "NBFC, Fintech, HFC & MFI Bulk Legal Recovery Platform India";
 const PAGE_DESCRIPTION =
-  "Scale NBFC, Fintech, HFC & MFI loan recovery across 100–50,000+ accounts: Section 25 e-NACH notices, WhatsApp, Email, Speed Post RPAD & reply triage.";
+  "Scale NBFC, Fintech, HFC & MFI loan recovery across 100–50,000+ accounts: Section 25 e-NACH notices, WhatsApp, Email & Speed Post.";
 const H1_TEXT =
-  "High-Velocity, RBI-Compliant Legal Recovery & Bulk Notice Automation for NBFCs, Fintechs, HFCs & MFIs";
+  "RBI-Compliant Legal Recovery & Bulk Notices for NBFCs & Fintechs";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

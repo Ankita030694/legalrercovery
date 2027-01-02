@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/industrial-dealer-oem-authorized-distributor-credit-default-recovery";
 const EXACT_H1 =
-  "Channel Credit Recovery for Industrial OEMs (Pumps, Motors, Cables, Switchgear, Bearings & Valves): Dealer Default & BG Enforcement";
+  "Channel Credit Recovery for Industrial OEMs: Dealer Default & BGs";
 const META_TITLE = "Industrial Dealer & Channel Partner Credit Default Recovery";
 const META_DESCRIPTION =
   "Authorized industrial dealer defaulting past 45 days? Enforce bank guarantees, execute contractual deposit set-off, and recover dues under NI Act 138.";

@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Search, ArrowRight, BookOpen, Calendar, Clock, X } from "lucide-react";
 import { formatAltText } from "@/lib/site";
 
@@ -127,16 +128,21 @@ export default function BlogListingClient({ initialBlogs }: { initialBlogs: Blog
         {/* Blog Cards Grid */}
         {filteredBlogs.length > 0 ? (
           <div>
+            {/* Keeps the heading order h1 → h2 → h3: the cards below are h3 */}
+            <h2 className="sr-only">Latest legal recovery articles</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-7">
               {filteredBlogs.slice(0, visibleCount).map((blog) => (
                 <Link key={blog.id} href={`/blog/${blog.slug}`} className="group block h-full">
                   <article className="bg-white rounded-3xl border border-gray-100/80 shadow-[0_4px_24px_rgba(0,0,0,0.02)] hover:shadow-[0_12px_36px_rgba(0,0,0,0.06)] hover:border-gray-200/50 overflow-hidden transition-all duration-300 flex flex-col h-full hover:-translate-y-0.5">
                     <div className="relative w-full h-[180px] sm:h-[200px] overflow-hidden bg-gray-100">
-                      <img
+                      {/* Resized by the image optimizer: the stored covers run to 1.5 MB each */}
+                      <Image
                         src={blog.image}
                         alt={formatAltText(blog.title)}
-                        width={1200}
-                        height={675}
+                        title={formatAltText(blog.title)}
+                        width={414}
+                        height={233}
+                        unoptimized={!blog.image.startsWith("/")}
                         loading="lazy"
                         className="w-full h-full object-cover group-hover:scale-[1.04] transition-all duration-500"
                       />

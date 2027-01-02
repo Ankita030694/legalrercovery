@@ -67,7 +67,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Kailash Nath Associates v. DDA (2015) 4 SCC 136 (Principles Governing Section 74 Liquidated Damages)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

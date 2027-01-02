@@ -68,12 +68,12 @@ const PRIMARY_SOURCES = [
   {
     title:
       "Wg. Cdr. Arifur Rahman Khan and Aleya Sultana & Ors. v. DLF Southern Homes Pvt. Ltd., (2020) 16 SCC 512 — Supreme Court Ruling That Execution of Conveyance Deed Does Not Extinguish Buyer Claims",
-    url: "https://main.sci.gov.in/supremecourt/2019/18680/18680_2019_33_1501_23550_Judgement_24-Aug-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title:
       "M/s Newtech Promoters and Developers Pvt. Ltd. v. State of UP & Ors., (2021) 18 SCC 1 — Supreme Court 3-Judge Bench on Allottee Refund & Interest Rights Under RERA",
-    url: "https://main.sci.gov.in/supremecourt/2021/16758/16758_2021_33_1501_31312_Judgement_11-Nov-2021.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title:

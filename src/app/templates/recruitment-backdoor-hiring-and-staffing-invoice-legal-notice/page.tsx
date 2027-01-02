@@ -168,7 +168,7 @@ export default function RecruitmentBackdoorNoticePage() {
           "@id": `${SITE_URL}/templates/recruitment-backdoor-hiring-and-staffing-invoice-legal-notice`,
         },
         headline:
-          "HR & Staffing Legal Notice Pack: (1) Backdoor-Hire Circumvention Fee Demand Notice + (2) Overdue Staffing/Security Payroll Arrears Notice",
+          "HR & Staffing Legal Notice Pack: Backdoor-Hire Fee & Payroll Arrears",
         description:
           "Download ready-to-use legal notice formats for HR & staffing agencies: CV timestamp proof, Section 8 conduct acceptance, PF outlay & 18% interest.",
         url: `${SITE_URL}/templates/recruitment-backdoor-hiring-and-staffing-invoice-legal-notice`,
@@ -200,7 +200,7 @@ export default function RecruitmentBackdoorNoticePage() {
         "@id": `${SITE_URL}/templates/recruitment-backdoor-hiring-and-staffing-invoice-legal-notice#creativework`,
         name: "Recruitment Backdoor-Hiring and Staffing Invoice Legal Notice Pack",
         headline:
-          "HR & Staffing Legal Notice Pack: (1) Backdoor-Hire Circumvention Fee Demand Notice + (2) Overdue Staffing/Security Payroll Arrears Notice",
+          "HR & Staffing Legal Notice Pack: Backdoor-Hire Fee & Payroll Arrears",
         author: {
           "@type": "Person",
           name: "Anuj Anand Malik",
@@ -281,7 +281,7 @@ export default function RecruitmentBackdoorNoticePage() {
 
             {/* Single H1 */}
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              HR &amp; Staffing Legal Notice Pack: (1) Backdoor-Hire Circumvention Fee Demand Notice + (2) Overdue Staffing/Security Payroll Arrears Notice
+              HR &amp; Staffing Legal Notice Pack: Backdoor-Hire Fee &amp; Payroll Arrears
             </h1>
 
             {/* Executive Statutory Summary Box */}
@@ -355,7 +355,7 @@ export default function RecruitmentBackdoorNoticePage() {
                     1
                   </span>
                   <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                    Executive Summary: Why Generic Legal Notices Fail in Recruitment Disputes
+                    Why Generic Legal Notices Fail in Recruitment Disputes
                   </h2>
                 </div>
 

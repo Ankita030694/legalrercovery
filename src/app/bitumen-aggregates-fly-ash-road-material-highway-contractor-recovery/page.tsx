@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/bitumen-aggregates-fly-ash-road-material-highway-contractor-recovery";
 const EXACT_H1 =
-  "Highway Contractor Finishing the Stretch & Packing Up the Hot-Mix Plant Without Paying Your Bitumen & Crusher Bills? Act Before Demobilization!";
+  "Highway Contractor Leaving Without Paying Bitumen & Crusher Bills?";
 const META_TITLE = "Bitumen, Stone Crusher & Road Material Supplier Recovery";
 const META_DESCRIPTION =
   "Once a road EPC contractor demobilizes its hot-mix camp, recovery stalls. Use Mining e-Ravanna, weighbridge slips & Order XXXVIII Rule 5 attachment.";

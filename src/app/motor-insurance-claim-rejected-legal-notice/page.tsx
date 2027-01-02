@@ -63,11 +63,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Gurmel Singh v. Branch Manager, National Insurance Co. Ltd. (2022) SCC OnLine SC 666 — Supreme Court on Delayed Intimation & Non-Technical Rejections",
-    url: "https://main.sci.gov.in/judgment/judis/49603.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Lakhmi Chand v. Reliance General Insurance (2016) 3 SCC 100 — Supreme Court on Fundamental Breach & Direct Causation Rule",
-    url: "https://main.sci.gov.in/judgment/judis/43272.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for Digital Intimation, WhatsApp & Surveyor Logs)",

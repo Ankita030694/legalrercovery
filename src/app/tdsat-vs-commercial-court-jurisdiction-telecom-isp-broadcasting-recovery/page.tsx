@@ -13,14 +13,14 @@ const PAGE_PATH = "/tdsat-vs-commercial-court-jurisdiction-telecom-isp-broadcast
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "TDSAT (Section 14 TRAI Act) vs Commercial Court: The Exact Jurisdiction Map for Telcos, ISPs, Broadcasters & Cable MSOs";
+  "TDSAT vs Commercial Court: Jurisdiction Map for Telcos, ISPs & MSOs";
 
 // Tightened from 70ch PDF draft to 55ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "TDSAT vs Commercial Court: Telecom & ISP Recovery Forum";
 
 // Tightened from 177ch PDF draft to 152ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =
-  "MSO–LCO & Telco interconnect disputes go to TDSAT under TRAI Act s.14/15; ISP vs enterprise subscriber debt goes to Commercial Court. Avoid 2-yr dismissal.";
+  "MSO–LCO & telco interconnect disputes go to TDSAT under TRAI Act s.14/15; ISP vs enterprise debt goes to Commercial Court. Pick right.";
 
 const OG_IMAGE_ALT = formatAltText(
   "TDSAT Section 14 TRAI Act vs Commercial Court Jurisdiction Map for Telecom and ISPs"

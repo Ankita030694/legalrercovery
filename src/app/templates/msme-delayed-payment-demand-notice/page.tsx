@@ -10,7 +10,7 @@ import MsmeNoticeVariantsWorkspace from "./MsmeNoticeVariantsWorkspace";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "MSME Delayed Payment Demand Notice Format (With Interest)",
+  title: "MSME Delayed Payment Demand Notice Format + Interest",
   description:
     "A demand-notice format for Udyam-registered suppliers citing Sections 15–16 and 43B(h), with an interest schedule.",
   alternates: {

@@ -15,7 +15,7 @@ const PAGE_TITLE = "JDA Revenue-Share Default Recovery & Escrow Enforcement";
 const PAGE_DESCRIPTION =
   "Co-developer diverting JDA revenue share? Enforce RERA s.4(2)(l)(D) 70% escrow audits & freeze unsold builder inventory under Section 9 arbitration.";
 const H1_TEXT =
-  "Enforcing Joint Development Agreement (JDA) Revenue-Share & Area-Share Entitlements: RERA Escrow Audits & Section 9 Inventory Freezes";
+  "Enforcing JDA Revenue-Share & Area-Share Entitlements";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -453,7 +453,7 @@ export default function JDARevenueShareRecoveryPage() {
                 Statutory Architecture &amp; RERA Ringfence
               </span>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight mb-4">
-                Section 4(2)(l)(D) Project Escrows: How the Law Protects Land Cost Realization
+                Section 4(2)(l)(D) Project Escrows: Protecting Land Cost Realization
               </h2>
               <div className="prose prose-slate max-w-none text-xs sm:text-sm md:text-base leading-relaxed text-slate-700 space-y-4">
                 <p>

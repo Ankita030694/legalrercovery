@@ -13,7 +13,7 @@ const PAGE_PATH = "/templates/school-compliant-parent-fee-recovery-legal-notice-
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository; attributed to Anuj Anand Malik (Advocate & Founder, AMA Legal Solutions).
 const EXACT_H1 =
-  "100% RTE, NCPCR & High-Court Safe Legal Notice Format for Private Schools to Recover Unpaid Fees From Defaulting Parents (Zero Child-Impact Language)";
+  "RTE-Safe Legal Notice Format for Private Schools to Recover Fees";
 
 const EXACT_TITLE = "RTE-Safe School Fee Arrears Legal Notice to Parents";
 

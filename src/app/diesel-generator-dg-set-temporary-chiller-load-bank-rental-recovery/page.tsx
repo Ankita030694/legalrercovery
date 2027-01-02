@@ -12,9 +12,9 @@ export const revalidate = 86400;
 const PAGE_URL = "/diesel-generator-dg-set-temporary-chiller-load-bank-rental-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (140 chars) — kept verbatim in <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const HERO_HEADLINE =
-  "Recovering Unpaid DG Set, Chiller & Air-Compressor Hire Bills: Enforcing Minimum Monthly Hours, Logbook Sign-Offs & Contaminated-Fuel Damage";
+  "Recovering Unpaid DG Set, Chiller & Air-Compressor Hire Bills";
 
 const META_TITLE = "DG Set, Chiller & Compressor Rental Debt Recovery Guide";
 const META_DESCRIPTION =

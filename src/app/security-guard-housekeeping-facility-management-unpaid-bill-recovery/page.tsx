@@ -10,14 +10,14 @@ import SecurityRecoveryCTA from "./SecurityRecoveryCTA";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "PSARA Security Guard & Housekeeping Agency Arrears Recovery",
+  title: "Security Guard & Housekeeping Agency Arrears Recovery",
   description:
     "Clients replace security vendors overnight & raise sham theft debit notes to dodge arrears. Counter bogus set-offs & recover dues via MSMED Act s.15-18.",
   alternates: {
     canonical: `${SITE_URL}/security-guard-housekeeping-facility-management-unpaid-bill-recovery`,
   },
   openGraph: {
-    title: "PSARA Security Guard & Housekeeping Agency Arrears Recovery",
+    title: "Security Guard & Housekeeping Agency Arrears Recovery",
     description:
       "Clients replace security vendors overnight & raise sham theft debit notes to dodge arrears. Counter bogus set-offs & recover dues via MSMED Act s.15-18.",
     url: `${SITE_URL}/security-guard-housekeeping-facility-management-unpaid-bill-recovery`,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "PSARA Security Guard & Housekeeping Agency Arrears Recovery",
+    title: "Security Guard & Housekeeping Agency Arrears Recovery",
     description:
       "Clients replace security vendors overnight & raise sham theft debit notes to dodge arrears. Counter bogus set-offs & recover dues via MSMED Act s.15-18.",
     site: "@legalrecoveryin",
@@ -181,7 +181,7 @@ const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "RWA, Builder or Factory Terminated Your Security/Housekeeping Agency Overnight Without Clearing 4 Months of Bills? Legal Recovery Guide",
+    "Client Ended Your Security or Housekeeping Contract Without Paying?",
   description:
     "Clients replace security vendors overnight & raise sham theft debit notes to dodge arrears. Counter bogus set-offs & recover dues via MSMED Act s.15-18.",
   datePublished: "2026-11-17T10:00:00+05:30",
@@ -356,7 +356,7 @@ export default function SecurityAgencyRecoveryPage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              RWA, Builder or Factory Terminated Your Security/Housekeeping Agency Overnight Without Clearing 4 Months of Bills? Legal Recovery Guide
+              Client Ended Your Security or Housekeeping Contract Without Paying?
             </h1>
 
             {/* Executive Statutory Summary Box (40-60 words directly under H1 with parent hub link) */}

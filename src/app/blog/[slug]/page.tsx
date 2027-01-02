@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ObjectId } from "mongodb";
 import { getDbAndBucket } from "@/lib/mongodb";
-import { SITE_URL } from "@/lib/site";
+import { SITE_URL, formatAltText } from "@/lib/site";
+import { fitDescription, fitTitle, titleFits } from "@/lib/seo-text";
 import { prepareArticle } from "@/lib/blog-article";
 import { pillarLinkForBlog } from "@/lib/blog-pillar-links";
 import type { RecoveryType } from "@/lib/recoveryTypes";
@@ -61,6 +62,23 @@ const BLOG_TITLE_OVERRIDES: Record<string, string> = {
     "Friendly Loan Cheque Bounce Recovery: Section 138 Guide",
 };
 
+/** Shorter page headings (h1) for posts whose stored title runs past 70 characters. */
+const BLOG_HEADING_OVERRIDES: Record<string, string> = {
+  "send-legal-notice-10-minutes": "Send a Legal Notice in 10 Minutes and Reclaim Unpaid Dues",
+  "notice-for-consumer-complaint-guide": "How to Draft a Notice for a Consumer Complaint: Legal Guide",
+  "whatsapp-legal-notice-solutions-for-recovery": "WhatsApp Legal Notice for Recovery: The Indian Guide",
+  "recover-money-legally-in-india": "Recover FNF From a Previous Employer in India: Legal Guide",
+};
+
+/**
+ * The cover as a 1200px picture from the image optimizer. Stored covers run to 1.5 MB, which is
+ * too heavy for link previews (WhatsApp drops large ones) and for crawlers.
+ */
+const shareImageUrl = (cover: string): string =>
+  cover.startsWith("http")
+    ? cover
+    : `${SITE_URL}/_next/image?url=${encodeURIComponent(cover)}&w=1200&q=75`;
+
 const BLOG_DESCRIPTION_OVERRIDES: Record<string, string> = {
   "flipkart-amazon-open-box-delivery-otp-defective-refund-denied-recovery":
     "Flipkart or Amazon rejected your return claiming Open Box Delivery OTP was shared? Learn the legal steps to recover your refund with compensation.",
@@ -106,23 +124,20 @@ export async function generateMetadata(
     pageTitle = overrideTitle;
   } else {
     const rawTitle = blog.metaTitle || blog.title || "Legal Article";
-    if (rawTitle.toLowerCase().includes("legalrecovery") || rawTitle.length > 42) {
-      pageTitle = rawTitle;
-    } else {
-      pageTitle = `${rawTitle} | LegalRecovery`;
-    }
+    const branded = `${rawTitle} | LegalRecovery`;
+    // The site name is added only where the whole title still fits a search result
+    pageTitle =
+      !rawTitle.toLowerCase().includes("legalrecovery") && titleFits(branded) ? branded : fitTitle(rawTitle);
   }
 
   const overrideDesc = BLOG_DESCRIPTION_OVERRIDES[slugKey];
   const rawMetaDescription =
     overrideDesc || blog.metaDescription || blog.subtitle || blog.subtitleKeywords || "";
-  const metaDescription =
-    rawMetaDescription.length > 155
-      ? rawMetaDescription.slice(0, 152).trim() + "..."
-      : rawMetaDescription;
+  const metaDescription = fitDescription(rawMetaDescription);
 
-  const cover = coverUrl(blog);
-  const absoluteImageUrl = cover.startsWith("http") ? cover : `${SITE_URL}${cover}`;
+  const absoluteImageUrl = shareImageUrl(coverUrl(blog));
+  const postUrl = `${SITE_URL}/blog/${blog.slug}`;
+  const imageAlt = formatAltText(blog.imageAlt || blog.title || pageTitle);
 
   return {
     title: pageTitle,
@@ -150,10 +165,14 @@ export async function generateMetadata(
     openGraph: {
       title: pageTitle,
       description: metaDescription,
+      url: postUrl,
       type: "article",
+      siteName: "LegalRecovery.in",
+      locale: "en_IN",
       images: [
         {
-          url: absoluteImageUrl
+          url: absoluteImageUrl,
+          alt: imageAlt,
         }
       ]
     },
@@ -161,6 +180,8 @@ export async function generateMetadata(
       card: "summary_large_image",
       title: pageTitle,
       description: metaDescription,
+      site: "@legalrecoveryin",
+      creator: "@legalrecoveryin",
       images: [absoluteImageUrl],
     }
   };
@@ -186,21 +207,21 @@ export default async function BlogDetailPage(
     notFound();
   }
 
-  const title: string = blogDoc.title || "Untitled Article";
+  const storedTitle: string = blogDoc.title || "Untitled Article";
+  // The visible heading; the stored title is still what the article body is checked against
+  const title: string = BLOG_HEADING_OVERRIDES[(blogDoc.slug || "").toLowerCase()] || storedTitle;
   const subtitle: string = blogDoc.subtitle || blogDoc.subtitleKeywords || "";
   const cover = coverUrl(blogDoc);
   const publishedAt = publishedOn(blogDoc);
   const updatedAt: string = blogDoc.updatedAt || "";
 
   const metaDescription: string = blogDoc.metaDescription || subtitle;
-  const description =
-    BLOG_DESCRIPTION_OVERRIDES[blogDoc.slug.toLowerCase()] ||
-    (metaDescription.length > 155 ? metaDescription.slice(0, 152).trim() + "..." : metaDescription);
+  const description = fitDescription(BLOG_DESCRIPTION_OVERRIDES[blogDoc.slug.toLowerCase()] || metaDescription);
 
   const faqs: { question: string; answer: string }[] = (blogDoc.faqs || [])
     .map((faq: any) => ({ question: faq.question || "", answer: faq.answer || "" }))
     .filter((faq: { question: string; answer: string }) => faq.question && faq.answer);
-  const { html, sections } = prepareArticle(blogDoc.description || blogDoc.content || "", title);
+  const { html, sections } = prepareArticle(blogDoc.description || blogDoc.content || "", storedTitle);
 
   // Fetch candidate blogs and pick the 4 most topically relevant articles
   const candidateDocs = await db

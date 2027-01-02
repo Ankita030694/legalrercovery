@@ -321,7 +321,7 @@ const FAQ_ITEMS = [
 export default function SarfaesiSection13DemandNoticePage() {
   const pageUrl = `${SITE_URL}/law/sarfaesi-section-13-2-demand-notice-bank-guide`;
   const pageTitle =
-    "Bulletproof SARFAESI Section 13(2) Demand Notices: Authorized Officer Compliance & 13(3A) Reply Guide";
+    "SARFAESI Section 13(2) Demand Notices: Compliance & 13(3A) Replies";
 
   // Breadcrumb items for UI and Schema
   const breadcrumbItems = [

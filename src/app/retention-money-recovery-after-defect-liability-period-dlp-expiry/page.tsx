@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/retention-money-recovery-after-defect-liability-period-dlp-expiry";
 const EXACT_H1 =
-  "Defect Liability Period (DLP) Over, Yet Developer Won't Release Your 5–10% Retention Money? Complete Legal Recovery Guide";
+  "DLP Over, Yet the Developer Won't Release Your Retention Money?";
 const META_TITLE = "Recovering Retention Money Post-DLP Expiry (Legal Guide)";
 const META_DESCRIPTION =
-  "Recover withheld 5–10% retention money post-DLP expiry. Enforce Virtual Completion, counter fake snag lists under Contract Act s.73/74 & claim 18% interest.";
+  "Recover withheld 5–10% retention money after DLP expiry. Enforce Virtual Completion, counter fake snag lists & claim 18% interest.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

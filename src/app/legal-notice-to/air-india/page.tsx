@@ -53,7 +53,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India: Pravasi Legal Cell & Ors. v. Union of India, DGCA & Air India Ltd. (2020) 10 SCC 724 (Mandatory Cash Reversals & Ban on Unilateral Credit Shells)",
-    url: "https://main.sci.gov.in/supremecourt/2020/10966/10966_2020_34_1501_24151_Judgement_01-Oct-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Ministry of Civil Aviation — AirSewa 2.0 Integrated Passenger Grievance Portal",

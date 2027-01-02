@@ -10,14 +10,14 @@ import BankLegalActionTabs from "./BankLegalActionTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Legal Actions Banks Can Take Against Loan Defaulters (52 chars)",
+  title: "Legal Actions Banks Can Take Against Loan Defaulters",
   description:
-    "Comparative guide on legal options for banks against defaulting borrowers in India: SARFAESI, DRT, Section 138, summary suits, and arbitration. (143 chars)",
+    "Comparative guide on legal options for banks against defaulting borrowers in India: SARFAESI, DRT, Section 138, summary suits, and arbitration.",
   alternates: {
     canonical: `${SITE_URL}/legal-action-banks-against-loan-defaulters-india`,
   },
   openGraph: {
-    title: "What Legal Action Can Banks Take Against Customers Who Do Not Repay Loans?",
+    title: "What Legal Action Can Banks Take Against Loan Defaulters?",
     description:
       "Strategic multi-track legal matrix for banks and NBFCs in India: SARFAESI Act, DRT proceedings, Section 138 NI Act, Section 25 PSS Act, and Order 37 summary suits.",
     url: `${SITE_URL}/legal-action-banks-against-loan-defaulters-india`,
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/blog_money_recovery.png`,
         width: 1200,
         height: 630,
-        alt: "What Legal Action Can Banks Take Against Customers Who Do Not Repay Loans?",
+        alt: "What Legal Action Can Banks Take Against Loan Defaulters?",
       },
     ],
   },
@@ -175,9 +175,9 @@ const FAQS = [
 const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "What Legal Action Can Banks Take Against Customers Who Do Not Repay Loans?",
+  headline: "What Legal Action Can Banks Take Against Loan Defaulters?",
   description:
-    "Comparative guide on legal options for banks against defaulting borrowers in India: SARFAESI, DRT, Section 138, summary suits, and arbitration. (143 chars)",
+    "Comparative guide on legal options for banks against defaulting borrowers in India: SARFAESI, DRT, Section 138, summary suits, and arbitration.",
   datePublished: "2026-11-13T13:30:00+05:30",
   dateModified: "2026-11-13T13:30:00+05:30",
   mainEntityOfPage: `${SITE_URL}/legal-action-banks-against-loan-defaulters-india`,
@@ -289,7 +289,7 @@ export default function BankLegalActionAgainstDefaultersPage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              What Legal Action Can Banks Take Against Customers Who Do Not Repay Loans?
+              What Legal Action Can Banks Take Against Loan Defaulters?
             </h1>
 
             {/* Answer Box First: 40-60 Words Directly Under H1 */}

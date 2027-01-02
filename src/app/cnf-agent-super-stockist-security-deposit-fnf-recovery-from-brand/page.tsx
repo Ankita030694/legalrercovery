@@ -11,19 +11,19 @@ export const revalidate = 86400;
 
 const CANONICAL_URL = `${SITE_URL}/cnf-agent-super-stockist-security-deposit-fnf-recovery-from-brand`;
 const PAGE_H1 =
-  "FMCG or Beverage Brand Terminated Your C&F / Super-Stockist Agency and Withheld Your ₹25L–₹2Cr Security Deposit & Trade Claims? Recovery Guide";
+  "Brand Ended Your C&F Agency and Withheld the Security Deposit?";
 
 export const metadata: Metadata = {
   title: "C&F Agent & Super-Stockist Security Deposit & Claim Recovery",
   description:
-    "Brand terminated your C&F agency and withheld your security deposit & trade claims? Recover full dues under Contract Act s.73/222 & Commercial Courts Act.",
+    "Brand ended your C&F agency and withheld your security deposit & trade claims? Recover dues under Contract Act s.73/222.",
   alternates: {
     canonical: CANONICAL_URL,
   },
   openGraph: {
     title: "C&F Agent & Super-Stockist Security Deposit & Claim Recovery",
     description:
-      "Brand terminated your C&F agency and withheld your security deposit & trade claims? Recover full dues under Contract Act s.73/222 & Commercial Courts Act.",
+      "Brand ended your C&F agency and withheld your security deposit & trade claims? Recover dues under Contract Act s.73/222.",
     url: CANONICAL_URL,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "C&F Agent & Super-Stockist Security Deposit & Claim Recovery",
     description:
-      "Brand terminated your C&F agency and withheld your security deposit & trade claims? Recover full dues under Contract Act s.73/222 & Commercial Courts Act.",
+      "Brand ended your C&F agency and withheld your security deposit & trade claims? Recover dues under Contract Act s.73/222.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],

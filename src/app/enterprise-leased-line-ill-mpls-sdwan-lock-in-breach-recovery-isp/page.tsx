@@ -13,7 +13,7 @@ const PAGE_URL = "/enterprise-leased-line-ill-mpls-sdwan-lock-in-breach-recovery
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Laid Dedicated Last-Mile Fiber for an Enterprise ILL / MPLS Link\u2014and the Client Disconnected in Month 4 Refusing Lock-In Charges?";
+  "Enterprise Client Disconnected Early and Refuses Lock-In Charges?";
 
 // Tightened from 68ch PDF draft to 54ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "Enterprise ILL / MPLS / SD-WAN Lock-In Breach Recovery";

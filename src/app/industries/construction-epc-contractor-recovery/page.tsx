@@ -15,7 +15,7 @@ const PAGE_TITLE = "Construction, EPC & MEP Contractor Bill & Retention Recovery
 const PAGE_DESCRIPTION =
   "Recover uncertified Running Account (RA) bills, post-DLP retention money, extra-item variations & PSU/developer dues while shielding your Bank Guarantees.";
 const H1_TEXT =
-  "specialized Legal Recovery & Arbitration Desk for Civil, EPC, Infrastructure & MEP Contractors in India";
+  "Legal Recovery & Arbitration Desk for Civil, EPC & MEP Contractors";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -288,7 +288,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India Judgments Portal (R.L. Kalathia, Surya Constructions, Kailash Nath & Nortel)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

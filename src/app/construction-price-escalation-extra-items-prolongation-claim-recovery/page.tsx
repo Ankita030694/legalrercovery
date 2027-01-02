@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/construction-price-escalation-extra-items-prolongation-claim-recovery";
 const EXACT_H1 =
-  "Crystallizing Construction Prolongation, Idle Plant/Overhead & Extra-Item Claims: Defeating 'No-Damages-for-Delay' Clauses";
+  "Construction Prolongation, Idle Plant & Extra-Item Claims Recovery";
 const META_TITLE = "Construction Prolongation, Idle Plant & Extra-Item Claims";
 const META_DESCRIPTION =
   "Project delayed by site handover or drawing issues? Issue timely Contemporary Hindrance & Prolongation Claim Notices under Contract Act Sections 55 & 73.";

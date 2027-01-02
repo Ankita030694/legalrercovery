@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/tiles-sanitaryware-plywood-glass-electricals-project-supply-recovery";
 const EXACT_H1 =
-  "Finishing-Stage Building Material Recovery (Morbi Tiles, Toughened Glass, Sanitaryware, Plywood & Lifts): Escaping the 'Take a Barter Flat' Trap";
+  "Finishing Material Dues Recovery: Escaping the 'Barter Flat' Trap";
 const META_TITLE = "Tiles, Sanitaryware, Glass, Plywood & Lift Builder Recovery";
 const META_DESCRIPTION =
-  "Finishing vendors get pressured to adjust ₹80L dues against a mortgaged 'barter flat'. Check CERSAI/RERA encumbrances & recover cash via MSMED s.15–18.";
+  "Finishing vendors are pushed to adjust ₹80L dues against a mortgaged 'barter flat'. Check CERSAI/RERA charges and recover cash via MSMED s.15–18.";
 
 export const metadata: Metadata = {
   title: META_TITLE,
@@ -379,7 +379,7 @@ export default function FinishingMaterialRecoveryPage() {
                   1
                 </span>
                 <h2 className="text-xl sm:text-2xl font-black text-slate-900">
-                  Why Finishing-Stage Material Vendors Bear the Brunt of Builder Liquidity Crashes
+                  Why Finishing-Stage Vendors Bear the Brunt of Builder Cash Crunches
                 </h2>
               </div>
 

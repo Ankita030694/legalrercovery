@@ -13,9 +13,9 @@ const PAGE_URL = "/tools/softex-fema-export-realization-deadline-calculator";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "RBI FEMA 9-Month Export & SOFTEX Realization Calculator";
 const PAGE_DESCRIPTION =
-  "Calculate your exact 9-month RBI EDPMS realization deadline, AD-Bank self-write-off eligibility (5% vs 10% cap) & legal notice rules under FEMA Master Directions.";
+  "Calculate your 9-month RBI EDPMS realization deadline, AD-Bank write-off eligibility (5% vs 10% cap) & legal notice rules under FEMA.";
 const H1_TEXT =
-  "Interactive RBI FEMA 9-Month Export / SOFTEX Realization Deadline & Write-Off Eligibility Calculator";
+  "RBI FEMA Export / SOFTEX Realization Deadline Calculator";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

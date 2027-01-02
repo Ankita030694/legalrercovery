@@ -55,15 +55,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "M/s Newtech Promoters and Developers Pvt. Ltd. v. State of Uttar Pradesh & Ors., (2021) 18 SCC 1 — Supreme Court 3-Judge Bench Ruling on Unconditional Refund Right & Composite Recovery Certificate Under Section 40(1)",
-    url: "https://main.sci.gov.in/supremecourt/2021/16758/16758_2021_33_1501_31312_Judgement_11-Nov-2021.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Imperia Structures Ltd. v. Anil Patni & Anr., (2020) 10 SCC 783 — Supreme Court on Concurrent Consumer Protection Act & RERA Remedies and Statutory Interest Mandate",
-    url: "https://main.sci.gov.in/supremecourt/2019/9796/9796_2019_34_1501_24535_Judgement_02-Nov-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Experion Developers Pvt. Ltd. v. Sushma Ashok Shiroor, (2022) 15 SCC 286 — Supreme Court Benchmark on Refund Interest From Date of Each Respective Installment Deposit",
-    url: "https://main.sci.gov.in/supremecourt/2021/14394/14394_2021_12_1501_34824_Judgement_07-Apr-2022.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Code of Civil Procedure, 1908 — Order XXI Rule 30 (Execution of Decree for Payment of Money) & Order XXI Rule 41 (Examination of Judgment-Debtor as to Property)",

@@ -15,7 +15,7 @@ const PAGE_TITLE = "Commercial Mall & IT Park CAM & HVAC Arrears Recovery";
 const PAGE_DESCRIPTION =
   "Recover unpaid CAM, chiller & DG power arrears from vacant units & mall tenants. Enforce facility covenants, lawful cutoffs & summary recovery.";
 const H1_TEXT =
-  "Recovering Unpaid CAM, Chiller/HVAC & DG Power Charges in Malls, IT Parks & Commercial Plazas: Disconnection Law & Bulk Notices";
+  "Recovering Unpaid CAM, HVAC & DG Power Charges in Malls & IT Parks";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -344,7 +344,7 @@ export default function CommercialCAMRecoveryPage() {
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-slate-900 tracking-tight">
-                The Commercial CAM Crisis: Why Residential Maintenance Rules Fail in High-Value Plazas
+                The Commercial CAM Crisis: Why Residential Rules Fail in Plazas
               </h2>
 
               <p className="text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed">
@@ -404,7 +404,7 @@ export default function CommercialCAMRecoveryPage() {
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-slate-900 tracking-tight">
-                Defeating the &apos;My Shop is Vacant&apos; Defense Under State Apartment Ownership Acts
+                Defeating the &apos;My Shop is Vacant&apos; Defense Under Apartment Acts
               </h2>
 
               <p className="text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed">

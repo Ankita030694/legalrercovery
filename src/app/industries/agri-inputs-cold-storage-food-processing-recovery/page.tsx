@@ -15,7 +15,7 @@ const PAGE_TITLE = "Agri-Inputs, Seeds, Cold Storage & Food Mill Debt Recovery";
 const PAGE_DESCRIPTION =
   "Recover Kharif/Rabi agro-dealer credit defaults, execute lawful Cold-Storage commodity auctions, and collect rice/pulse/oil/feed mill wholesale ledgers."; // 152 chars
 const H1_TEXT =
-  "Seasonal Dealer Credit, Cold-Storage Lien & Wholesale Recovery for Agrochemical, Seed, Feed & Food-Processing Companies"; // 119 chars
+  "Dealer Credit & Cold-Storage Lien Recovery for Agri-Input Companies"; // 119 chars
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {
@@ -28,6 +28,11 @@ export const metadata: Metadata = {
   description: PAGE_DESCRIPTION,
   alternates: {
     canonical: CANONICAL_URL,
+    languages: {
+      "en-IN": "https://www.legalrecovery.in/industries/agri-inputs-cold-storage-food-processing-recovery",
+      "hi-IN": "https://www.legalrecovery.in/hi/khad-beej-pesticide-cold-storage-mandi-udhar-recovery-notice",
+      "x-default": "https://www.legalrecovery.in/industries/agri-inputs-cold-storage-food-processing-recovery",
+    },
   },
   openGraph: {
     title: PAGE_TITLE,

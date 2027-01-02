@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/outdoor-hoarding-ooh-billboard-transit-media-rental-default-recovery";
 const EXACT_H1 =
-  "OOH Hoarding, DOOH & Airport/Metro Media Owners: Recovering Overdue Campaign Display Rentals Using Geo-Tagged Monitoring Proof";
-const META_TITLE = "OOH Hoarding, Billboard & Transit Media Unpaid Rental Recovery";
+  "OOH, DOOH & Transit Media Owners: Recovering Overdue Display Rentals";
+const META_TITLE = "OOH Hoarding & Transit Media Unpaid Rental Recovery";
 const META_DESCRIPTION =
-  "OOH media owners pay fixed municipal concession fees monthly! Recover overdue billboard rentals using BSA s.63 geo-tagged logs and Order 37 Summary Suits.";
+  "OOH media owners pay fixed municipal fees monthly. Recover overdue billboard rentals using BSA s.63 geo-tagged logs & Order 37 suits.";
 
 const LEGAL_REVIEWER = {
   name: "Anuj Anand Malik",
@@ -427,7 +427,7 @@ export default function OutdoorHoardingOOHRecoveryPage() {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight mb-4">
-                  The OOH Concessionaire Cashflow Trap: Upfront Municipal License Dues vs. Post-Campaign Client Defaults
+                  The OOH Cashflow Trap: Upfront License Dues vs Client Defaults
                 </h2>
                 <div className="space-y-4 text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed">
                   <p>
@@ -464,7 +464,7 @@ export default function OutdoorHoardingOOHRecoveryPage() {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight mb-4">
-                  BSA Section 63 &amp; EXIF Metadata: Proving Campaign Display in Commercial Court
+                  BSA Section 63 &amp; EXIF Metadata: Proving Campaign Display in Court
                 </h2>
                 <div className="space-y-4 text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed">
                   <p>

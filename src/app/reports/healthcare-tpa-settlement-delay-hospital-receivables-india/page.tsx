@@ -14,9 +14,9 @@ export const revalidate = 86400;
 const PAGE_URL = "/reports/healthcare-tpa-settlement-delay-hospital-receivables-india";
 const META_TITLE = "India Hospital Receivables, TPA Deductions & CGHS DSO Report";
 const META_DESCRIPTION =
-  "Benchmark analysis of Days Sales Outstanding (DSO) across Cashless TPAs, CGHS/ECHS/PM-JAY, Corporate Credit & Post-Discharge Patient Undertakings in India.";
+  "Benchmark of Days Sales Outstanding (DSO) across cashless TPAs, CGHS/ECHS/PM-JAY, corporate credit & patient undertakings in India.";
 const REPORT_H1 =
-  "The 2026–2027 Indian Hospital Receivables & TPA/CGHS Delay Index: DSO Benchmarks Across Private Healthcare";
+  "Indian Hospital Receivables & TPA/CGHS Delay Index 2026–2027";
 
 export const metadata: Metadata = {
   title: META_TITLE,

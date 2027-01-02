@@ -75,11 +75,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Bir Singh v. Mukesh Kumar (2019) 4 SCC 197 (Authority to Fill Blank Signed Cheque under Section 20)",
-    url: "https://main.sci.gov.in/judgment/judis/46369.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Sripati Singh v. State of Jharkhand (2021) SCC OnLine SC 1002 (Security Cheque Maturation into Debt)",
-    url: "https://main.sci.gov.in/supremecourt/2020/24855/24855_2020_35_1502_30932_Judgement_28-Oct-2021.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 
@@ -193,7 +193,7 @@ export default function SecurityChequePresentationNoticePage() {
           "@id": `${SITE_URL}/templates/security-cheque-presentation-intimation-cum-ledger-notice`,
         },
         headline:
-          "7-Day Ledger Crystallization & Security-Cheque Presentation Intimation Notice Format (Section 20 NI Act Bulletproof Protocol)",
+          "Ledger Crystallization & Security-Cheque Intimation Notice Format",
         description:
           "Serve this 7-day ledger crystallization notice before depositing a defaulting dealer's security cheque under NI Act s.20 to defeat cheque misuse defenses.",
         url: `${SITE_URL}/templates/security-cheque-presentation-intimation-cum-ledger-notice`,
@@ -225,7 +225,7 @@ export default function SecurityChequePresentationNoticePage() {
         "@id": `${SITE_URL}/templates/security-cheque-presentation-intimation-cum-ledger-notice#creativework`,
         name: "Security Cheque Presentation Intimation & Ledger Crystallization Notice Format",
         headline:
-          "7-Day Ledger Crystallization & Security-Cheque Presentation Intimation Notice Format (Section 20 NI Act Bulletproof Protocol)",
+          "Ledger Crystallization & Security-Cheque Intimation Notice Format",
         author: {
           "@type": "Person",
           name: "Anuj Anand Malik",
@@ -298,7 +298,7 @@ export default function SecurityChequePresentationNoticePage() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            7-Day Ledger Crystallization &amp; Security-Cheque Presentation Intimation Notice Format (Section 20 NI Act Bulletproof Protocol)
+            Ledger Crystallization &amp; Security-Cheque Intimation Notice Format
           </h1>
 
           {/* Executive Statutory Summary Box */}

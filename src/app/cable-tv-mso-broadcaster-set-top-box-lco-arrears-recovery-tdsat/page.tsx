@@ -13,14 +13,14 @@ const PAGE_URL = "/cable-tv-mso-broadcaster-set-top-box-lco-arrears-recovery-tds
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Local Cable Operator (LCO) or Fiber Franchisee Swapped 2,000 Subsidized Set-Top Boxes / ONTs to a Rival Network Without Paying Arrears?";
+  "LCO or Fiber Franchisee Swapped Your Set-Top Boxes Without Paying?";
 
 // Tightened from 63ch PDF draft to 55ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "MSO & Broadband ISP: LCO Set-Top-Box & Arrears Recovery";
 
 // Tightened from 168ch PDF draft to 148ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =
-  "MSOs & ISPs lose crores when LCO/LFP partners swap subsidized STBs/ONTs overnight. Execute TRAI 21-day notices & TDSAT/arbitration arrears recovery.";
+  "MSOs & ISPs lose crores when LCO/LFP partners swap subsidized STBs/ONTs overnight. Serve TRAI 21-day notices & recover arrears via TDSAT.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

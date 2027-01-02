@@ -416,9 +416,9 @@ export default function CoFounderStartupUnpaidDuesEquityClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A startup founder, technical architect, or early partner can serve an advocate-drafted statutory legal notice to a defaulting co-founder and company under{' '}
                     <span className="font-semibold text-slate-800">
@@ -931,7 +931,7 @@ export default function CoFounderStartupUnpaidDuesEquityClient() {
                       Commercial Courts Act, 2015 — Section 12A Mandatory Pre-Institution Mediation, indiacode.nic.in
                     </li>
                     <li>
-                      Supreme Court of India — Tata Consultancy Services Ltd. v. Cyrus Investments Pvt. Ltd. (2021) 9 SCC 449, main.sci.gov.in
+                      Supreme Court of India — Tata Consultancy Services Ltd. v. Cyrus Investments Pvt. Ltd. (2021) 9 SCC 449, sci.gov.in
                     </li>
                     <li>
                       National Company Law Tribunal (NCLT) Rules &amp; Company Petition Procedures, nclt.gov.in

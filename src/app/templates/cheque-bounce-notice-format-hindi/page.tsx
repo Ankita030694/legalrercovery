@@ -63,15 +63,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — C.C. Alavi Haji v. Palapetty Muhammed & Anr. (2007) 6 SCC 555 (Three-Judge Bench on Deemed Service of Section 138 Notice)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Central Bank of India & Anr. v. Saxons Farms & Ors. (1999) 8 SCC 221 (Requisites of Valid Statutory Demand Notice under Section 138 Proviso b)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Sanjabij Tari v. Kishore S. Borcar (SLP Crl. No. 7130/2024, Decided Sept 2025 — Mandatory Strict Compliance of Notice Timelines)",
-    url: "https://main.sci.gov.in/judgment/judgments.php",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for Email, WhatsApp Notices & Postal Tracking Reports)",

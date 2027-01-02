@@ -10,9 +10,9 @@ import EffectiveLegalStrategiesTabs from "./EffectiveLegalStrategiesTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Effective Legal Strategies for Defaulted Bank Loans (51 chars)",
+  title: "Effective Legal Strategies for Defaulted Bank Loans",
   description:
-    "Proven legal recovery strategies for Indian banks: pre-litigation notices, Lok Adalat settlements, digital arbitration, and DRT litigation. (139 chars)",
+    "Proven legal recovery strategies for Indian banks: pre-litigation notices, Lok Adalat settlements, digital arbitration, and DRT litigation.",
   alternates: {
     canonical: `${SITE_URL}/effective-legal-strategies-recovery-defaulted-bank-loans`,
   },
@@ -365,7 +365,7 @@ export default function EffectiveLegalStrategiesPage() {
                   id="heading-executive-framework-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Executive Analysis: Transforming Banking NPA Recovery from Cost Center to High-Velocity Asset Realization
+                  Turning Bank NPA Recovery from Cost Center to Fast Asset Realization
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Indian commercial banking institutions face twin structural headwinds in delinquent debt management: the aggressive provisioning mandates stipulated under the Reserve Bank of India&apos;s Prudential Norms on Income Recognition, Asset Classification and Provisioning (IRACP), coupled with severe institutional backlog across civil courts and Debt Recovery Tribunals (DRTs). When accounts slip past the 90-day overdue threshold into Non-Performing Assets (NPAs), traditional litigious recovery models subject lenders to heavy ad-valorem state court fees (1% to 2% of debt claim), recurring litigation retainer retainers, and multi-year trial delays.

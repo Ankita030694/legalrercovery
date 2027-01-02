@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/overseas-manpower-recruiting-agent-foreign-employer-fee-recovery";
 const EXACT_H1 =
-  "Recovering Unpaid Overseas Recruitment Invoices, Visa/Trade-Test Advances & Air-Ticket Costs from GCC, European & Asian Employers";
+  "Recovering Unpaid Overseas Recruitment Invoices From Employers";
 const META_TITLE = "MEA Recruiting Agent (RA): Foreign Employer Fee Recovery";
 const META_DESCRIPTION =
   "MEA Recruiting Agents face foreign employer defaults on worker deployments. Recover unpaid recruitment invoices, visa fees & airfare advances legally.";

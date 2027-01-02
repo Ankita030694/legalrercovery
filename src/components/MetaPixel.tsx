@@ -53,7 +53,8 @@ fbq('track', 'PageView');
           width="1"
           style={{ display: "none" }}
           src={`https://www.facebook.com/tr?id=${META_PIXEL_ID}&ev=PageView&noscript=1`}
-          alt=""
+          alt="Meta Pixel"
+          title="Meta Pixel"
         />
       </noscript>
       {/* End Meta Pixel Code */}

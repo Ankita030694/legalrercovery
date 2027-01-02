@@ -303,7 +303,7 @@ const FAQ_ITEMS = [
 export default function Section12aMediationGuidePage() {
   const pageUrl = `${SITE_URL}${PAGE_PATH}`;
   const headlineText =
-    "Mandatory Pre-Institution Mediation Under Section 12A of the Commercial Courts Act (₹3 Lakh+): Form-1 Filing, Non-Starter Reports & Patil Automation";
+    "Section 12A Pre-Institution Mediation: Commercial Courts Act Guide";
 
   const breadcrumbItems = [
     { label: "B2B Debt Recovery", href: "/b2b-debt-recovery-india" },

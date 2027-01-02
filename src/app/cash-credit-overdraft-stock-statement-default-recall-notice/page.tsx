@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_URL = "/cash-credit-overdraft-stock-statement-default-recall-notice";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const EXACT_H1 =
-  "Cash Credit (CC) & Overdraft Recall Strategy: Handling Drawing-Power Shortfalls & Hypothecated Stock Diversion";
+  "Cash Credit & Overdraft Recall: Drawing-Power & Stock Diversion";
 const META_TITLE = "CC / Overdraft Loan Recall Notice: Stock & DP Default Guide";
 const META_DESCRIPTION =
   "SME borrower stopped stock statements or diverted hypothecated stock? RBI Out-of-Order NPA triggers, CC recall notices, stock audits & BNS s.316 action.";

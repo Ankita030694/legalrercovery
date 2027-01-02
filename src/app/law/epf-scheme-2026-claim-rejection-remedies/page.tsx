@@ -10,7 +10,7 @@ import EpfProblemTabs from "./EpfProblemTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "EPF Claim Rejected? EPF Scheme 2026 Timelines & Remedies",
+  title: "EPF Claim Rejected? Scheme 2026 Timelines & Remedies",
   description:
     "Why EPF claims get rejected, settlement timelines under the EPF Scheme 2026, and how to escalate via EPFiGMS, CPGRAMS and notices.",
   alternates: {
@@ -67,7 +67,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court Ruling in RPFC v. Shiv Kumar Joshi (2000) 1 SCC 98 — Consumer Protection Act Over EPFO",
-    url: "https://main.sci.gov.in/judgment/judis/16766.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for UAN & Passbook Data)",

@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/dialysis-oncology-daycare-center-ppp-government-bill-recovery";
 const EXACT_H1 =
-  "Recovering Delayed National Health Mission (NHM) & State PPP Dues for Dialysis, Diagnostics & Daycare Chains";
+  "Recovering Delayed NHM & State PPP Dues for Healthcare Chains";
 const META_TITLE = "PPP Dialysis & Daycare Center NHM Dues Recovery";
 const META_DESCRIPTION =
-  "Operating PPP dialysis or oncology centers in District Hospitals with unpaid NHM bills? Recover arrears via MSMED Act, CPC s.80, Arbitration & High Court Writs.";
+  "Running PPP dialysis or oncology centers with unpaid NHM bills? Recover arrears via MSMED Act, CPC s.80, arbitration & writs.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

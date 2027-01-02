@@ -13,7 +13,7 @@ const PAGE_URL = "/telecom-tower-ip1-optical-fiber-ofc-trenching-contractor-reco
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Completed HDD Optical-Fiber Trenching & OTDR Link Acceptance—Yet the IP-1 / EPC Prime Is Sitting on Your Bills? Telecom Infra Recovery";
+  "Fiber Trenching Done, Yet the IP-1 or EPC Prime Sits on Your Bills?";
 
 // Tightened from 64ch PDF draft to 53ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "OFC Fiber Trenching & Telecom Tower O&M Bill Recovery";

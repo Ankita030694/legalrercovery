@@ -336,7 +336,7 @@ export default function RecoveryMultipleDefaultedLoanAccountsPage() {
                   id="heading-portfolio-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Portfolio Recovery Litigation: The Economics of Scale for Banks and NBFCs
+                  Portfolio Recovery Litigation: Economics of Scale for Lenders
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Managing non-performing retail loans across hundreds of municipal jurisdictions represents one of the most acute cost drivers for retail banks, Non-Banking Financial Companies (NBFCs), and digital lending apps in India. When loan books experience delinquency rates of 4% to 8%, relying on decentralized branch-level advocate referrals inevitably produces operational bottlenecks: non-standardized statutory legal notices, delayed court filings, untracked court diary dates, and fee structures that erode up to 35% of the recovered principal.

@@ -11,11 +11,11 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/industries/fmcg-distributors-super-stockist-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "FMCG, Consumer Durables, D2C & Super-Stockist Debt Recovery";
+const PAGE_TITLE = "FMCG, Durables, D2C & Super-Stockist Debt Recovery";
 const PAGE_DESCRIPTION =
   "Recover overdue dealer ledgers, challenge Quick-Commerce & Modern-Trade dark-store deductions, and enforce s.20/s.138 security cheques across India.";
 const H1_TEXT =
-  "Channel Credit, Quick-Commerce Reconciliation & C&F Recovery for FMCG, Consumer Durables & D2C Brands";
+  "Channel Credit & C&F Recovery for FMCG, Durables & D2C Brands";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

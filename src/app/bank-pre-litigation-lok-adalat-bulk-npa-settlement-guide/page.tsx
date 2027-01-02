@@ -13,7 +13,7 @@ const PAGE_URL = "/bank-pre-litigation-lok-adalat-bulk-npa-settlement-guide";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Scaling Bank NPA Recovery via National Lok Adalats: Bulk Pre-Litigation Notice & Decree Playbook";
+  "Scaling Bank NPA Recovery via National Lok Adalats: Notice Playbook";
 
 const META_TITLE =
   "Bank Pre-Litigation Lok Adalat Bulk NPA Settlement Playbook";

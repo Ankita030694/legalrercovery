@@ -10,7 +10,7 @@ import ImporterNoticeCTA from "./ImporterNoticeCTA";
 export const metadata: Metadata = {
   title: "Foreign Supplier Took Advance & Didn't Ship? Importer Relief",
   description:
-    "Remitted TT advance to an overseas supplier who vanished or sent scrap? Actionable cross-border recovery protocol and RBI IDPMS FEMA defense for Indian importers.",
+    "Paid a TT advance to an overseas supplier who vanished or sent scrap? Cross-border recovery protocol & RBI IDPMS defense for importers.",
   alternates: {
     canonical:
       "https://www.legalrecovery.in/indian-importer-advance-paid-foreign-supplier-non-shipment-scrap-fraud",
@@ -18,22 +18,31 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Foreign Supplier Took Advance & Didn't Ship? Importer Relief",
     description:
-      "Remitted TT advance to an overseas supplier who vanished or sent scrap? Actionable cross-border recovery protocol and RBI IDPMS FEMA defense for Indian importers.",
+      "Paid a TT advance to an overseas supplier who vanished or sent scrap? Cross-border recovery protocol & RBI IDPMS defense for importers.",
     url: "https://www.legalrecovery.in/indian-importer-advance-paid-foreign-supplier-non-shipment-scrap-fraud",
     siteName: "LegalRecovery.in",
     locale: "en_IN",
     type: "article",
+    images: [
+      {
+        url: "https://www.legalrecovery.in/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "LegalRecovery.in",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["https://www.legalrecovery.in/opengraph-image.png"],
     title: "Foreign Supplier Took Advance & Didn't Ship? Importer Relief",
     description:
-      "Remitted TT advance to an overseas supplier who vanished or sent scrap? Actionable cross-border recovery protocol and RBI IDPMS FEMA defense for Indian importers.",
+      "Paid a TT advance to an overseas supplier who vanished or sent scrap? Cross-border recovery protocol & RBI IDPMS defense for importers.",
   },
 };
 
 const PAGE_HEADLINE =
-  "Indian Importer Protection: Recovering Unfulfilled Foreign TT Advances, Fighting 'Stones-in-Container' Scrap Fraud & Clearing RBI IDPMS Entries";
+  "Indian Importer Protection: TT Advances, Scrap Fraud & IDPMS";
 
 const SCHEMA_DATA = {
   "@context": "https://schema.org",

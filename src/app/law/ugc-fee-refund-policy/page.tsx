@@ -63,11 +63,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India: Buddhist Mission Dental College & Hospital v. Bhupesh Khurana & Ors. (2009) 4 SCC 473",
-    url: "https://main.sci.gov.in/judgment/judis/33718.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India: Islamic Academy of Education & Anr. v. State of Karnataka & Ors. (2003) 6 SCC 697",
-    url: "https://main.sci.gov.in/judgment/judis/18991.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "National Consumer Disputes Redressal Commission (NCDRC): Sehgal School of Competition v. Dalbir Singh (2009) 3 CPR 363 (NC)",

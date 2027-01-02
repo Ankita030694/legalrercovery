@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/section-21-arbitration-invocation-notice-construction-epc-guide";
 const EXACT_H1 =
-  "How to Draft & Serve a Defect-Free Section 21 Arbitration Invocation Notice: Multi-Tier Clause Exhaustion & *Nortel Networks* Limitation Rules";
+  "How to Draft & Serve a Section 21 Arbitration Invocation Notice";
 const META_TITLE = "Section 21 Notice Invoking Arbitration: EPC Checklist";
 const META_DESCRIPTION =
   "A demand notice is not a Section 21 notice! Avoid fatal limitation dismissal under BSNL v. Nortel Networks and premature pre-arbitral tier objections.";
@@ -455,7 +455,7 @@ export default function Section21ArbitrationNoticeGuidePage() {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-slate-900 tracking-tight mb-4">
-                  The Fatal Commercial Blunder: Why a Demand Notice Never Freezes Limitation
+                  The Fatal Blunder: Why a Demand Notice Never Freezes Limitation
                 </h2>
                 <p className="text-slate-700 text-sm sm:text-base leading-relaxed mb-4">
                   In multi-crore infrastructure and civil engineering contracts, the single most devastating procedural error committed by commercial directors and billing heads is serving an ordinary commercial demand notice or advocate legal notice and believing that the 3-year limitation clock has been safely halted. It has not.

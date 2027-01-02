@@ -162,7 +162,7 @@ export default function TransporterFreightNoticePage() {
           "@id": `${SITE_URL}/templates/transporter-freight-detention-carrier-lien-legal-notice`,
         },
         headline:
-          "Logistics & Freight Recovery Template Pack: (1) Overdue Bilty/POD Freight + Halting Demand Notice & (2) Lawful Carrier-Lien Intimation Notice",
+          "Logistics & Freight Recovery Templates: Freight Demand & Lien Notice",
         description:
           "Ready-to-use notice templates for transporters & 3PLs: Bilty/POD freight schedule, GPS halting annexure & lawful Section 171 carrier-lien notice.",
         url: `${SITE_URL}/templates/transporter-freight-detention-carrier-lien-legal-notice`,
@@ -194,7 +194,7 @@ export default function TransporterFreightNoticePage() {
         "@id": `${SITE_URL}/templates/transporter-freight-detention-carrier-lien-legal-notice#creativework`,
         name: "Transporter Freight, Halting & Carrier-Lien Legal Notice Format",
         headline:
-          "Logistics & Freight Recovery Template Pack: (1) Overdue Bilty/POD Freight + Halting Demand Notice & (2) Lawful Carrier-Lien Intimation Notice",
+          "Logistics & Freight Recovery Templates: Freight Demand & Lien Notice",
         author: {
           "@type": "Person",
           name: "Anuj Anand Malik",
@@ -264,7 +264,7 @@ export default function TransporterFreightNoticePage() {
 
           {/* Single Page H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Logistics &amp; Freight Recovery Template Pack: (1) Overdue Bilty/POD Freight + Halting Demand Notice &amp; (2) Lawful Carrier-Lien Intimation Notice
+            Logistics &amp; Freight Recovery Templates: Freight Demand &amp; Lien Notice
           </h1>
 
           {/* Executive Statutory Summary Box (40–60 words under H1 with parent hub link) */}

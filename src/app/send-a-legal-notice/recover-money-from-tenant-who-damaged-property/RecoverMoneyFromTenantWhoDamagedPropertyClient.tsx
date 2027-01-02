@@ -427,9 +427,9 @@ export default function RecoverMoneyFromTenantWhoDamagedPropertyClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A commercial or residential landlord can serve an advocate-drafted statutory legal notice to a defaulting tenant for property damage under{' '}
                     <strong className="text-slate-900 font-semibold">
@@ -511,7 +511,7 @@ export default function RecoverMoneyFromTenantWhoDamagedPropertyClient() {
                     <p className="text-sm md:text-base leading-relaxed">
                       In the landmark judgment{' '}
                       <a
-                        href="https://main.sci.gov.in/judgment/judis/26650.pdf"
+                        href="https://www.sci.gov.in/judgements-judgement-date/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-purple-600 hover:text-purple-800 hover:underline"
@@ -646,7 +646,7 @@ export default function RecoverMoneyFromTenantWhoDamagedPropertyClient() {
                       <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                         In accordance with principles laid down by Indian High Courts and the Supreme Court in{' '}
                         <a
-                          href="https://main.sci.gov.in/judgment/judis/1678.pdf"
+                          href="https://www.sci.gov.in/judgements-judgement-date/"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-purple-600 hover:text-purple-800 hover:underline"
@@ -934,12 +934,12 @@ export default function RecoverMoneyFromTenantWhoDamagedPropertyClient() {
                     </li>
                     <li>
                       <span className="font-semibold text-slate-800">
-                        Supreme Court of India — Bharat Petroleum Corp Ltd v. N.R. Vairamani (2004) 8 SCC 579, main.sci.gov.in
+                        Supreme Court of India — Bharat Petroleum Corp Ltd v. N.R. Vairamani (2004) 8 SCC 579, sci.gov.in
                       </span>
                     </li>
                     <li>
                       <span className="font-semibold text-slate-800">
-                        Supreme Court of India — Patil Automation Pvt. Ltd. v. Rakheja Engineers Pvt. Ltd. (2022) 10 SCC 1, main.sci.gov.in
+                        Supreme Court of India — Patil Automation Pvt. Ltd. v. Rakheja Engineers Pvt. Ltd. (2022) 10 SCC 1, sci.gov.in
                       </span>
                     </li>
                     <li>

@@ -13,34 +13,26 @@ import MicrosoftClarity from "@/components/MicrosoftClarity";
 import AttributionCapture from "@/components/AttributionCapture";
 import HtmlLangUpdater from "@/components/HtmlLangUpdater";
 import WhatsAppChatButton from "@/components/WhatsAppChatButton";
+import { workAsyncStorage } from "next/dist/server/app-render/work-async-storage.external";
 
-declare const __non_webpack_require__: typeof require | undefined;
+const HINDI_ROUTES = new Set(["/templates/cheque-bounce-notice-format-hindi"]);
 
+/**
+ * Language of the page being rendered, for <html lang>. Hindi pages must be served with
+ * lang="hi-IN" in the HTML itself (not set later by a script), so that it agrees with their
+ * hreflang="hi-IN" tag for crawlers that do not run JavaScript.
+ */
 function getInitialHtmlLang(): string {
   try {
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const req: any =
-      typeof __non_webpack_require__ !== "undefined"
-        ? __non_webpack_require__
-        : require;
-    const { workAsyncStorage } = req(
-      "next/dist/server/app-render/work-async-storage.external"
-    );
-    const store = workAsyncStorage?.getStore?.();
-    const route = store?.route || "";
-    if (
-      route === "/hi" ||
-      route.startsWith("/hi/") ||
-      route === "/templates/cheque-bounce-notice-format-hindi"
-    ) {
+    const route = workAsyncStorage.getStore()?.route || "";
+    if (route === "/hi" || route.startsWith("/hi/") || HINDI_ROUTES.has(route)) {
       return "hi-IN";
     }
   } catch {
-    // Graceful fallback to default
+    // Fall through to the default
   }
   return "en";
 }
-
 
 const geistSans = Geist({
   variable: "--font-geist-sans",

@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/cibil-cic-pre-reporting-default-notice-compliance-lenders";
 const EXACT_H1 =
-  "Compliant Credit Bureau (CIBIL / Experian / CRIF / Equifax) Default Intimation: Turning RBI Mandatory Alerts into High-Cure Notices";
+  "Compliant Credit Bureau Default Intimation as High-Cure Notices";
 const META_TITLE = "RBI Credit Bureau (CIC/CIBIL) Pre-Reporting Notice Guide";
 const META_DESCRIPTION =
   "RBI mandates prior alerts before CIC/CIBIL default reporting and ₹100/day dispute fines. Turn mandatory alerts & CMR impact into high-cure notices.";

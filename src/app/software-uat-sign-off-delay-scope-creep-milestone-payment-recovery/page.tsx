@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/software-uat-sign-off-delay-scope-creep-milestone-payment-recovery";
 const EXACT_H1 =
-  "Escaping the 'Infinite UAT & Scope-Creep Trap': Recovering Software & AI Development Milestones When Clients Stall Sign-Off";
+  "Escaping the UAT & Scope-Creep Trap: Recovering Dev Milestones";
 const META_TITLE = "Client Stalling UAT Sign-Off to Dodge Software Payment?";
 const META_DESCRIPTION =
   "Client using your app in production while refusing UAT sign-off to withhold the final 30%? Enforce Deemed Acceptance, IP lien & Section 39 notices.";
@@ -381,7 +381,7 @@ export default function SoftwareUatSignOffDelayRecoveryPage() {
                 B2B Technology Creditor Crisis
               </span>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight mb-4">
-                The Infinite UAT Trap: Why Custom Software Agencies Get Stonewalled on Final Milestones
+                The Infinite UAT Trap: Why Agencies Get Stonewalled on Milestones
               </h2>
               <div className="prose prose-slate max-w-none text-xs sm:text-sm md:text-base leading-relaxed text-slate-700 space-y-4">
                 <p>
@@ -415,7 +415,7 @@ export default function SoftwareUatSignOffDelayRecoveryPage() {
                 Operational Decision Architecture
               </span>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight mb-4">
-                5-Stage Operational Escalation Protocol: From Stalled UAT to Milestone Recovery
+                5-Stage Escalation Protocol: Stalled UAT to Milestone Recovery
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 mb-6 leading-relaxed">
                 When a client refuses to sign off on UAT or demands free development under the guise of testing, follow this battle-tested 5-stage escalation rail. Designed to preserve evidence, assert statutory liens, and compel rapid payment before litigation.

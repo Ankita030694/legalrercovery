@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 const TITLE = "Legal Notice to a Company in India: Refund Guides by Brand";
 const DESCRIPTION =
-  "Refund stuck with Amazon, Swiggy, Zomato, IndiGo, MakeMyTrip, IRCTC or another company? Find the escalation steps and legal notice guide for each brand.";
+  "Refund stuck with Amazon, Swiggy, Zomato, IndiGo, MakeMyTrip, IRCTC or another company? Find the escalation steps and legal notice guide for each.";
 
 export const metadata = hubMetadata({ path: "/legal-notice-to", title: TITLE, description: DESCRIPTION });
 

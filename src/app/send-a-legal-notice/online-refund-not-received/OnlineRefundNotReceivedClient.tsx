@@ -313,7 +313,7 @@ export default function OnlineRefundNotReceivedClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A legal notice for an online refund not received is a formal communication warning an e-commerce platform or seller of impending litigation if they fail to process an owed refund. Consumers must draft this notice strictly detailing the transaction ID, product details, and the seller's failure to adhere to their return policy timeline. Sending a legally sound notice compels the merchant to issue the refund immediately to avoid severe penalties and consumer court proceedings.
                   </p>

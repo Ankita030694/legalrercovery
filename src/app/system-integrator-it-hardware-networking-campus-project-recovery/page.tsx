@@ -13,7 +13,7 @@ const PAGE_URL = "/system-integrator-it-hardware-networking-campus-project-recov
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Ingram/Redington Debited Your Channel Line on Day 45\u2014While Your Client's Unfinished Building Stalls Your 30% Installation Milestone!";
+  "Distributor Debited Your Credit Line While the Client Stalls Payment?";
 
 // Tightened from 66ch PDF draft to 58ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "System Integrator & AV/Networking Project Payment Recovery";

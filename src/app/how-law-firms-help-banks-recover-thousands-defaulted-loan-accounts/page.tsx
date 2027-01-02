@@ -337,7 +337,7 @@ export default function BankRecoveryThousandsPage() {
                   id="heading-institutional-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  Why Institutional Banks Outsource Mass Loan Default Portfolios to Tech-Enabled Law Firms
+                  Why Banks Outsource Mass Loan Defaults to Tech-Enabled Law Firms
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Indian scheduled commercial banks, non-banking financial companies (NBFCs), and digital lending fintechs currently manage massive retail credit expansion across unsecured personal loans, credit card facilities, consumer durable financing, and micro-business credit. However, when economic headwinds or borrower job losses push accounts across the 90-day delinquency threshold into Special Mention Accounts (SMA-1, SMA-2) and Non-Performing Assets (NPAs), institutional recovery desks encounter severe structural bottlenecks.

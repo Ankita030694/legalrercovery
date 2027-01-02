@@ -55,7 +55,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India: Perkins Eastman Architects DPC v. HSCC (India) Ltd. (2020) 20 SCC 760 (Unilateral Appointment of Sole Arbitrator Ineligible Under Section 12(5))",
-    url: "https://main.sci.gov.in/judgment/judis/47116.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Code of Civil Procedure, 1908 (Order XXI — Execution of Decrees and Orders & Section 36 Enforcement)",
@@ -334,7 +334,7 @@ export default function LegalNoticeArbitrationPersonalLoansPage() {
                   id="heading-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Statutory Two-Step Architecture: Section 21 Demand Notice to Arbitral Award
+                  The Two-Step Route: Section 21 Demand Notice to Arbitral Award
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   In retail banking and institutional lending, unsecured personal loans represent high-velocity exposure. Unlike secured mortgage or vehicle loans governed by SARFAESI repossession mechanisms, unsecured loans leave lenders with zero underlying physical collateral. When an unsecured personal loan defaults after multiple <strong>e-NACH mandate rejections</strong>, commercial banks and NBFCs cannot afford 5 to 8 years of protracted adjudication in standard civil court summary suits.

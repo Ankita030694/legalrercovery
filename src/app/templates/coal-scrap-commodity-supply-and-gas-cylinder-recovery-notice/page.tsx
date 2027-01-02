@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/templates/coal-scrap-commodity-supply-and-gas-cylinder-recovery-notice";
 const EXACT_H1 =
-  "Industrial Commodity Legal Notice Pack: (1) Coal/Scrap/Mineral Invoice & Sampling-Cut Rebuttal Notice + (2) PESO Gas-Cylinder Return (BNS s.316) Notice";
+  "Coal, Scrap & Gas-Cylinder Recovery: Industrial Legal Notice Pack";
 const META_TITLE = "Coal, Metal Scrap & Gas-Cylinder Legal Notice [Word]";
 const META_DESCRIPTION =
   "Ready-to-use notice formats featuring SGS/NABL COA finality, Dharamkanta/E-Way logs, PESO cylinder serial tables & Pre-IBC / Order 38 warnings.";

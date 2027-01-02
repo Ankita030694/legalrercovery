@@ -7,7 +7,7 @@ import { DEFAULT_FUNNEL_SETTINGS } from "@/lib/funnel-config";
 import DGCAAirTicketNoticeCTA from "./DGCAAirTicketNoticeCTA";
 
 export const metadata: Metadata = {
-  title: "DGCA Air Ticket Refund Rules 2026: 48-Hour Rule & Deadlines",
+  title: "DGCA Ticket Refund Rules 2026: 48-Hour Rule & Deadlines",
   description:
     "New DGCA refund CAR (effective 26 March 2026): free 48-hour changes, refund deadlines by payment mode and why airlines answer for agents.",
   alternates: {
@@ -77,7 +77,7 @@ const articleJsonLd = {
     "https://www.indiacode.nic.in/handle/123456789/2260",
     "https://e-jagriti.gov.in/",
     "https://www.livelaw.in/top-stories/supreme-court-air-india-refund-credit-shell-pravasi-legal-cell-163836",
-    "https://main.sci.gov.in/supremecourt/2020/12586/12586_2020_33_1501_24151_Judgement_01-Oct-2020.pdf",
+    "https://www.sci.gov.in/judgements-judgement-date/",
   ],
 };
 

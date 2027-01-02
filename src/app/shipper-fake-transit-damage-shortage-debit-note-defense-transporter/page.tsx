@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/shipper-fake-transit-damage-shortage-debit-note-defense-transporter";
 const EXACT_H1 =
-  "Defeating Arbitrary 'Transit Damage & Shortage' Freight Deductions: Clean POD Estoppel, Marine-Insurance Double-Dip & Illegal Set-Off Law";
+  "Defeating 'Transit Damage & Shortage' Freight Deductions";
 const META_TITLE = "Shipper Deducted Transit Damage From Freight Bill? Legal Fix";
 const META_DESCRIPTION =
-  "Shipper claimed marine transit insurance AND deducted damages from your freight ledger? Stop illegal double-recovery & set-offs under Carriage by Road Act.";
+  "Shipper claimed transit insurance AND deducted damages from your freight? Stop double-recovery & set-offs under Carriage by Road Act.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {
@@ -498,7 +498,7 @@ export default function ShipperTransitDamageDebitDefensePage() {
                     id="heading-double-dip-crisis-title"
                     className="text-lg sm:text-xl md:text-2xl font-black text-slate-900 tracking-tight"
                   >
-                    The Corporate Double-Dip Racket: How Shippers Recover Twice for Transit Loss
+                    The Corporate Double-Dip: How Shippers Recover Twice for Loss
                   </h2>
                 </div>
                 <div className="text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed space-y-4">
@@ -562,7 +562,7 @@ export default function ShipperTransitDamageDebitDefensePage() {
                     id="heading-statutory-precedents-title"
                     className="text-lg sm:text-xl md:text-2xl font-black text-slate-900 tracking-tight"
                   >
-                    Supreme Court Jurisprudence: Why Unilateral Damage Deductions Are Illegal
+                    Supreme Court View: Why Unilateral Damage Deductions Are Illegal
                   </h2>
                 </div>
                 <div className="text-xs sm:text-sm md:text-base text-slate-700 leading-relaxed space-y-4 mb-6">

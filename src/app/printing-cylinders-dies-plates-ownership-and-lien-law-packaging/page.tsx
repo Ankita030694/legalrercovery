@@ -16,7 +16,7 @@ const META_TITLE = "Can a Packaging Converter Hold Gravure Cylinders for Dues?";
 const META_DESCRIPTION =
   "FMCG brand demanding 8-colour copper gravure cylinders while owing ₹18 Lakh for laminates? Know your Contract Act s.170/s.171 lien & title rights.";
 const EXACT_H1 =
-  "Rotogravure Cylinders, Flexo Plates & Cutting Dies: Ownership vs General-Lien Rights When a Brand Demands Handover Without Clearing Pouch Invoices";
+  "Cylinders, Plates & Dies: Ownership vs Lien When Invoices Are Unpaid";
 
 export const metadata: Metadata = {
   title: META_TITLE,

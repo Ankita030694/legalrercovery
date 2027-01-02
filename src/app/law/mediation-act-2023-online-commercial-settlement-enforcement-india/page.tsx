@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_PATH = "/law/mediation-act-2023-online-commercial-settlement-enforcement-india";
 const META_TITLE = "Mediation Act 2023: Online Settlement = Court Decree";
 const META_DESCRIPTION =
-  "Avoid informal MOUs for debtor installments! Record an Online Mediated Settlement Agreement under Mediation Act 2023 s.27 & s.30—executable as a Decree.";
+  "Avoid informal MOUs for debtor installments. Record an online mediated settlement under Mediation Act 2023 s.27 & s.30, executable as a decree.";
 
 export const metadata: Metadata = {
   title: META_TITLE,
@@ -69,12 +69,12 @@ const PRIMARY_SOURCES = [
   {
     title:
       "Supreme Court of India: Patil Automation Pvt. Ltd. v. Rakheja Engineers Pvt. Ltd., (2022) 10 SCC 1 (Mandatory s.12A Compliance)",
-    url: "https://main.sci.gov.in/",
+    url: "https://www.sci.gov.in/",
   },
   {
     title:
       "Supreme Court of India: Yamini Manohar v. T.K.D. Keerthi, (2024) 5 SCC 815 (Urgent Interim Relief Exception to s.12A)",
-    url: "https://main.sci.gov.in/",
+    url: "https://www.sci.gov.in/",
   },
   {
     title:
@@ -307,7 +307,7 @@ const FAQ_ITEMS = [
 export default function MediationAct2023EnforcementPage() {
   const pageUrl = `${SITE_URL}${PAGE_PATH}`;
   const pageTitle =
-    "Turning B2B Payment Plans Into Directly Executable Court Decrees Under Section 27 & 30 of the Mediation Act, 2023";
+    "Turning B2B Payment Plans Into Decrees Under the Mediation Act 2023";
 
   const breadcrumbItems = [
     { label: "B2B Debt Recovery", href: "/b2b-debt-recovery-india" },

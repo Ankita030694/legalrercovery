@@ -67,7 +67,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Newtech Promoters and Developers Pvt. Ltd. v. State of UP & Ors., (2021) 18 SCC 1 (Supreme Court 3-Judge Bench) — Unconditional Statutory Right of Allottee to Refund With Interest Under Section 18 RERA",
-    url: "https://main.sci.gov.in/supremecourt/2021/16957/16957_2021_4_1501_31312_Judgement_11-Nov-2021.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Admissibility of Tripartite Emails, NACH Logs, CIBIL Reports & RERA Portal Records)",

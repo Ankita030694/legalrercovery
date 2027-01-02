@@ -17,7 +17,7 @@ const META_TITLE = "State of B2B Delayed Payments & Recovery India 2026–27";
 const META_DESCRIPTION =
   "2026–27 India benchmark report comparing industry DSO, Section 43B(h) impact, and pre-litigation legal notice recovery across 25 B2B sectors.";
 const EXACT_H1 =
-  "Flagship Research Study: The 2026–2027 State of B2B Receivables, DSO & Pre-Litigation Legal Recovery Across 25 Indian Industries";
+  "2026–2027 State of B2B Receivables, DSO & Legal Recovery in India";
 
 export const metadata: Metadata = {
   title: META_TITLE,

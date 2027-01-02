@@ -24,7 +24,7 @@ export const revalidate = 86400;
 const PAGE_URL =
   "/industrial-canteen-corporate-cafeteria-institutional-caterer-bill-recovery";
 const EXACT_H1 =
-  "Feeding 2,000 Factory Workers or Hostel Students Daily While Management Withholds 4 Months of Mess Bills? Institutional Caterer Recovery";
+  "Management Withholding Months of Mess Bills? Caterer Recovery";
 // Tightened to 50 chars (within 30-60ch limit) preserving primary keyword
 const META_TITLE = "Industrial Canteen, Cafeteria & Mess Bill Recovery";
 // Tightened to 147 chars (within 120-155ch limit) preserving statutory facts

@@ -416,9 +416,9 @@ export default function InsuranceClaimNotSettledDelayClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A policyholder facing an unsettled or delayed health, motor, life, or commercial insurance claim can serve an advocate-drafted statutory legal notice under{' '}
                     <span className="font-semibold text-slate-800">
@@ -862,13 +862,13 @@ export default function InsuranceClaimNotSettledDelayClient() {
                       <span className="text-slate-700">Insurance Ombudsman Rules, 2017 (Amended 2021 &amp; 2023) — Council for Insurance Ombudsmen, cioins.co.in</span>
                     </li>
                     <li>
-                      <span className="text-slate-700">Supreme Court of India — Gurmel Singh v. Branch Manager, National Insurance Co. Ltd. (2022) 7 SCC 287 (Rejection on Technical Grounds Prohibited), main.sci.gov.in</span>
+                      <span className="text-slate-700">Supreme Court of India — Gurmel Singh v. Branch Manager, National Insurance Co. Ltd. (2022) 7 SCC 287 (Rejection on Technical Grounds Prohibited), sci.gov.in</span>
                     </li>
                     <li>
-                      <span className="text-slate-700">Supreme Court of India — Manmohan Nanda v. United India Assurance Co. Ltd. (2022) 4 SCC 582 (Uberrima Fides Duty on Insurers), main.sci.gov.in</span>
+                      <span className="text-slate-700">Supreme Court of India — Manmohan Nanda v. United India Assurance Co. Ltd. (2022) 4 SCC 582 (Uberrima Fides Duty on Insurers), sci.gov.in</span>
                     </li>
                     <li>
-                      <span className="text-slate-700">Supreme Court of India — New India Assurance Co. Ltd. v. Pradeep Kumar (2009) 7 SCC 787 (Surveyor Reports &amp; Arbitrary Delays), main.sci.gov.in</span>
+                      <span className="text-slate-700">Supreme Court of India — New India Assurance Co. Ltd. v. Pradeep Kumar (2009) 7 SCC 787 (Surveyor Reports &amp; Arbitrary Delays), sci.gov.in</span>
                     </li>
                     <li>
                       <span className="text-slate-700">Indian Contract Act, 1872 — Section 73 (Compensation for Loss or Damage Caused by Breach of Contract), indiacode.nic.in</span>

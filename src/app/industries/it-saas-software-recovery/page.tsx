@@ -15,7 +15,7 @@ const PAGE_TITLE = "IT Services, B2B SaaS, ERP & Cloud Vendor Debt Recovery";
 const PAGE_DESCRIPTION =
   "Recover stalled UAT milestones, broken annual SaaS subscriptions, T&M resource invoices, cloud consumption bills & offshore US/UK/GCC tech receivables.";
 const H1_TEXT =
-  "Enterprise Receivables & Contract Recovery for IT Services, B2B SaaS, ERP Implementers & Cloud Resellers";
+  "Receivables Recovery for IT Services, SaaS & Cloud Resellers";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

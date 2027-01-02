@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/cold-chain-vaccine-biologics-temperature-dispute-invoice-recovery";
 const EXACT_H1 =
-  "Recovering High-Value Oncology, Vaccine & Biologics Receivables: Using Data-Logger & Receiving-Temp Proof Against Rejection Claims";
+  "Recovering Oncology, Vaccine & Biologics Receivables";
 const META_TITLE = "Cold-Chain Vaccine & Biologics B2B Invoice Recovery";
 const META_DESCRIPTION =
   "Single vials cost ₹25,000–₹3L. Prevent hospital pharmacies from blaming 2–8°C cold-chain excursions after signed delivery. Recover dues under BSA s.63.";

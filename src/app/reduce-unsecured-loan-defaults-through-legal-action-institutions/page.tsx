@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     canonical: `${SITE_URL}/reduce-unsecured-loan-defaults-through-legal-action-institutions`,
   },
   openGraph: {
-    title: "How Financial Institutions Can Reduce Unsecured Loan Defaults Through Legal Action",
+    title: "How Financial Institutions Reduce Unsecured Loan Defaults Legally",
     description:
       "Strategic risk mitigation guide for CROs and Credit Committees: how early statutory advocate intervention at 31-day DPD curbs terminal unsecured loan write-offs by 25-35%.",
     url: `${SITE_URL}/reduce-unsecured-loan-defaults-through-legal-action-institutions`,
@@ -29,13 +29,13 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/blog_money_recovery.png`,
         width: 1200,
         height: 630,
-        alt: "How Financial Institutions Can Reduce Unsecured Loan Defaults Through Legal Action",
+        alt: "How Financial Institutions Reduce Unsecured Loan Defaults Legally",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "How Financial Institutions Can Reduce Unsecured Loan Defaults Through Legal Action",
+    title: "How Financial Institutions Reduce Unsecured Loan Defaults Legally",
     description:
       "Preventative legal strategies for financial institutions in India. Early-bucket statutory notices, enforceable digital agreements, and default deterrents.",
     site: "@legalrecoveryin",
@@ -171,7 +171,7 @@ const FAQS = [
 const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "How Financial Institutions Can Reduce Unsecured Loan Defaults Through Legal Action",
+  headline: "How Financial Institutions Reduce Unsecured Loan Defaults Legally",
   description:
     "Preventative legal strategies for financial institutions in India. Early-bucket statutory notices, enforceable digital agreements, and default deterrents.",
   datePublished: "2026-11-13T10:00:00+05:30",
@@ -278,7 +278,7 @@ export default function ReduceUnsecuredLoanDefaultsPage() {
 
             {/* MANDATORY EXACT STRING H1 */}
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              How Financial Institutions Can Reduce Unsecured Loan Defaults Through Legal Action
+              How Financial Institutions Reduce Unsecured Loan Defaults Legally
             </h1>
 
             {/* Answer Box First: 40-60 Words Directly Under H1 */}
@@ -335,7 +335,7 @@ export default function ReduceUnsecuredLoanDefaultsPage() {
                   id="heading-cro-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Unsecured Loan Delinquency Dilemma: Why Tele-Calling Fails Past 30 DPD
+                  The Unsecured Loan Dilemma: Why Tele-Calling Fails Past 30 DPD
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Over the past five years, unsecured retail lending—comprising personal loans, credit card balances, consumer durable financing, and fintech digital lines of credit—has expanded rapidly across Indian Scheduled Commercial Banks (SCBs) and Non-Banking Financial Companies (NBFCs). However, unsecured loan portfolios lack physical collateral (unlike mortgages or auto loans), leaving institutions vulnerable to intentional delinquency when economic pressures mount.

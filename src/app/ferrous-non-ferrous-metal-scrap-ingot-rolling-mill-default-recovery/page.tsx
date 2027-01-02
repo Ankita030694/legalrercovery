@@ -13,7 +13,7 @@ const PAGE_PATH = "/ferrous-non-ferrous-metal-scrap-ingot-rolling-mill-default-r
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Induction Furnace Melted Your Scrap Truckload in 12 Hours—and Now Withholds ₹45 Lakh Blaming 'Excess Slag / Recovery Loss'?";
+  "Furnace Melted Your Scrap and Withheld ₹45 Lakh for 'Excess Slag'?";
 
 const META_TITLE = "Metal Scrap (HMS / Copper / Aluminium) & Ingot Recovery";
 const META_DESCRIPTION =

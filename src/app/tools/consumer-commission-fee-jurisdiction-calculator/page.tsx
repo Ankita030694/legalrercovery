@@ -55,7 +55,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Landmark Judgment on Valuation of Consideration: Neena Aneja & Anr. v. Jai Prakash Associates Ltd. (2022) 2 SCC 161",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "e-Jagriti Online Consumer Disputes Redressal Portal — Ministry of Consumer Affairs, Government of India",

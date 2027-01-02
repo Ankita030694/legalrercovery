@@ -15,7 +15,7 @@ const PAGE_TITLE = "Mall & Food-Court MMG & Revenue-Share Rent Recovery";
 const PAGE_DESCRIPTION =
   "Retail or F&B tenant routing sales via personal UPI QR codes to evade revenue-share rent or defaulting on MMG? Enforce POS audit & summary recovery.";
 const H1_TEXT =
-  "Recovering Mall & Food-Court Minimum Monthly Guarantee (MMG) Rent & Countering Tenant UPI/POS Sales Diversion";
+  "Recovering Mall & Food-Court Minimum Guarantee Rent (MMG)";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -373,7 +373,7 @@ export default function RetailMallRevenueShareRecoveryPage() {
                     id="heading-overview-title"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    The Commercial Mall &amp; Food-Court Dilemma: MMG Rent vs Off-POS Sales Diversion
+                    The Mall &amp; Food-Court Dilemma: MMG Rent vs Off-POS Sales Diversion
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
                     How Tier-1 and Tier-2 shopping malls, transit concourses, and airport food courts lose crores to unbilled UPI transactions and chronic MMG defaults
@@ -428,7 +428,7 @@ export default function RetailMallRevenueShareRecoveryPage() {
                     id="heading-lease-vs-license"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    Legal Nature of Mall Tenancies: Commercial Lease vs Easements Act License
+                    Nature of Mall Tenancies: Commercial Lease vs Easements Act License
                   </h2>
                   <p className="text-xs font-semibold text-slate-500 mt-1">
                     Why Food-Court Stalls and Concourse Island Kiosks are Bare Licenses under Section 52, Not Protected Tenancies

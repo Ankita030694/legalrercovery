@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/surgical-consumables-ppe-hospital-linen-vendor-payment-recovery";
 const EXACT_H1 =
-  "Hospital Store Sitting on 180-Day Approved GRNs? Recovery Playbook for Surgical Disposables, Sutures & Medical Gas Vendors";
+  "Hospital Sitting on Approved GRNs? Surgical Vendor Recovery Playbook";
 const META_TITLE = "Surgical Consumables & Hospital Vendor Payment Recovery";
 const META_DESCRIPTION =
-  "Hospitals stretch surgical consumable vendors to 180+ days. Deploy Section 43B(h) corporate tax disallowance notices and MSMED Act 3x compound interest.";
+  "Hospitals stretch surgical consumable vendors to 180+ days. Deploy Section 43B(h) tax disallowance notices & MSMED 3x interest.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {
@@ -389,7 +389,7 @@ export default function SurgicalConsumablesRecoveryPage() {
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 leading-snug mb-4">
-                The 180-Day Hospital Credit Trap: Why Private Hospitals Delay Consumables First
+                The 180-Day Hospital Credit Trap: Why Consumables Get Delayed First
               </h2>
               <div className="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <p>
@@ -456,7 +456,7 @@ export default function SurgicalConsumablesRecoveryPage() {
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 leading-snug mb-4">
-                5-Stage Operational Escalation Rail: From Store GRN Audit to Asset Attachment
+                5-Stage Escalation Rail: From Store GRN Audit to Asset Attachment
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-6">
                 Hospital administrations rely on administrative inertia to stall payments. A structured, progressive legal escalation eliminates internal routing excuses while preserving commercial leverage.

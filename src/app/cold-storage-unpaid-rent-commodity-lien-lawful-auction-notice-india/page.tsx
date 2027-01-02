@@ -14,7 +14,7 @@ const PAGE_PATH =
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Mandi Prices Crashed and Traders Abandoned 50,000 Potato / Chilli Bags in Your Cold Storage! Lawful Statutory Auction & Deficit-Rent Recovery";
+  "Traders Abandoned Stock in Your Cold Storage? Lawful Auction Guide";
 
 const META_TITLE = "Cold Storage Unpaid Rent: Lawful Stock Auction & Recovery";
 const META_DESCRIPTION =

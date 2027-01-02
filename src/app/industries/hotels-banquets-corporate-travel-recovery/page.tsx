@@ -13,9 +13,9 @@ const PAGE_URL = "/industries/hotels-banquets-corporate-travel-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Hotels, Banquets & Corporate Travel (TMC) Debt Recovery";
 const PAGE_DESCRIPTION =
-  "Recover overdue 'Bill-to-Company' (BTC) hotel accounts, IATA BSP corporate ticket defaults, dishonoured wedding banquet balances & MICE attrition charges.";
+  "Recover overdue Bill-to-Company hotel accounts, IATA BSP corporate ticket defaults, wedding banquet balances & MICE attrition charges.";
 const H1_TEXT =
-  "Commercial Credit & Ledger Recovery for Hotels, Resorts, Banquet Venues, IATA Corporate Travel Desks & Caterers";
+  "Credit & Ledger Recovery for Hotels, Banquets, Travel Desks & Caterers";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

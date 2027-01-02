@@ -10,13 +10,13 @@ import AgencyNoticeWorkspace from "./AgencyNoticeWorkspace";
 export const revalidate = 86400;
 
 const EXACT_H1 =
-  "2-Weapon Agency Legal Notice Template: Unpaid Retainer / Media-Spend Demand + 7-Day Copyright License Revocation & Meta/YouTube Takedown Warning";
+  "Agency Legal Notice Template: Retainer Demand & Copyright Takedown";
 
 const EXACT_TITLE =
-  "Marketing & Ad Agency Unpaid Invoice + IP Takedown Notice Format";
+  "Ad Agency Unpaid Invoice + IP Takedown Notice Format";
 
 const EXACT_DESCRIPTION =
-  "Why wait 2 years in court? This agency legal notice demands overdue retainers & ad-spend while legally revoking permission to run unpaid creatives on Meta, Google & Web.";
+  "This agency legal notice demands overdue retainers & ad-spend while revoking permission to run unpaid creatives on Meta, Google & web.";
 
 export const metadata: Metadata = {
   title: EXACT_TITLE,

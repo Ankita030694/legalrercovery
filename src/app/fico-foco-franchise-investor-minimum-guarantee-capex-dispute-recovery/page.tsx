@@ -12,9 +12,9 @@ export const revalidate = 86400;
 const PAGE_URL = "/fico-foco-franchise-investor-minimum-guarantee-capex-dispute-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (138 chars) — kept verbatim in <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const HERO_HEADLINE =
-  "Franchisee-Property-Owner Locked Your Company-Operated (FOCO) Store & Trapped ₹35 Lakh of Brand Inventory Inside! Urgent Rescue & Recovery";
+  "Franchisee-Owner Locked Your FOCO Store? Rescue & Recovery Guide";
 
 const META_TITLE = "FOCO / FICO Store Lockout, Inventory & CapEx Recovery"; // 53 chars
 const META_DESCRIPTION =

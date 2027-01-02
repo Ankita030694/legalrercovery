@@ -13,7 +13,7 @@ const PAGE_PATH = "/personal-guarantor-invocation-notice-bank-loan-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Invoking Personal & Corporate Guarantees in Bank Defaults: Limitation Triggers, Section 128 & IBC Form B";
+  "Invoking Personal & Corporate Guarantees in Bank Loan Defaults";
 const META_TITLE = "Personal Guarantee Invocation Notice: s.128 & IBC Part III";
 const META_DESCRIPTION =
   "Crucial bank guide to invoking continuing guarantees properly: triggering limitation on demand, co-extensive liability under s.128 & IBC Section 95 Form B.";

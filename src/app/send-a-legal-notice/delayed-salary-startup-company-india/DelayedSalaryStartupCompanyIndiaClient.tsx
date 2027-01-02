@@ -409,9 +409,9 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     An aggrieved employee, software engineer, or executive can serve an advocate-drafted statutory legal notice to a startup company for delayed or unpaid salary under{' '}
                     <span className="font-semibold text-slate-800">Section 17 of the Code on Wages, 2019</span>{' '}
@@ -850,7 +850,7 @@ export default function DelayedSalaryStartupCompanyIndiaClient() {
                       Bharatiya Nyaya Sanhita, 2023 — Section 316 (Criminal Breach of Trust) &amp; Section 318 (Cheating), indiacode.nic.in
                     </li>
                     <li>
-                      Supreme Court of India — State of Punjab v. Jagjit Singh (2017) 1 SCC 148 (Right to Equal Pay and Wage Protection under Article 21), main.sci.gov.in
+                      Supreme Court of India — State of Punjab v. Jagjit Singh (2017) 1 SCC 148 (Right to Equal Pay and Wage Protection under Article 21), sci.gov.in
                     </li>
                   </ol>
                 </section>

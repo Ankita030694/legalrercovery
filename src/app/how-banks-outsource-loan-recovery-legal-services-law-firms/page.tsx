@@ -336,7 +336,7 @@ export default function HowBanksOutsourceLoanRecoveryPage() {
                   id="heading-regulatory-framework-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  RBI Regulatory Framework: How Indian Banks Legally Outsource Debt Recovery
+                  RBI Framework: How Indian Banks Legally Outsource Debt Recovery
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   As retail lending portfolios expand across unsecured credit cards, personal loans, and MSME credit lines, Indian scheduled commercial banks and non-banking financial companies (NBFCs) confront an acute operational challenge: managing tens of thousands of default accounts without expanding unsustainable in-house legal overheads or breaching statutory compliance gates.

@@ -15,7 +15,7 @@ const PAGE_TITLE = "Solar EPC, RESCO PPA, EV Charging & Power Debt Recovery";
 const PAGE_DESCRIPTION =
   "Recover C&I rooftop solar commissioning balances, OPEX/RESCO PPA monthly defaults & termination buyouts, solar BOS dealer credit & EV fleet-hub dues.";
 const H1_TEXT =
-  "Commercial Debt, PPA Tariff & Asset Recovery for Solar EPCs, RESCO Developers, EV Charging Operators & Power Contractors";
+  "Debt & Asset Recovery for Solar EPCs, RESCOs & EV Charging Operators";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

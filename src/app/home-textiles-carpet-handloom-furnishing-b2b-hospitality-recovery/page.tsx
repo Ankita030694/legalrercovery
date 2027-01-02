@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 };
 
 const PAGE_H1 =
-  "B2B Receivable Recovery for Home-Textile, Carpet & Hospitality Linen Manufacturers (Panipat, Bhadohi, Karur & Solapur)";
+  "Receivable Recovery for Home-Textile, Carpet & Linen Manufacturers";
 
 const FAQ_ITEMS = [
   {

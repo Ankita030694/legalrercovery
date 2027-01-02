@@ -438,9 +438,9 @@ export default function SalaryDeductedDuringNoticePeriodLegalActionIndiaClient()
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Under Section 7 and Section 15 of the <strong className="text-slate-900 font-semibold">Payment of Wages Act, 1936</strong>, Section 18 of the <strong className="text-slate-900 font-semibold">Code on Wages, 2019</strong>, and Section 74 of the <strong className="text-slate-900 font-semibold">Indian Contract Act, 1872</strong>, an employer in India cannot lawfully deduct salary or withhold wages during an employee&apos;s active notice period unless the deduction is strictly authorized by statute or represents a proportionate basic salary shortfall for unserved days. If an employer makes unauthorized deductions from monthly pay or the Full and Final (FNF) settlement, the aggrieved employee can serve an advocate-drafted statutory legal demand notice giving the management 15 days to refund the deducted amount with interest and release all service certificates. Continued non-compliance empowers the employee to initiate summary recovery proceedings under Order 37 of the Code of Civil Procedure, 1908, file a statutory claim before the Labour Commissioner with up to ten times penalty compensation, and register a complaint under the applicable State Shops and Establishments Act.
                   </p>
@@ -496,7 +496,7 @@ export default function SalaryDeductedDuringNoticePeriodLegalActionIndiaClient()
                       <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                         In{' '}
                         <a
-                          href="https://main.sci.gov.in/judgment/judis/8422.pdf"
+                          href="https://www.sci.gov.in/judgements-judgement-date/"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-purple-600 hover:text-purple-800 hover:underline"
@@ -508,7 +508,7 @@ export default function SalaryDeductedDuringNoticePeriodLegalActionIndiaClient()
                       <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                         Similarly, in{' '}
                         <a
-                          href="https://main.sci.gov.in/judgment/judis/6075.pdf"
+                          href="https://www.sci.gov.in/judgements-judgement-date/"
                           target="_blank"
                           rel="noopener noreferrer"
                           className="text-purple-600 hover:text-purple-800 hover:underline"
@@ -960,12 +960,12 @@ export default function SalaryDeductedDuringNoticePeriodLegalActionIndiaClient()
                     </li>
                     <li>
                       <span className="font-semibold text-slate-800">
-                        Supreme Court of India — Central Inland Water Transport Corp. v. Brojo Nath Ganguly (1986) 3 SCC 156 (main.sci.gov.in)
+                        Supreme Court of India — Central Inland Water Transport Corp. v. Brojo Nath Ganguly (1986) 3 SCC 156 (sci.gov.in)
                       </span>
                     </li>
                     <li>
                       <span className="font-semibold text-slate-800">
-                        Supreme Court of India — Superintendence Company of India (P) Ltd. v. Krishan Murgai (1980) 2 SCC 246 (main.sci.gov.in)
+                        Supreme Court of India — Superintendence Company of India (P) Ltd. v. Krishan Murgai (1980) 2 SCC 246 (sci.gov.in)
                       </span>
                     </li>
                     <li>

@@ -67,11 +67,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Sevoke Properties Ltd. v. West Bengal State Electricity Distribution Co. Ltd. (2019) 11 SCC 561 — Supreme Court on Section 106 Notice",
-    url: "https://main.sci.gov.in/judgment/judis/46115.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Atma Ram Properties (P) Ltd. v. Federal Motors (P) Ltd. (2005) 1 SCC 705 — Supreme Court Landmark on Mesne Profits & Market Rent",
-    url: "https://main.sci.gov.in/judgment/judis/26685.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Records Admissibility for Rent Ledgers, WhatsApp & Digital Notices)",

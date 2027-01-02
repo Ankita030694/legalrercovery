@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Energized the HT/LT Substation via CEIG Approval, Yet the Factory Withholds Retention or Cancels Custom PCC/APFC Panels?";
+  "Substation Energized, Yet the Factory Withholds Your Retention?";
 
 const META_TITLE = "HT/LT Substation, Transformer & Panel Bill Recovery";
 
@@ -289,7 +289,7 @@ export default function HtSubstationRecoveryPage() {
                 Executive Creditor Answer Box
               </div>
               <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-4">
-                How Electrical Contractors Enforce Post-Energization Retention &amp; Custom Panel Bills
+                How Electrical Contractors Enforce Retention &amp; Custom Panel Bills
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-4">
                 Once a factory obtains <strong className="text-slate-900">CEIG Charging Approval</strong> and begins drawing grid power through your transformer, VCB/RMU yard, and LT distribution panels, the buyer has exercised full dominion and commercial benefit over the installation. Under <strong className="text-slate-900">Sale of Goods Act s.42</strong> and <strong className="text-slate-900">Contract Act s.70</strong>, withholding 15–20% of the contract value over minor documentation or earthing snags is legally unsustainable.

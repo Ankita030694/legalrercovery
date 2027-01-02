@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/ecommerce-marketplace-unfair-seller-payout-reserve-hold-recovery";
 const EXACT_H1 =
-  "E-Commerce Marketplace Suspended Your Brand Account and Froze ₹10L–₹2Cr of Legitimate Seller Settlements? Arbitration & Recovery Guide";
+  "Marketplace Suspended Your Account and Froze Seller Settlements?";
 const META_TITLE = "Marketplace Froze Your ₹20L+ Seller Reserve? Legal Recovery";
 const META_DESCRIPTION =
-  "Challenge 180-day seller reserve freezes, fake counterfeit flags & SPF return fraud. Recover ₹10L–₹2Cr frozen payouts via arbitration & BSA s.63 CCTV proof.";
+  "Challenge 180-day seller reserve freezes, fake counterfeit flags & return fraud. Recover ₹10L–₹2Cr frozen payouts via arbitration.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

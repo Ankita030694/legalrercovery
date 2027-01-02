@@ -10,7 +10,7 @@ import CreditCardDefaultTabs from "./CreditCardDefaultTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Bulk Legal Notice Services for Credit Card Recovery",
+  title: "Bulk Legal Notices for Credit Card Recovery: Bank Guide",
   description:
     "Industrial-scale bulk legal notice services for credit card default portfolios in India. Automated dispatch via Speed Post, WhatsApp, and Email.",
   alternates: {
@@ -272,7 +272,7 @@ export default function BulkLegalNoticeCreditCardRecoveryPage() {
                   id="heading-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-4"
                 >
-                  Transforming Credit Card Default Recovery Through Automated Legal Scale
+                  Transforming Credit Card Default Recovery With Automated Legal Scale
                 </h2>
                 <div className="prose prose-slate max-w-none text-xs sm:text-sm md:text-base leading-relaxed text-slate-700 space-y-4">
                   <p>

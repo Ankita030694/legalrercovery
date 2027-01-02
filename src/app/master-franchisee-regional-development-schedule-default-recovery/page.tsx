@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Master Franchisee Squatting on State Exclusivity Without Hitting Store-Opening Targets (or Pocketing Sub-Franchise Fees)? Step-In & Recovery Guide";
+  "Master Franchisee Missing Store-Opening Targets? Recovery Guide";
 
 // Tightened from 63ch PDF draft to 55ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "Master Franchisee Territory Breach & Fee Share Recovery";

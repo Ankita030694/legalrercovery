@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/backdoor-hiring-candidate-circumvention-placement-fee-recovery-india";
 const EXACT_H1 =
-  "Client Rejected Your Candidate on Email and Secretly Hired Them 60 Days Later? The 'Backdoor Hiring' Detection & Legal Fee-Recovery Playbook";
+  "Client Rejected Your Candidate, Then Hired Them? Backdoor-Hire Guide";
 const META_TITLE = "Client 'Backdoor Hired' Candidate? Recover Placement Fee";
 const META_DESCRIPTION =
   "Prove candidate introduction via ATS timestamps and enforce your 12-month ownership & penal backdoor fee clause under Contract Act s.73 via Legal Notice.";
@@ -458,7 +458,7 @@ export default function BackdoorHiringPlacementFeeRecoveryPage() {
                   02
                 </span>
                 <h2 className="text-xl sm:text-2xl font-black tracking-tight text-slate-900">
-                  Digital Detection Audit: 6 Verifiable Telemetry Signals of a Backdoor Hire
+                  Digital Detection Audit: 6 Verifiable Signals of a Backdoor Hire
                 </h2>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 mb-6">

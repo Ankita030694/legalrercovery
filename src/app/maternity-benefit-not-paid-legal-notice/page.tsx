@@ -63,11 +63,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India Judgment: Dr. Kavita Yadav v. Ministry of Health & Family Welfare (2024 INSC / (2024) 1 SCC 421)",
-    url: "https://main.sci.gov.in/supremecourt/2023/12836/12836_2023_13_1501_46399_Judgement_17-Aug-2023.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India Judgment: Municipal Corporation of Delhi v. Female Workers (Muster Roll) & Anr. (2000) 3 SCC 224",
-    url: "https://main.sci.gov.in/judgment/judis/16723.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Code on Wages, 2019 (Act No. 29 of 2019) — Section 17(1) Wage Payment Timeline & Section 17(2) Full and Final Settlement Mandate",

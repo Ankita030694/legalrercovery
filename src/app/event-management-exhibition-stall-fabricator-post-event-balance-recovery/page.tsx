@@ -11,19 +11,19 @@ export const revalidate = 86400;
 
 const CANONICAL_URL = `${SITE_URL}/event-management-exhibition-stall-fabricator-post-event-balance-recovery`;
 const PAGE_H1 =
-  "Once the Curtain Falls, Your Leverage Vanishes—How Event Agencies & Exhibition Stall Fabricators Recover Withheld 30–50% Post-Event Balances";
+  "How Event Agencies & Stall Fabricators Recover Post-Event Balances";
 
 export const metadata: Metadata = {
   title: "Event Agency & Stall Fabricator Post-Event Dues Recovery",
   description:
-    "Expos end and clients withhold 40% balances over minor glitches. Recover event & exhibition stall dues with BSA 2023 s.63 WhatsApp proof & MSMED 45-day law.",
+    "Expos end and clients withhold 40% balances over minor glitches. Recover event & stall dues with BSA s.63 proof & MSMED 45-day law.",
   alternates: {
     canonical: CANONICAL_URL,
   },
   openGraph: {
     title: "Event Agency & Stall Fabricator Post-Event Dues Recovery",
     description:
-      "Expos end and clients withhold 40% balances over minor glitches. Recover event & exhibition stall dues with BSA 2023 s.63 WhatsApp proof & MSMED 45-day law.",
+      "Expos end and clients withhold 40% balances over minor glitches. Recover event & stall dues with BSA s.63 proof & MSMED 45-day law.",
     url: CANONICAL_URL,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Event Agency & Stall Fabricator Post-Event Dues Recovery",
     description:
-      "Expos end and clients withhold 40% balances over minor glitches. Recover event & exhibition stall dues with BSA 2023 s.63 WhatsApp proof & MSMED 45-day law.",
+      "Expos end and clients withhold 40% balances over minor glitches. Recover event & stall dues with BSA s.63 proof & MSMED 45-day law.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],

@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 };
 
 const PAGE_H1 =
-  "Garment Exporter Survival Guide: Countering Mid-Production Order Cancellations, Buyer-Induced Air-Freight Penalties & Destination Discount Blackmail";
+  "Garment Exporter Guide: Order Cancellations, Penalties & Discounts";
 
 const FAQ_ITEMS = [
   {
@@ -374,7 +374,7 @@ export default function GarmentBuyingHouseRecoveryPage() {
                 Section 2 &bull; Contractual Mechanism
               </span>
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-4">
-                Deconstructing the &apos;Air-Freight Trap&apos;: Buyer Default vs Delivery Deadlines
+                The &apos;Air-Freight Trap&apos;: Buyer Default vs Delivery Deadlines
               </h2>
               <p className="text-slate-700 text-sm sm:text-base leading-relaxed mb-4">
                 A classic apparel export contract is governed by a Time and Action (T&amp;A) calendar. The T&amp;A calendar is not a unilateral factory commitment; it is an interdependent series of reciprocal promises. The buyer cannot claim that &quot;Time is of the Essence&quot; regarding the FOB port handover date while treating its own preliminary approval deadlines as non-binding informal guidelines.

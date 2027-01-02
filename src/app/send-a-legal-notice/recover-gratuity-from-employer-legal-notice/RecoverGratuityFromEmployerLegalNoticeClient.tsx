@@ -426,9 +426,9 @@ export default function RecoverGratuityFromEmployerLegalNoticeClient() {
 
                 {/* ── QUICK ANSWER BLOCK ──────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     Under Section 7(3) and Section 7(3A) of the Payment of Gratuity Act, 1972, an employer must calculate, determine, and disburse gratuity dues to an eligible employee within 30 days of separation, failing which mandatory simple interest at 10% per annum accrues automatically. If a company unlawfully withholds or delays gratuity payment, the employee can issue an advocate-drafted statutory legal notice demanding immediate settlement with statutory interest and threatening summary proceedings before the Controlling Authority under Form N and recovery certification under Section 8. Over 78% of defaulting employers settle outstanding gratuity claims within the 15-day notice period to avoid quasi-judicial prosecution, district revenue attachment, and penal sanctions.
                   </p>

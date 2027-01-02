@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_PATH = "/neutral-odr-online-arbitration-clause-drafting-fintech-nbfc";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 const EXACT_H1 =
-  "Drafting Enforceable Online Arbitration (ODR) Clauses in NBFC & Fintech Loan Agreements After the 5-Judge Supreme Court Ruling";
+  "Drafting Enforceable ODR Clauses in NBFC & Fintech Loan Agreements";
 const META_TITLE = "Valid ODR & Arbitration Clauses for NBFCs Post-SC Ruling";
 const META_DESCRIPTION =
   "Why legacy NBFC arbitration clauses fail post-CORE (5-Judge Bench), and how to draft neutral ODR clauses that survive Section 34/36 scrutiny.";

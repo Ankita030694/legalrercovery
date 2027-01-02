@@ -12,9 +12,9 @@ export const revalidate = 86400;
 const PAGE_URL = "/forklift-mhe-pallet-pooling-warehouse-equipment-leasing-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (141 chars) — kept verbatim in <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const HERO_HEADLINE =
-  "Debt & Asset Recovery for Forklift / Reach-Truck Lessors & Pallet-Pooling Networks: Battery Abuse, Pallet Shrinkage & Multi-Site Repossession";
+  "Debt & Asset Recovery for Forklift Lessors & Pallet-Pooling Networks";
 
 const META_TITLE = "Forklift, MHE Leasing & Pallet-Pooling Asset Recovery";
 const META_DESCRIPTION =

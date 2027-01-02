@@ -12,9 +12,9 @@ export const revalidate = 86400;
 const PAGE_URL = "/corporate-training-l-and-d-executive-education-vendor-invoice-recovery";
 const META_TITLE = "Corporate L&D, Upskilling & Assessment Invoice Recovery";
 const META_DESCRIPTION =
-  "Enterprise L&D, LMS & campus-assessment vendors face 120-day freezes—unless you trigger MSMED s.15-18, Income Tax s.43B(h) & formal legal demands.";
+  "Enterprise L&D, LMS & campus-assessment vendors face 120-day freezes unless you trigger MSMED s.15-18, s.43B(h) & formal legal demands.";
 const EXACT_H1 =
-  "Delivered 20 Leadership Workshops or 5,000 LMS Seats—and Corporate HR Froze Your Invoice Over 'Q3 Budget Cuts'? B2B L&D Recovery";
+  "Corporate HR Froze Your Training Invoice? B2B L&D Recovery";
 
 export const metadata: Metadata = {
   title: META_TITLE,

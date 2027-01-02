@@ -11,11 +11,11 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/order-38-rule-5-attachment-before-judgment-b2b-commodity-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "Order 38 Rule 5 CPC Attachment Before Judgment: B2B Guide";
+const PAGE_TITLE = "Order 38 Rule 5 CPC: Attachment Before Judgment Guide";
 const PAGE_DESCRIPTION =
   "Meet the Raman Tech standard for Order 38 Rule 5 CPC attachment before judgment & s.12A urgent relief to freeze debtor bank accounts and factory sales.";
 const H1_TEXT =
-  "Debtor Secretly Selling Its Factory or Emptying Bank Accounts? Using Order XXXVIII Rule 5 CPC (Attachment Before Judgment) & Bypassing Section 12A Delay";
+  "Order 38 Rule 5 CPC: Attachment Before Judgment Against Debtors";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

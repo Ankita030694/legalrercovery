@@ -15,7 +15,7 @@ const PAGE_TITLE = "Coal, Petcoke, Metal Scrap, Mineral & Fuel Recovery";
 const PAGE_DESCRIPTION =
   "Protect 2–4% bulk commodity margins: defeat GCV/moisture/slag debit notes, attach mill assets (Order 38 Rule 5) & trigger IBC Section 8.";
 const H1_TEXT =
-  "High-Value Commodity, Sampling-Dispute & Asset-Attachment Recovery for Coal, Petcoke, Metal Scrap, Mineral & Industrial Fuel Suppliers";
+  "Commodity Recovery for Coal, Scrap, Mineral & Fuel Suppliers";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

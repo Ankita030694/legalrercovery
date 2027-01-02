@@ -55,15 +55,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India Judgment in Newtech Promoters and Developers Pvt. Ltd. v. State of UP & Ors. (2021) SCC OnLine SC 1044 — Absolute and Unconditional Right to Delay Interest & Refund Under Section 18",
-    url: "https://main.sci.gov.in/supremecourt/2021/3421/3421_2021_33_1501_31267_Judgement_11-Nov-2021.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India Judgment in Pioneer Urban Land & Infrastructure Ltd. v. Govindan Raghavan (2019) 5 SCC 725 — One-Sided Builder Agreements Declared Unfair Trade Practice & Overridden by Statutory Rates",
-    url: "https://main.sci.gov.in/supremecourt/2018/16723/16723_2018_Judgement_02-Apr-2019.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India Judgment in Imperia Structures Ltd. v. Anil Patni & Anr. (2020) 10 SCC 783 — Concurrent Remedies Under RERA and Consumer Protection Act, 2019",
-    url: "https://main.sci.gov.in/supremecourt/2019/5118/5118_2019_32_1501_24483_Judgement_02-Nov-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Reserve Bank of India (RBI) Marginal Cost of Funds Based Lending Rate (MCLR) Historical Benchmarks & Master Directions on Real Estate Advances",

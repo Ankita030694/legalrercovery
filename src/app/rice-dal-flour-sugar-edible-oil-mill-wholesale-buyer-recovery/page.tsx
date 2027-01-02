@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Grain, Pulse & Edible-Oil Millers (Karnal, Gondia, Akola, Jalgaon, Lawrence Road & Vashi): Recovering Outstation Buyer & Broker Defaults";
+  "Grain, Pulse & Edible-Oil Millers: Recovering Buyer & Broker Defaults";
 
 const META_TITLE = "Rice, Dal, Flour & Oil Mill Wholesale Debt Recovery Guide";
 

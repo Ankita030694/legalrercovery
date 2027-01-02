@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Installed the C&I Solar Plant, Yet the Factory Withholds Your Final 15–20% Citing DISCOM Net-Metering Delays or Dust-Induced Generation Drops?";
+  "Installed the C&I Solar Plant, Yet the Factory Withholds 15–20%?";
 
 // Tightened from 64ch PDF draft to 51ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "C&I Solar EPC Final Balance & Net-Metering Recovery";

@@ -171,7 +171,7 @@ const FAQS = [
 export default function GovernmentContractorPaymentRecoveryPage() {
   // TODO(reviewer): src/data/reviewers.ts is absent in this repository. Attributing author to legal recovery advocate panel.
   const pageHeadline =
-    "Government Department Saying 'Budget/Grant Not Received' on Certified Bills? Section 80 CPC, High Court Writ (*Surya Constructions*) & Arbitration Guide";
+    "Government Department Says 'Budget Not Received' on Certified Bills?";
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -317,7 +317,7 @@ export default function GovernmentContractorPaymentRecoveryPage() {
 
           {/* Exact PDF H1 Heading */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Government Department Saying &apos;Budget/Grant Not Received&apos; on Certified Bills? Section 80 CPC, High Court Writ (*Surya Constructions*) &amp; Arbitration Guide
+            Government Department Says &apos;Budget Not Received&apos; on Certified Bills?
           </h1>
 
           {/* Executive Statutory Summary Box */}

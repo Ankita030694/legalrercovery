@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Contractor Stopped Paying Rent AND Won't Return Your Cuplock Scaffolding / Aluminium Formwork? BNS Section 316 FIR + Replacement-Value Recovery";
+  "Contractor Won't Pay Rent or Return Your Scaffolding? BNS 316 Guide";
 
 // Tightened from 66ch PDF draft to 51ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "Rented Scaffolding Not Returned? BNS s.316 Recovery";

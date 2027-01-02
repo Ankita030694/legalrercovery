@@ -13,7 +13,7 @@ const PAGE_URL = "/fpo-farmer-producer-company-cooperative-dairy-b2b-buyer-recov
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Corporate Offtaker, Agri-Tech Platform or Mandi Trader Defaulted on Your FPO / Dairy Plant's Produce Supply? Fast-Track Legal Recovery";
+  "Offtaker or Mandi Trader Defaulted on Your FPO or Dairy Supply?";
 
 // Tightened from 62ch PDF draft to 56ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "FPO (Farmer Producer Company) & Dairy B2B Buyer Recovery";

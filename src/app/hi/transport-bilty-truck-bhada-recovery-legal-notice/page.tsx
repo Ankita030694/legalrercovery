@@ -13,7 +13,7 @@ const CANONICAL_URL = `${SITE_URL}/hi/transport-bilty-truck-bhada-recovery-legal
 const ENGLISH_EQUIVALENT_URL = `${SITE_URL}/transporter-carrier-lien-holding-cargo-unpaid-freight-carriage-act`;
 
 const EXACT_H1 =
-  "ट्रांसपोर्टर और फ्लीट मालिकों के लिए गाइड: बिल्टी (POD) और ई-वे बिल से रुका हुआ ट्रक भाड़ा और हॉल्टिंग चार्ज कानूनन कैसे वसूलें?";
+  "ट्रांसपोर्टर गाइड: बिल्टी और ई-वे बिल से रुका भाड़ा कैसे वसूलें?";
 
 const META_TITLE = "ट्रांसपोर्ट का रुका हुआ भाड़ा और हॉल्टिंग कैसे वसूलें?";
 

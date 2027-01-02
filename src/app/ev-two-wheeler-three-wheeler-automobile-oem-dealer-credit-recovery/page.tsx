@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "EV Two-Wheeler / Three-Wheeler Dealer Sold 40 Vehicles for Cash, Pocketed Proceeds & Defaulted on OEM Billing? Vahan & Legal Recovery Guide";
+  "EV Dealer Sold Vehicles for Cash and Defaulted on OEM Billing?";
 
 // Tightened from 66ch PDF draft to 53ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "EV 2W/3W OEM Dealership Credit & Spare-Parts Recovery";

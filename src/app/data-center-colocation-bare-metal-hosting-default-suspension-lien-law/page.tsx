@@ -13,7 +13,7 @@ const PAGE_PATH = "/data-center-colocation-bare-metal-hosting-default-suspension
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Data Center & GPU Cloud Recovery Law: Exercising Physical Lien on Co-Located Servers & Suspending Hosting Without DPDP / IT Act Liability";
+  "Data Center & GPU Cloud Recovery: Server Lien & Hosting Suspension";
 const META_TITLE = "Data Center Colocation Server Lien & DPDP Suspension Law";
 const META_DESCRIPTION =
   "Can a colocation data center block removal of defaulting client's ₹80L servers? Yes via Contract Act s.170/171 lien with a 7-day DPDP-safe export window.";

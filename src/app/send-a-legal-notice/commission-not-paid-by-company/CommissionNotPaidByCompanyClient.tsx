@@ -409,9 +409,9 @@ export default function CommissionNotPaidByCompanyClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A commercial agent, freelance consultant, broker, or sales professional can serve an advocate-drafted statutory legal notice to a company for unpaid commission under{' '}
                     <span className="font-semibold text-slate-800">
@@ -845,7 +845,7 @@ export default function CommissionNotPaidByCompanyClient() {
                       Code on Wages, 2019 — Definition of Wages &amp; Payment Timelines, labour.gov.in
                     </li>
                     <li>
-                      Supreme Court of India — Patil Automation Pvt. Ltd. v. Rakheja Engineers Pvt. Ltd. (2022) 10 SCC 1, main.sci.gov.in
+                      Supreme Court of India — Patil Automation Pvt. Ltd. v. Rakheja Engineers Pvt. Ltd. (2022) 10 SCC 1, sci.gov.in
                     </li>
                     <li>
                       Ministry of Corporate Affairs (MCA) — Company Master Data &amp; Registered Office Verification, mca.gov.in

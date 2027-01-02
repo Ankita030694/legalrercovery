@@ -25,6 +25,22 @@ export const metadata: Metadata = {
     siteName: "Legal Recovery India",
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Delete your Legal Recovery account",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+    site: "@legalrecoveryin",
+    creator: "@legalrecoveryin",
+    images: ["/opengraph-image.png"],
   },
   robots: { index: true, follow: true },
 };

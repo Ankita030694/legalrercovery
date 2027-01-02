@@ -15,7 +15,7 @@ const PAGE_TITLE = "CAs, Architects, Engineers & M&A Advisors Fee Recovery India
 const PAGE_DESCRIPTION =
   "Recover unpaid CA audit/tax retainers, COA architectural stage fees, PMC bills & bypassed debt/M&A success fees without breaching ICAI/COA/Bar ethics."; // 150 chars
 const H1_TEXT =
-  "Council-Ethics-Safe Professional Fee & Mandate Recovery for Chartered Accountants, Architects, Engineering Consultants & Deal Advisors"; // 134 chars
+  "Fee Recovery for CAs, Architects, Engineers & Deal Advisors"; // 134 chars
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

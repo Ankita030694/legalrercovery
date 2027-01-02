@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/how-private-schools-recover-unpaid-fees-without-withholding-tc";
 const EXACT_H1 =
-  "High Courts Bar Withholding TCs—Here Is How Private Schools Actually Recover Chronic Unpaid Tuition Fees From Defaulting Parents";
+  "How Private Schools Recover Unpaid Fees Without Withholding TCs";
 const META_TITLE = "How Private Schools Recover Unpaid Fees Without Holding TC";
 const META_DESCRIPTION =
   "High Courts bar withholding TCs under RTE rules. Recover chronic unpaid school fees via confidential Civil Notices & Order 37 suits against parents.";
@@ -327,7 +327,7 @@ export default function PrivateSchoolFeeRecoveryPage() {
                   1
                 </span>
                 <h2 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
-                  Why Affluent Parents Exploit TC Rules—And What High Courts Actually Allow
+                  Why Affluent Parents Exploit TC Rules—and What High Courts Allow
                 </h2>
               </div>
 

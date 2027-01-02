@@ -10,10 +10,10 @@ import ItSoftwareNoticeWorkspace from "./ItSoftwareNoticeWorkspace";
 export const revalidate = 86400;
 
 const EXACT_H1 =
-  "Ready-to-Use Legal Notice Template for IT Services, Custom Software & B2B SaaS Defaults (Includes IP License Revocation & Suspension)";
+  "Legal Notice Template for IT Services, Software & SaaS Defaults";
 
 const EXACT_DESCRIPTION =
-  "Downloadable B2B tech notice format for unpaid sprints, SaaS ACV defaults, UAT stonewalling, 7-day suspension warning & Copyright s.51 IP license revocation.";
+  "B2B tech notice format for unpaid sprints, SaaS ACV defaults, UAT stonewalling, 7-day suspension warning & IP license revocation.";
 
 export const metadata: Metadata = {
   title: "IT, Software & SaaS Unpaid Invoice Legal Notice Format",

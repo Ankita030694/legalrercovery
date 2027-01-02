@@ -59,7 +59,7 @@ export default function HealthcareTpaDataDownload({
   const copyCitation = (type: "apa" | "bibtex") => {
     const citation =
       type === "apa"
-        ? `LegalRecovery Research Bureau. (2026). The 2026–2027 Indian Hospital Receivables & TPA/CGHS Delay Index: DSO Benchmarks Across Private Healthcare. LegalRecovery.in. https://www.legalrecovery.in/reports/healthcare-tpa-settlement-delay-hospital-receivables-india`
+        ? `LegalRecovery Research Bureau. (2026). Indian Hospital Receivables & TPA/CGHS Delay Index 2026–2027. LegalRecovery.in. https://www.legalrecovery.in/reports/healthcare-tpa-settlement-delay-hospital-receivables-india`
         : `@techreport{legalrecovery_hospital_dso_index_2026,
   author = {LegalRecovery Research Bureau},
   title = {The 2026--2027 Indian Hospital Receivables \\& TPA/CGHS Delay Index: DSO Benchmarks Across Private Healthcare},
@@ -117,7 +117,7 @@ export default function HealthcareTpaDataDownload({
               )}
             </div>
             <p className="text-[11px] sm:text-xs text-slate-300 font-mono leading-relaxed bg-slate-950/60 p-2.5 rounded-lg border border-slate-800">
-              LegalRecovery Research Bureau. (2026). The 2026–2027 Indian Hospital Receivables &amp; TPA/CGHS Delay Index: DSO Benchmarks Across Private Healthcare. LegalRecovery.in.
+              LegalRecovery Research Bureau. (2026). Indian Hospital Receivables &amp; TPA/CGHS Delay Index 2026–2027. LegalRecovery.in.
             </p>
           </div>
           <button

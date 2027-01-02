@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/medical-equipment-hospital-supply-amc-cmc-payment-default-recovery";
 const EXACT_H1 =
-  "Recovering Unpaid Medical Equipment Milestones, 'Reagent-Rental' Minimum Shortfalls & Hospital CMC/AMC Invoices";
+  "Recovering Medical Equipment Milestones & Hospital CMC/AMC Invoices";
 const META_TITLE = "Medical Equipment, Reagent & Hospital AMC/CMC Recovery";
 const META_DESCRIPTION =
   "Defaulted on analyzer reagent-rentals, medical equipment milestones, or hospital AMC/CMC bills? Navigate Retention of Title & PCPNDT repossession rules.";

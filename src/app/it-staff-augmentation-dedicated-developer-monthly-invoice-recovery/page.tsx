@@ -172,7 +172,7 @@ const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "Recovering Unpaid T&M & C2C Staff-Augmentation Invoices: Jira/Timesheet Evidence, Tier-1 SI Back-to-Back Traps & MSME 45-Day Law",
+    "Recovering Unpaid T&M & C2C Staff-Augmentation Invoices",
   description:
     "Deployed React/Java engineers with unpaid timesheets? Overcome Tier-1 back-to-back excuses using Jira logs, MSMED Act, Section 43B(h) & Order 37.",
   datePublished: "2026-11-16T12:00:00+05:30",
@@ -329,7 +329,7 @@ export default function ItStaffAugmentationRecoveryPage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              Recovering Unpaid T&amp;M &amp; C2C Staff-Augmentation Invoices: Jira/Timesheet Evidence, Tier-1 SI Back-to-Back Traps &amp; MSME 45-Day Law
+              Recovering Unpaid T&amp;M &amp; C2C Staff-Augmentation Invoices
             </h1>
 
             {/* Executive Statutory Summary (40–60 words under H1 with inline parent Hub link) */}
@@ -410,7 +410,7 @@ export default function ItStaffAugmentationRecoveryPage() {
                     </span>
                   </div>
                   <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight">
-                    The C2C IT Staffing Cash-Flow Squeeze: Salary Commitments vs 90-Day Payment Delays
+                    The C2C IT Staffing Squeeze: Salaries vs 90-Day Payment Delays
                   </h2>
                 </div>
 

@@ -309,7 +309,7 @@ export default function DefectiveProductRefundClient() {
 
                 {/* Quick Answer */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</h2>
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">Quick Answer</p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A legal notice for a defective product refund is a formal demand letter sent to a manufacturer or seller invoking the Consumer Protection Act, 2019, specifically the Product Liability framework. This document establishes that the faulty item fails to meet the legal standards of merchantability, giving the responsible party a mandatory 15-day window to rectify the deficiency in service by issuing a full refund or a defect-free replacement. Failing to comply empowers the consumer to file a case in the District Consumer Disputes Redressal Commission for the principal amount plus damages.
                   </p>

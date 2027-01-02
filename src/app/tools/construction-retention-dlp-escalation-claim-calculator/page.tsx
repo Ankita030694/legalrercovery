@@ -15,7 +15,7 @@ const PAGE_TITLE = "Construction Retention Money & DLP Interest Calculator";
 const PAGE_DESCRIPTION =
   "Calculate construction retention release dates, DLP expiry, 18% statutory interest, and 3-year limitation cutoffs under Limitation Act Arts. 18, 55 & 113.";
 const H1_TEXT =
-  "Interactive Construction RA Bill, DLP Retention Release Date, Interest & 3-Year Limitation Calculator";
+  "Construction RA Bill, DLP Retention & Limitation Calculator";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -98,7 +98,7 @@ export default function ConstructionRetentionCalculatorPage() {
       {
         "@type": "WebApplication",
         "@id": `${CANONICAL_URL}#webapp`,
-        name: "Interactive Construction RA Bill, DLP Retention Release Date, Interest & 3-Year Limitation Calculator",
+        name: "Construction RA Bill, DLP Retention & Limitation Calculator",
         url: CANONICAL_URL,
         applicationCategory: "BusinessApplication",
         operatingSystem: "All (Web Browser)",

@@ -71,11 +71,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — State of Punjab & Anr. v. Jalour Singh & Ors. (2008) 2 SCC 660 (Finality and Non-Appealability of Lok Adalat Awards)",
-    url: "https://main.sci.gov.in/judgment/judis/30528.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — K.N. Govindan Kutty Menon v. C.D. Shaji (2012) 2 SCC 31 (Deemed Civil Decree Status of Section 138 Lok Adalat Awards)",
-    url: "https://main.sci.gov.in/judgment/judis/38746.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
 ];
 

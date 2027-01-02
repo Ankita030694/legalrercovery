@@ -63,7 +63,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Indian Medical Association v. V.P. Shantha (1995) 6 SCC 651 — Supreme Court Benchmark on Medical Services Under Consumer Law",
-    url: "https://main.sci.gov.in/judgment/judis/13303.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "e-Jagriti Online Consumer Disputes Redressal Portal — Ministry of Consumer Affairs, Government of India",

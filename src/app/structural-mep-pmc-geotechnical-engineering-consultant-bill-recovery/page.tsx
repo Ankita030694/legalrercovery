@@ -13,9 +13,9 @@ const PAGE_URL =
   "/structural-mep-pmc-geotechnical-engineering-consultant-bill-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (142 chars) — kept verbatim in BOTH <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Developer Demanding Structural Stability / OC Sign-Off Certificate While Owing 8 Months of Engineering Consultancy Fees? Lawful Leverage Guide";
+  "Developer Wants Stability Sign-Off While Owing Consultancy Fees?";
 
 // 58 chars — tightened from 62ch PDF draft for Screaming Frog 30–60ch limit while preserving primary keyword
 const META_TITLE =

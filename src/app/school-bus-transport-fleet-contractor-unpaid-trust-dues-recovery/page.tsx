@@ -12,10 +12,10 @@ export const revalidate = 86400;
 const PAGE_PATH = "/school-bus-transport-fleet-contractor-unpaid-trust-dues-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 const EXACT_H1 =
-  "School Collected Annual Transport Fees From 1,500 Parents—Yet Hasn't Paid Your Yellow-Bus Fleet Contract for 4 Months? Recovery Guide";
+  "School Hasn't Paid Your Bus Fleet Contract for Months? Recovery Guide";
 const META_TITLE = "School Bus Fleet Contractor Unpaid Trust Bill Recovery";
 const META_DESC =
-  "Yellow school buses face state permit limits & fixed EMIs even in May–June vacations. Enforce 12-month standing charges & Trust recovery via MSMED s.15–18.";
+  "Yellow school buses face permit limits & fixed EMIs even in vacations. Enforce 12-month standing charges & Trust recovery via MSMED Act.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

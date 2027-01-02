@@ -13,9 +13,9 @@ const PAGE_URL =
   "/corrugated-box-carton-manufacturer-bursting-strength-gsm-dispute-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (136 chars) — kept verbatim in BOTH <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Buyer Packed & Shipped Its Products in Your Corrugated Cartons—Then Deducted 15% Alleging 'Low Bursting Factor (BF) / Monsoon Moisture'?";
+  "Buyer Deducted 15% Alleging 'Low Bursting Factor' on Your Cartons?";
 
 // 55 chars — tightened from 64ch PDF draft for Screaming Frog 30–60ch limit while preserving primary keyword
 const META_TITLE = "Corrugated Box Manufacturer Recovery: GSM & BF Disputes";

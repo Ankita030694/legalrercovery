@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Customs Duty Drawback & RoDTEP Demand Defense | Fix",
   description:
-    "First the foreign buyer defaulted—and now Indian Customs demands Duty Drawback + 15% interest. Understand Rule 18(2) ECGC/RBI Write-Off exemptions & reply timelines.",
+    "Foreign buyer defaulted and now Customs demands Duty Drawback + 15% interest? Understand Rule 18(2) write-off exemptions & timelines.",
   alternates: {
     canonical: `${SITE_URL}/duty-drawback-rodtep-recovery-show-cause-notice-unrealized-export-defense`,
   },
   openGraph: {
     title: "Customs Duty Drawback & RoDTEP Demand Defense | Fix",
     description:
-      "First the foreign buyer defaulted—and now Indian Customs demands Duty Drawback + 15% interest. Understand Rule 18(2) ECGC/RBI Write-Off exemptions & reply timelines.",
+      "Foreign buyer defaulted and now Customs demands Duty Drawback + 15% interest? Understand Rule 18(2) write-off exemptions & timelines.",
     url: `${SITE_URL}/duty-drawback-rodtep-recovery-show-cause-notice-unrealized-export-defense`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Customs Duty Drawback & RoDTEP Demand Defense | Fix",
     description:
-      "First the foreign buyer defaulted—and now Indian Customs demands Duty Drawback + 15% interest. Understand Rule 18(2) ECGC/RBI Write-Off exemptions & reply timelines.",
+      "Foreign buyer defaulted and now Customs demands Duty Drawback + 15% interest? Understand Rule 18(2) write-off exemptions & timelines.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -103,7 +103,7 @@ const PRECEDENTS = [
 
 export default function DutyDrawbackRecoveryDefensePage() {
   const pageH1 =
-    "Received a Customs Show-Cause Notice (Rule 18 / Section 75) Demanding Duty Drawback & RoDTEP Payback on Defaulted Exports? Legal Defense & RBI Exemptions";
+    "Customs Notice Demanding Duty Drawback & RoDTEP Payback? Defense";
 
   // TODO(reviewer): src/data/reviewers.ts is absent in this repository
   const reviewerAttribution = {

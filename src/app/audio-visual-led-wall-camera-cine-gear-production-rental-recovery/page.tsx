@@ -14,12 +14,12 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Film Line-Producer or Concert Organizer Wrapped the Show—and Defaulted on Your Camera/Lens/LED-Wall Rental (or Returned Rain-Damaged Gear)?";
+  "Producer or Organizer Defaulted on Your Camera or LED-Wall Rental?";
 
 const META_TITLE = "Cine Camera, Lighting & Event LED/AV Rental Recovery";
 
 const META_DESCRIPTION =
-  "Cine & AV rental houses hand out ₹1 Cr of Arri/Sony lenses & P2 LED panels per weekend! Recover unpaid hire sheets & lens/sensor laser-burn damages fast.";
+  "Cine & AV rental houses hand out ₹1 Cr of lenses & LED panels per weekend. Recover unpaid hire sheets & lens/sensor damage claims fast.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

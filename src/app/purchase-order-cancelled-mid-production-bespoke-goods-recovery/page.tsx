@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/purchase-order-cancelled-mid-production-bespoke-goods-recovery";
 const EXACT_H1 =
-  "Purchase Order Cancelled Mid-Fabrication? Recovering Bespoke Raw-Material Costs, WIP & Loss of Profit Under Section 39 & 73";
+  "Purchase Order Cancelled Mid-Fabrication? Recovering Costs & Profit";
 const META_TITLE = "Buyer Cancelled Custom PO? Recover WIP & Loss of Profit";
 const META_DESCRIPTION =
   "Approved GAD drawings, procured ₹60 Lakh of special alloy plates, and the buyer suddenly emailed 'Hold/Cancel PO'? Quantify & recover WIP + loss of profit.";
@@ -584,7 +584,7 @@ export default function BespokeGoodsRecoveryPage() {
                 </span>
               </div>
               <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight mb-4">
-                The Dual Statutory Hooks: Section 39 Anticipatory Breach & Section 73 Unliquidated Damages
+                The Dual Hooks: Section 39 Anticipatory Breach & Section 73 Damages
               </h2>
               <div className="space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
                 <p>

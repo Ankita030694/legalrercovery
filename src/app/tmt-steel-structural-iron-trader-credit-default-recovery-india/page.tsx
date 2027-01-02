@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/tmt-steel-structural-iron-trader-credit-default-recovery-india";
 const EXACT_H1 =
-  "High-Value Credit Recovery for TMT, Structural & Coil Steel Distributors: Dharamkanta Slips, MTC Proof & Unsold-Inventory Attachment";
+  "Credit Recovery for TMT, Structural & Coil Steel Distributors";
 const META_TITLE = "TMT & Structural Steel Credit Default Recovery India";
 const META_DESCRIPTION =
   "Recover unpaid TMT/HR coil steel bills from builders & factories using Dharamkanta slips, E-Way, MTC proof, Order 37, Order 38 r.5 & NI Act s.138.";

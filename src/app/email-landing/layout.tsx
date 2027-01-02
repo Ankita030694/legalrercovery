@@ -5,7 +5,7 @@ export const metadata: Metadata = {
     absolute: "Recover Stuck Money Legally | Notice ₹999 | LegalRecovery",
   },
   description:
-    "Recover unpaid salary, freelancer dues, deposits, and invoices legally. Advocate-drafted legal notice dispatched by Email and WhatsApp in 24 hours. Flat ₹999, optional Speed Post ₹450.",
+    "Recover unpaid salary, freelancer dues, deposits and invoices legally. Advocate-drafted legal notice by Email & WhatsApp in 24 hours, ₹999.",
   alternates: {
     canonical: "/email-landing",
   },

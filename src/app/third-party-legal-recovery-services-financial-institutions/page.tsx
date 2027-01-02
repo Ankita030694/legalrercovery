@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Third-Party Legal Recovery for Financial Institutions",
   description:
-    "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, advocate-drafted statutory notices with zero brand reputation risk.",
+    "Compliant third-party legal recovery for banks, FinTechs and NBFCs in India. Ethical, advocate-drafted notices with no brand risk.",
   alternates: {
     canonical: `${SITE_URL}/third-party-legal-recovery-services-financial-institutions`,
   },
   openGraph: {
     title: "Third-Party Legal Recovery for Financial Institutions",
     description:
-      "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, advocate-drafted statutory notices with zero brand reputation risk.",
+      "Compliant third-party legal recovery for banks, FinTechs and NBFCs in India. Ethical, advocate-drafted notices with no brand risk.",
     url: `${SITE_URL}/third-party-legal-recovery-services-financial-institutions`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Third-Party Legal Recovery for Financial Institutions",
     description:
-      "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, advocate-drafted statutory notices with zero brand reputation risk.",
+      "Compliant third-party legal recovery for banks, FinTechs and NBFCs in India. Ethical, advocate-drafted notices with no brand risk.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -63,7 +63,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Bar Council of India Rules (Standards of Professional Conduct and Etiquette under the Advocates Act, 1961)",
-    url: "http://www.barcouncilofindia.org/",
+    url: "https://www.barcouncilofindia.org/",
   },
   {
     title: "Payment and Settlement Systems Act, 2007 (Section 25 — Penal Liability for Electronic Funds Transfer Dishonour)",
@@ -177,7 +177,7 @@ const ARTICLE_SCHEMA = {
   "@type": "Article",
   headline: "Third-Party Legal Recovery Services for Financial Institutions",
   description:
-    "Compliant third-party legal recovery services for banks, FinTechs, and NBFCs in India. Ethical, advocate-drafted statutory notices with zero brand reputation risk.",
+    "Compliant third-party legal recovery for banks, FinTechs and NBFCs in India. Ethical, advocate-drafted notices with no brand risk.",
   datePublished: "2026-11-13T12:00:00+05:30",
   dateModified: "2026-11-13T12:00:00+05:30",
   mainEntityOfPage: `${SITE_URL}/third-party-legal-recovery-services-financial-institutions`,
@@ -339,7 +339,7 @@ export default function ThirdPartyLegalRecoveryPage() {
                   id="heading-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Strategic Paradigm Shift: Why Financial Institutions Are Replacing Recovery Agencies with Law Firms
+                  Why Financial Institutions Replace Recovery Agencies with Law Firms
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   For decades, Indian commercial banks, Non-Banking Financial Companies (NBFCs), and retail lenders treated loan recovery as a brute-force operational exercise. High-volume delinquent portfolios—such as personal loans, credit card balances, and micro-business credit—were routinely handed over to third-party recovery agencies (tele-callers and field collection agents) operating on aggressive recovery commission matrices.
@@ -359,7 +359,7 @@ export default function ThirdPartyLegalRecoveryPage() {
                     id="heading-judicial-mandates-title"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    4 Landmark Judicial Rulings &amp; Regulatory Directives on Institutional Recovery
+                    4 Landmark Rulings &amp; Regulatory Directives on Institutional Recovery
                   </h2>
                   <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
                     Statutory Case Precedents

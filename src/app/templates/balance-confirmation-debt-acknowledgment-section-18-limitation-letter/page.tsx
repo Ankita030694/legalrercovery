@@ -14,7 +14,7 @@ const PAGE_PATH =
 const PAGE_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Extending & Reviving the 3-Year Recovery Clock: Section 18 Balance Confirmation & Section 25(3) Time-Barred Debt Promise Templates";
+  "Section 18 Balance Confirmation & Time-Barred Debt Templates";
 
 const META_TITLE = "Balance Confirmation & Debt Acknowledgment (s.18 / s.25(3))";
 const META_DESCRIPTION =
@@ -120,7 +120,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court: Asset Reconstruction Co. (India) Ltd. v. Bishal Jaiswal (2021) 6 SCC 366",
-    url: "https://main.sci.gov.in/",
+    url: "https://www.sci.gov.in/",
   },
 ];
 

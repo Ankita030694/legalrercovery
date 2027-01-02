@@ -181,7 +181,7 @@ const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "You Paid Deployed Staff Salaries, EPF, ESIC & 18% GST Out-of-Pocket on a 6% Markup—and the Client Defaulted! Urgent Staffing Recovery Guide",
+    "Client Defaulted After You Paid Staff Salaries, EPF, ESIC & GST?",
   description:
     "In contract staffing, 92% of bills is pass-through salary, PF & GST. Recover defaulted payroll invoices using CLRA s.21(4), MSMED Act & IBC s.8.",
   datePublished: "2026-11-17T10:00:00+05:30",
@@ -356,7 +356,7 @@ export default function ContractStaffingRecoveryPage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              You Paid Deployed Staff Salaries, EPF, ESIC &amp; 18% GST Out-of-Pocket on a 6% Markup—and the Client Defaulted! Urgent Staffing Recovery Guide
+              Client Defaulted After You Paid Staff Salaries, EPF, ESIC &amp; GST?
             </h1>
 
             {/* Answer Box First: 40-60 Words Directly Under H1 with Parent Hub Link in First 250 Words */}
@@ -423,7 +423,7 @@ export default function ContractStaffingRecoveryPage() {
                     1
                   </span>
                   <h2 className="text-lg sm:text-xl md:text-2xl font-black text-slate-900 tracking-tight">
-                    The Brutal Math of Staffing: Why a Single Default Destroys 15 Clients' Profit
+                    The Math of Staffing: One Default Wipes Out 15 Clients' Profit
                   </h2>
                 </div>
 
@@ -501,7 +501,7 @@ export default function ContractStaffingRecoveryPage() {
                     2
                   </span>
                   <h2 className="text-lg sm:text-xl md:text-2xl font-black text-slate-900 tracking-tight">
-                    Contract Labour Act Section 21(4): Principal Employer Absolute Liability
+                    Contract Labour Act Section 21(4): Principal Employer Liability
                   </h2>
                 </div>
 

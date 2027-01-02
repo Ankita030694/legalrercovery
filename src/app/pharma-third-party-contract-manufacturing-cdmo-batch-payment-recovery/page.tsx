@@ -12,10 +12,10 @@ export const revalidate = 86400;
 const PAGE_URL = "/pharma-third-party-contract-manufacturing-cdmo-batch-payment-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const EXACT_H1 =
-  "PCD or Pharma Marketing Company Not Paying or Not Lifting Manufactured Drug Batches? CDMO Legal Recovery Playbook";
+  "Pharma Marketer Not Paying for Drug Batches? CDMO Recovery Guide";
 const META_TITLE = "Pharma Third-Party / CDMO Unpaid & Unlifted Batch Recovery";
 const META_DESCRIPTION =
-  "Baddi, Haridwar & Gujarat pharma CDMOs stuck with custom-printed batches? Recover 70% balance + storage via MSME s.15–18, 43B(h), s.44 SoGA & NI s.138.";
+  "Baddi, Haridwar & Gujarat pharma CDMOs stuck with custom-printed batches? Recover the 70% balance + storage via MSME s.15–18, 43B(h) & NI s.138.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

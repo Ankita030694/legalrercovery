@@ -10,14 +10,14 @@ import BanquetBookingProblemTabs from "./BanquetBookingProblemTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Banquet Hall Refusing Advance Refund? Legal Rights & Notice",
+  title: "Banquet Hall Refusing Advance Refund? Rights & Notice",
   description:
     "Banquet hall forfeiting 100% booking advance? Indian Contract Act Section 74, consumer court rulings on reasonable forfeiture, and recovery notice.",
   alternates: {
     canonical: `${SITE_URL}/marriage-hall-banquet-booking-cancellation-refund`,
   },
   openGraph: {
-    title: "Banquet Hall Refusing Advance Refund? Legal Rights & Notice",
+    title: "Banquet Hall Refusing Advance Refund? Rights & Notice",
     description:
       "Statutory escalation path for marriage hall advance deposit forfeiture, wedding venue cancellation refunds, Section 74 limits, and consumer court action.",
     url: `${SITE_URL}/marriage-hall-banquet-booking-cancellation-refund`,
@@ -29,13 +29,13 @@ export const metadata: Metadata = {
         url: `${SITE_URL}/blog_money_recovery.png`,
         width: 1200,
         height: 630,
-        alt: "Banquet Hall Refusing Advance Refund? Legal Rights & Notice",
+        alt: "Banquet Hall Refusing Advance Refund? Rights & Notice",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Banquet Hall Refusing Advance Refund? Legal Rights & Notice",
+    title: "Banquet Hall Refusing Advance Refund? Rights & Notice",
     description:
       "Statutory escalation path for marriage hall advance deposit forfeiture, wedding venue cancellation refunds, Section 74 limits, and consumer court action.",
     site: "@legalrecoveryin",
@@ -55,11 +55,11 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Kailash Nath Associates v. Delhi Development Authority (2015) 4 SCC 136 (Earnest Money Forfeiture & Genuine Pre-estimate of Loss)",
-    url: "https://main.sci.gov.in/judgment/judis/42289.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Pioneer Urban Land & Infrastructure Ltd. v. Govindan Raghavan (2019) 5 SCC 725 (One-Sided Standard Form Clauses Void)",
-    url: "https://main.sci.gov.in/judgment/judis/45943.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "National Consumer Disputes Redressal Commission (NCDRC) — Subhash Chander Mahajan v. Parsvnath Developers (Reasonable Forfeiture Ceiling)",

@@ -24,7 +24,7 @@ export const revalidate = 86400;
 const PAGE_URL =
   "/school-textbook-publisher-uniform-stationery-distributor-recovery";
 const EXACT_H1 =
-  "Supplied ₹25 Lakh of Textbooks & Workbooks in March—and the School or Bookshop Vendor Still Hasn't Paid by November? Publisher Recovery Guide";
+  "School or Bookshop Hasn't Paid for Textbooks? Publisher Recovery";
 // Tightened to 56 chars (within 30-60ch limit) preserving primary keyword
 const META_TITLE = "School Book Publisher & Educational Distributor Recovery";
 // Tightened to 147 chars (within 120-155ch limit) preserving statutory facts

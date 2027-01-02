@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Recovering Agri-Machinery Dealer Credit Ledgers & Stuck PMKSY / State Horticulture Micro-Irrigation Subsidies";
+  "Recovering Agri-Machinery Dealer Ledgers & Irrigation Subsidies";
 
 // 52 chars — tightened from 67ch PDF draft for Screaming Frog 30-60ch compliance
 const META_TITLE = "Drip Irrigation, Polyhouse Dealer & Subsidy Recovery";

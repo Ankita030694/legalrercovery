@@ -17,7 +17,7 @@ const META_TITLE = "Law Firm & IP Attorney Fee Recovery (R.D. Saxena Safe)";
 const META_DESCRIPTION =
   "Under R.D. Saxena (SC), advocates cannot hold case files—use CPC Order III Rule 4(2) court-leave discharge orders & Order 37 suits to recover fees.";
 const EXACT_H1 =
-  "How Law Firms, Counsel Chambers & Patent Attorneys Recover Corporate Fee Memos & Filing Disbursements Compliant With R.D. Saxena";
+  "How Law Firms & Patent Attorneys Recover Corporate Fee Memos";
 
 export const metadata: Metadata = {
   title: META_TITLE,

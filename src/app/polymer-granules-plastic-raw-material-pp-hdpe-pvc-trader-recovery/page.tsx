@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/polymer-granules-plastic-raw-material-pp-hdpe-pvc-trader-recovery";
 const EXACT_H1 =
-  "Credit Recovery for Polymer Granule Traders, Petrochemical DCAs & Masterbatch Makers: Enforcing Cash-Discounts, PDCs & DCA Guarantees";
+  "Credit Recovery for Polymer Traders, DCAs & Masterbatch Makers";
 const META_TITLE = "Polymer Granules (PP/HDPE/PVC) & DCA Debt Recovery";
 const META_DESCRIPTION =
   "Petrochemical DCAs guarantee buyer credit to RIL/IOCL/GAIL. Recover moulding & extrusion defaults fast via Contract Act s.140, NI s.138 & Order 37.";

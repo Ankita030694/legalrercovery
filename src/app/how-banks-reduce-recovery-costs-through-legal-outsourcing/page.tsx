@@ -333,7 +333,7 @@ export default function BankRecoveryCostReductionPage() {
                   id="heading-cost-overview-title"
                   className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                 >
-                  The Unit Economics Advantage: Why Banks Bleed Money on Traditional Debt Recovery
+                  Unit Economics: Why Banks Bleed Money on Traditional Debt Recovery
                 </h2>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed">
                   Scheduled commercial banks, regional rural banks, and non-banking financial companies (NBFCs) across India confront a silent balance-sheet drain: the disproportionate cost of pursuing delinquent retail, credit card, and MSME loan accounts. In standard banking operations, managing non-performing assets (NPAs) between ₹25,000 and ₹10,00,000 has historically relied on two flawed models: high-risk field collection agencies that invite regulatory penalties, or fragmented empanelled advocate networks that bill on unpredictable, artisanal fee schedules.

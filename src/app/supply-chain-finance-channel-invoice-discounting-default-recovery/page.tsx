@@ -11,10 +11,10 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/supply-chain-finance-channel-invoice-discounting-default-recovery";
 const EXACT_H1 =
-  "Recovering Defaulted Supply-Chain Finance (SCF), Dealer Financing & Factoring Receivables in India";
+  "Recovering Supply-Chain Finance, Dealer Financing & Factoring Dues";
 const META_TITLE = "Supply Chain Finance & Invoice Discounting Default Recovery";
 const META_DESCRIPTION =
-  "SCF NBFC & Fintech recovery: enforce Factoring Act s.8/s.19 CERSAI assignments, anchor stop-supply covenants, Order 37 CPC & BNS s.318 dual-pledge fraud.";
+  "SCF NBFC & Fintech recovery: enforce Factoring Act assignments, anchor stop-supply covenants, Order 37 CPC & BNS s.318 remedies.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

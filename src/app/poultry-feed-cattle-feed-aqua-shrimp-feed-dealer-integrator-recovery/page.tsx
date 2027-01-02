@@ -14,7 +14,7 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Recovering Overdue Poultry, Dairy & Aqua-Feed Dealer Ledgers: Countering 'High FCR / Disease Mortality' Blame & Illegal Chick Diversion";
+  "Recovering Overdue Poultry, Dairy & Aqua-Feed Dealer Ledgers";
 
 // Tightened from 65ch PDF draft to 58ch for Screaming Frog 30-60ch compliance
 const META_TITLE =

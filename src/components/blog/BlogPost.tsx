@@ -291,7 +291,7 @@ export default function BlogPost({
                       </span>
                     </figcaption>
                     {/* Opens the picture full size, so it can be read on a phone */}
-                    <a href={post.infographic} target="_blank" rel="noopener noreferrer nofollow" aria-label="Open the infographic full size" className="rounded-xl overflow-hidden bg-white border border-[color:var(--b-line)] shadow-sm flex justify-center items-center sm:p-4 min-h-[180px] sm:min-h-[320px]">
+                    <a href={post.infographic} target="_blank" rel="noopener noreferrer" aria-label="Open the infographic full size" className="rounded-xl overflow-hidden bg-white border border-[color:var(--b-line)] shadow-sm flex justify-center items-center sm:p-4 min-h-[180px] sm:min-h-[320px]">
                       <Image
                         src={post.infographic}
                         alt={alt(post.infographicAlt || `Infographic: ${post.title}`)}

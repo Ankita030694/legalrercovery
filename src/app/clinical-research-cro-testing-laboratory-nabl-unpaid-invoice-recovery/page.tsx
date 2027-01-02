@@ -12,9 +12,9 @@ export const revalidate = 86400;
 const PAGE_URL = "/clinical-research-cro-testing-laboratory-nabl-unpaid-invoice-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (129 chars) — kept verbatim in BOTH <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "Drug Failed Bioequivalence (BA/BE) or Sample Failed BIS Specs—and the Sponsor Refuses to Pay Your CRO / NABL Testing Lab Invoice?";
+  "Sponsor Refusing to Pay Your CRO or NABL Testing Lab Invoice?";
 
 // Tightened for Screaming Frog 30–60ch limit while preserving primary keyword
 const META_TITLE = "CRO Trials & NABL Testing Lab Unpaid Invoice Recovery";

@@ -11,11 +11,11 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/gst-input-tax-credit-blocked-supplier-non-filing-gstr-3b-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "Supplier Collected 18% GST & Didn't File GSTR-3B? Recover ITC";
+const PAGE_TITLE = "Supplier Didn't File GSTR-3B? Recover Your Blocked ITC";
 const PAGE_DESCRIPTION =
-  "Under CGST s.16(2)(c), officers reverse YOUR ITC if a vendor skips GSTR-3B. Serve an immediate Legal Notice + CGST s.76 Anti-Evasion recovery intimation.";
+  "Under CGST s.16(2)(c), officers reverse YOUR ITC if a vendor skips GSTR-3B. Serve a Legal Notice + CGST s.76 recovery intimation.";
 const H1_TEXT =
-  "Paid 100% Invoice + 18% GST to a Vendor Who Never Filed GSTR-1/3B—Triggering a DRC-01 Demand on You? Vendor Tax-Indemnity Recovery Guide";
+  "Vendor Never Filed GSTR-1/3B and You Got a DRC-01? Indemnity Recovery";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -417,7 +417,7 @@ export default function BlockedGstItcVendorRecoveryPage() {
                   01
                 </span>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight">
-                  The Universal CFO Nightmare: Paid 100% Invoice + 18% GST, but SCN Hits 2 Years Later
+                  The CFO Nightmare: Paid Invoice + 18% GST, SCN Hits 2 Years Later
                 </h2>
               </div>
 
@@ -450,7 +450,7 @@ export default function BlockedGstItcVendorRecoveryPage() {
                   02
                 </span>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 tracking-tight">
-                  Statutory Asymmetry: Why CGST s.16(2)(c) Punishes the Buyer While s.76 Arms You Against the Seller
+                  Why CGST s.16(2)(c) Punishes the Buyer While s.76 Arms You
                 </h2>
               </div>
 

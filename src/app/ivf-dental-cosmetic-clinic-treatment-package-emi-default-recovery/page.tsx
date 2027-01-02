@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/ivf-dental-cosmetic-clinic-treatment-package-emi-default-recovery";
 const EXACT_H1 =
-  "Fee Recovery for IVF Centers, Dental Chains & Specialty Clinics: Milestone Defaults, Stop-Payment Cheques & Extortionate Review Threats";
+  "Fee Recovery for IVF Centers, Dental Chains & Specialty Clinics";
 const META_TITLE = "IVF, Dental & Cosmetic Clinic Package Default & Fee Recovery";
 const META_DESCRIPTION =
   "Patient stopped paying IVF, dental, or cosmetic EMIs or threatened fake reviews to dodge bills? Recover dues under Contract Act s.73 & NI s.138.";
@@ -439,7 +439,7 @@ export default function IvfDentalCosmeticPackageRecoveryPage() {
                     1
                   </span>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
-                    Why Specialty Clinics Face Package Milestone Defaults &amp; Review Blackmail
+                    Why Specialty Clinics Face Milestone Defaults &amp; Review Blackmail
                   </h2>
                 </div>
 
@@ -505,7 +505,7 @@ export default function IvfDentalCosmeticPackageRecoveryPage() {
                     2
                   </span>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900">
-                    Clinic Recovery Decision Tree: Milestone Default to BNS &amp; NI s.138 Rails
+                    Clinic Recovery Decision Tree: Milestone Default to BNS &amp; NI s.138
                   </h2>
                 </div>
                 <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-6">

@@ -14,12 +14,12 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Commissioned the STP, ETP, ZLD or Biogas Plant, Yet the Factory Freezes Your Final 25% After Obtaining PCB Consent to Operate?";
+  "Commissioned the STP/ETP Plant, Yet the Factory Froze Your Final 25%?";
 
 const META_TITLE = "STP, ETP & ZLD Plant Turnkey Balance Recovery India";
 
 const META_DESCRIPTION =
-  "Factories and builders stall final 25% STP/ETP/ZLD and biogas turnkey payments after obtaining PCB Consent to Operate. Enforce Deemed Acceptance & MSMED.";
+  "Factories and builders stall the final 25% STP/ETP/ZLD and biogas payments after PCB Consent to Operate. Enforce Deemed Acceptance & MSMED.";
 
 export const metadata: Metadata = {
   title: META_TITLE,
@@ -294,7 +294,7 @@ export default function StpEtpRecoveryPage() {
                 Executive Creditor Answer Box
               </div>
               <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mb-4">
-                How Water-Treatment &amp; Biogas EPCs Break the Post-CTO 25% Payment Freeze
+                How Water-Treatment &amp; Biogas EPCs Break the Post-CTO Payment Freeze
               </h2>
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-4">
                 The single strongest legal weapon for an STP, ETP, or ZLD contractor is the buyer&apos;s own <strong className="text-slate-900">State PCB Consent to Operate (CTO)</strong> or Municipal Occupancy Certificate. Under <strong className="text-slate-900">Section 42 of the Sale of Goods Act, 1930</strong> and <strong className="text-slate-900">Section 70 of the Indian Contract Act, 1872</strong>, once the buyer relies on your commissioned plant for statutory environmental clearance and runs daily factory/residential discharge through it, the plant is deemed accepted.

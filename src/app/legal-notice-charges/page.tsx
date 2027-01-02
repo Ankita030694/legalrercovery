@@ -57,7 +57,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Bar Council of India (BCI) Rules — Part VI, Chapter II: Standards of Professional Conduct and Etiquette",
-    url: "http://www.barcouncilofindia.org/about/professional-standards/rules-on-professional-standards/",
+    url: "https://www.barcouncilofindia.org/",
   },
   {
     title: "Code of Civil Procedure, 1908 (CPC) — Section 35 (Court Costs Including Pre-Suit Notice Expenses) & Section 80 (Statutory Notice to Government)",
@@ -69,7 +69,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "India Post Domestic Speed Post Tariff Schedule — Department of Posts, Ministry of Communications",
-    url: "https://www.indiapost.gov.in/MBE/Pages/Content/Speed-Post.aspx",
+    url: "https://www.indiapost.gov.in/",
   },
   {
     title: "Bharatiya Sakshya Adhiniyam, 2023 (BSA Section 63 — Electronic Admissibility of Email & WhatsApp Notice Delivery)",

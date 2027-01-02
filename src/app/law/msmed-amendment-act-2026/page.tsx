@@ -67,15 +67,15 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India — Gujarat State Civil Supplies Corporation Ltd. v. Mahakali Foods Pvt. Ltd. & Anr., (2023) 6 SCC 401 (MSMED Act Overriding Effect Over Private Arbitration Agreements)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — Tirupati Steels v. Shubh Industrial Component & Anr., (2022) 7 SCC 429 (Mandatory 75% Pre-Deposit Under Section 19 MSMED Act)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Supreme Court of India — NBCC (India) Ltd. v. State of West Bengal & Ors., 2025 SCC OnLine SC 73 (Reference to 3-Judge Bench on Udyam Registration Timing Under Section 18)",
-    url: "https://main.sci.gov.in/judgments",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Reserve Bank of India (RBI) — Trade Receivables Discounting System (TReDS) Guidelines & Current RBI Bank Rate Notifications",

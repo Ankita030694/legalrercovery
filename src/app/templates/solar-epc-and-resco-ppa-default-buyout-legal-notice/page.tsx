@@ -13,7 +13,7 @@ const PAGE_PATH = "/templates/solar-epc-and-resco-ppa-default-buyout-legal-notic
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "Clean-Energy Legal Notice Pack: (1) RESCO Solar PPA Default, Inverter Curtailment & Buyout Notice + (2) CapEx Solar EPC Balance Demand";
+  "Clean-Energy Legal Notice Pack: RESCO PPA Default & Solar EPC Dues";
 
 const EXACT_TITLE = "Solar EPC & RESCO PPA Default / Buyout Legal Notice Format";
 

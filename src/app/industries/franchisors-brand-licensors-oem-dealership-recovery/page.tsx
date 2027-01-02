@@ -15,7 +15,7 @@ const PAGE_TITLE = "Franchisors, Brand Licensors & EV/Auto OEM Network Recovery"
 const PAGE_DESCRIPTION =
   "Built for Franchisors & OEMs: recover under-reported POS royalties, MMG shortfalls, commissary bills & stop rogue signboard holdovers under s.9 & TM Act."; // 150 chars
 const H1_TEXT =
-  "Royalty Arrears, Commissary Credit & Rogue Ex-Franchisee Enforcement for Franchisors, Retail Brands & OEM Networks"; // 114 chars
+  "Royalty & Ex-Franchisee Enforcement for Franchisors & OEM Networks"; // 114 chars
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

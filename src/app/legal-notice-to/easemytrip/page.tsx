@@ -54,7 +54,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court of India: Pravasi Legal Cell v. Union of India & Ors. (2020) 10 SCC 724 (Mandatory Cash Reversals & Travel Voucher Prohibition)",
-    url: "https://main.sci.gov.in/supremecourt/2020/10966/10966_2020_34_1501_24151_Judgement_01-Oct-2020.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Consumer Protection (E-Commerce) Rules, 2020 — Rule 5 & Rule 6 (Marketplace Entities, Grievance Officer & Refund Obligations)",

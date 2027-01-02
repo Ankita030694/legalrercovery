@@ -13,9 +13,9 @@ const PAGE_URL =
   "/wooden-pallet-industrial-crating-export-lashing-vendor-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (103 chars) — kept verbatim in BOTH <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const EXACT_H1 =
-  "ISPM-15 Wooden Pallet & Seaworthy Export Crating Vendors: Recovering Overdue Factory & Exporter Ledgers";
+  "ISPM-15 Wooden Pallet & Export Crating Vendors: Ledger Recovery";
 
 // 56 chars — tightened from 63ch PDF draft for Screaming Frog 30–60ch limit while preserving primary keyword
 const META_TITLE = "Wooden Pallet, ISPM-15 Export Crating & Lashing Recovery";

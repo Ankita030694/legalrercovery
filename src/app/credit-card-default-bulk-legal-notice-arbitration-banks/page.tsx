@@ -11,9 +11,9 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/credit-card-default-bulk-legal-notice-arbitration-banks";
 const PAGE_H1 =
-  "Compliant Credit Card Delinquency Recovery for Issuers: Bulk Legal Notices & Institutional ODR";
+  "Credit Card Delinquency Recovery: Bulk Legal Notices & ODR";
 const META_TITLE =
-  "Credit Card NPA Recovery for Banks: Legal Notice & ODR Guide";
+  "Credit Card NPA Recovery for Banks: Legal Notice & ODR";
 const META_DESCRIPTION =
   "Recover 90–180+ DPD credit card NPAs without RBI penalties. Post-Perkins & CORE neutral ODR arbitration, Contract Act s.73 & bulk omnichannel notices.";
 

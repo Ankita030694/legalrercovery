@@ -10,14 +10,14 @@ import DyeingFabricScenarioTabs from "./DyeingFabricScenarioTabs";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Dyeing, Printing & Textile Process House Job-Work Lien Recovery",
+  title: "Dyeing & Printing Process House Job-Work Lien Recovery",
   description:
     "Dyeing mills burn coal, dyes & power upfront—then merchants claim fabric damage to dodge bills! Enforce lab-dip sign-offs & Section 170 fabric lien.",
   alternates: {
     canonical: `${SITE_URL}/dyeing-printing-bleaching-embroidery-job-work-fabric-lien-recovery`,
   },
   openGraph: {
-    title: "Dyeing, Printing & Textile Process House Job-Work Lien Recovery",
+    title: "Dyeing & Printing Process House Job-Work Lien Recovery",
     description:
       "Dyeing mills burn coal, dyes & power upfront—then merchants claim fabric damage to dodge bills! Enforce lab-dip sign-offs & Section 170 fabric lien.",
     url: `${SITE_URL}/dyeing-printing-bleaching-embroidery-job-work-fabric-lien-recovery`,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dyeing, Printing & Textile Process House Job-Work Lien Recovery",
+    title: "Dyeing & Printing Process House Job-Work Lien Recovery",
     description:
       "Dyeing mills burn coal, dyes & power upfront—then merchants claim fabric damage to dodge bills! Enforce lab-dip sign-offs & Section 170 fabric lien.",
     site: "@legalrecoveryin",
@@ -236,7 +236,7 @@ export default function DyeingFabricLienRecoveryPage() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline:
-      "Unpaid Dyeing, Bleaching & Rotary-Printing Bills: Exercising Fabric-Lot Lien & Defeating Bogus 'Shade Variation / Shrinkage' Counterclaims",
+      "Unpaid Dyeing & Printing Bills: Fabric Lien & Shade-Variation Claims",
     description:
       "Dyeing mills burn coal, dyes & power upfront—then merchants claim fabric damage to dodge bills! Enforce lab-dip sign-offs & Section 170 fabric lien.",
     url: `${SITE_URL}/dyeing-printing-bleaching-embroidery-job-work-fabric-lien-recovery`,
@@ -332,7 +332,7 @@ export default function DyeingFabricLienRecoveryPage() {
 
           {/* Exact H1 (138 chars) */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Unpaid Dyeing, Bleaching & Rotary-Printing Bills: Exercising Fabric-Lot Lien & Defeating Bogus 'Shade Variation / Shrinkage' Counterclaims
+            Unpaid Dyeing & Printing Bills: Fabric Lien & Shade-Variation Claims
           </h1>
 
           {/* Executive Statutory Summary Box */}
@@ -426,7 +426,7 @@ export default function DyeingFabricLienRecoveryPage() {
                   COMMERCIAL ANATOMY OF TEXTILE PROCESSING DEFAULTS
                 </span>
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-black text-slate-900 mt-1">
-                  How Merchant Downstream Cancellations Trigger Sham Quality Counterclaims
+                  How Downstream Cancellations Trigger Sham Quality Counterclaims
                 </h2>
               </div>
 

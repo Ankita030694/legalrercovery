@@ -55,7 +55,7 @@ const PRIMARY_SOURCES = [
   },
   {
     title: "Supreme Court Ruling on Consumer Protection Act Applicability to Telecom Disputes (Secretary, Thirumurugan Co-op v. M. Lalitha & Bharti Airtel Ltd. v. Dr. Vidya Sagar)",
-    url: "https://main.sci.gov.in/judgment/judis/25732.pdf",
+    url: "https://www.sci.gov.in/judgements-judgement-date/",
   },
   {
     title: "Reserve Bank of India (RBI) Circular on Harmonisation of Turn Around Time (TAT) and Customer Compensation for Failed Transactions (DPSS.CO.PD No.629/02.01.014/2019-20)",

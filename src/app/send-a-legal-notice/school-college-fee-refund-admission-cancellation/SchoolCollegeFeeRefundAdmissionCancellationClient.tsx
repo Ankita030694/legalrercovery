@@ -427,9 +427,9 @@ export default function SchoolCollegeFeeRefundAdmissionCancellationClient() {
 
                 {/* ── QUICK ANSWER ──────────────────────────────────────── */}
                 <div id="quick-answer" className="bg-slate-50 border-l-4 border-[#DC2626] p-6 rounded-r-2xl">
-                  <h2 className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
+                  <p className="text-sm font-extrabold text-slate-900 mb-2 uppercase tracking-wide">
                     Quick Answer
-                  </h2>
+                  </p>
                   <p className="text-sm text-slate-700 font-medium leading-relaxed">
                     A parent or student can serve an advocate-drafted statutory legal notice to any school, college, or private university demanding a full refund of tuition, capitation, admission, hostel, or caution fees upon admission cancellation under <strong className="text-slate-900 font-semibold">University Grants Commission (UGC) Fee Refund Norms</strong>, <strong className="text-slate-900 font-semibold">AICTE Approval Process Handbook</strong>, and <strong className="text-slate-900 font-semibold">Section 2(47) of the Consumer Protection Act, 2019</strong>. Educational institutions in India are legally prohibited from enforcing non-refundable clauses or retaining unearned fees for unavailed academic semesters when a seat is surrendered before or near the commencement cutoff. If the institution fails to disburse the refund within 15 days of receiving the legal notice, the claimant can initiate summary recovery before the District Consumer Disputes Redressal Commission (DCDRC), claim 18% per annum statutory interest, and report the management to regulatory bodies for de-recognition and punitive penalties.
                   </p>
@@ -855,7 +855,7 @@ export default function SchoolCollegeFeeRefundAdmissionCancellationClient() {
                     </li>
                     <li>
                       <span className="font-semibold text-slate-800">
-                        Supreme Court of India — Islamic Academy of Education v. State of Karnataka (2003) 6 SCC 697 (main.sci.gov.in)
+                        Supreme Court of India — Islamic Academy of Education v. State of Karnataka (2003) 6 SCC 697 (sci.gov.in)
                       </span>
                     </li>
                     <li>

@@ -12,13 +12,13 @@ export const revalidate = 86400;
 const PAGE_URL = "/brand-licensing-merchandising-minimum-royalty-guarantee-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
-// Exact PDF/JSON H1 (115 chars) — kept verbatim in <h1> and ARTICLE_SCHEMA.headline
+// H1 kept to 70 characters or fewer for SEO; the same text is used in <h1> and ARTICLE_SCHEMA.headline
 const HERO_HEADLINE =
-  "Enforcing Minimum Guaranteed Royalties (MGR) & Stopping Post-Expiry Inventory Dumping by Defaulting Brand Licensees";
+  "Enforcing Minimum Guaranteed Royalties Against Brand Licensees";
 
 const META_TITLE = "Brand Licensing: Minimum Royalty Guarantee & Sell-Off Law"; // 57 chars
 const META_DESCRIPTION =
-  "Brand licensee missed sales targets and refuses Minimum Guaranteed Royalty (MGR), or dumps stock past the 60-day sell-off? Enforce Trade Marks Act s.29."; // 152 chars
+  "Brand licensee missed sales targets and refuses Minimum Guaranteed Royalty, or dumps stock past the 60-day sell-off? Enforce Trade Marks Act s.29."; // 152 chars
 
 export const metadata: Metadata = {
   title: META_TITLE,

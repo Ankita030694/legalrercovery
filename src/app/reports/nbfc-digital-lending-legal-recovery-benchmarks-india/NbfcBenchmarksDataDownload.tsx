@@ -53,7 +53,7 @@ export default function NbfcBenchmarksDataDownload({
   const copyCitation = (type: "apa" | "bibtex") => {
     const citation =
       type === "apa"
-        ? `LegalRecovery Research Bureau. (2026). 2026–2027 India NBFC & Fintech Pre-Litigation Recovery Benchmark Study: Cure Rates Across Email, WhatsApp & Speed Post Waves. LegalRecovery.in. https://www.legalrecovery.in/reports/nbfc-digital-lending-legal-recovery-benchmarks-india`
+        ? `LegalRecovery Research Bureau. (2026). India NBFC & Fintech Pre-Litigation Recovery Benchmarks 2026–2027. LegalRecovery.in. https://www.legalrecovery.in/reports/nbfc-digital-lending-legal-recovery-benchmarks-india`
         : `@techreport{legalrecovery_nbfc_benchmarks_2026,
   author = {LegalRecovery Research Bureau},
   title = {2026--2027 India NBFC & Fintech Pre-Litigation Recovery Benchmark Study: Cure Rates Across Email, WhatsApp & Speed Post Waves},
@@ -105,7 +105,7 @@ export default function NbfcBenchmarksDataDownload({
           Cite This Benchmark Study (Banking &amp; Fintech Media)
         </span>
         <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 font-mono text-xs text-slate-300 leading-relaxed break-all">
-          LegalRecovery Research Bureau. (2026). 2026–2027 India NBFC &amp; Fintech Pre-Litigation Recovery Benchmark Study: Cure Rates Across Email, WhatsApp &amp; Speed Post Waves. LegalRecovery.in. https://www.legalrecovery.in/reports/nbfc-digital-lending-legal-recovery-benchmarks-india
+          LegalRecovery Research Bureau. (2026). India NBFC &amp; Fintech Pre-Litigation Recovery Benchmarks 2026–2027. LegalRecovery.in. https://www.legalrecovery.in/reports/nbfc-digital-lending-legal-recovery-benchmarks-india
         </div>
 
         <div className="flex flex-wrap items-center gap-2 pt-1">

@@ -13,7 +13,7 @@ const PAGE_URL = "/managed-it-services-msp-annual-amc-sla-unreturned-firewall-re
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const EXACT_H1 =
-  "Managed IT (MSP) & Cybersecurity (MSSP) Recovery: Collecting Unpaid AMC/SOC Contracts & Repossessing 'Firewall-as-a-Service' Appliances Safely";
+  "MSP & MSSP Recovery: Unpaid AMC/SOC Contracts & Firewall Appliances";
 
 // Tightened from 62ch PDF draft to 51ch for Screaming Frog 30-60ch compliance
 const META_TITLE = "MSP & IT AMC Unpaid Invoice + Firewall/CPE Recovery";

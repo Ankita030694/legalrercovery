@@ -13,7 +13,7 @@ const PAGE_PATH = "/iata-corporate-travel-agent-tmc-flight-ticket-credit-default
 const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
-  "IATA BSP Debits You in 7 Days—What When Your Corporate Client Defaults on ₹35 Lakh of Flown Air Tickets? Urgent TMC Recovery Playbook";
+  "Corporate Client Defaulted on Flown Air Tickets? TMC Recovery Playbook";
 
 const META_TITLE = "IATA Travel Agent (TMC): Flight Credit Default Recovery";
 const META_DESCRIPTION =

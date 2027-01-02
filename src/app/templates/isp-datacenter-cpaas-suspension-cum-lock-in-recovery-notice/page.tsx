@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_PATH = "/templates/isp-datacenter-cpaas-suspension-cum-lock-in-recovery-notice";
 
 const EXACT_H1 =
-  "Telecom, ISP & Data Center Legal Notice Template: Bandwidth/Rack Arrears, 7-Day Data-Export Suspension Warning, Lock-In CapEx & CPE Return";
+  "Telecom, ISP & Data Center Legal Notice Template for Arrears";
 
 const EXACT_TITLE = "ISP, Data Center & CPaaS Suspension Legal Notice Format";
 

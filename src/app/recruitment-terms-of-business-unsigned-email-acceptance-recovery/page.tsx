@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Client Never Signed Recruitment Terms? Win Placement Fees",
   description:
-    "HR hired your candidate without signing terms? Win placement fees under Section 8 acceptance by conduct, Section 70 quantum meruit, and IT Act Section 10A.",
+    "HR hired your candidate without signing terms? Win placement fees under Section 8 acceptance by conduct, Section 70 & IT Act s.10A.",
   alternates: {
     canonical: `${SITE_URL}/recruitment-terms-of-business-unsigned-email-acceptance-recovery`,
   },
   openGraph: {
     title: "Client Never Signed Recruitment Terms? Win Placement Fees",
     description:
-      "HR hired your candidate without signing terms? Win placement fees under Section 8 acceptance by conduct, Section 70 quantum meruit, and IT Act Section 10A.",
+      "HR hired your candidate without signing terms? Win placement fees under Section 8 acceptance by conduct, Section 70 & IT Act s.10A.",
     url: `${SITE_URL}/recruitment-terms-of-business-unsigned-email-acceptance-recovery`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Client Never Signed Recruitment Terms? Win Placement Fees",
     description:
-      "HR hired your candidate without signing terms? Win placement fees under Section 8 acceptance by conduct, Section 70 quantum meruit, and IT Act Section 10A.",
+      "HR hired your candidate without signing terms? Win placement fees under Section 8 acceptance by conduct, Section 70 & IT Act s.10A.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -177,9 +177,9 @@ const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "No Signed MSA? How Recruitment Agencies Win Full Placement Fees Through 'Acceptance by Conduct' (Section 8) & IT Act Section 10A",
+    "No Signed MSA? How Recruitment Agencies Still Win Placement Fees",
   description:
-    "HR hired your candidate without signing terms? Win placement fees under Section 8 acceptance by conduct, Section 70 quantum meruit, and IT Act Section 10A.",
+    "HR hired your candidate without signing terms? Win placement fees under Section 8 acceptance by conduct, Section 70 & IT Act s.10A.",
   datePublished: "2026-11-17T10:00:00+05:30",
   dateModified: "2026-11-17T10:00:00+05:30",
   mainEntityOfPage: `${SITE_URL}/recruitment-terms-of-business-unsigned-email-acceptance-recovery`,
@@ -285,7 +285,7 @@ export default function UnsignedTermsRecoveryPage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              No Signed MSA? How Recruitment Agencies Win Full Placement Fees Through &apos;Acceptance by Conduct&apos; (Section 8) &amp; IT Act Section 10A
+              No Signed MSA? How Recruitment Agencies Still Win Placement Fees
             </h1>
 
             {/* Executive Statutory Summary Box */}

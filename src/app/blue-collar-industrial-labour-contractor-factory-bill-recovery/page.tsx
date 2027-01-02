@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Industrial & Warehouse Labour Contractor Bill Recovery",
   description:
-    "Submitted ECR PF challans and biometric logs, yet plant finance withholds bills or refuses Minimum-Wage DA arrears? Recover dues via MSMED & CLRA s.21(4).",
+    "Submitted PF challans and biometric logs, yet plant finance withholds bills or wage arrears? Recover dues via MSMED & CLRA s.21(4).",
   alternates: {
     canonical: `${SITE_URL}/blue-collar-industrial-labour-contractor-factory-bill-recovery`,
   },
   openGraph: {
     title: "Industrial & Warehouse Labour Contractor Bill Recovery",
     description:
-      "Submitted ECR PF challans and biometric logs, yet plant finance withholds bills or refuses Minimum-Wage DA arrears? Recover dues via MSMED & CLRA s.21(4).",
+      "Submitted PF challans and biometric logs, yet plant finance withholds bills or wage arrears? Recover dues via MSMED & CLRA s.21(4).",
     url: `${SITE_URL}/blue-collar-industrial-labour-contractor-factory-bill-recovery`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Industrial & Warehouse Labour Contractor Bill Recovery",
     description:
-      "Submitted ECR PF challans and biometric logs, yet plant finance withholds bills or refuses Minimum-Wage DA arrears? Recover dues via MSMED & CLRA s.21(4).",
+      "Submitted PF challans and biometric logs, yet plant finance withholds bills or wage arrears? Recover dues via MSMED & CLRA s.21(4).",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -181,9 +181,9 @@ const ARTICLE_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "Recovering Withheld Monthly Bills & Minimum-Wage Revision Arrears for Industrial, Warehouse & Plant Labour Contractors",
+    "Recovering Withheld Bills & Wage Arrears for Labour Contractors",
   description:
-    "Submitted ECR PF challans and biometric logs, yet plant finance withholds bills or refuses Minimum-Wage DA arrears? Recover dues via MSMED & CLRA s.21(4).",
+    "Submitted PF challans and biometric logs, yet plant finance withholds bills or wage arrears? Recover dues via MSMED & CLRA s.21(4).",
   datePublished: "2026-11-17T11:00:00+05:30",
   dateModified: "2026-11-17T11:00:00+05:30",
   mainEntityOfPage: `${SITE_URL}/blue-collar-industrial-labour-contractor-factory-bill-recovery`,
@@ -345,7 +345,7 @@ export default function BlueCollarLabourContractorRecoveryPage() {
 
           {/* Single Page H1 */}
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            Recovering Withheld Monthly Bills &amp; Minimum-Wage Revision Arrears for Industrial, Warehouse &amp; Plant Labour Contractors
+            Recovering Withheld Bills &amp; Wage Arrears for Labour Contractors
           </h1>
 
           {/* Executive Statutory Summary Box */}

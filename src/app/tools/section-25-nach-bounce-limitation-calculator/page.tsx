@@ -15,7 +15,7 @@ const PAGE_TITLE = "Section 25 e-NACH Bounce Notice & Filing Deadline Calculator
 const PAGE_DESCRIPTION =
   "Input NPCI e-NACH return memo date and RPAD/electronic notice delivery date to calculate 30-day notice cut-off, 15-day cure & 30-day filing deadlines.";
 const H1_TEXT =
-  "Interactive Section 25 (PSS Act) e-NACH & AutoPay Bounce Statutory Deadline Calculator for Lenders";
+  "Section 25 e-NACH & AutoPay Bounce Deadline Calculator for Lenders";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

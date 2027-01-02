@@ -10,7 +10,7 @@ import IbcSection8CTA from "./IbcSection8CTA";
 export const revalidate = 86400;
 
 const PAGE_PATH = "/law/ibc-section-8-demand-notice-form-3-form-4-operational-creditor";
-const META_TITLE = "IBC Section 8 Demand Notice (Form 3 vs Form 4): ₹1 Cr+ Guide";
+const META_TITLE = "IBC Section 8 Demand Notice: Form 3 vs Form 4 Guide";
 const META_DESCRIPTION =
   "75% of corporate debtors settle in 10 days of a defect-free IBC Form 3/Form 4 notice to avoid NCLT CIRP. Master ₹1 Cr clubbing, interest & Mobilox rules.";
 
@@ -69,7 +69,7 @@ const PRIMARY_SOURCES = [
   {
     title:
       "Supreme Court of India: Mobilox Innovations Pvt. Ltd. v. Kirusa Software Pvt. Ltd., (2018) 1 SCC 353 (Pre-Existing Dispute Standard)",
-    url: "https://main.sci.gov.in/",
+    url: "https://www.sci.gov.in/",
   },
   {
     title:
@@ -337,7 +337,7 @@ const FAQ_ITEMS = [
 export default function IbcSection8DemandNoticePage() {
   const pageUrl = `${SITE_URL}${PAGE_PATH}`;
   const pageTitle =
-    "Operational Creditor's Master Guide to IBC Section 8 Demand Notices (Form 3 vs Form 4): Crossing the ₹1 Crore Threshold & Surviving Mobilox Scrutiny";
+    "IBC Section 8 Demand Notice Guide: Form 3 vs Form 4 for Creditors";
 
   const breadcrumbItems = [
     { label: "Business Recovery", href: "/recovery-of-unpaid-dues-for-my-business" },

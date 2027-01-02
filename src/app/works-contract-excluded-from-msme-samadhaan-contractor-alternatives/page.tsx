@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/works-contract-excluded-from-msme-samadhaan-contractor-alternatives";
 const EXACT_H1 =
-  "The Works-Contract MSME Samadhaan Trap: Why High Courts Exclude Indivisible EPC/Civil Works from MSEFC—and How to Structure & Recover Claims";
+  "The Works-Contract MSME Samadhaan Trap: How to Recover EPC Claims";
 const META_TITLE = "Why MSEFC Rejects Works Contracts & How Contractors Win";
 const META_DESCRIPTION =
   "High Courts hold indivisible works contracts fall outside MSMED Act s.18. Learn how EPC & MEP contractors split Supply POs and recover unpaid dues.";
@@ -370,7 +370,7 @@ export default function WorksContractExcludedFromMsmeSamadhaanPage() {
               <section id="heading-statutory-trap" className="scroll-mt-28 bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 md:p-8 shadow-sm space-y-4">
                 <div className="border-b border-slate-200 pb-3">
                   <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                    The MSMED Section 2(n) &amp; Section 18 Statutory Trap for Works Contractors
+                    The MSMED Section 2(n) &amp; Section 18 Trap for Works Contractors
                   </h2>
                   <p className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
                     Why Millions in Turnkey Civil, MEP, Solar &amp; HVAC Dues Are Thrown Out of Facilitation Councils
@@ -404,7 +404,7 @@ export default function WorksContractExcludedFromMsmeSamadhaanPage() {
               <section id="heading-precedents" className="scroll-mt-28 bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 md:p-8 shadow-sm space-y-6">
                 <div className="border-b border-slate-200 pb-3">
                   <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight">
-                    Landmark High Court Precedents: Judicial Quashing of MSEFC Works Awards
+                    High Court Precedents: Quashing of MSEFC Works-Contract Awards
                   </h2>
                   <p className="text-xs sm:text-sm font-semibold text-slate-500 mt-1">
                     Delhi, Bombay, and Allahabad High Court Standards Distinguishing Pure Sales from Composite Turnkey Contracts

@@ -14,7 +14,7 @@ const META_TITLE = "IBC Section 8 & 9 by Material Suppliers vs Builders";
 const META_DESCRIPTION =
   "Homebuyers need 100 allottees under IBC s.7, but a single steel, RMC, or lift supplier owed ₹1 Cr+ (Principal + Interest) can serve Section 8 Form 3 solo.";
 const EXACT_H1 =
-  "Why Operational Creditors (RMC, Steel, Lift & MEP Suppliers >= ₹1 Cr) Don't Face the 100-Homebuyer Bar Under IBC—and How Builders Settle Within 10 Days!";
+  "Why Operational Creditors Don't Face the 100-Homebuyer Bar Under IBC";
 
 export const metadata: Metadata = {
   title: META_TITLE,

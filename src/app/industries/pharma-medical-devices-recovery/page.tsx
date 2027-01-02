@@ -15,7 +15,7 @@ const PAGE_TITLE = "Pharma, Medical Device & Surgical Distributor Debt Recovery"
 const PAGE_DESCRIPTION =
   "Recover overdue chemist/stockist ledgers, unbilled hospital cath-lab/ortho consignments, medical equipment EMIs & CDMO batch invoices across India.";
 const H1_TEXT =
-  "Specialized Commercial Debt & Ledger Recovery for Pharma Companies, Super-Stockists, Implant Distributors & CDMO Units";
+  "Debt & Ledger Recovery for Pharma, Stockists & Device Distributors";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

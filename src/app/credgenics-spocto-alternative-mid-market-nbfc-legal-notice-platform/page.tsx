@@ -13,9 +13,9 @@ const PAGE_URL = "/credgenics-spocto-alternative-mid-market-nbfc-legal-notice-pl
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Debt Collection SaaS vs Pay-Per-Notice Legal Desk for NBFCs";
 const PAGE_DESCRIPTION =
-  "Comparing Credgenics/Spocto enterprise SaaS suites vs LegalRecovery's zero-lock-in Advocate-Drafted Notice + Email/WhatsApp/Speed Post RPAD + Reply Triage engine.";
+  "Credgenics/Spocto enterprise SaaS suites vs LegalRecovery's zero-lock-in advocate-drafted notices with Email, WhatsApp & Speed Post.";
 const H1_TEXT =
-  "Enterprise Collection SaaS vs Advocate-Drafted Bulk Legal Desk: A CFO's Comparison for Mid-Market NBFCs & Fintechs";
+  "Collection SaaS vs Advocate Bulk Legal Desk: A CFO's Comparison";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
