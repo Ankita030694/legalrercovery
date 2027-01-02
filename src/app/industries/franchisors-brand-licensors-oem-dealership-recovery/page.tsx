@@ -11,9 +11,9 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/industries/franchisors-brand-licensors-oem-dealership-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "Franchisors, Brand Licensors & EV/Auto OEM Network Recovery"; // 59 chars
+const PAGE_TITLE = "Franchisor, Brand Licensor & Auto OEM Network Recovery"; // 59 chars
 const PAGE_DESCRIPTION =
-  "Built for Franchisors & OEMs: recover under-reported POS royalties, MMG shortfalls, commissary bills & stop rogue signboard holdovers under s.9 & TM Act."; // 150 chars
+  "Built for Franchisors & OEMs: recover under-reported POS royalties, MMG shortfalls, commissary bills & stop rogue signboard holdovers."; // 150 chars
 const H1_TEXT =
   "Royalty & Ex-Franchisee Enforcement for Franchisors & OEM Networks"; // 114 chars
 

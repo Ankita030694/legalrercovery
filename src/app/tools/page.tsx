@@ -11,7 +11,7 @@ export const metadata = hubMetadata({ path: "/tools", title: TITLE, description:
 
 const GROUPS: HubGroup[] = [
   {
-    heading: "Salary and employment",
+    heading: "Salary and employment calculators",
     items: [
       { slug: "full-and-final-settlement-calculator", title: "Full and Final Settlement Calculator", desc: "Pending salary, leave encashment, notice-period recovery, gratuity and bonus, with the law behind each line." },
       { slug: "gratuity-calculator", title: "Gratuity Calculator", desc: "Gratuity under the 15/26 formula, with eligibility and the fixed-term employee rule." },

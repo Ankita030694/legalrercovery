@@ -3,7 +3,7 @@ import RetainedSalaryClient from "./RetainedSalaryClient";
 
 export const metadata: Metadata = {
   title: "Recover Retained Salary & Deferred Pay | LegalRecovery",
-  description: "Recover retained salary, deferred compensation, and withheld bonuses in India. Learn about the Payment of Wages Act, Order 37 summary suits, and notices.",
+  description: "Recover retained salary, deferred compensation & withheld bonuses in India. Learn about the Payment of Wages Act, Order 37 summary suits & notices.",
   keywords: [
     "recover retained salary India",
     "withheld salary legal notice advocate",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Recover Retained Salary & Deferred Pay | LegalRecovery",
-    description: "Recover retained salary, deferred compensation, and withheld bonuses in India. Learn about the Payment of Wages Act, Order 37 summary suits, and notices.",
+    description: "Recover retained salary, deferred compensation & withheld bonuses in India. Learn about the Payment of Wages Act, Order 37 summary suits & notices.",
     url: "https://www.legalrecovery.in/recovery/retained-salary",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Recover Retained Salary & Deferred Pay | LegalRecovery",
-    description: "Recover retained salary, deferred compensation, and withheld bonuses in India. Learn about the Payment of Wages Act, Order 37 summary suits, and notices.",
+    description: "Recover retained salary, deferred compensation & withheld bonuses in India. Learn about the Payment of Wages Act, Order 37 summary suits & notices.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

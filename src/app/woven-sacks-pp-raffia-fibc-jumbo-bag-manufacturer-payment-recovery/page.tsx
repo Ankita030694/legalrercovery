@@ -23,7 +23,7 @@ const META_TITLE =
 
 // Exact PDF/JSON Meta Description (154 chars — compliant with 120–155ch Screaming Frog limit)
 const META_DESCRIPTION =
-  "Raffia & FIBC converters buy polymer granules on strict cash/BG terms from RIL/IOCL while rice, sugar, cement & mineral buyers stretch bag bills 90+ days!";
+  "Raffia & FIBC converters buy polymer granules on cash/BG terms from RIL/IOCL while rice, sugar & cement buyers stretch bag bills 90+ days!";
 
 export const metadata: Metadata = {
   title: META_TITLE,

@@ -22,11 +22,13 @@ export function textPixelWidth(text: string, fontSize: number): number {
 }
 
 const TITLE_MAX_CHARS = 60;
-const TITLE_MAX_PX = 561;
+// Screaming Frog's limits are 561px and 985px. It measures 1-3% wider than the table above, so
+// both limits here sit a little lower.
+const TITLE_MAX_PX = 540;
 // Screaming Frog measures titles a little narrower than the 20px Google draws them at
 const TITLE_FONT_PX = 19;
 const DESCRIPTION_MAX_CHARS = 155;
-const DESCRIPTION_MAX_PX = 985;
+const DESCRIPTION_MAX_PX = 960;
 
 export const titleFits = (title: string) =>
   title.length <= TITLE_MAX_CHARS && textPixelWidth(title, TITLE_FONT_PX) <= TITLE_MAX_PX;

@@ -777,7 +777,7 @@ export default function VendorInvoiceClient() {
                 <div className="w-12 h-12 rounded-full overflow-hidden mr-3 border border-gray-100 flex-shrink-0 bg-red-50 flex items-center justify-center">
                   <img
                     src="/anujbhiya.png"
-                    alt="Anuj Anand Malik"
+                    alt="Anuj Anand Malik" title="Anuj Anand Malik"
                     width={800}
                     height={800}
                     className="w-full h-full object-cover"

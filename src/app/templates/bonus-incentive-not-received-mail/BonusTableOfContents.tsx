@@ -156,9 +156,9 @@ export default function BonusTableOfContents({
         <div className="bg-white border border-slate-200/90 rounded-2xl p-5 shadow-xs">
           <div className="flex items-center gap-2 pb-3 mb-3 border-b border-slate-100">
             <div className="w-1.5 h-4 bg-red-600 rounded-full" />
-            <h2 className="text-xs font-black uppercase tracking-wider text-slate-800">
+            <p className="text-xs font-black uppercase tracking-wider text-slate-800">
               Contents
-            </h2>
+            </p>
           </div>
           <nav>
             <ul className="space-y-1 text-xs">

@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Recovering Tooling Investments & Debit Notes for Auto-Ancillaries";
 const META_TITLE = "Auto-Ancillary Recovery: OEM Debit Notes & Tooling Dues";
 const META_DESCRIPTION =
-  "Invested in custom dies or facing unilateral OEM debit notes? Recover unamortized tooling capital & disputed deductions under MSMED Act & Contract Act.";
+  "Invested in custom dies or facing unilateral OEM debit notes? Recover unamortized tooling capital & disputed deductions under MSMED Act.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

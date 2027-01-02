@@ -14,7 +14,7 @@ const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 
 const EXACT_H1 =
   "Legal Recovery in Co-Lending & RBI 5% DLG (FLDG) Structures";
-const META_TITLE = "Co-Lending & 5% DLG (FLDG) Default Recovery Legal Workflow";
+const META_TITLE = "Co-Lending & 5% DLG (FLDG) Default Recovery Workflow";
 const META_DESCRIPTION =
   "Who sends Section 25/SARFAESI notices in 80:20 Bank-NBFC Co-Lending or after a 5% DLG payout? Solve locus standi, POA & subrogation traps.";
 const OG_ALT = formatAltText(

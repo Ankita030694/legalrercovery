@@ -217,7 +217,7 @@ export default function TourRefundClient() {
                 {/* Section 1 */}
                 <section id="legal-rights-tour-packages-india" className="scroll-mt-32">
                   <h2 className="text-xl md:text-3xl font-black text-slate-900 mb-5 border-b-2 border-[#DC2626] pb-2 inline-block">
-                    Statutory Foundation: Consumer Protection Act 2019
+                    Tour Package Refunds Under the Consumer Protection Act 2019
                   </h2>
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
                     <p className="text-sm md:text-base leading-relaxed">

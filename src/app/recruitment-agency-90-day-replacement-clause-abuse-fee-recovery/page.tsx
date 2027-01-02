@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Stopping '90-Day Replacement Guarantee' Abuse on Placement Invoices";
 const META_TITLE = "Client Using 90-Day Replacement Clause to Delay Fee?";
 const META_DESCRIPTION =
-  "Client withholding Day-30 placement invoice citing 90-day replacement? Enforce Condition Precedent under Contract Act s.51-54. Stop free credit abuse now.";
+  "Client withholding Day-30 placement invoice citing 90-day replacement? Enforce Condition Precedent under Contract Act s.51-54. Stop free credit abuse.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

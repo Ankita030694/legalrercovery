@@ -11,7 +11,7 @@ export const metadata = hubMetadata({ path: "/law", title: TITLE, description: D
 
 const GROUPS: HubGroup[] = [
   {
-    heading: "Salary and employment",
+    heading: "Salary and employment law",
     items: [
       { slug: "code-on-wages-salary-payment-deadline", title: "Salary Payment Deadline Under the Code on Wages", desc: "The monthly salary deadline, what counts as delay, and the remedies for late salary." },
       { slug: "code-on-wages-fnf-two-working-days", title: "Full and Final Settlement in 2 Working Days: Section 17(2)", desc: "What the two-working-day rule for exit dues covers, what it does not, and how employees enforce it." },

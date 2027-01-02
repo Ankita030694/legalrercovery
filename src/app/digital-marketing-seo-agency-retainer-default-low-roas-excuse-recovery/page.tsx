@@ -449,7 +449,7 @@ export default function DigitalMarketingRetainerRecoveryPage() {
                   </span>
                 </div>
                 <h2 className="text-xl sm:text-2xl font-black tracking-tight text-slate-900 mb-4">
-                  The &ldquo;Low ROAS&rdquo; Fallacy: Why Marketing Retainers Are Not Sales Insurance
+                  The &ldquo;Low ROAS&rdquo; Fallacy: Marketing Retainers Are Not Sales Insurance
                 </h2>
                 <div className="prose prose-slate max-w-none text-xs sm:text-sm md:text-base leading-relaxed text-slate-700 space-y-4">
                   <p>

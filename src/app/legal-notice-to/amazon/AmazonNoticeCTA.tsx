@@ -27,9 +27,9 @@ export default function AmazonNoticeCTA({
               <span className="inline-block px-3 py-1 rounded-full text-xs font-semibold tracking-wide uppercase bg-red-950/80 text-red-400 border border-red-800/50 mb-4">
                 Statutory Pre-Litigation Notice
               </span>
-              <h3 className="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3">
+              <p className="text-2xl sm:text-3xl font-bold tracking-tight text-white mb-3">
                 Recover Your Stuck Amazon Refund or Settle Wrong Item Delivery
-              </h3>
+              </p>
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
                 Serve an official legal demand notice directly to Amazon Seller Services Private Limited and the registered merchant. Served by email and WhatsApp under Section 63 BSA. Speed Post is optional at ₹450 per party.
               </p>

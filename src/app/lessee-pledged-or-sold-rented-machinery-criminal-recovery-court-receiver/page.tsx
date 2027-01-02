@@ -22,7 +22,7 @@ const META_TITLE = "Lessee Sold Rented Machine or Entered NCLT? Recovery Law";
 
 // Tightened from 187ch PDF draft to 154ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =
-  "Lessee sold your crane or entered NCLT? Under Sale of Goods s.27, buyers get zero title; under IBC s.18 Explanation, the RP cannot keep your leased asset.";
+  "Lessee sold your crane or entered NCLT? Under Sale of Goods s.27, buyers get zero title; under IBC s.18, the RP cannot keep your leased asset.";
 
 const OG_IMAGE_ALT = formatAltText(
   "Equipment Lessor Recovery Law: Nemo Dat s.27 and IBC s.18 Asset Exclusion"

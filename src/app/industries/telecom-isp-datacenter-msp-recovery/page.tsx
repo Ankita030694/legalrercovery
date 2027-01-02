@@ -13,7 +13,7 @@ const PAGE_URL = "/industries/telecom-isp-datacenter-msp-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Telecom, Enterprise ISP, Data Center, CPaaS & MSP Recovery";
 const PAGE_DESCRIPTION =
-  "Recover unpaid ILL/MPLS leased lines, rack colocation lock-ins, postpaid SMS/WhatsApp/voice bursts, OFC contractor bills & unreturned Cisco/Fortinet CPE.";
+  "Recover unpaid ILL/MPLS leased lines, rack colocation lock-ins, postpaid SMS/WhatsApp bursts, OFC contractor bills & unreturned CPE.";
 const H1_TEXT =
   "Billing & Hardware Recovery for ISPs, Data Centers & Cloud Hosts";
 

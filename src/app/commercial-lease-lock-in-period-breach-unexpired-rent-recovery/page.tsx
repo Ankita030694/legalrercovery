@@ -11,9 +11,9 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/commercial-lease-lock-in-period-breach-unexpired-rent-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "Commercial Tenant Broke Lock-In? Recover Rent & Fit-Out Cost";
+const PAGE_TITLE = "Tenant Broke Commercial Lock-In? Recover Rent & Fit-Out";
 const PAGE_DESCRIPTION =
-  "Commercial tenant vacated mid-lock-in? Recover unexpired lock-in rent, unamortized fit-out CapEx & brokerage under Contract Act s.74 and HC precedents.";
+  "Commercial tenant vacated mid-lock-in? Recover unexpired lock-in rent, unamortized fit-out CapEx & brokerage under Contract Act s.74.";
 const H1_TEXT =
   "Tenant Vacated Mid-Lock-In? Recover Unexpired Rent & Fit-Out Costs";
 

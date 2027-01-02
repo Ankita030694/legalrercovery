@@ -13,7 +13,7 @@ const EXACT_H1 =
   "Legal Demand Notice Format for Pharma Companies & Stockists";
 
 const EXACT_DESCRIPTION =
-  "Ready-to-use legal notice draft for unpaid pharma & surgical invoices: batch/DL/GSTIN schedule, expiry-deduction bar & NI Act s.20 security cheque notice.";
+  "Ready-to-use legal notice draft for unpaid pharma & surgical invoices: batch/DL/GSTIN schedule, expiry-deduction bar & NI Act s.20 notice.";
 
 export const metadata: Metadata = {
   title: "Pharma & Surgical Stockist Unpaid Ledger Legal Notice Format",

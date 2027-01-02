@@ -16,7 +16,7 @@ const EXACT_H1 =
   "Restaurant Chain Shut Without Paying Your HoReCa Supply Ledger?";
 
 // Tightened from 67ch PDF draft to 57ch for Screaming Frog 30-60ch compliance
-const META_TITLE = "HoReCa Food, Dairy & Meat: Restaurant & QSR Debt Recovery";
+const META_TITLE = "HoReCa Food, Dairy & Meat: Restaurant Debt Recovery";
 
 // Tightened from 178ch PDF draft to 139ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =

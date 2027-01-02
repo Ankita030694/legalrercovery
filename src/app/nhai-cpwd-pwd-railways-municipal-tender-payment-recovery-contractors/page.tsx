@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "PWD, Municipal, JJM & NHAI Contractor Bill Recovery Guide",
   description:
-    "Completed JJM, PWD, or Municipal works with certified bills stuck for 'lack of funds'? Enforce Supreme Court Surya Constructions Writ Mandamus + interest.",
+    "Completed JJM, PWD or Municipal works with certified bills stuck for 'lack of funds'? Enforce the Surya Constructions writ remedy + interest.",
   alternates: {
     canonical: `${SITE_URL}/nhai-cpwd-pwd-railways-municipal-tender-payment-recovery-contractors`,
   },
   openGraph: {
     title: "PWD, Municipal, JJM & NHAI Contractor Bill Recovery Guide",
     description:
-      "Completed JJM, PWD, or Municipal works with certified bills stuck for 'lack of funds'? Enforce Supreme Court Surya Constructions Writ Mandamus + interest.",
+      "Completed JJM, PWD or Municipal works with certified bills stuck for 'lack of funds'? Enforce the Surya Constructions writ remedy + interest.",
     url: `${SITE_URL}/nhai-cpwd-pwd-railways-municipal-tender-payment-recovery-contractors`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "PWD, Municipal, JJM & NHAI Contractor Bill Recovery Guide",
     description:
-      "Completed JJM, PWD, or Municipal works with certified bills stuck for 'lack of funds'? Enforce Supreme Court Surya Constructions Writ Mandamus + interest.",
+      "Completed JJM, PWD or Municipal works with certified bills stuck for 'lack of funds'? Enforce the Surya Constructions writ remedy + interest.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -178,7 +178,7 @@ export default function GovernmentContractorPaymentRecoveryPage() {
     "@type": "Article",
     headline: pageHeadline,
     description:
-      "Completed JJM, PWD, or Municipal works with certified bills stuck for 'lack of funds'? Enforce Supreme Court Surya Constructions Writ Mandamus + interest.",
+      "Completed JJM, PWD or Municipal works with certified bills stuck for 'lack of funds'? Enforce the Surya Constructions writ remedy + interest.",
     image: `${SITE_URL}/blog_money_recovery.png`,
     datePublished: "2026-11-16T00:00:00+05:30",
     dateModified: "2026-11-16T00:00:00+05:30",

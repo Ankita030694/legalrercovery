@@ -17,7 +17,7 @@ const H1_TEXT =
 
 const META_TITLE = "Timber Importers & Yamunanagar Plywood Credit Recovery";
 const META_DESCRIPTION =
-  "Timber importers retire 90-day USD LCs at the bank on time—even when downstream furniture factories & plywood dealers stretch domestic bills to 180 days!";
+  "Timber importers retire 90-day USD LCs on time—even when furniture factories & plywood dealers stretch domestic bills to 180 days!";
 
 export const metadata: Metadata = {
   title: META_TITLE,

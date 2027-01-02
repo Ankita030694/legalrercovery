@@ -15,7 +15,7 @@ const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const META_TITLE = "Client Bypassed Your 2% Loan or M&A Mandate Success Fee?";
 const META_DESCRIPTION =
-  "Investment bankers, debt syndicators & M&A advisors: enforce Exclusive Mandate & 18-Month Tail Clauses, Contract Act s.73/205 & Sec 9 / Order 38 liens.";
+  "Investment bankers, debt syndicators & M&A advisors: enforce Exclusive Mandate & 18-Month Tail Clauses, Contract Act s.73/205 & s.9 liens.";
 const EXACT_H1 =
   "Promoter Closed the Deal Directly to Dodge Your 2% Success Fee?";
 

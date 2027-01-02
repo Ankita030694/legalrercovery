@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Prosecuting Dishonoured Cheques Issued at Hospital Discharge";
 const META_TITLE = "Patient Cheque Bounce at Hospital Discharge | Section 138";
 const META_DESCRIPTION =
-  "Relative gave a cheque at hospital discharge and stopped payment? SC (ICDS v. Beena Shabeer) holds third-party cheques 100% liable under NI Act s.138.";
+  "Relative gave a cheque at hospital discharge and stopped payment? SC (ICDS v. Beena Shabeer) holds third-party cheques liable under s.138.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

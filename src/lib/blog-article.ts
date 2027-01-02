@@ -102,7 +102,9 @@ function fixLinks(html: string) {
     .replace(/https?:\/\/(?:www\.)?amalegalsolutions\.com/gi, '')
     .replace(/\bhref=["']([^"']*)["']/gi, (link, address: string) => {
       const moved = MOVED_PAGES[address.replace(OWN_SITE, '').replace(/\/$/, '').toLowerCase()];
-      return moved ? `href="${moved}"` : link;
+      if (moved) return `href="${moved}"`;
+      // Our own pages are linked by path, whatever address the post was written with
+      return OWN_SITE.test(address) ? `href="${address.replace(OWN_SITE, '') || '/'}"` : link;
     })
     // Links to our own pages must not carry nofollow; links to other sites always do
     .replace(/<a\s([^>]*?)>/gi, (link, attrs: string) => {
@@ -122,7 +124,8 @@ function fixLinks(html: string) {
     .replace(/Section 42 Sale of Goods Act: How Deemed Acceptance Kills Bogus Excuses/gi, 'Section 42 Sale of Goods Act: How Deemed Acceptance Works');
 }
 
-export function prepareArticle(raw: string, title: string) {
+// shorterHeading gives a replacement for a stored heading that is too long or repeats on another post
+export function prepareArticle(raw: string, title: string, shorterHeading?: (heading: string) => string | undefined) {
   // The post's title is the page's only h1
   const html = fixLinks(raw).replace(/<h1\b([^>]*)>([\s\S]*?)<\/h1>/gi, (_, attrs: string, text: string) =>
     plainText(text).toLowerCase() === title.trim().toLowerCase() ? '' : `<h2${attrs}>${text}</h2>`);
@@ -130,16 +133,19 @@ export function prepareArticle(raw: string, title: string) {
   const headings: { id: string; title: string; main: boolean }[] = [];
   const used = new Set<string>();
   const body = html
-    .replace(/<(h[23])\b([^>]*)>([\s\S]*?)<\/\1>/gi, (heading, tag: string, attrs: string, text: string) => {
-      const label = plainText(text);
-      if (!label) return '';
+    .replace(/<(h[23])\b([^>]*)>([\s\S]*?)<\/\1>/gi, (heading, tag: string, attrs: string, stored: string) => {
+      const storedLabel = plainText(stored);
+      if (!storedLabel) return '';
+      const shorter = shorterHeading?.(storedLabel);
+      const label = shorter || storedLabel;
+      const text = shorter ? shorter.replace(/&/g, '&amp;').replace(/</g, '&lt;') : stored;
       const existing = attrs.match(/\bid=["']([^"']+)["']/i)?.[1];
       const base = existing || label.toLowerCase().replace(/[^\w\s-]/g, '').replace(/\s+/g, '-');
       let id = base;
       for (let n = 2; used.has(id); n++) id = `${base}-${n}`;
       used.add(id);
       headings.push({ id, title: label, main: tag.toLowerCase() === 'h2' });
-      return existing === id ? heading : `<${tag} id="${id}"${attrs.replace(/\s*\bid=["'][^"']*["']/i, '')}>${text}</${tag}>`;
+      return existing === id && !shorter ? heading : `<${tag} id="${id}"${attrs.replace(/\s*\bid=["'][^"']*["']/i, '')}>${text}</${tag}>`;
     })
     // Sizes keep the page from jumping while pictures load
     .replace(/<img\b([^>]*?)\/?>/gi, (_, attrs: string) =>

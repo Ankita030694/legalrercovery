@@ -398,7 +398,7 @@ export default function SourceCodeWithholdingPage() {
                   2
                 </span>
                 <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 tracking-tight">
-                  IT Act 2000 Sections 43 &amp; 66: The Criminal Peril of &ldquo;Kill-Switch&rdquo; Self-Help
+                  IT Act Sections 43 &amp; 66: The Criminal Peril of a &ldquo;Kill-Switch&rdquo;
                 </h2>
               </div>
 

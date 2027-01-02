@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_URL = "/us-uk-uae-client-unpaid-software-invoice-softex-fema-recovery";
 const EXACT_H1 =
   "Foreign Client Defaulted on Software Invoices? Demand & SOFTEX";
-const META_TITLE = "US / UK / UAE Unpaid IT Invoice: Recovery & SOFTEX Write-Off";
+const META_TITLE = "US/UK/UAE Unpaid IT Invoice: Recovery & SOFTEX Write-Off";
 const META_DESCRIPTION =
   "Recover unpaid software invoices from US, UK & UAE clients while serving statutory legal notices to clear unrealized STPI SOFTEX bills in RBI EDPMS.";
 

@@ -658,7 +658,7 @@ export default function SwiggyRefundNotRecievedClient() {
 
                   {/* Embedded Infographic Image */}
                   <div className="my-8 rounded-2xl overflow-hidden shadow-sm border border-slate-200">
-                    <img src="/images/og/swiggy-refund-not-recieved.jpg" alt="Legal Notice for Swiggy Refund Not Received Infographic" width={850} height={474}
+                    <img src="/images/og/swiggy-refund-not-recieved.jpg" alt="Legal Notice for Swiggy Refund Not Received Infographic" title="Legal Notice for Swiggy Refund Not Received Infographic" width={850} height={474}
                       className="w-full h-auto object-cover"
                     />
                   </div>
@@ -857,7 +857,7 @@ export default function SwiggyRefundNotRecievedClient() {
           <div className="mt-16 max-w-5xl mx-auto mb-10">
             <div className="bg-white border-2 border-slate-100 rounded-[2rem] p-8 md:p-12 shadow-sm">
               <div className="mb-8">
-                <img src="/lrlogo.svg" alt="Legal Recovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
+                <img src="/lrlogo.svg" alt="Legal Recovery" title="Legal Recovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-10 max-w-3xl font-medium">
                 Legal Recovery is India&rsquo;s trusted tech-legal platform empowering consumers and businesses to resolve disputes, recover pending dues, and send advocate-drafted notices with speed and authority. Our team ensures your voice is heard and your rights are protected across all judicial forums.

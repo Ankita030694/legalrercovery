@@ -149,7 +149,7 @@ export default function BulkRecoveryTableOfContents({
           <p className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
             Institutional Navigation
           </p>
-          <h3 className="text-sm font-black text-slate-900 mt-0.5">Recovery Architecture</h3>
+          <p className="text-sm font-black text-slate-900 mt-0.5">Recovery Architecture</p>
         </div>
 
         <nav className="space-y-1">

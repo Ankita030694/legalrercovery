@@ -374,7 +374,7 @@ export default function HospitalForMedicalNegligenceRefundClient() {
                     <a
                       href={`https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareText}`}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="w-8 h-8 rounded-full bg-black text-white hover:opacity-80 flex items-center justify-center transition-opacity"
                       aria-label="Share on X (Twitter)"
                     >
@@ -385,7 +385,7 @@ export default function HospitalForMedicalNegligenceRefundClient() {
                     <a
                       href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="w-8 h-8 rounded-full bg-[#1877F2] text-white hover:opacity-80 flex items-center justify-center transition-opacity"
                       aria-label="Share on Facebook"
                     >
@@ -396,7 +396,7 @@ export default function HospitalForMedicalNegligenceRefundClient() {
                     <a
                       href={`https://www.linkedin.com/shareArticle?mini=true&url=${shareUrl}&title=${encodeURIComponent('Legal Notice to Hospital for Medical Negligence & Refund | Legal Recovery India')}`}
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="w-8 h-8 rounded-full bg-[#0A66C2] text-white hover:opacity-80 flex items-center justify-center transition-opacity"
                       aria-label="Share on LinkedIn"
                     >
@@ -423,7 +423,7 @@ export default function HospitalForMedicalNegligenceRefundClient() {
 
                 {/* ── IN-ARTICLE INFOGRAPHIC ────────────────────────────── */}
                 <figure className="my-8 rounded-2xl overflow-hidden border border-slate-200 shadow-sm bg-slate-900">
-                  <img src="/images/og/hospital-for-medical-negligence-refund.jpg" alt="Infographic: Step-by-Step Legal Guide for Medical Negligence and Hospital Refund in India" width={850} height={474}
+                  <img src="/images/og/hospital-for-medical-negligence-refund.jpg" alt="Infographic: Step-by-Step Legal Guide for Medical Negligence and Hospital Refund in India" title="Infographic: Step-by-Step Legal Guide for Medical Negligence and Hospital Refund in India" width={850} height={474}
                     className="w-full h-auto object-cover max-h-[500px]"
                     loading="lazy"
                   />
@@ -915,7 +915,7 @@ export default function HospitalForMedicalNegligenceRefundClient() {
                 {/* ── COMPANY SECTION ──────────────────────────────────── */}
                 <section className="border border-slate-100 rounded-2xl p-6 md:p-8">
                   <div className="flex items-center gap-4 mb-4">
-                    <img src="/lrlogo.svg" alt="Legal Recovery Logo" width={3236} height={601} className="h-10 w-auto" />
+                    <img src="/lrlogo.svg" alt="Legal Recovery Logo" title="Legal Recovery Logo" width={3236} height={601} className="h-10 w-auto" />
                     <div>
                       <h3 className="font-black text-slate-900 text-base">Legal Recovery</h3>
                       <p className="text-xs text-slate-500">India&apos;s Trusted Recovery Platform</p>

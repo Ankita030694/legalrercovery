@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Construction Prolongation, Idle Plant & Extra-Item Claims Recovery";
 const META_TITLE = "Construction Prolongation, Idle Plant & Extra-Item Claims";
 const META_DESCRIPTION =
-  "Project delayed by site handover or drawing issues? Issue timely Contemporary Hindrance & Prolongation Claim Notices under Contract Act Sections 55 & 73.";
+  "Project delayed by site handover or drawing issues? Issue timely Hindrance & Prolongation Claim Notices under Contract Act s.55 & s.73.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

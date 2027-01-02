@@ -18,7 +18,7 @@ const HERO_HEADLINE =
 
 const META_TITLE = "DG Set, Chiller & Compressor Rental Debt Recovery Guide";
 const META_DESCRIPTION =
-  "Clients run your 1010 kVA DG set during peak summer grid cuts, then dispute log-sheet hours, blame alternator breakdown on your machine, or delay release!";
+  "Clients run your 1010 kVA DG set in peak summer, then dispute log-sheet hours, blame alternator breakdown on your machine, or delay release!";
 
 export const metadata: Metadata = {
   title: META_TITLE,

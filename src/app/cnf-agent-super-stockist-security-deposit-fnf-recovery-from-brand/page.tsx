@@ -14,14 +14,14 @@ const PAGE_H1 =
   "Brand Ended Your C&F Agency and Withheld the Security Deposit?";
 
 export const metadata: Metadata = {
-  title: "C&F Agent & Super-Stockist Security Deposit & Claim Recovery",
+  title: "C&F Agent & Super-Stockist Security Deposit Recovery",
   description:
     "Brand ended your C&F agency and withheld your security deposit & trade claims? Recover dues under Contract Act s.73/222.",
   alternates: {
     canonical: CANONICAL_URL,
   },
   openGraph: {
-    title: "C&F Agent & Super-Stockist Security Deposit & Claim Recovery",
+    title: "C&F Agent & Super-Stockist Security Deposit Recovery",
     description:
       "Brand ended your C&F agency and withheld your security deposit & trade claims? Recover dues under Contract Act s.73/222.",
     url: CANONICAL_URL,
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "C&F Agent & Super-Stockist Security Deposit & Claim Recovery",
+    title: "C&F Agent & Super-Stockist Security Deposit Recovery",
     description:
       "Brand ended your C&F agency and withheld your security deposit & trade claims? Recover dues under Contract Act s.73/222.",
     site: "@legalrecoveryin",

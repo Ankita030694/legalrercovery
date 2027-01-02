@@ -15,7 +15,7 @@ const EXACT_H1 =
   "School Trust Stopped Paying for Smart-Class Panels or STEM Labs?";
 const META_TITLE = "B2B EdTech, Smart-Class & School ERP Debt Recovery";
 const META_DESC =
-  "B2B EdTech, IFP smart-class & ERP vendors: sue the Registered Society or Trust u/s 6 Societies Act—not just the school name—and run bulk CSV notices.";
+  "B2B EdTech, smart-class & ERP vendors: sue the Registered Society or Trust u/s 6 Societies Act—not just the school name—and run bulk notices.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

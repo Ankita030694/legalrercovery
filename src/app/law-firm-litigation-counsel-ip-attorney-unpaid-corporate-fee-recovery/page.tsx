@@ -330,7 +330,7 @@ export default function LawFirmLitigationIpAttorneyFeeRecoveryPage() {
           </div>
 
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-            How Law Firms, Counsel Chambers &amp; Patent Attorneys Recover Corporate Fee Memos &amp; Filing Disbursements Compliant With <em>R.D. Saxena</em>
+            How Law Firms &amp; Patent Attorneys Recover Corporate Fee Memos
           </h1>
 
           {/* 40-60 word Executive Statutory Summary Box with inline Hub link */}

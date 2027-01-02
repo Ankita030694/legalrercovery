@@ -14,14 +14,14 @@ import { SITE_URL, formatAltText } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Home Textiles, Carpet & Hospitality Furnishing Recovery",
   description:
-    "Supplied custom carpets, curtains, mattresses & hotel linen and the promoter or contractor stopped paying? Recover via MSMED s.15–18, 43B(h) & Order 37.",
+    "Supplied custom carpets, curtains, mattresses & hotel linen and the promoter stopped paying? Recover via MSMED s.15–18, 43B(h) & Order 37.",
   alternates: {
     canonical: `${SITE_URL}/home-textiles-carpet-handloom-furnishing-b2b-hospitality-recovery`,
   },
   openGraph: {
     title: "Home Textiles, Carpet & Hospitality Furnishing Recovery",
     description:
-      "Supplied custom carpets, curtains, mattresses & hotel linen and the promoter or contractor stopped paying? Recover via MSMED s.15–18, 43B(h) & Order 37.",
+      "Supplied custom carpets, curtains, mattresses & hotel linen and the promoter stopped paying? Recover via MSMED s.15–18, 43B(h) & Order 37.",
     url: `${SITE_URL}/home-textiles-carpet-handloom-furnishing-b2b-hospitality-recovery`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Home Textiles, Carpet & Hospitality Furnishing Recovery",
     description:
-      "Supplied custom carpets, curtains, mattresses & hotel linen and the promoter or contractor stopped paying? Recover via MSMED s.15–18, 43B(h) & Order 37.",
+      "Supplied custom carpets, curtains, mattresses & hotel linen and the promoter stopped paying? Recover via MSMED s.15–18, 43B(h) & Order 37.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],

@@ -13,7 +13,7 @@ const PAGE_URL = "/industries/ca-architects-consultants-professional-fee-recover
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "CAs, Architects, Engineers & M&A Advisors Fee Recovery India"; // 60 chars
 const PAGE_DESCRIPTION =
-  "Recover unpaid CA audit/tax retainers, COA architectural stage fees, PMC bills & bypassed debt/M&A success fees without breaching ICAI/COA/Bar ethics."; // 150 chars
+  "Recover unpaid CA audit/tax retainers, architectural stage fees, PMC bills & bypassed M&A success fees without breaching ICAI/COA ethics."; // 150 chars
 const H1_TEXT =
   "Fee Recovery for CAs, Architects, Engineers & Deal Advisors"; // 134 chars
 

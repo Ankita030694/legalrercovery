@@ -23,7 +23,7 @@ const META_TITLE =
 
 // 150 chars — tightened from 168ch PDF draft for Screaming Frog 120–155ch limit while preserving all statutory hooks
 const META_DESCRIPTION =
-  "Buyer shifting custom moulds while owing ₹28L for PET/HDPE bottles? Enforce Contract Act s.170 & contractual general lien plus MSMED s.15–18 recovery.";
+  "Buyer shifting custom moulds while owing ₹28L for PET/HDPE bottles? Enforce Contract Act s.170 general lien plus MSMED s.15–18 recovery.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

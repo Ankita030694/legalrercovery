@@ -3,7 +3,7 @@ import MSMEInterestClient from "./MSMEInterestClient";
 
 export const metadata: Metadata = {
   title: "Recover MSME Delayed Payment Interest | LegalRecovery",
-  description: "Calculate and claim compound interest at 3x RBI bank rate under Section 16 MSMED Act for delayed B2B payments in India. Recover your outstanding dues.",
+  description: "Calculate & claim compound interest at 3x RBI bank rate under s.16 MSMED Act for delayed B2B payments in India. Recover your outstanding dues.",
   keywords: [
     "MSME delayed payment interest calculation",
     "Section 16 MSMED Act interest rate",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Recover MSME Delayed Payment Interest | LegalRecovery",
-    description: "Calculate and claim compound interest at 3x RBI bank rate under Section 16 MSMED Act for delayed B2B payments in India. Recover your outstanding dues.",
+    description: "Calculate & claim compound interest at 3x RBI bank rate under s.16 MSMED Act for delayed B2B payments in India. Recover your outstanding dues.",
     url: "https://www.legalrecovery.in/recovery/delayed-payment-interest-under-msme",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Recover MSME Delayed Payment Interest | LegalRecovery",
-    description: "Calculate and claim compound interest at 3x RBI bank rate under Section 16 MSMED Act for delayed B2B payments in India. Recover your outstanding dues.",
+    description: "Calculate & claim compound interest at 3x RBI bank rate under s.16 MSMED Act for delayed B2B payments in India. Recover your outstanding dues.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

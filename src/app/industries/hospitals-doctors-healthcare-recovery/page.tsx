@@ -13,7 +13,7 @@ const PAGE_URL = "/industries/hospitals-doctors-healthcare-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Hospital, Doctor & Healthcare RCM Legal Recovery Desk India";
 const PAGE_DESCRIPTION =
-  "Recover unpaid post-discharge patient bills, delayed TPA/insurer claims, CGHS/ECHS arrears & B2B lab dues without illegal patient detention or brand risk.";
+  "Recover unpaid post-discharge patient bills, delayed TPA/insurer claims, CGHS/ECHS arrears & B2B lab dues without illegal patient detention.";
 const H1_TEXT =
   "Ethical Debt & Claim Recovery for Hospitals, Doctors & Clinics";
 

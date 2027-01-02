@@ -9,7 +9,7 @@ export const revalidate = 86400;
 const PAGE_URL = `${SITE_URL}/templates`;
 const TITLE = "Free Legal Letter & Notice Templates (India)";
 const DESCRIPTION =
-  "Free, ready-to-use letter, email and notice formats for salary, PF, deposits, loans, cheque bounce, MSME dues and bank refunds, with Word/PDF download.";
+  "Free, ready-to-use letter, email & notice formats for salary, PF, deposits, loans, cheque bounce, MSME dues & bank refunds, with Word/PDF download.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -46,7 +46,7 @@ type Template = { slug: string; title: string; desc: string };
 
 const GROUPS: { heading: string; items: Template[] }[] = [
   {
-    heading: "Salary and employment",
+    heading: "Salary and employment templates",
     items: [
       { slug: "salary-delay-complaint-letter-to-hr", title: "Salary Delay Complaint Letter to HR", desc: "Complaint letter and email to HR or management for delayed salary, with legal references and a deadline." },
       { slug: "fnf-not-received-mail-to-hr", title: "FnF Not Received: Mail to HR", desc: "A firm email to HR for delayed full and final settlement, with a 7-day deadline and the Code on Wages reference." },

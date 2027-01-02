@@ -4,7 +4,7 @@ import SendALegalNoticeClient from "./SendALegalNoticeClient";
 
 export const metadata: Metadata = {
   title: "Legal Notice Categories & Directory in India (CPC & NI)",
-  description: "Browse 40+ legal notice categories in India: salary and FNF recovery, consumer refunds, tenant disputes, bank disputes and B2B dues. Pick yours and start.",
+  description: "Browse 40+ legal notice categories in India: salary and FNF recovery, consumer refunds, tenant disputes, bank disputes & B2B dues. Pick yours & start.",
   keywords: [
     "send a legal notice categories",
     "types of legal notice in india",

@@ -13,7 +13,7 @@ const PAGE_URL = "/industries/schools-universities-edtech-b2b-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Private Schools, Universities & EdTech B2B Fee/Debt Recovery";
 const PAGE_DESCRIPTION =
-  "Recover unpaid school/hostel fees from parents under RTE s.5(3) & Order 37 CPC without withholding TCs—plus B2B EdTech, publisher & skill-grant dues.";
+  "Recover unpaid school/hostel fees from parents under RTE s.5(3) & Order 37 CPC without withholding TCs—plus EdTech, publisher & grant dues.";
 const H1_TEXT =
   "Fee & Receivable Recovery for Schools, Universities & EdTech Vendors";
 

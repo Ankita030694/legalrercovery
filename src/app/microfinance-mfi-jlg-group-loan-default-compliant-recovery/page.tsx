@@ -13,7 +13,7 @@ const PAGE_URL = "/microfinance-mfi-jlg-group-loan-default-compliant-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "NBFC-MFI & Microfinance Delinquency Recovery (RBI Safe)";
 const PAGE_DESCRIPTION =
-  "With MFI PAR-90 rising under strict RBI & MFIN rules, learn where legal notices work: ₹75K–₹3L graduated MSME loans, Lok Adalat & ring-leader defaults.";
+  "With MFI PAR-90 rising under strict RBI & MFIN rules, learn where legal notices work: ₹75K–₹3L MSME loans, Lok Adalat & ring-leader defaults.";
 const H1_TEXT =
   "MFI Delinquency Spikes: RBI-Compliant Legal Notices for Defaults";
 

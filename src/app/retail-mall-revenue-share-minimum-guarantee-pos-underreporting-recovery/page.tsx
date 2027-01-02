@@ -13,7 +13,7 @@ const PAGE_URL = "/retail-mall-revenue-share-minimum-guarantee-pos-underreportin
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Mall & Food-Court MMG & Revenue-Share Rent Recovery";
 const PAGE_DESCRIPTION =
-  "Retail or F&B tenant routing sales via personal UPI QR codes to evade revenue-share rent or defaulting on MMG? Enforce POS audit & summary recovery.";
+  "Retail or F&B tenant routing sales via personal UPI QR codes to evade revenue-share rent or MMG? Enforce POS audit & summary recovery.";
 const H1_TEXT =
   "Recovering Mall & Food-Court Minimum Guarantee Rent (MMG)";
 

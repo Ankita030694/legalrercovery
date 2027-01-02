@@ -167,9 +167,9 @@ export default function ThirdPartyRecoveryTableOfContents({
       >
         <div className="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-sm space-y-4">
           <div className="flex items-center justify-between pb-3 border-b border-slate-100">
-            <h3 className="text-xs font-black uppercase tracking-wider text-slate-500">
+            <p className="text-xs font-black uppercase tracking-wider text-slate-500">
               Page Navigation
-            </h3>
+            </p>
             <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
               {sections.length} Sections
             </span>

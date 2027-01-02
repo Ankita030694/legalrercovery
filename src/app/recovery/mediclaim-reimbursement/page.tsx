@@ -3,7 +3,7 @@ import MediclaimReimbursementClient from "./MediclaimReimbursementClient";
 
 export const metadata: Metadata = {
   title: "Recover Rejected Mediclaim Dues | LegalRecovery",
-  description: "Mediclaim reimbursement rejected by TPA or insurer? Learn about IRDAI timelines, pre-existing disease rules, Ombudsman complaints, and recovery steps.",
+  description: "Mediclaim reimbursement rejected by TPA or insurer? Learn about IRDAI timelines, pre-existing disease rules, Ombudsman complaints & recovery steps.",
   keywords: [
     "recover mediclaim reimbursement",
     "wrongful health insurance claim rejection",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Recover Rejected Mediclaim Dues | LegalRecovery",
-    description: "Mediclaim reimbursement rejected by TPA or insurer? Learn about IRDAI timelines, pre-existing disease rules, Ombudsman complaints, and recovery steps.",
+    description: "Mediclaim reimbursement rejected by TPA or insurer? Learn about IRDAI timelines, pre-existing disease rules, Ombudsman complaints & recovery steps.",
     url: "https://www.legalrecovery.in/recovery/mediclaim-reimbursement",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Recover Rejected Mediclaim Dues | LegalRecovery",
-    description: "Mediclaim reimbursement rejected by TPA or insurer? Learn about IRDAI timelines, pre-existing disease rules, Ombudsman complaints, and recovery steps.",
+    description: "Mediclaim reimbursement rejected by TPA or insurer? Learn about IRDAI timelines, pre-existing disease rules, Ombudsman complaints & recovery steps.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

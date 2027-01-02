@@ -12,7 +12,7 @@ import HealthcareTpaRecoveryCTA from "./HealthcareTpaRecoveryCTA";
 export const revalidate = 86400;
 
 const PAGE_URL = "/reports/healthcare-tpa-settlement-delay-hospital-receivables-india";
-const META_TITLE = "India Hospital Receivables, TPA Deductions & CGHS DSO Report";
+const META_TITLE = "India Hospital Receivables, TPA & CGHS DSO Report";
 const META_DESCRIPTION =
   "Benchmark of Days Sales Outstanding (DSO) across cashless TPAs, CGHS/ECHS/PM-JAY, corporate credit & patient undertakings in India.";
 const REPORT_H1 =

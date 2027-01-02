@@ -11,9 +11,9 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/industries/exporters-cross-border-trade-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "Export & Cross-Border Debt Recovery | FEMA, EDPMS & ECGC";
+const PAGE_TITLE = "Export & Cross-Border Debt Recovery: FEMA, EDPMS, ECGC";
 const PAGE_DESCRIPTION =
-  "Recover unpaid DA/DP/Open-Account export bills from US, EU, UK, UAE, Africa & LatAm buyers while protecting your IEC from RBI EDPMS Caution-Listing.";
+  "Recover unpaid DA/DP/Open-Account export bills from US, EU, UK, UAE & Africa buyers while protecting your IEC from EDPMS Caution-Listing.";
 const H1_TEXT =
   "Buyer Default Recovery, ECGC Claims & EDPMS for Indian Exporters";
 

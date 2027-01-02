@@ -18,7 +18,7 @@ const HERO_HEADLINE =
 
 const META_TITLE = "Forklift, MHE Leasing & Pallet-Pooling Asset Recovery";
 const META_DESCRIPTION =
-  "3PL & FMCG warehouses abuse leased Li-ion reach trucks & lose pooled pallets. Enforce Contract Act s.152 negligence, shrinkage bills & s.9 repossession.";
+  "3PL & FMCG warehouses abuse leased Li-ion reach trucks & lose pooled pallets. Enforce Contract Act s.152, shrinkage bills & s.9 repossession.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

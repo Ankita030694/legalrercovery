@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "State Medical Corp & GeM Hospital Tender Payment Recovery",
   description:
-    "Supplied medicines or surgicals to State Medical Corp or GeM tenders stuck 12+ months? Recover via MSMED s.16 interest, CRC rules & Article 226 stays.",
+    "Supplied medicines or surgicals to State Medical Corp or GeM tenders stuck 12+ months? Recover via MSMED s.16 interest & Article 226 writs.",
   alternates: {
     canonical: `${SITE_URL}/state-medical-services-corporation-hospital-tender-payment-recovery`,
   },
   openGraph: {
     title: "State Medical Corp & GeM Hospital Tender Payment Recovery",
     description:
-      "Supplied medicines or surgicals to State Medical Corp or GeM tenders stuck 12+ months? Recover via MSMED s.16 interest, CRC rules & Article 226 stays.",
+      "Supplied medicines or surgicals to State Medical Corp or GeM tenders stuck 12+ months? Recover via MSMED s.16 interest & Article 226 writs.",
     url: `${SITE_URL}/state-medical-services-corporation-hospital-tender-payment-recovery`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "State Medical Corp & GeM Hospital Tender Payment Recovery",
     description:
-      "Supplied medicines or surgicals to State Medical Corp or GeM tenders stuck 12+ months? Recover via MSMED s.16 interest, CRC rules & Article 226 stays.",
+      "Supplied medicines or surgicals to State Medical Corp or GeM tenders stuck 12+ months? Recover via MSMED s.16 interest & Article 226 writs.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -174,7 +174,7 @@ const ARTICLE_SCHEMA = {
   headline:
     "Recovering Delayed Govt Hospital & GeM Tender Invoices Safely",
   description:
-    "Supplied medicines or surgicals to State Medical Corp or GeM tenders stuck 12+ months? Recover via MSMED s.16 interest, CRC rules & Article 226 stays.",
+    "Supplied medicines or surgicals to State Medical Corp or GeM tenders stuck 12+ months? Recover via MSMED s.16 interest & Article 226 writs.",
   datePublished: "2026-11-16T10:00:00+05:30",
   dateModified: "2026-11-16T10:00:00+05:30",
   mainEntityOfPage: `${SITE_URL}/state-medical-services-corporation-hospital-tender-payment-recovery`,

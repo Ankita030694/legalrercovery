@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/industries/builders-commercial-landlords-coworking-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "Developers, Commercial Landlords & Co-Working Debt Recovery";
+const PAGE_TITLE = "Developer, Commercial Landlord & Co-Working Debt Recovery";
 const PAGE_DESCRIPTION =
   "Recover RERA Section 19 allottee defaults, commercial lock-in breaches, CAM/utility arrears, unpaid TDS & co-working seat contracts across India.";
 const H1_TEXT =

@@ -22,7 +22,7 @@ const META_TITLE = "Corrugated Box Manufacturer Recovery: GSM & BF Disputes";
 
 // 154 chars — tightened from 172ch PDF draft for Screaming Frog 120–155ch limit while keeping every statutory hook
 const META_DESCRIPTION =
-  "Under Sale of Goods Act s.42, shipping goods in your cartons is final acceptance. Stop unilateral BF/moisture deductions & enforce 45-day MSME 43B(h) pay.";
+  "Under Sale of Goods Act s.42, shipping goods in your cartons is final acceptance. Stop BF/moisture deductions & enforce 45-day MSME pay.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

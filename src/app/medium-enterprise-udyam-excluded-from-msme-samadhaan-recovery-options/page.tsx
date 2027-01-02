@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_URL = "/medium-enterprise-udyam-excluded-from-msme-samadhaan-recovery-options";
 const EXACT_H1 =
   "The Medium-Enterprise Udyam Trap: 4 Fastest Recovery Alternatives";
-const META_TITLE = "Medium Enterprises Excluded from MSME Samadhaan: 4 Routes";
+const META_TITLE = "Medium Enterprises Outside MSME Samadhaan: 4 Routes";
 const META_DESCRIPTION =
   "MSEFC rejects Medium Enterprise claims under MSMED Act s.2(n) & 18. Recover ₹50–250 Cr dues via Order 37, s.12A, TReDS & IBC s.8.";
 

@@ -3,7 +3,7 @@ import PendingProjectPaymentClient from "./PendingProjectPaymentClient";
 
 export const metadata: Metadata = {
   title: "Recover Pending Project Payments | LegalRecovery",
-  description: "Recover pending project payments, milestone dues, and B2B fees in India. Learn about MSME Samadhaan, Order 37 summary suits, and legal notice options.",
+  description: "Recover pending project payments, milestone dues & B2B fees in India. Learn about MSME Samadhaan, Order 37 summary suits & legal notice options.",
   keywords: [
     "recover pending project payment India",
     "unpaid project dues legal notice",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Recover Pending Project Payments | LegalRecovery",
-    description: "Recover pending project payments, milestone dues, and B2B fees in India. Learn about MSME Samadhaan, Order 37 summary suits, and legal notice options.",
+    description: "Recover pending project payments, milestone dues & B2B fees in India. Learn about MSME Samadhaan, Order 37 summary suits & legal notice options.",
     url: "https://www.legalrecovery.in/recovery/pending-project-payment",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Recover Pending Project Payments | LegalRecovery",
-    description: "Recover pending project payments, milestone dues, and B2B fees in India. Learn about MSME Samadhaan, Order 37 summary suits, and legal notice options.",
+    description: "Recover pending project payments, milestone dues & B2B fees in India. Learn about MSME Samadhaan, Order 37 summary suits & legal notice options.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

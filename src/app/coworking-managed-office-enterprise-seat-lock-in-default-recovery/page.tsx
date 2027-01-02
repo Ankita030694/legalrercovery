@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Legal Playbook for Co-Working & Managed-Office Operators";
 const META_TITLE = "Co-Working & Managed Office Default & Lock-In Recovery";
 const META_DESCRIPTION =
-  "Co-working contracts are B2B service licenses, not tenancies. Recover lock-in fees, suspend RFID access, and claim fit-out CapEx without rent-court delays.";
+  "Co-working contracts are B2B service licenses, not tenancies. Recover lock-in fees, suspend RFID access & claim fit-out CapEx without rent-court delays";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

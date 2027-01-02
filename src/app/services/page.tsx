@@ -282,7 +282,7 @@ export default function ServicesPage() {
           <div className="lg:w-1/2 flex justify-end items-center w-full -mr-4 sm:-mr-6 md:-mr-16 relative h-[300px] sm:h-[380px] lg:h-[485px]">
             <Image
               src="/hatoda1.webp"
-              alt="Send a Legal Notice Online"
+              alt="Send a Legal Notice Online" title="Send a Legal Notice Online"
               width={1000}
               height={483}
               priority

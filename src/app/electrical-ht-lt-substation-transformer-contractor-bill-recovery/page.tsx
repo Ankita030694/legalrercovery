@@ -19,7 +19,7 @@ const EXACT_H1 =
 const META_TITLE = "HT/LT Substation, Transformer & Panel Bill Recovery";
 
 const META_DESCRIPTION =
-  "Recover post-energization retention and custom APFC/PCC panel fabrication balances once the client draws grid power via your CEIG-approved substation.";
+  "Recover post-energization retention & custom APFC/PCC panel fabrication balances once the client draws grid power via your CEIG-approved substation";
 
 export const metadata: Metadata = {
   title: META_TITLE,

@@ -310,7 +310,7 @@ export default function RecoveryOfUnpaidDuesClient() {
                     <a
                       href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.legalrecovery.in%2Frecovery-of-unpaid-dues-for-my-business&text=Definitive%20legal%20guide%20for%20recovery%20of%20unpaid%20dues%20for%20my%20business%20in%20India%20%23B2BDebtRecovery"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="w-8 h-8 rounded-full bg-black text-white hover:opacity-85 flex items-center justify-center transition-opacity"
                       aria-label="Share on X"
                     >
@@ -319,7 +319,7 @@ export default function RecoveryOfUnpaidDuesClient() {
                     <a
                       href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.legalrecovery.in%2Frecovery-of-unpaid-dues-for-my-business"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="w-8 h-8 rounded-full bg-[#1877F2] text-white hover:opacity-85 flex items-center justify-center transition-opacity"
                       aria-label="Share on Facebook"
                     >
@@ -328,7 +328,7 @@ export default function RecoveryOfUnpaidDuesClient() {
                     <a
                       href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.legalrecovery.in%2Frecovery-of-unpaid-dues-for-my-business&title=Recovery%20of%20Unpaid%20Dues%20for%20My%20Business%20India"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="w-8 h-8 rounded-full bg-[#0A66C2] text-white hover:opacity-85 flex items-center justify-center transition-opacity"
                       aria-label="Share on LinkedIn"
                     >
@@ -550,7 +550,7 @@ export default function RecoveryOfUnpaidDuesClient() {
                   
                   {/* Embedded Infographic */}
                   <div className="my-6 rounded-2xl overflow-hidden shadow-md border border-slate-200">
-                    <img src="/images/og/recovery-of-unpaid-dues-for-my-business.jpg" alt="Recovery of Unpaid Dues for My Business Guide Infographic" width={850} height={474}
+                    <img src="/images/og/recovery-of-unpaid-dues-for-my-business.jpg" alt="Recovery of Unpaid Dues for My Business Guide Infographic" title="Recovery of Unpaid Dues for My Business Guide Infographic" width={850} height={474}
                       className="w-full h-auto object-cover"
                       loading="lazy"
                     />
@@ -789,7 +789,7 @@ export default function RecoveryOfUnpaidDuesClient() {
           <div className="mt-16 max-w-5xl mx-auto mb-10">
             <div className="bg-white border-2 border-slate-100 rounded-[2rem] p-8 md:p-12 shadow-sm">
               <div className="mb-8">
-                <img src="/lrlogo.svg" alt="Legal Recovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
+                <img src="/lrlogo.svg" alt="Legal Recovery" title="Legal Recovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-10 max-w-3xl font-medium">
                 Legal Recovery is India&apos;s trusted commercial debt resolution and legal tech platform. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled 15,000+ businesses and entrepreneurs on B2B unpaid dues, delayed vendor invoices, MSME claims, and commercial contract enforcement. Legal Recovery prioritizes rapid pre-litigation settlements and helps enterprises send advocate-drafted legal notices directly.

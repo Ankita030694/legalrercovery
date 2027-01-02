@@ -6,6 +6,7 @@ import { getDbAndBucket } from "@/lib/mongodb";
 import { SITE_URL, formatAltText } from "@/lib/site";
 import { fitDescription, fitTitle, titleFits } from "@/lib/seo-text";
 import { prepareArticle } from "@/lib/blog-article";
+import { sectionHeadingsFor } from "@/lib/blog-section-headings";
 import { pillarLinkForBlog } from "@/lib/blog-pillar-links";
 import type { RecoveryType } from "@/lib/recoveryTypes";
 import BlogPost from "@/components/blog/BlogPost";
@@ -60,7 +61,32 @@ const BLOG_TITLE_OVERRIDES: Record<string, string> = {
     "Recover Unpaid Startup Salary & FNF: Legal Action",
   "friendly-loan-cheque-bounce-account-closed-stop-payment-recovery":
     "Friendly Loan Cheque Bounce Recovery: Section 138 Guide",
+  "new-labour-code-2-day-fnf-settlement-rule-recover-delayed-salary":
+    "New Labour Code 2-Day FnF Rule: Recover Delayed Salary",
+  "sent-money-to-wrong-upi-id-bank-account-section-72-recovery-india":
+    "Wrong UPI/NEFT Transfer: Legal Money Recovery Guide",
+  "flight-overbooked-denied-boarding-6-hour-delay-dgca-20000-compensation":
+    "Denied Boarding & 6-Hour Delay: Claim ₹20,000 DGCA Pay",
+  "amazon-ofm-flipkart-empty-box-wrong-item-investigation-rejected-refund":
+    "Amazon OFM or Flipkart Refund Rejected? Legal Guide",
+  "absconding-employee-tag-bgv-threat-fnf-recovery-india":
+    "Absconding Tag & BGV Blacklist Threat: FNF Recovery",
+  "boss-not-paying-salary-what-to-do-india":
+    "Boss Not Paying Salary in India? Recover Unpaid Wages",
+  "file-consumer-complaint-against-amazon-no-refund":
+    "Amazon Not Refunding You? File a Consumer Complaint",
+  // The stored title is also the page heading, so the search title is worded differently
+  "choose-right-lawyer-legal-notice-india":
+    "Choosing the Right Lawyer for a Legal Notice in India",
 };
+
+/** A questions heading that names the post, so no two posts share it. Stays within 70 characters. */
+function faqHeadingFor(heading: string): string {
+  if (heading.length <= 64) return `FAQs: ${heading}`;
+  const lead = heading.split(/:\s|\s[-–—|]\s/)[0];
+  if (lead.length >= 12 && lead.length <= 64) return `FAQs: ${lead}`;
+  return `FAQs: ${heading.slice(0, 64).replace(/\s+\S*$/, "")}`;
+}
 
 /** Shorter page headings (h1) for posts whose stored title runs past 70 characters. */
 const BLOG_HEADING_OVERRIDES: Record<string, string> = {
@@ -221,7 +247,11 @@ export default async function BlogDetailPage(
   const faqs: { question: string; answer: string }[] = (blogDoc.faqs || [])
     .map((faq: any) => ({ question: faq.question || "", answer: faq.answer || "" }))
     .filter((faq: { question: string; answer: string }) => faq.question && faq.answer);
-  const { html, sections } = prepareArticle(blogDoc.description || blogDoc.content || "", storedTitle);
+  const { html, sections } = prepareArticle(
+    blogDoc.description || blogDoc.content || "",
+    storedTitle,
+    sectionHeadingsFor((blogDoc.slug || "").toLowerCase()),
+  );
 
   // Fetch candidate blogs and pick the 4 most topically relevant articles
   const candidateDocs = await db
@@ -359,6 +389,7 @@ export default async function BlogDetailPage(
         sections={sections}
         author={AUTHOR}
         faqs={faqs}
+        faqHeading={faqHeadingFor(title)}
         related={relatedBlogs}
         searches={(blogDoc.popularSearches || []).map((text: string) => ({ text: text.replace(/^#/, "").trim() }))}
         notice={startBlock && <StartNoticeBlock {...startBlock} />}

@@ -3,7 +3,7 @@ import PfAmountClient from "./PfAmountClient";
 
 export const metadata: Metadata = {
   title: "Recover Unpaid PF from Employer | LegalRecovery",
-  description: "Recover unpaid Provident Fund (PF) from your employer. LegalRecovery helps you file EPFiGMS complaints, serve legal notices, and recover your EPF dues.",
+  description: "Recover unpaid Provident Fund (PF) from your employer. We help you file EPFiGMS complaints, serve legal notices & recover your EPF dues.",
   keywords: [
     "recover unpaid pf from employer",
     "epf non payment complaint epfigms",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Recover Unpaid PF from Employer | LegalRecovery",
-    description: "Recover unpaid Provident Fund (PF) from your employer. LegalRecovery helps you file EPFiGMS complaints, serve legal notices, and recover your EPF dues.",
+    description: "Recover unpaid Provident Fund (PF) from your employer. We help you file EPFiGMS complaints, serve legal notices & recover your EPF dues.",
     url: "https://www.legalrecovery.in/recovery/pf-amount",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Recover Unpaid PF from Employer | LegalRecovery",
-    description: "Recover unpaid Provident Fund (PF) from your employer. LegalRecovery helps you file EPFiGMS complaints, serve legal notices, and recover your EPF dues.",
+    description: "Recover unpaid Provident Fund (PF) from your employer. We help you file EPFiGMS complaints, serve legal notices & recover your EPF dues.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

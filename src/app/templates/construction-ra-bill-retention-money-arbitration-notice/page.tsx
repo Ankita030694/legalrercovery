@@ -30,7 +30,7 @@ const EXACT_TITLE =
   "Construction RA Bill & Retention Money Legal Notice Format";
 
 const EXACT_DESCRIPTION =
-  "Downloadable construction recovery templates: itemized RA-bill/MB schedule, DLP completion certificate table, PBG warning & Section 21 arbitration notice.";
+  "Downloadable construction recovery templates: itemized RA-bill/MB schedule, DLP completion certificate table, PBG warning & s.21 arbitration notice.";
 
 export const metadata: Metadata = {
   title: EXACT_TITLE,

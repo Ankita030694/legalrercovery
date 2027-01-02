@@ -458,7 +458,7 @@ export default function UnfairTradePracticeClient() {
                   
                   {/* Infographic Image */}
                   <div className="my-8 rounded-2xl overflow-hidden shadow-sm border border-slate-200">
-                    <img src="/images/og/unfair-trade-practice-complaint.jpg" alt="Steps to Send an Unfair Trade Practice Legal Notice" width={640} height={640} className="w-full h-auto object-cover" />
+                    <img src="/images/og/unfair-trade-practice-complaint.jpg" alt="Steps to Send an Unfair Trade Practice Legal Notice" title="Steps to Send an Unfair Trade Practice Legal Notice" width={640} height={640} className="w-full h-auto object-cover" />
                   </div>
 
                   <div className="prose prose-base max-w-none text-slate-650 space-y-6">
@@ -600,7 +600,7 @@ export default function UnfairTradePracticeClient() {
           <div className="mt-16 max-w-5xl mx-auto mb-10">
             <div className="bg-white border-2 border-slate-100 rounded-[2rem] p-8 md:p-12 shadow-sm">
               <div className="mb-8">
-                <img src="/lrlogo.svg" alt="LegalRecovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
+                <img src="/lrlogo.svg" alt="LegalRecovery" title="LegalRecovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-10 max-w-3xl font-medium">
                 Legal Recovery is India&apos;s trusted consumer protection and legal tech platform. We specialize in holding corporations accountable for unfair trade practices, deceptive marketing, and commercial fraud. With over 15,000 customers counselled, our mission is to provide fast, out-of-court resolutions through advocate-drafted legal notices sent without delay.

@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_URL = "/foreign-buyer-not-retiring-cad-dp-documents-abandoned-container-port";
 const EXACT_H1 =
   "Buyer Refuses to Retire CAD/DP Documents at Port? Emergency Playbook";
-const META_TITLE = "Foreign Buyer Refusing CAD/DP Documents at Destination Port?";
+const META_TITLE = "Foreign Buyer Refusing CAD/DP Documents at the Port?";
 const META_DESCRIPTION =
   "Buyer refusing CAD/DP documents as container demurrage hits $200/day? Execute RBI alternate-buyer resale, URC 522 bank protest & legal notice fast.";
 

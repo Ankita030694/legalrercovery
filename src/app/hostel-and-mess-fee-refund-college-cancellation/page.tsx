@@ -12,7 +12,7 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Hostel & Mess Fee Refund: University Admission Cancellation",
   description:
-    "College refusing to refund hostel fees or mess advance after admission cancellation? UGC guidelines, consumer court precedent, and demand notice steps.",
+    "College refusing to refund hostel fees or mess advance after admission cancellation? UGC guidelines, consumer court precedent & demand notice steps.",
   alternates: {
     canonical: `${SITE_URL}/hostel-and-mess-fee-refund-college-cancellation`,
   },
@@ -173,7 +173,7 @@ const ARTICLE_SCHEMA = {
   "@type": "Article",
   headline: "Leaving College Early? Recovering Hostel, Mess and Caution Fees",
   description:
-    "College refusing to refund hostel fees or mess advance after admission cancellation? UGC guidelines, consumer court precedent, and demand notice steps.",
+    "College refusing to refund hostel fees or mess advance after admission cancellation? UGC guidelines, consumer court precedent & demand notice steps.",
   datePublished: "2026-11-09T10:00:00+05:30",
   dateModified: "2026-11-09T10:00:00+05:30",
   mainEntityOfPage: `${SITE_URL}/hostel-and-mess-fee-refund-college-cancellation`,

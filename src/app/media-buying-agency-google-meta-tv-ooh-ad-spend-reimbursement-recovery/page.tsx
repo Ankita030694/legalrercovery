@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const PAGE_URL = "/media-buying-agency-google-meta-tv-ooh-ad-spend-reimbursement-recovery";
 const EXACT_H1 =
   "Brand Defaulted After You Paid Its Ad Spend? Agency Recovery Playbook";
-const META_TITLE = "Media Buying Agency: Recover Unpaid Google & Meta Ad Spend";
+const META_TITLE = "Media Buying Agency: Recover Unpaid Google & Meta Spend";
 const META_DESCRIPTION =
   "Fronted ad spend on your agency credit line? Enforce signed Release Orders, Section 222 indemnity, INS embargoes & Order 37 recovery.";
 

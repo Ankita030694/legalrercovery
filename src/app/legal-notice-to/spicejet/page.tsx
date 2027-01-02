@@ -9,7 +9,7 @@ import SpicejetTableOfContents from "./SpicejetTableOfContents";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "SpiceJet Refund Not Received? Legal Notice & Consumer Case",
+  title: "SpiceJet Refund Not Received? Legal Notice & Complaint",
   description:
     "SpiceJet refund overdue or flight cancelled without refund? DGCA rules, consumer-court precedents and an advocate-drafted notice.",
   alternates: {

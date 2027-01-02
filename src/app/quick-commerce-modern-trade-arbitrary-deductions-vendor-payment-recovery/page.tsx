@@ -11,7 +11,7 @@ export const revalidate = 86400;
 
 const PAGE_URL = "/quick-commerce-modern-trade-arbitrary-deductions-vendor-payment-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
-const PAGE_TITLE = "Quick-Commerce & Modern-Trade Vendor Deductions Recovery";
+const PAGE_TITLE = "Quick-Commerce & Modern-Trade Vendor Payment Recovery";
 const PAGE_DESCRIPTION =
   "Supplied ₹50L inventory to Modern-Trade or Quick-Commerce dark stores and hit with GRN & SLA deductions? Recover under MSMED Act.";
 const H1_TEXT =

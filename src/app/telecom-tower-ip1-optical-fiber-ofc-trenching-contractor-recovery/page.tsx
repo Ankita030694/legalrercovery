@@ -20,7 +20,7 @@ const META_TITLE = "OFC Fiber Trenching & Telecom Tower O&M Bill Recovery";
 
 // Tightened from 164ch PDF draft to 144ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =
-  "Telecom OFC splicing & tower O&M vendors face 180-day AT delays & wrongful ROW deductions. Enforce OTDR sign-offs & MSMED Act s.15\u201318 recovery.";
+  "Telecom OFC splicing & tower O&M vendors face 180-day AT delays & wrongful ROW deductions. Enforce OTDR sign-offs & MSMED s.15\u201318 recovery.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

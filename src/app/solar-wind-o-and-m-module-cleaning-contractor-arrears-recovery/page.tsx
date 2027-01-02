@@ -19,7 +19,7 @@ const EXACT_H1 =
 const META_TITLE = "Solar & Wind O&M Contractor Arrears & SLA Recovery";
 
 const META_DESCRIPTION =
-  "Stop renewable IPP SPVs from deducting grid curtailment or OEM inverter downtime from monthly O&M and robotic module-cleaning bills. Enforce MSMED.";
+  "Stop renewable IPP SPVs from deducting grid curtailment or OEM inverter downtime from monthly O&M & robotic module-cleaning bills. Enforce MSMED";
 
 export const metadata: Metadata = {
   title: META_TITLE,

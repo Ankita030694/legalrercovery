@@ -150,9 +150,9 @@ export default function CreditCardDefaultTableOfContents({
       >
         <div className="flex items-center gap-2 pb-3 mb-3 border-b border-slate-100">
           <span className="w-2 h-2 rounded-full bg-[#DC2626]" />
-          <h2 className="text-xs font-black uppercase tracking-wider text-slate-800">
+          <p className="text-xs font-black uppercase tracking-wider text-slate-800">
             Table of Contents
-          </h2>
+          </p>
         </div>
 
         <nav className="space-y-1">

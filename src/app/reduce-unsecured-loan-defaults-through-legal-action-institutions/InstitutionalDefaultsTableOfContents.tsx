@@ -151,9 +151,9 @@ export default function InstitutionalDefaultsTableOfContents({
       <aside className="w-64 shrink-0 hidden lg:block sticky top-28 self-start bg-white border border-slate-200 rounded-2xl p-4 shadow-xs">
         <div className="flex items-center gap-2 pb-3 mb-3 border-b border-slate-100">
           <span className="w-2 h-2 rounded-full bg-red-600" />
-          <h3 className="text-xs font-black uppercase tracking-wider text-slate-900">
+          <p className="text-xs font-black uppercase tracking-wider text-slate-900">
             Risk & Legal Guide
-          </h3>
+          </p>
         </div>
         <nav aria-label="Table of Contents">
           <ul className="space-y-1">

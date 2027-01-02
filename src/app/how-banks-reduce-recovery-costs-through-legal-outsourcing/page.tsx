@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "Reduce Bank Recovery Costs Through Legal Outsourcing",
   description:
-    "Discover how Indian banks reduce debt recovery expenses by up to 70% by outsourcing to specialized legal tech firms. Unit economics and cost comparison.",
+    "How Indian banks cut debt recovery costs by up to 70% by outsourcing to specialized legal tech firms. Unit economics and cost comparison.",
   alternates: {
     canonical: `${SITE_URL}/how-banks-reduce-recovery-costs-through-legal-outsourcing`,
   },
   openGraph: {
     title: "Reduce Bank Recovery Costs Through Legal Outsourcing",
     description:
-      "Discover how Indian banks reduce debt recovery expenses by up to 70% by outsourcing to specialized legal tech firms. Unit economics and cost comparison.",
+      "How Indian banks cut debt recovery costs by up to 70% by outsourcing to specialized legal tech firms. Unit economics and cost comparison.",
     url: `${SITE_URL}/how-banks-reduce-recovery-costs-through-legal-outsourcing`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Reduce Bank Recovery Costs Through Legal Outsourcing",
     description:
-      "Discover how Indian banks reduce debt recovery expenses by up to 70% by outsourcing to specialized legal tech firms. Unit economics and cost comparison.",
+      "How Indian banks cut debt recovery costs by up to 70% by outsourcing to specialized legal tech firms. Unit economics and cost comparison.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],
@@ -173,7 +173,7 @@ const ARTICLE_SCHEMA = {
   "@type": "Article",
   headline: "How Banks Can Reduce Recovery Costs Through Legal Outsourcing",
   description:
-    "Discover how Indian banks reduce debt recovery expenses by up to 70% by outsourcing to specialized legal tech firms. Unit economics and cost comparison.",
+    "How Indian banks cut debt recovery costs by up to 70% by outsourcing to specialized legal tech firms. Unit economics and cost comparison.",
   datePublished: "2026-11-13T10:00:00+05:30",
   dateModified: "2026-11-13T10:00:00+05:30",
   mainEntityOfPage: `${SITE_URL}/how-banks-reduce-recovery-costs-through-legal-outsourcing`,
@@ -350,7 +350,7 @@ export default function BankRecoveryCostReductionPage() {
                     id="heading-precedent-rulings-title"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    4 Landmark Judicial Rulings Validating Bank Legal Outsourcing &amp; Cost Control
+                    4 Landmark Rulings Validating Bank Legal Outsourcing &amp; Cost Control
                   </h2>
                   <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
                     Verifiable Court Precedents

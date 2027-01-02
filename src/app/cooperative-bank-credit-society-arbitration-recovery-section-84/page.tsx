@@ -18,7 +18,7 @@ const EXACT_H1 =
 const META_TITLE =
   "Cooperative Bank & Credit Society Recovery: Section 84";
 const META_DESCRIPTION =
-  "Legal recovery guide for Urban Cooperative Banks & Credit Societies: SARFAESI (Pandurang Chaugule SC), MSCS Act s.84 arbitration & two-surety notices.";
+  "Recovery guide for Urban Cooperative Banks & Credit Societies: SARFAESI (Pandurang Chaugule SC), MSCS Act s.84 arbitration & surety notices.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

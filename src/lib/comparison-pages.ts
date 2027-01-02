@@ -638,7 +638,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
     slug: "flat-fee-vs-success-fee-money-recovery",
     metaTitle: "Recovery Agency Charges in India: 8% to 30% vs ₹999 Flat",
     metaDescription:
-      "Recovery agency charges in India: published rates run from 8% to 30% of the amount recovered. Compare that with a ₹999 flat fee, with worked examples.",
+      "Recovery agency charges in India: published rates run from 8% to 30% of the amount recovered. Compare with a ₹999 flat fee, with worked examples.",
     keywords: [
       "recovery agency charges india",
       "debt recovery agency fees",
@@ -818,7 +818,7 @@ export const COMPARISON_PAGES: ComparisonPageData[] = [
       { label: "DebtCollectionAgency.co.in: pricing", url: "http://debtcollectionagency.co.in/pricing/" },
     ],
     disclosure: `${DISCLOSURE_BASE} FundRaksha and DebtCollectionAgency.co.in are brands of their owners; LegalRecovery is not affiliated with either.`,
-    startBlockHeading: "Send a legal notice at a flat fee",
+    startBlockHeading: "Start your flat-fee legal notice today",
   },
 
   /* ------------------------------------------------------------------ */

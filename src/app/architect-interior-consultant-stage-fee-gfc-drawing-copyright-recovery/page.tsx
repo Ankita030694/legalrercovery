@@ -22,7 +22,7 @@ const META_TITLE = "Builder Constructing From Drawings? Unpaid Architect Fees";
 
 // 152 chars — tightened from 182ch PDF draft for Screaming Frog 120–155ch limit while keeping every statutory hook
 const META_DESCRIPTION =
-  "Under Copyright Act s.13/17, CAD/BIM & GFC drawings remain the Architect's IP. Invoke COA Reg. 2(1)(xii) & Commercial Courts s.2(1)(c)(xvii) to recover.";
+  "Under Copyright Act s.13/17, CAD/BIM & GFC drawings remain the Architect's IP. Invoke COA Reg. 2(1)(xii) & Commercial Courts Act to recover.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

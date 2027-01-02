@@ -3,7 +3,7 @@ import ChequeBounceAmountClient from "./ChequeBounceAmountClient";
 
 export const metadata: Metadata = {
   title: "Cheque Bounce Legal Notice Online | LegalRecovery",
-  description: "Has a cheque bounced? Check your 30-day deadline to send a legal notice, what a Section 138 notice must say, and what happens after the 15 days to pay.",
+  description: "Has a cheque bounced? Check your 30-day deadline to send a legal notice, what a s.138 notice must say & what happens after the 15 days to pay.",
   keywords: [
     "cheque bounce legal notice online",
     "recover bounced cheque amount",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Cheque Bounce Legal Notice Online | LegalRecovery",
-    description: "Has a cheque bounced? Check your 30-day deadline to send a legal notice, what a Section 138 notice must say, and what happens after the 15 days to pay.",
+    description: "Has a cheque bounced? Check your 30-day deadline to send a legal notice, what a s.138 notice must say & what happens after the 15 days to pay.",
     url: "https://www.legalrecovery.in/recovery/cheque-bounce-amount",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Cheque Bounce Legal Notice Online | LegalRecovery",
-    description: "Has a cheque bounced? Check your 30-day deadline to send a legal notice, what a Section 138 notice must say, and what happens after the 15 days to pay.",
+    description: "Has a cheque bounced? Check your 30-day deadline to send a legal notice, what a s.138 notice must say & what happens after the 15 days to pay.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

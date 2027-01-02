@@ -18,7 +18,7 @@ const HERO_HEADLINE =
 
 const META_TITLE = "Corporate, School & Uniform Manufacturer Debt Recovery";
 const META_DESCRIPTION =
-  "Logo-embroidered uniforms have ₹0 resale value. Defeat belated fitting pretexts using Size-Set sign-offs, Sale of Goods Act s.55 & MSMED s.15–18 recovery.";
+  "Logo-embroidered uniforms have ₹0 resale value. Defeat belated fitting pretexts using Size-Set sign-offs, SGA s.55 & MSMED s.15–18 recovery.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

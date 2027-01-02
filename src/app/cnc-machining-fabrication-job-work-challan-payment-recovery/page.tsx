@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Unpaid CNC & Fabrication Job-Work Bills: Your Section 170 Lien";
 const META_TITLE = "Job-Work & Fabrication Unpaid Charges: Section 170 Lien";
 const META_DESCRIPTION =
-  "Unpaid CNC machining or fabrication bills? Exercise your statutory Particular Lien under Section 170 Contract Act and recover dues under CGST Section 143.";
+  "Unpaid CNC machining or fabrication bills? Exercise your statutory Particular Lien under s.170 Contract Act & recover dues under CGST Section 143.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

@@ -28,7 +28,7 @@ const EXACT_H1 =
 const META_TITLE = "Hotel 'Bill-to-Company' (BTC) Credit Default Recovery";
 // Tightened to 146 chars (within 120-155ch limit) preserving statutory facts
 const META_DESCRIPTION =
-  "Corporate admin booked 80 room-nights via BTC email and stalled your City Ledger 150+ days? Turn BTC emails & GSTR-2B into Order 37 Summary Suits.";
+  "Corporate admin booked 80 room-nights via BTC email and stalled your City Ledger 150+ days? Turn BTC emails & GSTR-2B into Order 37 suits.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

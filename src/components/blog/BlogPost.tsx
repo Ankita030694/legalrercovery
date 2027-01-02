@@ -4,7 +4,7 @@
 // site passes in its own header, footer, lead form and company block. Keep this file the same on
 // every site: change the settings or the slots, not the layout.
 import { Fragment, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
-import Image from 'next/image';
+import Image, { getImageProps } from 'next/image';
 import Link from 'next/link';
 import { BLOG_SITE } from '@/lib/blog-site';
 
@@ -65,6 +65,21 @@ const COLORS = {
   '--b-tint': theme.tint,
   '--b-line': theme.line,
 } as CSSProperties;
+
+// A picture with every size for browsers. The plain src, which crawlers and share tools read, is
+// the 828px size, so it stays under 100 kB.
+function Picture({ src, alt, width, height, sizes, eager, optimize, className }: {
+  src: string; alt: string; width: number; height: number; sizes: string; eager?: boolean; optimize: boolean; className: string;
+}) {
+  const loading = eager ? 'eager' : 'lazy';
+  if (!optimize) {
+    return <Image src={src} alt={alt} title={alt} width={width} height={height} sizes={sizes} loading={loading} unoptimized className={className} />;
+  }
+  const { props } = getImageProps({ src, alt, title: alt, width, height, sizes, loading, className });
+  const small = getImageProps({ src, alt, width: 414, height: Math.round((414 * height) / width) }).props.src;
+  // eslint-disable-next-line @next/next/no-img-element
+  return <img {...props} alt={alt} src={small} fetchPriority={eager ? 'high' : undefined} />;
+}
 
 function formatDate(value?: string) {
   if (!value) return '';
@@ -226,7 +241,7 @@ export default function BlogPost({
               <div className="flex flex-wrap items-center gap-4 md:gap-6 mt-8">
                 <div className="flex items-center gap-3">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={author.image} alt={author.name} width={48} height={48} className="w-12 h-12 rounded-full object-cover bg-white border-2 border-[color:var(--b-accent)]" />
+                  <img src={author.image} alt={author.name} title={author.name} width={48} height={48} className="w-12 h-12 rounded-full object-cover bg-white border-2 border-[color:var(--b-accent)]" />
                   <div>
                     <p className="font-bold text-[#1a202c] text-base">{author.name}</p>
                     <p className="text-xs text-gray-500">Reviewed by {name}</p>
@@ -240,13 +255,13 @@ export default function BlogPost({
             </div>
             {post.image && (
               <div className="lg:col-span-5 w-full rounded-3xl overflow-hidden shadow-2xl border border-gray-100 bg-white">
-                <Image
+                <Picture
                   src={post.image}
                   alt={alt(post.imageAlt || post.title)}
                   width={1200}
                   height={675}
-                  priority
-                  unoptimized={!optimizeImages}
+                  eager
+                  optimize={optimizeImages}
                   sizes="(min-width: 1024px) 42vw, 100vw"
                   className="w-full h-auto block"
                 />
@@ -292,13 +307,12 @@ export default function BlogPost({
                     </figcaption>
                     {/* Opens the picture full size, so it can be read on a phone */}
                     <a href={post.infographic} target="_blank" rel="noopener noreferrer" aria-label="Open the infographic full size" className="rounded-xl overflow-hidden bg-white border border-[color:var(--b-line)] shadow-sm flex justify-center items-center sm:p-4 min-h-[180px] sm:min-h-[320px]">
-                      <Image
+                      <Picture
                         src={post.infographic}
                         alt={alt(post.infographicAlt || `Infographic: ${post.title}`)}
                         width={1080}
                         height={1200}
-                        loading="lazy"
-                        unoptimized={!optimizeImages}
+                        optimize={optimizeImages}
                         sizes="(min-width: 1024px) 700px, 100vw"
                         className="w-auto max-w-full h-auto max-h-[900px] object-contain rounded-lg"
                       />
@@ -401,7 +415,7 @@ export default function BlogPost({
                       {related.map(item => (
                         <Link key={item.slug} href={`${blogPath}/${item.slug}`} className="group bg-white border border-gray-200 rounded-xl overflow-hidden hover:shadow-lg transition-shadow flex flex-col">
                           <span className="relative block aspect-video overflow-hidden bg-gray-100">
-                            {item.image && <Image src={item.image} alt={alt(item.title)} width={640} height={360} unoptimized={!optimizeImages} sizes="(min-width: 768px) 400px, 100vw" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />}
+                            {item.image && <Picture src={item.image} alt={alt(item.title)} width={640} height={360} optimize={optimizeImages} sizes="(min-width: 768px) 400px, 100vw" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />}
                             {item.date && <span className="absolute bottom-2 right-2 bg-white/90 rounded px-2 py-1 text-xs font-bold text-gray-700">{formatDate(item.date)}</span>}
                           </span>
                           <span className="p-5 flex-1 flex flex-col">
@@ -423,7 +437,7 @@ export default function BlogPost({
                 <p className="text-lg font-bold text-gray-900 mb-4 border-b border-gray-100 pb-2">About Author</p>
                 <div className="flex items-center mb-4">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={author.image} alt={author.name} width={64} height={64} loading="lazy" className="w-16 h-16 rounded-full object-cover mr-4 border border-gray-100" />
+                  <img src={author.image} alt={author.name} title={author.name} width={64} height={64} loading="lazy" className="w-16 h-16 rounded-full object-cover mr-4 border border-gray-100" />
                   <div>
                     <p className="font-bold text-gray-900">{author.name}</p>
                     {author.role && <p className="text-xs text-gray-500">{author.role}</p>}

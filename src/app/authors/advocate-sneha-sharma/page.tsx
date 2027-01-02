@@ -79,7 +79,7 @@ export default function AdvocateSnehaSharmaPage() {
       <div className="max-w-5xl mx-auto px-4 md:px-8 py-16 grid grid-cols-1 lg:grid-cols-[1fr_300px] gap-12">
         <div className="space-y-12">
           <section className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
-            <h2 className="text-2xl font-black text-slate-900 mb-6 border-b-2 border-[#DC2626] pb-2 inline-block">Professional Biography</h2>
+            <h2 className="text-2xl font-black text-slate-900 mb-6 border-b-2 border-[#DC2626] pb-2 inline-block">Professional Biography of Advocate Sneha Sharma</h2>
             <div className="prose prose-slate max-w-none text-slate-650 leading-relaxed space-y-4">
               <p>
                 Advocate Sneha Sharma is a distinguished civil litigation expert with a relentless focus on commercial debt recovery and alternative dispute resolution (ADR). She recognizes that traditional courtroom litigation is often too slow for the fast-paced needs of modern freelancers, MSMEs, and independent contractors. Therefore, she has championed the use of Online Dispute Resolution (ODR) mechanisms to achieve results within weeks rather than years.
@@ -94,7 +94,7 @@ export default function AdvocateSnehaSharmaPage() {
           </section>
 
           <section className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
-            <h2 className="text-2xl font-black text-slate-900 mb-6 border-b-2 border-[#DC2626] pb-2 inline-block">Key Practice Areas</h2>
+            <h2 className="text-2xl font-black text-slate-900 mb-6 border-b-2 border-[#DC2626] pb-2 inline-block">Advocate Sneha Sharma: Key Practice Areas</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="p-5 bg-slate-50 rounded-xl border border-slate-100">
                 <h3 className="font-extrabold text-slate-900 mb-2">Commercial Debt Recovery</h3>

@@ -184,7 +184,7 @@ export default function RecoverMyMoneyPage() {
     <div className="pb-24 lg:pb-0">
       <header className="bg-white border-b border-slate-100">
         <div className="max-w-5xl mx-auto px-4 h-14 flex items-center justify-between gap-3">
-          <img src="/lrlogo.svg" alt="LegalRecovery" width={3236} height={601} className="h-7 w-auto object-contain" />
+          <img src="/lrlogo.svg" alt="LegalRecovery" title="LegalRecovery" width={3236} height={601} className="h-7 w-auto object-contain" />
           <span className="text-[10px] font-bold text-slate-500 text-right leading-tight">
             Powered by AMA Legal Solutions
           </span>

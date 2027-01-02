@@ -12,7 +12,7 @@ export const revalidate = 86400;
 const CANONICAL_URL = `${SITE_URL}/executing-arbitral-award-section-36-against-developer-psu-india`;
 const PAGE_TITLE = "Enforce Arbitral Award (s.36): 100% Deposit & IBC Leverage";
 const PAGE_DESCRIPTION =
-  "Section 34 filing gives no automatic stay. Enforce Section 36 execution, compel 100% court deposit, invoke NITI Aayog 75% PSU payout rules, or trigger IBC.";
+  "Section 34 filing gives no automatic stay. Enforce s.36 execution, compel 100% court deposit, invoke NITI Aayog 75% PSU payout rules, or trigger IBC.";
 const PAGE_H1 =
   "Won an Arbitration Award? Enforcing Section 36 Execution in India";
 

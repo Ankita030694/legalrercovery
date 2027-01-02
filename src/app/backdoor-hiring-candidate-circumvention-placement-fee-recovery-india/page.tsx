@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Client Rejected Your Candidate, Then Hired Them? Backdoor-Hire Guide";
 const META_TITLE = "Client 'Backdoor Hired' Candidate? Recover Placement Fee";
 const META_DESCRIPTION =
-  "Prove candidate introduction via ATS timestamps and enforce your 12-month ownership & penal backdoor fee clause under Contract Act s.73 via Legal Notice.";
+  "Prove candidate introduction via ATS timestamps and enforce your 12-month ownership & backdoor fee clause under Contract Act s.73.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

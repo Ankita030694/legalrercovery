@@ -14,7 +14,7 @@ const EXACT_H1 =
   "PCD Pharma Franchise Recovery: Distributor Ledgers & Territory";
 const META_TITLE = "PCD Pharma Franchise Default & Monopoly Revocation Notice";
 const META_DESCRIPTION =
-  "For Chandigarh, Panchkula, Ambala & Gujarat PCD pharma companies: revoke district monopoly rights cleanly and recover overdue stock & security cheques.";
+  "For Chandigarh, Panchkula, Ambala & Gujarat PCD pharma companies: revoke district monopoly rights and recover stock & security cheques.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

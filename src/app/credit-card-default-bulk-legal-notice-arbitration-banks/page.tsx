@@ -15,7 +15,7 @@ const PAGE_H1 =
 const META_TITLE =
   "Credit Card NPA Recovery for Banks: Legal Notice & ODR";
 const META_DESCRIPTION =
-  "Recover 90–180+ DPD credit card NPAs without RBI penalties. Post-Perkins & CORE neutral ODR arbitration, Contract Act s.73 & bulk omnichannel notices.";
+  "Recover 90–180+ DPD credit card NPAs without RBI penalties. Post-Perkins neutral ODR arbitration, Contract Act s.73 & bulk omnichannel notices.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

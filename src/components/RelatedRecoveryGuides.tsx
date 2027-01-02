@@ -3229,6 +3229,12 @@ function pickRotating(rest: GuideItem[], pathname: string, ownIndex: number): Gu
 
 const PAGES_WITH_OWN_BLOCK = new Set<string>(pagesWithOwnBlock);
 
+// Pages with few headings of their own, where the general heading would repeat as a top heading.
+const HEADING_BY_PATH: Record<string, string> = {
+  "/sitemap": "Popular Money Recovery & Legal Notice Guides",
+  "/legal-recovery-by-city": "Money Recovery Law & Legal Notice Guides for Every City",
+};
+
 interface RelatedRecoveryGuidesProps {
   /** Set only by the root layout. */
   siteWide?: boolean;
@@ -3305,7 +3311,7 @@ export default function RelatedRecoveryGuides({
               Contextual Legal Library
             </span>
             <h2 className="text-xl md:text-2xl font-black text-slate-900 tracking-tight">
-              {cluster.heading}
+              {HEADING_BY_PATH[pathname.replace(/\/+$/, "")] ?? cluster.heading}
             </h2>
           </div>
           <Link

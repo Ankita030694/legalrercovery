@@ -18,7 +18,7 @@ const HERO_HEADLINE =
 
 const META_TITLE = "FOCO / FICO Store Lockout, Inventory & CapEx Recovery"; // 53 chars
 const META_DESCRIPTION =
-  "Franchisee locked your FOCO store & trapped ₹35L+ brand stock? Enforce BNS s.316 & Arbitration s.9 police-assisted inventory rescue & CapEx recovery."; // 151 chars
+  "Franchisee locked your FOCO store & trapped ₹35L+ brand stock? Enforce BNS s.316 & Arbitration s.9 inventory rescue & CapEx recovery."; // 151 chars
 
 export const metadata: Metadata = {
   title: META_TITLE,

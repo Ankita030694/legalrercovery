@@ -13,7 +13,7 @@ const PAGE_URL = "/builder-society-handover-ifms-corpus-maintenance-arrears-allo
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Post-OC Allottee Refusing Possession & CAM: RERA s.19(10)";
 const PAGE_DESCRIPTION =
-  "Under RERA s.19(10), allottees must take possession within 2 months of OC. Recover post-OC holding charges, CAM arrears & IFMS corpus from investors.";
+  "Under RERA s.19(10), allottees must take possession within 2 months of OC. Recover holding charges, CAM arrears & IFMS corpus from investors.";
 const H1_TEXT =
   "Allottees Won't Take Possession or Pay Maintenance After OC?";
 

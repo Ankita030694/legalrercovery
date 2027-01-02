@@ -13,7 +13,7 @@ const PAGE_URL = "/industries/it-saas-software-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "IT Services, B2B SaaS, ERP & Cloud Vendor Debt Recovery";
 const PAGE_DESCRIPTION =
-  "Recover stalled UAT milestones, broken annual SaaS subscriptions, T&M resource invoices, cloud consumption bills & offshore US/UK/GCC tech receivables.";
+  "Recover stalled UAT milestones, broken annual SaaS subscriptions, T&M invoices, cloud consumption bills & offshore US/UK/GCC receivables.";
 const H1_TEXT =
   "Receivables Recovery for IT Services, SaaS & Cloud Resellers";
 

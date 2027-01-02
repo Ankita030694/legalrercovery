@@ -15,7 +15,7 @@ const EXACT_H1 =
   "Cash Credit & Overdraft Recall: Drawing-Power & Stock Diversion";
 const META_TITLE = "CC / Overdraft Loan Recall Notice: Stock & DP Default Guide";
 const META_DESCRIPTION =
-  "SME borrower stopped stock statements or diverted hypothecated stock? RBI Out-of-Order NPA triggers, CC recall notices, stock audits & BNS s.316 action.";
+  "SME borrower stopped stock statements or diverted hypothecated stock? RBI Out-of-Order NPA triggers, CC recall notices & BNS s.316 action.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

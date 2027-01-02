@@ -17,7 +17,7 @@ const EXACT_H1 =
 
 const META_TITLE = "IBC Section 8 Form 3 & Form 4 Demand Notice Word Pack";
 const META_DESCRIPTION =
-  "NCLT rejects Section 9 petitions if Form 3/Form 4 omits Rule 5 clauses or Board Resolution. Download editable Word pack + have AMA Legal serve & track.";
+  "NCLT rejects s.9 petitions if Form 3/Form 4 omits Rule 5 clauses or Board Resolution. Download editable Word pack + have AMA Legal serve & track.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

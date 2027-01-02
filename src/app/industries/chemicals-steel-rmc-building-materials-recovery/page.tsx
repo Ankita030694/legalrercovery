@@ -13,7 +13,7 @@ const PAGE_URL = "/industries/chemicals-steel-rmc-building-materials-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "RMC, TMT Steel, Building Materials & Chemical Recovery";
 const PAGE_DESCRIPTION =
-  "Recover ₹5L–₹10Cr+ site & factory supply ledgers from builders, EPC contractors & plants using Weighbridge/MTC/E-Way proof, Order 37 & IBC Section 8.";
+  "Recover ₹5L–₹10Cr+ site & factory supply ledgers from builders, EPC contractors & plants using Weighbridge/MTC/E-Way proof, Order 37 & IBC s.8.";
 const H1_TEXT =
   "B2B Debt Recovery for RMC, Steel, Cement, Chemical & Polymer Suppliers";
 

@@ -21,7 +21,7 @@ const META_TITLE = "C&I Solar EPC Final Balance & Net-Metering Recovery";
 
 // Tightened from 162ch PDF draft to 150ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =
-  "Factory buyers stall final Solar EPC milestones citing DISCOM net-meter stockouts or dusty panels. Enforce Deemed Commissioning & IEC 61724 PR proof.";
+  "Factory buyers stall final Solar EPC milestones citing DISCOM net-meter stockouts or dusty panels. Enforce Deemed Commissioning & PR proof.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

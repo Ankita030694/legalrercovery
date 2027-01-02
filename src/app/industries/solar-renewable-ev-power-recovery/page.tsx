@@ -13,7 +13,7 @@ const PAGE_URL = "/industries/solar-renewable-ev-power-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Solar EPC, RESCO PPA, EV Charging & Power Debt Recovery";
 const PAGE_DESCRIPTION =
-  "Recover C&I rooftop solar commissioning balances, OPEX/RESCO PPA monthly defaults & termination buyouts, solar BOS dealer credit & EV fleet-hub dues.";
+  "Recover C&I rooftop solar commissioning balances, OPEX/RESCO PPA defaults & termination buyouts, solar BOS dealer credit & EV fleet dues.";
 const H1_TEXT =
   "Debt & Asset Recovery for Solar EPCs, RESCOs & EV Charging Operators";
 

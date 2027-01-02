@@ -18,7 +18,7 @@ const EXACT_H1 =
 
 const META_TITLE = "Cold Storage Unpaid Rent: Lawful Stock Auction & Recovery";
 const META_DESCRIPTION =
-  "Traders vanished after mandi crash? Serve the 15/7-day Registered Notice under Contract Act s.170/176 & State Cold Storage Acts before auctioning stock.";
+  "Traders vanished after mandi crash? Serve the 15/7-day Registered Notice under Contract Act s.170/176 & Cold Storage Acts before auction.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

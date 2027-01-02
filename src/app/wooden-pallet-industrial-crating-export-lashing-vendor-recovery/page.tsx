@@ -22,7 +22,7 @@ const META_TITLE = "Wooden Pallet, ISPM-15 Export Crating & Lashing Recovery";
 
 // 150 chars — tightened from 169ch PDF draft for Screaming Frog 120–155ch limit while keeping statutory hooks
 const META_DESCRIPTION =
-  "Timber pallet & seaworthy crating MSMEs pay cash for pinewood while exporters stretch bills 120 days. Enforce ISPM-15 proof, MSMED s.15-18 & s.43B(h).";
+  "Pallet & export crating MSMEs pay cash for pinewood while exporters stretch bills 120 days. Enforce ISPM-15 proof, MSMED s.15-18 & s.43B(h).";
 
 export const metadata: Metadata = {
   title: META_TITLE,

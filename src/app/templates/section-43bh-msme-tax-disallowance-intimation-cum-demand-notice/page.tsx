@@ -12,10 +12,10 @@ export const revalidate = 86400;
 const EXACT_H1 =
   "MSME Collection Templates: 43B(h) Advisory & Section 16 Notice";
 
-const EXACT_TITLE = "Section 43B(h) MSME CFO Intimation & Demand Notice Format";
+const EXACT_TITLE = "Section 43B(h) MSME Intimation & Demand Notice Format";
 
 const EXACT_DESCRIPTION =
-  "Preserve client ties while getting paid in Q4: Stage-1 CFO Section 43B(h) Tax Advisory + Stage-2 Advocate Legal Notice with 3x RBI compound penal interest.";
+  "Preserve client ties while getting paid in Q4: Stage-1 CFO s.43B(h) Tax Advisory + Stage-2 Advocate Legal Notice with 3x RBI compound penal interest.";
 
 export const metadata: Metadata = {
   title: EXACT_TITLE,

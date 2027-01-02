@@ -19,7 +19,7 @@ const META_TITLE =
   "Bank Pre-Litigation Lok Adalat Bulk NPA Settlement Playbook";
 
 const META_DESCRIPTION =
-  "Turn quarterly National Lok Adalats into high-conversion NPA recovery drives. Bulk DLSA referral formatting, OTS pre-alignment notices & decree execution.";
+  "Turn quarterly National Lok Adalats into NPA recovery drives. Bulk DLSA referral formatting, OTS pre-alignment notices & decree execution.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

@@ -410,7 +410,7 @@ export default function Section12aMediationGuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-3xl md:text-5xl font-black tracking-tight text-white leading-tight mb-4 sm:mb-6 break-words">
-              Mandatory Pre-Institution Mediation Under Section 12A of the Commercial Courts Act (₹3 Lakh+): Form-1 Filing, Non-Starter Reports &amp;{" "}
+              Section 12A Pre-Institution Mediation: Form-1 &amp;{" "}
               <em>Patil Automation</em>
             </h1>
 

@@ -14,7 +14,7 @@ const EXACT_H1 =
   "White-Label Agency Ghosted Your Dev Shop? IP & Payment Recovery";
 const META_TITLE = "White-Label Agency Not Paying Your Dev Shop? Legal Fix";
 const META_DESCRIPTION =
-  "Built the platform under a white-label NDA, prime agency got paid by end-client & ghosted you? Enforce IP non-transfer & Copyright Act s.19 breach notices.";
+  "Built the platform under a white-label NDA, prime agency got paid & ghosted you? Enforce IP non-transfer & Copyright Act s.19 breach notices.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

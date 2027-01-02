@@ -22,7 +22,7 @@ const META_TITLE = "Buyer Not Lifting Custom-Printed Pouches? Price Recovery";
 
 // Tightened from 165ch PDF draft to 151ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =
-  "You cannot resell FSSAI/trademark-printed pouches in the open market (only ₹8/kg scrap)! Sale of Goods Act s.55/44 & s.73 award 100% price + cylinders.";
+  "You cannot resell FSSAI/trademark-printed pouches (only ₹8/kg scrap)! Sale of Goods Act s.55/44 & s.73 award 100% price + cylinders.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

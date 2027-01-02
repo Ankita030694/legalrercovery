@@ -14,7 +14,7 @@ export const revalidate = 86400;
 const PAGE_URL = "/reports/nbfc-digital-lending-legal-recovery-benchmarks-india";
 const META_TITLE = "India NBFC & Digital Lending Recovery Benchmarks (2026)";
 const META_DESCRIPTION =
-  "Empirical study analyzing resolution timelines, channel cure rates (WhatsApp, Email, RPAD), and DPD-bucket ROI across Indian NBFC & SME loan recovery.";
+  "Empirical study of resolution timelines, channel cure rates (WhatsApp, Email, RPAD) and DPD-bucket ROI across Indian NBFC & SME recovery.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

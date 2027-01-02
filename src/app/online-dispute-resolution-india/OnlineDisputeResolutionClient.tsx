@@ -521,7 +521,7 @@ export default function OnlineDisputeResolutionClient() {
                 <div className="w-24 h-24 mx-auto rounded-full overflow-hidden mb-4 border-4 border-slate-50 shadow-sm relative">
                   <Image 
                     src="/anujbhiya.png" 
-                    alt="Anuj Anand Malik" 
+                    alt="Anuj Anand Malik" title="Anuj Anand Malik" 
                     width={96}
                     height={96}
                     className="w-full h-full object-cover"

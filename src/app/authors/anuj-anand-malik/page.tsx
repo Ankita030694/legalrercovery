@@ -72,7 +72,7 @@ export default function AnujAnandMalikPage() {
         <div className="max-w-5xl mx-auto px-4 md:px-8">
           <div className="flex flex-col md:flex-row gap-8 items-center md:items-start">
             <div className="w-32 h-32 md:w-48 md:h-48 bg-slate-800 rounded-full shrink-0 flex items-center justify-center overflow-hidden border-4 border-slate-700 shadow-xl">
-              <img src="/anujbhiya.png" alt="Anuj Anand Malik" width={800} height={800} className="w-full h-full object-cover" />
+              <img src="/anujbhiya.png" alt="Anuj Anand Malik" title="Anuj Anand Malik" width={800} height={800} className="w-full h-full object-cover" />
             </div>
             <div className="text-center md:text-left">
               <h1 className="text-4xl md:text-5xl font-black mb-3">Anuj Anand Malik</h1>
@@ -96,7 +96,7 @@ export default function AnujAnandMalikPage() {
       <div className="max-w-5xl mx-auto px-4 md:px-8 py-16 grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-12">
         <div className="space-y-12">
           <section className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
-            <h2 className="text-2xl font-black text-slate-900 mb-6 border-b-2 border-[#DC2626] pb-2 inline-block">Professional Biography</h2>
+            <h2 className="text-2xl font-black text-slate-900 mb-6 border-b-2 border-[#DC2626] pb-2 inline-block">Professional Biography of Anuj Anand Malik</h2>
             <div className="prose prose-slate max-w-none text-slate-650 leading-relaxed space-y-4">
               <p>
                 Anuj Anand Malik, Founder of AMA Legal Solutions, is a trusted advocate, loan settlement expert, legal advisor, and banking lawyer. With over a decade of experience in loan settlement, corporate law, financial disputes, and compliance, he leads a result-driven law firm based in India that helps individuals, startups, and businesses achieve legal and financial stability.
@@ -111,7 +111,7 @@ export default function AnujAnandMalikPage() {
           </section>
 
           <section className="bg-white p-8 rounded-3xl shadow-sm border border-slate-100">
-            <h2 className="text-2xl font-black text-slate-900 mb-6 border-b-2 border-[#DC2626] pb-2 inline-block">Key Practice Areas</h2>
+            <h2 className="text-2xl font-black text-slate-900 mb-6 border-b-2 border-[#DC2626] pb-2 inline-block">Anuj Anand Malik: Key Practice Areas</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="p-5 bg-slate-50 rounded-xl border border-slate-100">
                 <h3 className="font-extrabold text-slate-900 mb-2">E-Commerce & Consumer Refunds</h3>

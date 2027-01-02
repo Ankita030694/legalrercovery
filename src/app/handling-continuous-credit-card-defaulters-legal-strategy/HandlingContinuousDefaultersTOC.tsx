@@ -155,10 +155,10 @@ export default function HandlingContinuousDefaultersTOC({
       <aside className="hidden lg:block w-72 shrink-0 sticky top-28 self-start">
         <div className="bg-white rounded-2xl border border-slate-200 p-5 shadow-xs">
           <div className="flex items-center justify-between border-b border-slate-100 pb-3 mb-4">
-            <h2 className="text-xs font-black uppercase tracking-wider text-slate-900 flex items-center gap-2">
+            <p className="text-xs font-black uppercase tracking-wider text-slate-900 flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-red-600" />
               Navigation Index
-            </h2>
+            </p>
             <span className="text-[10px] font-bold text-slate-400 font-mono">
               {sections.length} SECTIONS
             </span>

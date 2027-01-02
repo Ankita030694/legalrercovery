@@ -887,7 +887,7 @@ export default function TravelRecoveryClient() {
                 <div className="w-10 h-10 rounded-xl overflow-hidden bg-red-50 flex items-center justify-center shrink-0 border border-red-200">
                   <img
                     src="/anujbhiya.png"
-                    alt="Anuj Anand Malik"
+                    alt="Anuj Anand Malik" title="Anuj Anand Malik"
                     width={800}
                     height={800}
                     className="w-full h-full object-cover"

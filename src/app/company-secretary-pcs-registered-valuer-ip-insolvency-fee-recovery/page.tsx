@@ -14,9 +14,9 @@ const PAGE_URL =
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 
 const META_TITLE =
-  "PCS (Company Secretary), Valuer & Insolvency RP Fee Recovery";
+  "Company Secretary, Valuer & Insolvency RP Fee Recovery";
 const META_DESCRIPTION =
-  "Paid ₹4L MCA ROC stamp duty upfront or ran a 9-month CIRP while CoC banks stalled IRP fees? Enforce IBBI s.5(13)/53(1)(a), ICSI rules & Order 37 CPC.";
+  "Paid ₹4L ROC stamp duty upfront or ran a 9-month CIRP while CoC banks stalled IRP fees? Enforce IBBI s.5(13)/53(1)(a) & Order 37 CPC.";
 const EXACT_H1 =
   "Fee Recovery for Company Secretaries, Valuers & Insolvency RPs";
 

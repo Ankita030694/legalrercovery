@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Debt & Asset Recovery for Home-Healthcare & Nursing Agencies";
 const META_TITLE = "Home Healthcare & ICU Eldercare Unpaid Bill Recovery";
 const META_DESCRIPTION =
-  "Recover unpaid 24x7 home-ICU nursing bills, NRI-sponsored eldercare arrears, unreturned bedside medical monitors, and nurse-poaching penalties ethically.";
+  "Recover unpaid 24x7 home-ICU nursing bills, NRI-sponsored eldercare arrears, unreturned medical monitors & nurse-poaching penalties.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

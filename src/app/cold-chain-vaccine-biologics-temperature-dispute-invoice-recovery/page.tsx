@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Recovering Oncology, Vaccine & Biologics Receivables";
 const META_TITLE = "Cold-Chain Vaccine & Biologics B2B Invoice Recovery";
 const META_DESCRIPTION =
-  "Single vials cost ₹25,000–₹3L. Prevent hospital pharmacies from blaming 2–8°C cold-chain excursions after signed delivery. Recover dues under BSA s.63.";
+  "Single vials cost ₹25,000–₹3L. Stop hospital pharmacies blaming 2–8°C cold-chain excursions after signed delivery. Recover under BSA s.63.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

@@ -21,7 +21,7 @@ const META_TITLE = "Hospital Medical & Aesthetic Laser Rental Default Recovery";
 
 // Tightened from 163ch PDF draft to 152ch for Screaming Frog 120-155ch compliance
 const META_DESCRIPTION =
-  "NEVER unplug an active ICU ventilator without a 7-day Patient-Transfer Notice to Medical Superintendent & CMO. Recover arrears via BNS s.316 & Order XL.";
+  "NEVER unplug an active ICU ventilator without a 7-day Patient-Transfer Notice to the Medical Superintendent. Recover arrears via BNS s.316.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

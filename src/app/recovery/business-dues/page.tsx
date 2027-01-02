@@ -3,7 +3,7 @@ import BusinessDuesClient from "./BusinessDuesClient";
 
 export const metadata: Metadata = {
   title: "Recover Unpaid Business Dues in India | LegalRecovery",
-  description: "Recover unpaid business debts, invoices, or vendor dues in India. Learn about MSME Samadhaan, summary suits, and Section 138 cheque bounce remedies.",
+  description: "Recover unpaid business debts, invoices, or vendor dues in India. Learn about MSME Samadhaan, summary suits & s.138 cheque bounce remedies.",
   keywords: [
     "recover unpaid business dues India",
     "recovery of commercial debts legal notice",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Recover Unpaid Business Dues in India | LegalRecovery",
-    description: "Recover unpaid business debts, invoices, or vendor dues in India. Learn about MSME Samadhaan, summary suits, and Section 138 cheque bounce remedies.",
+    description: "Recover unpaid business debts, invoices, or vendor dues in India. Learn about MSME Samadhaan, summary suits & s.138 cheque bounce remedies.",
     url: "https://www.legalrecovery.in/recovery/business-dues",
     type: "article",
     siteName: "LegalRecovery.in",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Recover Unpaid Business Dues in India | LegalRecovery",
-    description: "Recover unpaid business debts, invoices, or vendor dues in India. Learn about MSME Samadhaan, summary suits, and Section 138 cheque bounce remedies.",
+    description: "Recover unpaid business debts, invoices, or vendor dues in India. Learn about MSME Samadhaan, summary suits & s.138 cheque bounce remedies.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: ["https://www.legalrecovery.in/blog_money_recovery.png"],

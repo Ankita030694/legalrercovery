@@ -13,7 +13,7 @@ const PAGE_URL = "/industries/construction-epc-contractor-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Construction, EPC & MEP Contractor Bill & Retention Recovery";
 const PAGE_DESCRIPTION =
-  "Recover uncertified Running Account (RA) bills, post-DLP retention money, extra-item variations & PSU/developer dues while shielding your Bank Guarantees.";
+  "Recover uncertified Running Account (RA) bills, post-DLP retention money, extra-item variations & PSU/developer dues while shielding your BGs.";
 const H1_TEXT =
   "Legal Recovery & Arbitration Desk for Civil, EPC & MEP Contractors";
 

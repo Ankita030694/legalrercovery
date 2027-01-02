@@ -311,7 +311,7 @@ export default function BulkRecoveryNoticeSendThroughEmailWhatsappSpeedpostSolut
                     <a
                       href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.legalrecovery.in%2Fbulk-recovery-notice-send-through-email-whatsapp-speedpost-solution&text=Commercial%20guide%20on%20recovery%20of%20unpaid%20dues%20for%20business%20using%20bulk%20notices%20via%20Email%2C%20WhatsApp%20%26%20Speed%20Post!"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="w-8 h-8 rounded-full bg-black text-white hover:opacity-85 flex items-center justify-center transition-opacity"
                       aria-label="Share on X (Twitter)"
                     >
@@ -320,7 +320,7 @@ export default function BulkRecoveryNoticeSendThroughEmailWhatsappSpeedpostSolut
                     <a
                       href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.legalrecovery.in%2Fbulk-recovery-notice-send-through-email-whatsapp-speedpost-solution"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="w-8 h-8 rounded-full bg-[#1877F2] text-white hover:opacity-85 flex items-center justify-center transition-opacity"
                       aria-label="Share on Facebook"
                     >
@@ -329,7 +329,7 @@ export default function BulkRecoveryNoticeSendThroughEmailWhatsappSpeedpostSolut
                     <a
                       href="https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.legalrecovery.in%2Fbulk-recovery-notice-send-through-email-whatsapp-speedpost-solution&title=Bulk%20Recovery%20Notice%20via%20Email%2C%20WhatsApp%20%26%20Speed%20Post%20for%20Business%20Dues"
                       target="_blank"
-                      rel="noopener noreferrer"
+                      rel="nofollow noopener noreferrer"
                       className="w-8 h-8 rounded-full bg-[#0A66C2] text-white hover:opacity-85 flex items-center justify-center transition-opacity"
                       aria-label="Share on LinkedIn"
                     >
@@ -629,7 +629,7 @@ export default function BulkRecoveryNoticeSendThroughEmailWhatsappSpeedpostSolut
                   
                   {/* Infographic Image */}
                   <div className="my-8 rounded-2xl overflow-hidden shadow-sm border border-slate-200">
-                    <img src="/images/og/bulk-recovery-notice-send-through-email-whatsapp-speedpost-solution.jpg" alt="Bulk Recovery Notice Solution: Email, WhatsApp and Speed Post Infographic" width={850} height={474}
+                    <img src="/images/og/bulk-recovery-notice-send-through-email-whatsapp-speedpost-solution.jpg" alt="Bulk Recovery Notice Solution: Email, WhatsApp and Speed Post Infographic" title="Bulk Recovery Notice Solution: Email, WhatsApp and Speed Post Infographic" width={850} height={474}
                       className="w-full h-auto object-cover"
                     />
                   </div>
@@ -736,7 +736,7 @@ export default function BulkRecoveryNoticeSendThroughEmailWhatsappSpeedpostSolut
                       [6] <span className="font-semibold text-slate-700">Supreme Court of India: In Re: Cognizance for Extension of Limitation (Service through WhatsApp &amp; Email)</span>
                     </p>
                     <p>
-                      [7] <a href="https://www.egazette.gov.in/" target="_blank" rel="noopener noreferrer" className="text-purple-600 hover:text-purple-800 hover:underline font-semibold">The Bharatiya Sakshya Adhiniyam, 2023 (Section 63 Digital Evidence) - Gazette of India</a>
+                      [7] <a href="https://egazette.gov.in/" target="_blank" rel="noopener noreferrer" className="text-purple-600 hover:text-purple-800 hover:underline font-semibold">The Bharatiya Sakshya Adhiniyam, 2023 (Section 63 Digital Evidence) - Gazette of India</a>
                     </p>
                   </div>
                 </div>
@@ -821,7 +821,7 @@ export default function BulkRecoveryNoticeSendThroughEmailWhatsappSpeedpostSolut
           <div className="mt-16 max-w-5xl mx-auto mb-10">
             <div className="bg-white border-2 border-slate-100 rounded-[2rem] p-8 md:p-12 shadow-sm">
               <div className="mb-8">
-                <img src="/lrlogo.svg" alt="Legal Recovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
+                <img src="/lrlogo.svg" alt="Legal Recovery" title="Legal Recovery" width={3236} height={601} className="h-8 sm:h-10 w-auto object-contain" />
               </div>
               <p className="text-sm md:text-base text-slate-600 leading-relaxed mb-10 max-w-3xl font-medium">
                 Legal Recovery is India&apos;s trusted legal-tech platform for commercial debt recovery, consumer dispute resolution, and statutory legal notices. Founded in 2022 and headquartered in New Delhi, Legal Recovery has counselled over 15,000+ businesses and individuals, recovering more than ₹100 Crores in delinquent dues. We combine automated legal workflows with fact verification by our team to resolve commercial disputes swiftly without expensive, drawn-out litigation.

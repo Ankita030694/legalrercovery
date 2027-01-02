@@ -17,7 +17,7 @@ const EXACT_H1 =
 
 const META_TITLE = "Metal Scrap (HMS / Copper / Aluminium) & Ingot Recovery";
 const META_DESCRIPTION =
-  "Scrap trades on 24h RTGS at 1.5% margins. Defeat post-melting slag excuses (s.42) & win Order 38 Rule 5 attachment before distressed mills strip assets.";
+  "Scrap trades on 24h RTGS at 1.5% margins. Defeat post-melting slag excuses (s.42) & win Order 38 Rule 5 attachment before mills strip assets.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

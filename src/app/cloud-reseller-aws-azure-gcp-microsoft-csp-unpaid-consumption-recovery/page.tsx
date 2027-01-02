@@ -20,7 +20,7 @@ const PAGE_H1 =
   "Recovering Unpaid Cloud Consumption for AWS, Azure & GCP Partners";
 const META_TITLE = "AWS, Azure & MS CSP Cloud Reseller Unpaid Bill Recovery";
 const META_DESCRIPTION =
-  "Indian CSPs must pay AWS/Azure even if clients default. Enforce Order 37 CPC summary recovery, root console suspension & personal director guarantees.";
+  "Indian CSPs must pay AWS/Azure even if clients default. Enforce Order 37 CPC summary recovery, console suspension & director guarantees.";
 
 export const metadata: Metadata = {
   title: META_TITLE,

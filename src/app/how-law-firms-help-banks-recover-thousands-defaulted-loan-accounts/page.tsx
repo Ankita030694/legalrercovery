@@ -357,7 +357,7 @@ export default function BankRecoveryThousandsPage() {
                     id="heading-case-citations-title"
                     className="text-xl sm:text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight"
                   >
-                    4 Supreme Court &amp; High Court Rulings Governing Institutional Bulk Debt Litigation
+                    4 Supreme Court &amp; High Court Rulings on Bulk Debt Litigation
                   </h2>
                   <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
                     Authoritative Judicial Precedents

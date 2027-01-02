@@ -12,14 +12,14 @@ export const revalidate = 86400;
 export const metadata: Metadata = {
   title: "SARFAESI Section 13(2) & 13(3A) Bank Compliance Checklist",
   description:
-    "Prevent DRT SA quashing. Bank checklist for SARFAESI Section 13(2) itemized breakup, NPA date, Rule 3 service & Section 13(3A) replies within 15 days.",
+    "Prevent DRT SA quashing. Bank checklist for SARFAESI s.13(2) itemized breakup, NPA date, Rule 3 service & Section 13(3A) replies within 15 days.",
   alternates: {
     canonical: `${SITE_URL}/law/sarfaesi-section-13-2-demand-notice-bank-guide`,
   },
   openGraph: {
     title: "SARFAESI Section 13(2) & 13(3A) Bank Compliance Checklist",
     description:
-      "Prevent DRT SA quashing. Bank checklist for SARFAESI Section 13(2) itemized breakup, NPA date, Rule 3 service & Section 13(3A) replies within 15 days.",
+      "Prevent DRT SA quashing. Bank checklist for SARFAESI s.13(2) itemized breakup, NPA date, Rule 3 service & Section 13(3A) replies within 15 days.",
     url: `${SITE_URL}/law/sarfaesi-section-13-2-demand-notice-bank-guide`,
     type: "article",
     siteName: "LegalRecovery.in",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "SARFAESI Section 13(2) & 13(3A) Bank Compliance Checklist",
     description:
-      "Prevent DRT SA quashing. Bank checklist for SARFAESI Section 13(2) itemized breakup, NPA date, Rule 3 service & Section 13(3A) replies within 15 days.",
+      "Prevent DRT SA quashing. Bank checklist for SARFAESI s.13(2) itemized breakup, NPA date, Rule 3 service & Section 13(3A) replies within 15 days.",
     site: "@legalrecoveryin",
     creator: "@legalrecoveryin",
     images: [`${SITE_URL}/blog_money_recovery.png`],

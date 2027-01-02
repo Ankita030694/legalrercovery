@@ -13,7 +13,7 @@ const PAGE_URL = "/industries/equipment-rental-machinery-leasing-recovery";
 const CANONICAL_URL = `${SITE_URL}${PAGE_URL}`;
 const PAGE_TITLE = "Equipment Rental, Cranes, Scaffolding & IT Leasing Recovery";
 const PAGE_DESCRIPTION =
-  "Recover unpaid plant, DG & IT rental bills AND rescue ₹10L–₹10Cr of unreturned cranes, scaffolding & laptops via BNS s.316, Bailment & Court Receivers.";
+  "Recover unpaid plant, DG & IT rental bills AND rescue unreturned cranes, scaffolding & laptops via BNS s.316, Bailment & Court Receivers.";
 const H1_TEXT =
   "Hire Arrears, Gate-Pass & Repossession Desk for Equipment Lessors";
 

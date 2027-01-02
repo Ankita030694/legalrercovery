@@ -14,7 +14,7 @@ const EXACT_H1 =
   "Purchase Order Cancelled Mid-Fabrication? Recovering Costs & Profit";
 const META_TITLE = "Buyer Cancelled Custom PO? Recover WIP & Loss of Profit";
 const META_DESCRIPTION =
-  "Approved GAD drawings, procured ₹60 Lakh of special alloy plates, and the buyer suddenly emailed 'Hold/Cancel PO'? Quantify & recover WIP + loss of profit.";
+  "Approved GAD drawings, procured ₹60 Lakh of special alloy plates, and the buyer emailed 'Hold/Cancel PO'? Recover WIP + loss of profit.";
 
 // TODO(reviewer): src/data/reviewers.ts is absent in this repository
 const LEGAL_REVIEWER = {

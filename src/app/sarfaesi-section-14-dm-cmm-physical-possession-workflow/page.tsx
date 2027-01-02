@@ -13,14 +13,14 @@ const CANONICAL_URL = `${SITE_URL}/sarfaesi-section-14-dm-cmm-physical-possessio
 const HERO_IMAGE_URL = `${SITE_URL}/blog_money_recovery.png`;
 
 export const metadata: Metadata = {
-  title: "SARFAESI Section 14 DM/CMM Physical Possession Bank Guide",
+  title: "SARFAESI Section 14 DM/CMM Possession: Bank Guide",
   description:
     "Bank guide to filing defect-free Section 14 SARFAESI applications before DM/CMM: 9-point statutory affidavits, panchnama & High Court remedies.",
   alternates: {
     canonical: CANONICAL_URL,
   },
   openGraph: {
-    title: "SARFAESI Section 14 DM/CMM Physical Possession Bank Guide",
+    title: "SARFAESI Section 14 DM/CMM Possession: Bank Guide",
     description:
       "Bank guide to filing defect-free Section 14 SARFAESI applications before DM/CMM: 9-point statutory affidavits, panchnama & High Court remedies.",
     url: CANONICAL_URL,
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SARFAESI Section 14 DM/CMM Physical Possession Bank Guide",
+    title: "SARFAESI Section 14 DM/CMM Possession: Bank Guide",
     description:
       "Bank guide to filing defect-free Section 14 SARFAESI applications before DM/CMM: 9-point statutory affidavits, panchnama & High Court remedies.",
     site: "@legalrecoveryin",
